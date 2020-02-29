@@ -6,11 +6,11 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 
 ### Let's go!
 If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), please do so.  
-1. Join the [#hfla-site](https://hackforla.slack.com/archives/C4UM52W93) slack channel and introduce yourself.
-2. Slack our PM [Harish](https://app.slack.com/team/ULYUA6MNF) with your email address.
+1. Join the [#tdm-calculator](https://hackforla.slack.com/archives/CKY65G266) slack channel and introduce yourself.
+2. Slack our PM [Kevin Howley](https://hackforla.slack.com/archives/DLK0QG2EM) with your email address.
 3. Accept your Google Drive invite to access the shared folder.
-4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). Then, Slack our PM with "Added to Roster".
-5. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).  
+4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit#gid=0). Then, Slack our PM with "Added to Roster".
+5. Read [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project).  
 
 *6. Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW].
 *This step is under development.
@@ -20,6 +20,8 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 ### Who are you?
 
 Click the link that applies to you to find a sequence of immediate action steps:
+
+!!!!None of these are live yet!!!!
 
 [Web Developer](https://github.com/hackforla/tdm-calculator/wiki/Web-Developer)
 
