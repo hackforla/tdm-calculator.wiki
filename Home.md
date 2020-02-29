@@ -5,7 +5,7 @@ Welcome to the tdm-calculator wiki!
 ### [Joining the TDM Calculator Team](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
 ### [Team](https://github.com/hackforla/tdm-calculator/wiki/Team)
 ### Tools
-### Resources
+### [Resources](https://github.com/hackforla/tdm-calculator/wiki/Resources)
 ### Agendas
 ### Deliverables
 ### Project Terminology
