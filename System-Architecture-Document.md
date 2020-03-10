@@ -1,3 +1,1 @@
-This section describes the TDM Calculator technical implementation.
-
-[Data Dictionary](https://github.com/hackforla/tdm-calculator/wiki/Data-Dictionary)
+[System Architecture Document](https://drive.google.com/open?id=1lSOdgQTdqKYDZmX1QhMHqcslsmAngb7VAu3KiqKcaCI)
