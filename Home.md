@@ -8,7 +8,8 @@ Welcome to the tdm-calculator wiki!
 ### [Resources](https://github.com/hackforla/tdm-calculator/wiki/Resources)
 ### Agendas
 ### Deliverables
-[System Architecture Document](https://drive.google.com/open?id=1lSOdgQTdqKYDZmX1QhMHqcslsmAngb7VAu3KiqKcaCI)
+- [System Architecture Document](https://drive.google.com/open?id=1lSOdgQTdqKYDZmX1QhMHqcslsmAngb7VAu3KiqKcaCI)
+- [Azure Deployment](https://github/hackforla/tdm-calculator/wiki/Azure-Deployment)
 
 ### Project Terminology
 
