@@ -31,11 +31,11 @@ Click the Create Button.
 
 Find the new App Service in your dashboard and open it:
 
-[[images/create-app-service-dashboard.png]]
+[[images/app-service-dashboard.png]]
 
 Click on the Configuration Menu Item on the left panel to set up your Application Settings (i.e., SQL Server connection information)
 
-[[images/create-app-service-configuration.png]]
+[[images/app-service-dashboard-configuration.png]]
 
 You will need to clicn on "New Applcation Setting" and enter key-value pairs for each application setting / environment variable for the SQL Server connetion. (You should not fill out the Connection String section of this page.
 
@@ -44,7 +44,7 @@ The SQL_* settings are the ones you will need to add. Use the appropriate connec
 Choose TLS/SSL settings on the left panel, and specify HTTPS Only: On
 and Minimum TLS Version: 1.2
 
-[[images/create-app-service-dashboard-ssl.png]]
+[[images/app-service-dashboard-ssl.png]]
 
 Go back to the Overview tab and locate the url for the site in the upper right-hand area
 Click on that link to open the new web site (this may take several minutes to start working)
