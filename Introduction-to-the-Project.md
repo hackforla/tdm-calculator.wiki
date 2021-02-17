@@ -9,4 +9,10 @@ We’re building a TDM web calculator for LADOT. It scores proposed real estate 
 ### [TDM Calculator Showcase Presentation](https://docs.google.com/presentation/d/1djX48CJLJtw0ObDLN9cpVhJEIVsN4dplc4pe_wciUQY/edit?usp=sharing)
 [![LA City street with Metro busses](https://raw.githubusercontent.com/hackforla/website/gh-pages/assets/images/projects/tdm-calculator-showcase.png)](https://docs.google.com/presentation/d/1djX48CJLJtw0ObDLN9cpVhJEIVsN4dplc4pe_wciUQY/edit?usp=sharing)
 
-### [TAC Test Cases](https://docs.google.com/spreadsheets/d/1xI6nVW_zkH4aUey_zZZA32fLYyCj2LZNTlV7PWFfuXU/edit#gid=)
+### [TDM Test Cases](https://docs.google.com/spreadsheets/d/1xI6nVW_zkH4aUey_zZZA32fLYyCj2LZNTlV7PWFfuXU/edit#gid=)
+
+### [LACP Application](https://docs.google.com/spreadsheets/d/1xI6nVW_zkH4aUey_zZZA32fLYyCj2LZNTlV7PWFfuXU/edit#gid=0)
+
+### [Filing Instructions](https://planning.lacity.org/odocument/b3cd2983-ed8d-4ec2-bedc-eb7c3d940c9a/Department%20of%20City%20Planning%20Application%20Filing%20Instructions.pdf)
+
+### [Transportation Study Assessment Form](https://planning.lacity.org/odocument/2cfe7c08-54e2-4d73-8bab-58cc4a6cbe42/Transportation%20Study%20Assessment.pdf)
