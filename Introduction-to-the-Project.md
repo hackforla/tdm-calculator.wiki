@@ -8,3 +8,5 @@ We’re building a TDM web calculator for LADOT. It scores proposed real estate 
 
 ### [TDM Calculator Showcase Presentation](https://docs.google.com/presentation/d/1djX48CJLJtw0ObDLN9cpVhJEIVsN4dplc4pe_wciUQY/edit?usp=sharing)
 [![LA City street with Metro busses](https://raw.githubusercontent.com/hackforla/website/gh-pages/assets/images/projects/tdm-calculator-showcase.png)](https://docs.google.com/presentation/d/1djX48CJLJtw0ObDLN9cpVhJEIVsN4dplc4pe_wciUQY/edit?usp=sharing)
+
+### [TAC Test Cases](https://docs.google.com/spreadsheets/d/1xI6nVW_zkH4aUey_zZZA32fLYyCj2LZNTlV7PWFfuXU/edit#gid=)
