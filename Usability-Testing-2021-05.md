@@ -8,7 +8,8 @@
 - 03 UXR Registration Form [edit form](https://docs.google.com/forms/d/1m8gGQXDY4sOrHaA2Ogt5V2SthI18X9AhH8X1CCIx5qs/edit) | [viewform](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)
 - 04 TDM Messaging for [Volunteer Recruitment](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M)
 - 05 UXR Registration Form [(Responses)](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035)
-- [07 TDM Usability Testing - Researchers Documentation](https://docs.google.com/document/d/1ov2DIESSAh8bhuv0UPrXwPSw5Jg4QQ0HuGUR5EgXyqc)
+- 06 TDM [Usability Testing - Internal Documentation](https://docs.google.com/document/d/1ZPT6ZomhuYlRk8Spfl1nl5LOnsQaKZUoEcjrsOaU2W0)
+- 07 TDM [Usability Testing - Researchers Documentation](https://docs.google.com/document/d/1ov2DIESSAh8bhuv0UPrXwPSw5Jg4QQ0HuGUR5EgXyqc)
 - [Review UX for consistency #751](https://docs.google.com/document/d/1AoJvxvmL91G2RM5SVyvO7yqxy89wLrG3Nq6dFpzXJ1Y)
 - Script Template for Interviews: [Master - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
 
