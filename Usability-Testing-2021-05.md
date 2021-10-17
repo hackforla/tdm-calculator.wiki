@@ -4,7 +4,6 @@
 - Script Template for Interviews: [Master - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
 - [Folder for landing page assets](https://drive.google.com/drive/u/0/folders/12A9w8GcF1mDPhzPSZvYPYj572Z5peSW8) Currently empty
 
-https://sites.google.com/view/la-tdmcalculator-22232223/
 - 1 https://sites.google.com/view/la-tdm-calculator-45364536/
 - 2 https://sites.google.com/view/la-tdm-calculator-55785578/
 - 3 https://sites.google.com/view/la-tdm-calculator-99239923/
@@ -34,5 +33,5 @@ https://sites.google.com/view/la-tdmcalculator-22232223/
 
 - Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
 
-
+- [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
 
