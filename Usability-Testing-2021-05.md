@@ -3,3 +3,5 @@
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs/edit)
 - Script Template for Interviews: [Master - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
 - [Folder for landing page assets](https://drive.google.com/drive/u/0/folders/12A9w8GcF1mDPhzPSZvYPYj572Z5peSW8) Currently empty
+
+https://sites.google.com/view/la-tdmcalculator-22232223/
