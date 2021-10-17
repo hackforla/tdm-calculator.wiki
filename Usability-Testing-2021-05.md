@@ -60,6 +60,7 @@
 
 ### Issues Came Out of Research 
 - [Detailed/In-depth video required to help user understand how to navigate the web page and also how to access tool tips](https://github.com/hackforla/tdm-calculator/issues/866)
+- [Case or Planning Number Issues (Issue from Usability Testing)](https://github.com/hackforla/tdm-calculator/issues/870)
 
 ### Other Resources
 - Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
