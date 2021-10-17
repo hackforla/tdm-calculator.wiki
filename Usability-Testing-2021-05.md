@@ -72,6 +72,7 @@
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
 
 ### Issues Came Out of Research 
+#### Open Issues
 - [Detailed/In-depth video required to help user understand how to navigate the web page and also how to access tool tips](https://github.com/hackforla/tdm-calculator/issues/866)
 - [Case or Planning Number Issues (Issue from Usability Testing)](https://github.com/hackforla/tdm-calculator/issues/870)
 - [Addressing Multiple AINs - Issue from Usability Testing](https://github.com/hackforla/tdm-calculator/issues/867)
@@ -82,8 +83,9 @@
 - [Enhance Bonus Package info](https://github.com/hackforla/tdm-calculator/issues/880)
 - [Determine if Reduced parking should be automatically checked](https://github.com/hackforla/tdm-calculator/issues/882)
 - [Need to highlight important items on Page 5](https://github.com/hackforla/tdm-calculator/issues/883)
-- check here forward
 - [Button for reset project](https://github.com/hackforla/tdm-calculator/issues/898)
+
+#### Closed Issues
 - [Discussion items: checklist of information required](https://github.com/hackforla/tdm-calculator/issues/784)
 - [Make greyed out boxes on calculation/2 invisible until selected](https://github.com/hackforla/tdm-calculator/issues/834)
 - [Add ? icon to Habitibal rooms lines on Calculation/2 to designate tooltip](https://github.com/hackforla/tdm-calculator/issues/836)
