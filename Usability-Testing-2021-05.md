@@ -19,6 +19,19 @@
 
 
 ### Issues Used in Setting Research
+- [UI/UX Survey and usability test plan - Overview ](https://github.com/hackforla/tdm-calculator/issues/898)
+- [Create User Test plan](https://github.com/hackforla/tdm-calculator/issues/733)
+- [Elicit Requirements for Public Facing Website about TDM Calculator Project](https://github.com/hackforla/tdm-calculator/issues/734)
+- [Create a Script for the Guided User Test](https://github.com/hackforla/tdm-calculator/issues/742)
+- [Create sample projects & project information sheets for the guided user test](https://github.com/hackforla/tdm-calculator/issues/743)
+- [Schedule & plan to recruit and training sessions for the User Test](https://github.com/hackforla/tdm-calculator/issues/744)
+- [Review UX for consistency](https://github.com/hackforla/tdm-calculator/issues/751)
+- [Create a Calendly account for scheduling user testing](https://github.com/hackforla/tdm-calculator/issues/771)
+- [Training Workshop for Onboarding UXRs](https://github.com/hackforla/tdm-calculator/issues/776)
+- [Create Public Facing Website with Landing Page](https://github.com/hackforla/tdm-calculator/issues/782)
+- [Create Follow up Email Draft to schedule usability testing](https://github.com/hackforla/tdm-calculator/issues/796)
+- [Making landing pages for the interviews](https://github.com/hackforla/tdm-calculator/issues/797)
+- [Schedule For Usability Session](https://github.com/hackforla/tdm-calculator/issues/808)
 - [Set up Otter.AI and integrate to Zoom Account](https://github.com/hackforla/tdm-calculator/issues/807)
 
 ### Landing Page Assets
@@ -70,6 +83,7 @@
 - [Determine if Reduced parking should be automatically checked](https://github.com/hackforla/tdm-calculator/issues/882)
 - [Need to highlight important items on Page 5](https://github.com/hackforla/tdm-calculator/issues/883)
 - [Button for reset project](https://github.com/hackforla/tdm-calculator/issues/898)
+- [Discussion items: checklist of information required](https://github.com/hackforla/tdm-calculator/issues/784)
 
 
 ### Other Resources
