@@ -65,6 +65,12 @@
 - [Add a Checklist on page 1 to show users what information needs to be brought to the calculator](https://github.com/hackforla/tdm-calculator/issues/875)
 - [Simplify Page 4](https://github.com/hackforla/tdm-calculator/issues/878)
 - [Terminology isn't inclusive for non-developers](https://github.com/hackforla/tdm-calculator/issues/877)
+- [Mixed use points to be determined automatically](https://github.com/hackforla/tdm-calculator/issues/879)
+- [Enhance Bonus Package info](https://github.com/hackforla/tdm-calculator/issues/880)
+- [Determine if Reduced parking should be automatically checked](https://github.com/hackforla/tdm-calculator/issues/882)
+- [Need to highlight important items on Page 5](https://github.com/hackforla/tdm-calculator/issues/883)
+- [Button for reset project](https://github.com/hackforla/tdm-calculator/issues/898)
+
 
 ### Other Resources
 - Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
