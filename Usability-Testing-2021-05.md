@@ -87,6 +87,14 @@
 - [Make greyed out boxes on calculation/2 invisible until selected](https://github.com/hackforla/tdm-calculator/issues/834)
 - [Add ? icon to Habitibal rooms lines on Calculation/2 to designate tooltip](https://github.com/hackforla/tdm-calculator/issues/836)
 - [Add * on Parking provided on Calculation/3](https://github.com/hackforla/tdm-calculator/issues/843)
+- [Add reset project Button to allow users start over completely](https://github.com/hackforla/tdm-calculator/issues/868)
+- [Change "Version #" to "Alternative #"](https://github.com/hackforla/tdm-calculator/issues/869)
+- [# Habitable Rooms is unclear](https://github.com/hackforla/tdm-calculator/issues/872)
+- [TDM Summary Page redesign](https://github.com/hackforla/tdm-calculator/issues/873)
+- ["# Habitable Rooms" is unclear. The use of numerical notation is confusing](https://github.com/hackforla/tdm-calculator/issues/876)
+- [Delete the left "Sq Ft" from Page 2](https://github.com/hackforla/tdm-calculator/issues/881)
+- [Add tool tip icon to AIN & Alternative #](https://github.com/hackforla/tdm-calculator/issues/886)
+
 
 
 ### Other Resources
