@@ -58,3 +58,4 @@
 
 ### Other Resources
 - Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
+- [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G)
