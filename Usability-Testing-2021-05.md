@@ -32,7 +32,7 @@ https://sites.google.com/view/la-tdmcalculator-22232223/
 - 25 https://sites.google.com/view/la-tdm-calculator-11771177/
 - 26 https://sites.google.com/view/la-tdm-calculator-88448844/
 
-
+- Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
 
 
 
