@@ -1,4 +1,5 @@
 # Process for Conducting Usability Tests in May of 2021
+- [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
 - [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
 - Interest form [edit](https://docs.google.com/forms/d/1HTo8fPJa4XMGPLzhm41v4ZSztft_cvBT07k5daA-Fe8/edit) | [view form](https://docs.google.com/forms/d/e/1FAIpQLSdk2R221XKf3H8BYTKfTY6PEHlfzmEOlDd63ur9ds1oyMGS3Q/viewform)
