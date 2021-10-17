@@ -18,6 +18,8 @@
 - [Backgournd Info](https://govcalc.org/)
 
 
+### Issues
+- [Set up Otter.AI and integrate to Zoom Account](https://github.com/hackforla/tdm-calculator/issues/807)
 
 ### Landing Page Assets
 - [Folder for landing page assets](https://drive.google.com/drive/u/0/folders/12A9w8GcF1mDPhzPSZvYPYj572Z5peSW8) Currently empty
