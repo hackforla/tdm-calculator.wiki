@@ -84,6 +84,9 @@
 - [Need to highlight important items on Page 5](https://github.com/hackforla/tdm-calculator/issues/883)
 - [Button for reset project](https://github.com/hackforla/tdm-calculator/issues/898)
 - [Discussion items: checklist of information required](https://github.com/hackforla/tdm-calculator/issues/784)
+- [Make greyed out boxes on calculation/2 invisible until selected](https://github.com/hackforla/tdm-calculator/issues/834)
+- [Add ? icon to Habitibal rooms lines on Calculation/2 to designate tooltip](https://github.com/hackforla/tdm-calculator/issues/836)
+- [Add * on Parking provided on Calculation/3](https://github.com/hackforla/tdm-calculator/issues/843)
 
 
 ### Other Resources
