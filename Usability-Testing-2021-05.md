@@ -3,7 +3,8 @@
 - [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
 - Interest form [edit](https://docs.google.com/forms/d/1HTo8fPJa4XMGPLzhm41v4ZSztft_cvBT07k5daA-Fe8/edit) | [view form](https://docs.google.com/forms/d/e/1FAIpQLSdk2R221XKf3H8BYTKfTY6PEHlfzmEOlDd63ur9ds1oyMGS3Q/viewform)
-- [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs/edit)
+- [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
+- [Review UX for consistency #751](https://docs.google.com/document/d/1AoJvxvmL91G2RM5SVyvO7yqxy89wLrG3Nq6dFpzXJ1Y)
 - Script Template for Interviews: [Master - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
 
 
@@ -42,6 +43,8 @@
 - [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/u/0/folders/1YRnPgeNAMMiO1I0bYUhCN77kkOR7QmzQ)
 - [Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
 - [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
+- [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021]
+(https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
 
 ### Other Resources
 - Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
