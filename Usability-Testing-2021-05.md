@@ -18,7 +18,7 @@
 - [Backgournd Info](https://govcalc.org/)
 
 
-### Issues
+### Issues Used in Setting Research
 - [Set up Otter.AI and integrate to Zoom Account](https://github.com/hackforla/tdm-calculator/issues/807)
 
 ### Landing Page Assets
@@ -57,6 +57,9 @@
 - [Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
 - [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
+
+### Issues Came Out of Research 
+- [Detailed/In-depth video required to help user understand how to navigate the web page and also how to access tool tips](https://github.com/hackforla/tdm-calculator/issues/866)
 
 ### Other Resources
 - Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
