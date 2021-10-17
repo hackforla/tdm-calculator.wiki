@@ -5,6 +5,7 @@
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
 - Interest form [edit](https://docs.google.com/forms/d/1HTo8fPJa4XMGPLzhm41v4ZSztft_cvBT07k5daA-Fe8/edit) | [view form](https://docs.google.com/forms/d/e/1FAIpQLSdk2R221XKf3H8BYTKfTY6PEHlfzmEOlDd63ur9ds1oyMGS3Q/viewform)
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
+- 02 TDM UX: [Usability Testing Discussion Guide](https://docs.google.com/document/d/1vxullaEgTGNxFlrKDOsGzYFSiOAazNgiubFYOxY6h30/edit#heading=h.oo7cvu53wf50)
 - 03 UXR Registration Form [edit form](https://docs.google.com/forms/d/1m8gGQXDY4sOrHaA2Ogt5V2SthI18X9AhH8X1CCIx5qs/edit) | [viewform](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)
 - 04 TDM Messaging for [Volunteer Recruitment](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M)
 - 05 UXR Registration Form [(Responses)](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035)
