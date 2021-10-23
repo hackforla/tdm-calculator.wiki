@@ -38,7 +38,7 @@
 - [Folder for landing page assets](https://drive.google.com/drive/u/0/folders/12A9w8GcF1mDPhzPSZvYPYj572Z5peSW8) Currently empty
 
 <details>
-<summary>text</summary>
+<summary>Landing Pages</summary>
 
 - 1 https://sites.google.com/view/la-tdm-calculator-45364536/
 - 2 https://sites.google.com/view/la-tdm-calculator-55785578/
