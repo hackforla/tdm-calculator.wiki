@@ -78,9 +78,7 @@
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
 
 ### Issues Came Out of Research 
-#### Open Issues
-
-###### Live updated links
+#### Live updated links
 - [See the Issues on the Project Board](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22epic%3A+ux+r1+feature+improvement%22)
 - [See total number of open issues](https://github.com/hackforla/tdm-calculator/labels/epic%3A%20UX%20R1%20feature%20improvement)
 - [See total number of closed issues](https://github.com/hackforla/tdm-calculator/issues?q=label%3A%22epic%3A+UX+R1+feature+improvement%22+is%3Aclosed)
