@@ -82,7 +82,7 @@
 - [Mixed use points to be determined automatically](https://github.com/hackforla/tdm-calculator/issues/879)
 - [Enhance Bonus Package info](https://github.com/hackforla/tdm-calculator/issues/880)
 - [Determine if Reduced parking should be automatically checked](https://github.com/hackforla/tdm-calculator/issues/882)
-- [Need to highlight important items on Page 5](https://github.com/hackforla/tdm-calculator/issues/883)
+- [Need to highlight important items on Page 5](https://github.com/hackforla/tdm-calculator/issues/883) - addressed by issue [#970](https://github.com/hackforla/tdm-calculator/issues/970) - M
 - [Button for reset project](https://github.com/hackforla/tdm-calculator/issues/898) - W
 
 #### Closed Issues
