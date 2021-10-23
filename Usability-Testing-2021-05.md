@@ -73,7 +73,12 @@
 
 ### Issues Came Out of Research 
 #### Open Issues
+
+###### Live updated links
 - [See the Issues on the Project Board](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22epic%3A+ux+r1+feature+improvement%22)
+- [See total number of open issues](https://github.com/hackforla/tdm-calculator/labels/epic%3A%20UX%20R1%20feature%20improvement)
+
+###### Issues
 - [Detailed/In-depth video required to help user understand how to navigate the web page and also how to access tool tips](https://github.com/hackforla/tdm-calculator/issues/866) - C (has two dependencies)
 - [Case or Planning Number Issues (Issue from Usability Testing)](https://github.com/hackforla/tdm-calculator/issues/870)
 - [Addressing Multiple AINs - Issue from Usability Testing](https://github.com/hackforla/tdm-calculator/issues/867) - M
