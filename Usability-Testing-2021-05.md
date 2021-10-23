@@ -40,19 +40,15 @@
 <details>
 <summary>text</summary>
 
-<a href="https://sites.google.com/view/la-tdm-calculator-45364536/">User 1</a>
-- 10 https://sites.google.com/view/la-tdm-calculator-19851985/
-- 11 https://sites.google.com/view/la-tdm-calculator-19911991/
-</details>
-
-<a href="https://sites.google.com/view/la-tdm-calculator-55785578/">User 2</a>
-- 3 https://sites.google.com/view/la-tdm-calculator-99239923/">User 3</a>
-- 4 https://sites.google.com/view/la-tdm-calculator-88778877/">User 2</a>
-- 5 https://sites.google.com/view/la-tdm-calculator-66556655/">User 2</a>
-- 6 https://sites.google.com/view/la-tdm-calculator-33443344/">User 2</a>
-- 7 https://sites.google.com/view/la-tdm-calculator-11231123/">User 2</a>
-- 8 https://sites.google.com/view/la-tdm-calculator-66616661/">User 2</a>
-- 9 https://sites.google.com/view/la-tdm-calculator-45454545/">User 2</a>
+- 1 https://sites.google.com/view/la-tdm-calculator-45364536/
+- 2 https://sites.google.com/view/la-tdm-calculator-55785578/
+- 3 https://sites.google.com/view/la-tdm-calculator-99239923/
+- 4 https://sites.google.com/view/la-tdm-calculator-88778877/
+- 5 https://sites.google.com/view/la-tdm-calculator-66556655/
+- 6 https://sites.google.com/view/la-tdm-calculator-33443344/
+- 7 https://sites.google.com/view/la-tdm-calculator-11231123/
+- 8 https://sites.google.com/view/la-tdm-calculator-66616661/
+- 9 https://sites.google.com/view/la-tdm-calculator-45454545/
 - 10 https://sites.google.com/view/la-tdm-calculator-19851985/
 - 11 https://sites.google.com/view/la-tdm-calculator-19911991/
 - 12 https://sites.google.com/view/la-tdm-calculator-19111911/
@@ -70,6 +66,8 @@
 - 24 https://sites.google.com/view/la-tdm-calculator-44064406/
 - 25 https://sites.google.com/view/la-tdm-calculator-11771177/
 - 26 https://sites.google.com/view/la-tdm-calculator-88448844/
+
+</details>
 
 - Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
 
