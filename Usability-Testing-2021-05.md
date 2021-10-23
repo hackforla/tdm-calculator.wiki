@@ -85,33 +85,6 @@
 - [See total number of open issues](https://github.com/hackforla/tdm-calculator/labels/epic%3A%20UX%20R1%20feature%20improvement)
 - [See total number of closed issues](https://github.com/hackforla/tdm-calculator/issues?q=label%3A%22epic%3A+UX+R1+feature+improvement%22+is%3Aclosed)
 
-###### Issues
-- [Detailed/In-depth video required to help user understand how to navigate the web page and also how to access tool tips](https://github.com/hackforla/tdm-calculator/issues/866) - C (has two dependencies)
-- [Case or Planning Number Issues (Issue from Usability Testing)](https://github.com/hackforla/tdm-calculator/issues/870)
-- [Addressing Multiple AINs - Issue from Usability Testing](https://github.com/hackforla/tdm-calculator/issues/867) - M
-- [Add a Checklist on page 1 to show users what information needs to be brought to the calculator](https://github.com/hackforla/tdm-calculator/issues/875) - S
-- [Simplify Page 4](https://github.com/hackforla/tdm-calculator/issues/878)
-- [Terminology isn't inclusive for non-developers](https://github.com/hackforla/tdm-calculator/issues/877)
-- [Mixed use points to be determined automatically](https://github.com/hackforla/tdm-calculator/issues/879)
-- [Enhance Bonus Package info](https://github.com/hackforla/tdm-calculator/issues/880)
-- ~[Determine if Reduced parking should be automatically checked](https://github.com/hackforla/tdm-calculator/issues/882)~ - replaced by [#831](https://github.com/hackforla/tdm-calculator/issues/831) M (confirm with David that this is required for MVP, if not change to Should)
-- [Need to highlight important items on Page 5](https://github.com/hackforla/tdm-calculator/issues/883) - addressed by issue [#970](https://github.com/hackforla/tdm-calculator/issues/970) - M
-- [Button for reset project](https://github.com/hackforla/tdm-calculator/issues/898) - W
-
-#### Closed Issues
-- [Discussion items: checklist of information required](https://github.com/hackforla/tdm-calculator/issues/784)
-- [Make greyed out boxes on calculation/2 invisible until selected](https://github.com/hackforla/tdm-calculator/issues/834)
-- [Add ? icon to Habitibal rooms lines on Calculation/2 to designate tooltip](https://github.com/hackforla/tdm-calculator/issues/836)
-- [Add * on Parking provided on Calculation/3](https://github.com/hackforla/tdm-calculator/issues/843)
-- [Add reset project Button to allow users start over completely](https://github.com/hackforla/tdm-calculator/issues/868)
-- [Change "Version #" to "Alternative #"](https://github.com/hackforla/tdm-calculator/issues/869)
-- [# Habitable Rooms is unclear](https://github.com/hackforla/tdm-calculator/issues/872)
-- [TDM Summary Page redesign](https://github.com/hackforla/tdm-calculator/issues/873)
-- ["# Habitable Rooms" is unclear. The use of numerical notation is confusing](https://github.com/hackforla/tdm-calculator/issues/876)
-- [Delete the left "Sq Ft" from Page 2](https://github.com/hackforla/tdm-calculator/issues/881)
-- [Add tool tip icon to AIN & Alternative #](https://github.com/hackforla/tdm-calculator/issues/886)
-
-
 
 ### Other Resources
 - Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
