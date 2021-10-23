@@ -83,6 +83,7 @@
 ###### Live updated links
 - [See the Issues on the Project Board](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22epic%3A+ux+r1+feature+improvement%22)
 - [See total number of open issues](https://github.com/hackforla/tdm-calculator/labels/epic%3A%20UX%20R1%20feature%20improvement)
+- [See total number of closed issues](https://github.com/hackforla/tdm-calculator/issues?q=label%3A%22epic%3A+UX+R1+feature+improvement%22+is%3Aclosed)
 
 ###### Issues
 - [Detailed/In-depth video required to help user understand how to navigate the web page and also how to access tool tips](https://github.com/hackforla/tdm-calculator/issues/866) - C (has two dependencies)
