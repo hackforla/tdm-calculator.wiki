@@ -83,7 +83,7 @@
 - [Enhance Bonus Package info](https://github.com/hackforla/tdm-calculator/issues/880)
 - [Determine if Reduced parking should be automatically checked](https://github.com/hackforla/tdm-calculator/issues/882)
 - [Need to highlight important items on Page 5](https://github.com/hackforla/tdm-calculator/issues/883)
-- [Button for reset project](https://github.com/hackforla/tdm-calculator/issues/898)
+- [Button for reset project](https://github.com/hackforla/tdm-calculator/issues/898) - W
 
 #### Closed Issues
 - [Discussion items: checklist of information required](https://github.com/hackforla/tdm-calculator/issues/784)
