@@ -73,7 +73,7 @@
 
 ### Issues Came Out of Research 
 #### Open Issues
-- [Detailed/In-depth video required to help user understand how to navigate the web page and also how to access tool tips](https://github.com/hackforla/tdm-calculator/issues/866)
+- [Detailed/In-depth video required to help user understand how to navigate the web page and also how to access tool tips](https://github.com/hackforla/tdm-calculator/issues/866) - C (has two dependencies)
 - [Case or Planning Number Issues (Issue from Usability Testing)](https://github.com/hackforla/tdm-calculator/issues/870)
 - [Addressing Multiple AINs - Issue from Usability Testing](https://github.com/hackforla/tdm-calculator/issues/867)
 - [Add a Checklist on page 1 to show users what information needs to be brought to the calculator](https://github.com/hackforla/tdm-calculator/issues/875)
