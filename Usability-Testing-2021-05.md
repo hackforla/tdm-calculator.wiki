@@ -67,7 +67,7 @@
 
 ### Results
 - [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/u/0/folders/1YRnPgeNAMMiO1I0bYUhCN77kkOR7QmzQ)
-- [Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
+- [Demographic Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
 - [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
 
