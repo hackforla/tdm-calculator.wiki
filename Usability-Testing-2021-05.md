@@ -41,7 +41,6 @@
 <summary>text</summary>
 
 <a href="https://sites.google.com/view/la-tdm-calculator-45364536/>User 1</a>
-2 https://sites.google.com/view/la-tdm-calculator-55785578/
 
 </details>
 
