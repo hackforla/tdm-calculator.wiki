@@ -12,7 +12,8 @@
 - 06 TDM [Usability Testing - Internal Documentation](https://docs.google.com/document/d/1ZPT6ZomhuYlRk8Spfl1nl5LOnsQaKZUoEcjrsOaU2W0)
 - 07 TDM [Usability Testing - Researchers Documentation](https://docs.google.com/document/d/1ov2DIESSAh8bhuv0UPrXwPSw5Jg4QQ0HuGUR5EgXyqc)  
 - Script Template for Interviews: [Master - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
-- [Backgournd Info](https://govcalc.org/)
+- [Background Info](https://govcalc.org/)
+- [Background Image for interview](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view)
 
 
 ### Issues Used in Setting Research
