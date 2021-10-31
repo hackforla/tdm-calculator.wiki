@@ -19,7 +19,7 @@
 
 
 ### Issues Used in Setting Research
-- [UI/UX Survey and usability test plan - Overview ](https://github.com/hackforla/tdm-calculator/issues/898)
+- [UI/UX Survey and usability test plan - Overview ](https://github.com/hackforla/tdm-calculator/issues/236)
 - [Create User Test plan](https://github.com/hackforla/tdm-calculator/issues/733)
 - [Elicit Requirements for Public Facing Website about TDM Calculator Project](https://github.com/hackforla/tdm-calculator/issues/734)
 - [Create a Script for the Guided User Test](https://github.com/hackforla/tdm-calculator/issues/742)
