@@ -3,14 +3,14 @@
 - Dogfooding with internal users to identify easily solvable user experience issues [see issue 236](https://github.com/hackforla/tdm-calculator/issues/236)
 
 ### Steps
-### Build landing page
+#### Build landing page
 - Built a Landing page which described the project to be used if we needed it: https://govcalc.org
 
 #### Create Personas
 - [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
 - [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
 
-#### Create sample project landing pages
+#### Create Sample Project Landing Pages
 - Review examples of LACP forms to understand how users of the TDM calculator are used to providing project information
   - [Planning Application](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf) 
   - [Transportation Study Assessment](https://planning.lacity.org/odocument/2cfe7c08-54e2-4d73-8bab-58cc4a6cbe42/Transportation%20Study%20Assessment.pdf)
@@ -21,8 +21,12 @@
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
   - [Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft
 - ArcGIS Survey
+
+### Analyze Survey Results
 - [Demographic Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
 - [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
+
+### Train UX Researchers (UXRs)
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
 - 02 TDM UX: [Usability Testing Discussion Guide](https://docs.google.com/document/d/1vxullaEgTGNxFlrKDOsGzYFSiOAazNgiubFYOxY6h30/edit#heading=h.oo7cvu53wf50)
 - 02 Usability [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
@@ -32,7 +36,6 @@
 - 06 TDM [Usability Testing - Internal Documentation](https://docs.google.com/document/d/1ZPT6ZomhuYlRk8Spfl1nl5LOnsQaKZUoEcjrsOaU2W0)
 - 07 TDM [Usability Testing - Researchers Documentation](https://docs.google.com/document/d/1ov2DIESSAh8bhuv0UPrXwPSw5Jg4QQ0HuGUR5EgXyqc)  
 - Script Template for Interviews: [Master - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
-- [Background Info](https://govcalc.org/)
 - [Background Image for interview](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view)
 
 
