@@ -1,6 +1,6 @@
 # Process for Conducting Usability Tests in May of 2021
 ### Prerequisites
-- [Dogfooding with internal users to identify easily solvable user experience issues](https://github.com/hackforla/tdm-calculator/issues/236)
+- Dogfooding with internal users to identify easily solvable user experience issues [see issue 236](https://github.com/hackforla/tdm-calculator/issues/236)
 
 ### Steps
 - [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
