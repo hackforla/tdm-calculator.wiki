@@ -9,6 +9,9 @@
 - Review examples of LACP forms to understand how users of the TDM calculator are used to providing project information
   - [Planning Application](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf) 
   - [Transportation Study Assessment](https://planning.lacity.org/odocument/2cfe7c08-54e2-4d73-8bab-58cc4a6cbe42/Transportation%20Study%20Assessment.pdf)
+
+#### Create sample project landing pages
+- Work with LADOT/LACP to create [sample project data](https://docs.google.com/spreadsheets/d/1Qi_GuJJSO6Y12r5LyqnrBN4spX0-SG3j0BNl50IKZog/edit#gid=2110000857)
 - [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
   - [Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft
