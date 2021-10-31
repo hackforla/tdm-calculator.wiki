@@ -3,6 +3,8 @@
 - [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
 - [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
+- [Demographic Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
+- [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
 - 02 TDM UX: [Usability Testing Discussion Guide](https://docs.google.com/document/d/1vxullaEgTGNxFlrKDOsGzYFSiOAazNgiubFYOxY6h30/edit#heading=h.oo7cvu53wf50)
 - 02 Usability [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
@@ -71,8 +73,6 @@
 
 ### Results
 - [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/u/0/folders/1YRnPgeNAMMiO1I0bYUhCN77kkOR7QmzQ)
-- [Demographic Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
-- [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
 
 ### Issues Came Out of Research 
