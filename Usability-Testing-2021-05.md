@@ -87,9 +87,9 @@
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G)
 
 ### Technologies used
-Calendly (paid?)
-Slack (provided by HfLA)
-Zapier (free)
-Otter.ai (paid)
-Doodle (free)
-Zoom (paid)
+- Calendly (paid?)
+- Slack (provided by HfLA)
+- Zapier (free)
+- Otter.ai (paid)
+- Doodle (free)
+- Zoom (paid)
