@@ -3,18 +3,24 @@
 - Dogfooding with internal users to identify easily solvable user experience issues [see issue 236](https://github.com/hackforla/tdm-calculator/issues/236)
 
 ### Steps
+### Build landing page
 - Built a Landing page which described the project to be used if we needed it: https://govcalc.org
+
+#### Create Personas
 - [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
 - [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
+
+#### Create sample project landing pages
 - Review examples of LACP forms to understand how users of the TDM calculator are used to providing project information
   - [Planning Application](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf) 
   - [Transportation Study Assessment](https://planning.lacity.org/odocument/2cfe7c08-54e2-4d73-8bab-58cc4a6cbe42/Transportation%20Study%20Assessment.pdf)
-
-#### Create sample project landing pages
 - Work with LADOT/LACP to create [sample project data](https://docs.google.com/spreadsheets/d/1Qi_GuJJSO6Y12r5LyqnrBN4spX0-SG3j0BNl50IKZog/edit#gid=2110000857)
 - [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
+
+#### Build User Survey
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
   - [Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft
+- ArcGIS Survey
 - [Demographic Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
 - [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
