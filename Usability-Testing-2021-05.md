@@ -3,6 +3,7 @@
 - Dogfooding with internal users to identify easily solvable user experience issues [see issue 236](https://github.com/hackforla/tdm-calculator/issues/236)
 
 ### Steps
+- Built a Landing page which described the project to be used if we needed it: https://govcalc.org
 - [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
 - [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
 - [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
