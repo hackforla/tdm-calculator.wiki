@@ -1,4 +1,8 @@
 # Process for Conducting Usability Tests in May of 2021
+### Prerequisites
+- [UI/UX Survey and usability test plan - Overview ](https://github.com/hackforla/tdm-calculator/issues/236)
+
+### Steps
 - [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
 - [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
 - [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
@@ -19,7 +23,6 @@
 
 
 ### Issues Used in Setting Research
-- [UI/UX Survey and usability test plan - Overview ](https://github.com/hackforla/tdm-calculator/issues/236)
 - [Create User Test plan](https://github.com/hackforla/tdm-calculator/issues/733)
 - [Elicit Requirements for Public Facing Website about TDM Calculator Project](https://github.com/hackforla/tdm-calculator/issues/734)
 - [Create a Script for the Guided User Test](https://github.com/hackforla/tdm-calculator/issues/742)
