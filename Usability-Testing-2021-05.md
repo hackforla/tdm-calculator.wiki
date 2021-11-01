@@ -113,3 +113,6 @@
 - Otter.ai (paid)
 - Doodle (free)
 - Zoom (paid)
+
+### Audit on this documentation
+- [Spreadsheet](https://docs.google.com/spreadsheets/d/1u0vfSqVFrSuMMAsEvgZNUfIfjNXdzqJ9VurNV1oGpeU/edit#gid=0)
