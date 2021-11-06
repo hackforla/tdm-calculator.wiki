@@ -3,8 +3,8 @@
 - Dogfooding with internal users to identify easily solvable user experience issues [see issue 236](https://github.com/hackforla/tdm-calculator/issues/236)
 
 ### Steps
-#### Build landing page
-- Built a Landing page which described the project to be used if we needed it: https://govcalc.org
+#### Build website overview page
+- Built a webpage which describes the project to be used if needed: https://govcalc.org
   - Description: Future homepage for the HfLA TDM project (currently a landing page for interviews it introduces LA TDM Calculator Project: what is TDM, what is TDM Program, what is TDM Calculator, what is the current status of TDM Calculator, and other government resources.)  Future state of the website will be an overview of the project, details about HfLA's particpation, outcomes, etc.
 
 #### Create Personas and Catagories
