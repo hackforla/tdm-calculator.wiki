@@ -74,7 +74,6 @@ We need to know what type of users will be in the sample pool and common journie
   - Description: raw data demographic data from the User Survey Questions (used in above). 
 
 #### Train UX Researchers (UXRs)
-
 ##### Create Training Materials
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
   - Description: Slides used to train volunteer User Experience Researchers to do 1:1 interviews
@@ -86,8 +85,7 @@ We need to know what type of users will be in the sample pool and common journie
 - 02 Usability [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
   - Description: Contact management spreadsheet used by the Project team to understand the status of the outreach being done by LACP and LADOT and pairing each interview with the interviewer and all the information they required to conduct the interviews
  including their name and email, designated interviewee guides/notes, individual link to the websites (sample project info if they don't have one, login credentials, SUS and scale question outline), project type, username and passwords, and interview time
-- 03 UXR Interest Registration Form [edit form](https://docs.google.com/forms/d/1m8gGQXDY4sOrHaA2Ogt5V2SthI18X9AhH8X1CCIx5qs/edit) | [viewform](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)
-  - Description: User Researcher interest and experience form distributed to the HfLA UI/UX community to recruit the UXRs for training to conduct usability testing 1:1 interviews with end users provided by the stakeholders (LADOT/LACP).
+
 - 04 TDM Messaging for [Volunteer Recruitment](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M)
   - Description: Slack message text and formatting sent to HfLA UI/UX community to recruit UXRs for usability testing interviews
 - 05 UXR Registration Form [(Responses)](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035)
@@ -105,6 +103,9 @@ We need to know what type of users will be in the sample pool and common journie
     - How UXRs change Zoom background for interview sessions
     - Additional resources to help UXRs understand the interview processes and TDM Calculator project, and get assistance
 
+#### Recruit UX Researchers
+- 03 UXR Interest Registration Form [edit form](https://docs.google.com/forms/d/1m8gGQXDY4sOrHaA2Ogt5V2SthI18X9AhH8X1CCIx5qs/edit) | [viewform](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)
+  - Description: User Researcher interest and experience form distributed to the HfLA UI/UX community to recruit the UXRs for training to conduct usability testing 1:1 interviews with end users provided by the stakeholders (LADOT/LACP).
 
 ### Issues Used in Setting Research
 - [Create User Test plan](https://github.com/hackforla/tdm-calculator/issues/733)
