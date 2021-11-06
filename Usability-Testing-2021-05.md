@@ -8,7 +8,7 @@
   - Description: Future homepage for the HfLA TDM project (currently a landing page for interviews it introduces LA TDM Calculator Project: what is TDM, what is TDM Program, what is TDM Calculator, what is the current status of TDM Calculator, and other government resources.)  Future state of the website will be an overview of the project, details about HfLA's particpation, outcomes, etc.
 
 #### Create Personas and Catagories
-We need to know what type of users will be using the website and common journies (Buckets) so that we can match interviewees with the appropriate landing page
+We need to know what type of users will be in the sample pool and common journies (Buckets) so that we can match interviewees with the appropriate landing page
 - Created a workbook to define Users, buckets for users, their permissions and stories: [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
 - Refined the user groups for the survey checkboxes [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
 
