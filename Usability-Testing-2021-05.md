@@ -23,6 +23,44 @@ We need to know what type of users will be in the sample pool and common journie
 - [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
   - Description: This document was last edited by Kevin H in Feb 2021.  It looks like we intended to use it to define  which  sample projects and landing pages fit each category so that we had good coverage of all user experiences regardless of the size of developer.  However, we did not connect the details in this workbook with any of the landing pages later created. **TBD**
 
+#### Landing Page Assets
+- [Folder for landing page assets](https://drive.google.com/drive/u/0/folders/12A9w8GcF1mDPhzPSZvYPYj572Z5peSW8) Currently empty
+
+<details>
+<summary>Landing Page Links</summary>
+
+- 1 https://sites.google.com/view/la-tdm-calculator-45364536/
+- 2 https://sites.google.com/view/la-tdm-calculator-55785578/
+- 3 https://sites.google.com/view/la-tdm-calculator-99239923/
+- 4 https://sites.google.com/view/la-tdm-calculator-88778877/
+- 5 https://sites.google.com/view/la-tdm-calculator-66556655/
+- 6 https://sites.google.com/view/la-tdm-calculator-33443344/
+- 7 https://sites.google.com/view/la-tdm-calculator-11231123/
+- 8 https://sites.google.com/view/la-tdm-calculator-66616661/
+- 9 https://sites.google.com/view/la-tdm-calculator-45454545/
+- 10 https://sites.google.com/view/la-tdm-calculator-19851985/
+- 11 https://sites.google.com/view/la-tdm-calculator-19911991/
+- 12 https://sites.google.com/view/la-tdm-calculator-19111911/
+- 13 https://sites.google.com/view/la-tdm-calculator-18551855/
+- 14 https://sites.google.com/view/la-tdm-calculator-12141214/
+- 15 https://sites.google.com/view/la-tdmcalculator-16431643/
+- 16 https://sites.google.com/view/la-tdm-calculator-76547654/
+- 17 https://sites.google.com/view/la-tdm-calculator-11991199/
+- 18 https://sites.google.com/view/la-tdmcalculator-11761176/
+- 19 https://sites.google.com/view/la-tdm-calculator-33453345/
+- 20 https://sites.google.com/view/la-tdmcalculator-22232223/
+- 21 https://sites.google.com/view/la-tdmcalculator-56565656/
+- 22 https://sites.google.com/view/la-tdm-calculator-33243324/
+- 23 https://sites.google.com/view/la-tdmcalculator-92149214/
+- 24 https://sites.google.com/view/la-tdm-calculator-44064406/
+- 25 https://sites.google.com/view/la-tdm-calculator-11771177/
+- 26 https://sites.google.com/view/la-tdm-calculator-88448844/
+
+</details>
+
+- Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
+
+
 #### Build User Survey
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
   - Description: Draft of the survey for target users/interviewees, purpose: gather personal and industry/size demographics to ensure that we had representatives from all user types. The actual survey was created in ArcGIS. 
@@ -82,42 +120,6 @@ We need to know what type of users will be in the sample pool and common journie
 - [Schedule For Usability Session](https://github.com/hackforla/tdm-calculator/issues/808)
 - [Set up Otter.AI and integrate to Zoom Account](https://github.com/hackforla/tdm-calculator/issues/807)
 
-### Landing Page Assets
-- [Folder for landing page assets](https://drive.google.com/drive/u/0/folders/12A9w8GcF1mDPhzPSZvYPYj572Z5peSW8) Currently empty
-
-<details>
-<summary>Landing Page Links</summary>
-
-- 1 https://sites.google.com/view/la-tdm-calculator-45364536/
-- 2 https://sites.google.com/view/la-tdm-calculator-55785578/
-- 3 https://sites.google.com/view/la-tdm-calculator-99239923/
-- 4 https://sites.google.com/view/la-tdm-calculator-88778877/
-- 5 https://sites.google.com/view/la-tdm-calculator-66556655/
-- 6 https://sites.google.com/view/la-tdm-calculator-33443344/
-- 7 https://sites.google.com/view/la-tdm-calculator-11231123/
-- 8 https://sites.google.com/view/la-tdm-calculator-66616661/
-- 9 https://sites.google.com/view/la-tdm-calculator-45454545/
-- 10 https://sites.google.com/view/la-tdm-calculator-19851985/
-- 11 https://sites.google.com/view/la-tdm-calculator-19911991/
-- 12 https://sites.google.com/view/la-tdm-calculator-19111911/
-- 13 https://sites.google.com/view/la-tdm-calculator-18551855/
-- 14 https://sites.google.com/view/la-tdm-calculator-12141214/
-- 15 https://sites.google.com/view/la-tdmcalculator-16431643/
-- 16 https://sites.google.com/view/la-tdm-calculator-76547654/
-- 17 https://sites.google.com/view/la-tdm-calculator-11991199/
-- 18 https://sites.google.com/view/la-tdmcalculator-11761176/
-- 19 https://sites.google.com/view/la-tdm-calculator-33453345/
-- 20 https://sites.google.com/view/la-tdmcalculator-22232223/
-- 21 https://sites.google.com/view/la-tdmcalculator-56565656/
-- 22 https://sites.google.com/view/la-tdm-calculator-33243324/
-- 23 https://sites.google.com/view/la-tdmcalculator-92149214/
-- 24 https://sites.google.com/view/la-tdm-calculator-44064406/
-- 25 https://sites.google.com/view/la-tdm-calculator-11771177/
-- 26 https://sites.google.com/view/la-tdm-calculator-88448844/
-
-</details>
-
-- Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
 
 ### Results
 - [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/u/0/folders/1YRnPgeNAMMiO1I0bYUhCN77kkOR7QmzQ)
