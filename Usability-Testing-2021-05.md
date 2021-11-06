@@ -86,8 +86,7 @@ We need to know what type of users will be in the sample pool and common journie
   - Description: Contact management spreadsheet used by the Project team to understand the status of the outreach being done by LACP and LADOT and pairing each interview with the interviewer and all the information they required to conduct the interviews
  including their name and email, designated interviewee guides/notes, individual link to the websites (sample project info if they don't have one, login credentials, SUS and scale question outline), project type, username and passwords, and interview time
 
-- 04 TDM Messaging for [Volunteer Recruitment](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M)
-  - Description: Slack message text and formatting sent to HfLA UI/UX community to recruit UXRs for usability testing interviews
+
 - 05 UXR Registration Form [(Responses)](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035)
   - Description: Info pulled from UXR Interest Form
 - 06 TDM [Usability Testing - Internal Documentation](https://docs.google.com/document/d/1ZPT6ZomhuYlRk8Spfl1nl5LOnsQaKZUoEcjrsOaU2W0)
@@ -104,6 +103,8 @@ We need to know what type of users will be in the sample pool and common journie
     - Additional resources to help UXRs understand the interview processes and TDM Calculator project, and get assistance
 
 #### Recruit UX Researchers
+- 04 TDM Messaging for [Volunteer Recruitment](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M)
+  - Description: Slack message text and formatting sent to HfLA UI/UX community to recruit UXRs for usability testing interviews
 - 03 UXR Interest Registration Form [edit form](https://docs.google.com/forms/d/1m8gGQXDY4sOrHaA2Ogt5V2SthI18X9AhH8X1CCIx5qs/edit) | [viewform](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)
   - Description: User Researcher interest and experience form distributed to the HfLA UI/UX community to recruit the UXRs for training to conduct usability testing 1:1 interviews with end users provided by the stakeholders (LADOT/LACP).
 
