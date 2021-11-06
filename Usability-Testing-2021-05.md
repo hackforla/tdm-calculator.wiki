@@ -58,15 +58,13 @@ We need to know what type of users will be in the sample pool and common journie
 
 </details>
 
-- Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
-
-
 #### Build User Survey
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
   - Description: Draft of the survey for target users/interviewees, purpose: gather personal and industry/size demographics to ensure that we had representatives from all user types. The actual survey was created in ArcGIS. 
   - [Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft
 - ArcGIS Survey
   - Description: **NEED LINK, TBD**
+- Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
 
 #### Analyze Survey Results
 - [Demographic Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
