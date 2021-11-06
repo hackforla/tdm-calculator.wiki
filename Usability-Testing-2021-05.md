@@ -13,7 +13,7 @@ We need to know what type of users will be in the sample pool and common journie
 - Refined the user groups for the survey checkboxes [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
 
 #### Create Sample Project Landing Pages
-- Review examples of LACP forms to understand how users of the TDM calculator are used to providing project information
+- Review examples of LACP forms to understand how users of the TDM calculator are used to providing project information.  These forms are generally used during the planning process and are not being replaced or required by the TDM calculator and some fields in the forms share similarities to the questions asked by TDM calculator.
   - [Planning Application](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf) 
     - Description: **TBD**
   - [Transportation Study Assessment](https://planning.lacity.org/odocument/2cfe7c08-54e2-4d73-8bab-58cc4a6cbe42/Transportation%20Study%20Assessment.pdf)
