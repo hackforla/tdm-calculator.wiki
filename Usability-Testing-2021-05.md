@@ -7,11 +7,10 @@
 - Built a Landing page which described the project to be used if we needed it: https://govcalc.org
   - Description: Future homepage for the HfLA TDM project (currently a landing page for interviews it introduces LA TDM Calculator Project: what is TDM, what is TDM Program, what is TDM Calculator, what is the current status of TDM Calculator, and other government resources.)  Future state of the website will be an overview of the project, details about HfLA's particpation, outcomes, etc.
 
-#### Create Personas
-- Created a workbook to define [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
-  - Description: Include user Groups, which this project has divided up into Buckets so that we can match interviewees with the appropriate landing page, and Permission Levels for user roles
+#### Create Personas and Catagories
+We need to know what type of users will be using the website and common journies (Buckets) so that we can match interviewees with the appropriate landing page
+- Created a workbook to define Users, buckets for users, their permissions and stories: [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
 - Refined the user groups for the survey [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
-  - Description: User Groups, which this project has divided up into Buckets so that we can match interviewees with the appropriate landing page (this page probably informed the spreadsheet above)
 
 #### Create Sample Project Landing Pages
 - Review examples of LACP forms to understand how users of the TDM calculator are used to providing project information
