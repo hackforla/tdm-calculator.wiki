@@ -107,6 +107,20 @@ We need to know what type of users will be in the sample pool and common journie
 - 03 UXR Interest Registration Form [edit form](https://docs.google.com/forms/d/1m8gGQXDY4sOrHaA2Ogt5V2SthI18X9AhH8X1CCIx5qs/edit) | [viewform](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform) | [responses](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035)
   - Description: User Researcher interest and experience form distributed to the HfLA UI/UX community to recruit the UXRs for training to conduct usability testing 1:1 interviews with end users provided by the stakeholders (LADOT/LACP).
 
+#### Post Training Process for how we connect UXRs with their interviews
+- 06 TDM [Usability Testing - UX Team Lead Documentation / Responsibilities](https://docs.google.com/document/d/1ZPT6ZomhuYlRk8Spfl1nl5LOnsQaKZUoEcjrsOaU2W0)
+  - Description: UXR Team Lead overview of the responsibilities for each team member to ensure follow through with end user interviewees with guidance on the following topics: 
+    - How UXRs claim interviews as the interviewees sign up for time slots.  
+    - What UX team lead should do when time slots are not claimed.
+    - How Team Lead notes session responsibility in the Usability Testing Session Table
+    - How Team Lead handles zoom link not working for UXR
+- 07 TDM [Usability Testing - Researchers Documentation / Responsibilities](https://docs.google.com/document/d/1ov2DIESSAh8bhuv0UPrXwPSw5Jg4QQ0HuGUR5EgXyqc)  
+  - Description: Volunteer UXRs overview of the responsibilities to ensure follow through with end user interviewees with guidance on the following topics: 
+    - How UXRs respond to interviews' email invitation after being the first one claim timeslots
+    - Where UXRs find all the resources (included in the Usability Testing Session Table) to prepare and conduct the interviews
+    - How UXRs change Zoom background for interview sessions
+    - Additional resources to help UXRs understand the interview processes and TDM Calculator project, and get assistance
+
 ### Issues Used in Setting Research
 - [Create User Test plan](https://github.com/hackforla/tdm-calculator/issues/733)
 - [Elicit Requirements for Public Facing Website about TDM Calculator Project](https://github.com/hackforla/tdm-calculator/issues/734)
