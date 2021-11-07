@@ -1,4 +1,7 @@
 # Process for Conducting Usability Tests in May of 2021
+- Prerequisites
+- Build website overview page
+
 ### Prerequisites
 - Dogfooding with internal users to identify easily solvable user experience issues 
   - Reviewed with current project team [see issue 751](https://github.com/hackforla/tdm-calculator/issues/751)
