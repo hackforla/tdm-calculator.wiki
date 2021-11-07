@@ -78,7 +78,9 @@ We need to know what type of users will be in the sample pool and common journie
 #### Setup Tools neeed for Interviews
 Used the TDM-UX@Hackforla.org to setup the following tools
 - Zoom: Used to conduct interviews by UXRs
+- OtterAi: to transcribe the interviews
 - Calendly: Used to allow interviewees to select/add to calendar time slot they are available.
+- Google Calendar: For the Calendly integration
 
 #### Create Interview Templates and Training Materials for Volunteer  UX Researchers (UXRs)
 ##### Train UXRs with created templates to be used in actual interview
