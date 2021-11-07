@@ -177,4 +177,4 @@ Used the TDM-UX@Hackforla.org to setup the following tools
 - ~02 TDM UX: [Usability Testing Discussion Guide](https://docs.google.com/document/d/1vxullaEgTGNxFlrKDOsGzYFSiOAazNgiubFYOxY6h30/edit#heading=h.oo7cvu53wf50)~
   - ~Description: Breakdown of each section of the interview (participants will be given a link that is a copy, so that they can add their own notes to it)~ This document was replaced by - Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
 - ~Early version of [message template to send to interviewees for usability testing](https://docs.google.com/document/d/1vJSZS4OgvGzhBjEhG3Dire4cdfweLF8p8cdykDc3iwE/edit)~
-- Early version of the [Interview template](https://docs.google.com/forms/d/1PXKr5yJ-_qB0zkYyzM_aXsshEdTbp3vHgy75aOlefKs/edit)
+- ~Early draft of the [Interview template](https://docs.google.com/forms/d/1PXKr5yJ-_qB0zkYyzM_aXsshEdTbp3vHgy75aOlefKs/edit)~
