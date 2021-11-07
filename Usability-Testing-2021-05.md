@@ -74,8 +74,10 @@ We need to know what type of users will be in the sample pool and common journie
   - Description: Summary charts displaying the demographic info of interviewees, to help group them into different user bucket/group for interviews and prepare sample project if they don't have one for the interview.
 - [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
   - Description: raw data demographic data from the User Survey Questions (used in above). 
-#### Reach out to Invite Suvey Respondents to be interviewed
-- Email template [invitation sent to potential interviewees](https://docs.google.com/document/d/1T2kdLIlo-_BamIH3m_WPiBhQh2ILhpv-L7BJ7afGMsw/edit)
+
+#### Invite Suvey Respondents to be interviewed
+- LACP and LADOT connected via email with the potential respondents using the following email template [invitation sent to potential interviewees](https://docs.google.com/document/d/1T2kdLIlo-_BamIH3m_WPiBhQh2ILhpv-L7BJ7afGMsw/edit)
+- Status of the contacts were recorded in the [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
 
 #### Setup Tools neeed for Interviews
 Used the TDM-UX@Hackforla.org to setup the following tools
