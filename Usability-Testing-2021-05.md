@@ -75,6 +75,11 @@ We need to know what type of users will be in the sample pool and common journie
 - [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
   - Description: raw data demographic data from the User Survey Questions (used in above). 
 
+#### Setup Tools neeed for Interviews
+Used the TDM-UX@Hackforla.org to setup the following tools
+- Zoom: Used to conduct interviews by UXRs
+- Calendly: Used to allow interviewees to select/add to calendar time slot they are available.
+
 #### Create Interview Templates and Training Materials for Volunteer  UX Researchers (UXRs)
 ##### Train UXRs with created templates to be used in actual interview
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
