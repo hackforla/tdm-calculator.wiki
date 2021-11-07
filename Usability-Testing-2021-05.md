@@ -7,7 +7,7 @@
 ### Steps
 #### Build website overview page
 - Built a webpage which describes the project to be used if needed: https://govcalc.org
-  - Description: Future homepage for the HfLA TDM project (currently a landing page for interviews it introduces LA TDM Calculator Project: what is TDM, what is TDM Program, what is TDM Calculator, what is the current status of TDM Calculator, and other government resources.)  Future state of the website will be an overview of the project, details about HfLA's particpation, outcomes, etc.
+  - Description: Future homepage for the HfLA TDM project (currently a landing page for interviews it introduces LA TDM Calculator Project: what is TDM, what is TDM Program, what is TDM Calculator, what is the current status of TDM Calculator, and other government resources.)  Future state of the website will be an overview of the project, details about HfLA's particpation, outcomes, etc.  The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators (see [figma](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962) for old design).
 
 #### Create Personas and Catagories
 We need to know what type of users will be in the sample pool and common journies (Buckets) so that we can match interviewees with the appropriate landing page
