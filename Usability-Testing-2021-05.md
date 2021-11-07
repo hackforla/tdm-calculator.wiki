@@ -84,6 +84,7 @@ Used the TDM-UX@Hackforla.org to setup the following tools
 
 #### Create Interview Templates and Training Materials for Volunteer  UX Researchers (UXRs)
 ##### Train UXRs with created templates to be used in actual interview
+- Created Outline for what training would cover and what style guide to use for the presentation
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
   - Description: Slides used to train volunteer User Experience Researchers to do 1:1 interviews
 - Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
