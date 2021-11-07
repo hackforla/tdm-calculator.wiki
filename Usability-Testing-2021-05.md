@@ -26,10 +26,11 @@ We need to know what type of users will be in the sample pool and common journie
   - Description: This document was last edited by Kevin H in Feb 2021.  It looks like we intended to use it to define  which  sample projects and landing pages fit each category so that we had good coverage of all user experiences regardless of the size of developer.  However, we did not connect the details in this workbook with any of the landing pages later created. **TBD**
 
 #### Landing Page Assets
-- Folder for PDF's landing page assets
-  - [Old/Current](https://drive.google.com/drive/u/1/folders/1jWRsDzj6y_RsDujJMRn728Rgd8kSaGHl) 
-  - [New that we are migrating to](https://drive.google.com/drive/folders/1_sfRlhfhp7snXvkFXYMH8kqothG61jkD)
-- [Folder for Google sites landing page assets](https://drive.google.com/drive/u/0/folders/12A9w8GcF1mDPhzPSZvYPYj572Z5peSW8) Currently empty
+- We are in the process of migrating our folders from Google MyDrive to Google Shared Drive
+  - PDF's landing page assets are in the new drive
+  - The Google Site landing pages and TDM Calculator Usability Testing Discussion Guide per interview is currently in the old drive.
+    - [Old/Current](https://drive.google.com/drive/u/1/folders/1jWRsDzj6y_RsDujJMRn728Rgd8kSaGHl) 
+    - [New that we are migrating to](https://drive.google.com/drive/folders/1_sfRlhfhp7snXvkFXYMH8kqothG61jkD)
 
 <details>
 <summary>Landing Page Links</summary>
