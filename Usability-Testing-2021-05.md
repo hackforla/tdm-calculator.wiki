@@ -148,6 +148,13 @@ We need to know what type of users will be in the sample pool and common journie
 ### Audit on this documentation
 - [Spreadsheet](https://docs.google.com/spreadsheets/d/1u0vfSqVFrSuMMAsEvgZNUfIfjNXdzqJ9VurNV1oGpeU/edit#gid=0)
 
+### Next Steps so that we can repeat this effective practice
+1. Make templates out of each of the reusable documents
+1. Make sure all forms are completely setup before we start the training
+1. Make sure there is one document or webpage that UXRs can use to find all other documents
+1. Document as we go along (in a wiki page similar to this).
+1. Ensure that are documents are in the shared drive.
+
 ### Depreciated documents
 - ~02 TDM UX: [Usability Testing Discussion Guide](https://docs.google.com/document/d/1vxullaEgTGNxFlrKDOsGzYFSiOAazNgiubFYOxY6h30/edit#heading=h.oo7cvu53wf50)~
   - ~Description: Breakdown of each section of the interview (participants will be given a link that is a copy, so that they can add their own notes to it)~ This document was replaced by - Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
