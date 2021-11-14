@@ -126,22 +126,6 @@ Used the TDM-UX@Hackforla.org to setup the following tools
     - How UXRs change Zoom background for interview sessions
     - Additional resources to help UXRs understand the interview processes and TDM Calculator project, and get assistance
 
-### Issues Used in Setting Research
-- [Create User Test plan](https://github.com/hackforla/tdm-calculator/issues/733)
-- [Elicit Requirements for Public Facing Website about TDM Calculator Project](https://github.com/hackforla/tdm-calculator/issues/734)
-- [Create a Script for the Guided User Test](https://github.com/hackforla/tdm-calculator/issues/742)
-- [Create sample projects & project information sheets for the guided user test](https://github.com/hackforla/tdm-calculator/issues/743)
-- [Schedule & plan to recruit and training sessions for the User Test](https://github.com/hackforla/tdm-calculator/issues/744)
-- [Review UX for consistency](https://github.com/hackforla/tdm-calculator/issues/751)
-- [Create a Calendly account for scheduling user testing](https://github.com/hackforla/tdm-calculator/issues/771)
-- [Training Workshop for Onboarding UXRs](https://github.com/hackforla/tdm-calculator/issues/776)
-- [Create Public Facing Website with Landing Page](https://github.com/hackforla/tdm-calculator/issues/782)
-- [Create Follow up Email Draft to schedule usability testing](https://github.com/hackforla/tdm-calculator/issues/796)
-- [Making landing pages for the interviews](https://github.com/hackforla/tdm-calculator/issues/797)
-- [Schedule For Usability Session](https://github.com/hackforla/tdm-calculator/issues/808)
-- [Set up Otter.AI and integrate to Zoom Account](https://github.com/hackforla/tdm-calculator/issues/807)
-
-
 ### Results
 - [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j)
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
