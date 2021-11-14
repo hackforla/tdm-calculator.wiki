@@ -160,6 +160,7 @@ Used the TDM-UX@Hackforla.org to setup the following tools
 1. Make sure there is one document or webpage that UXRs can use to find all other documents
 1. Document as we go along (in a wiki page similar to this).
 1. Ensure that are documents are in the shared drive.
+1. Have a plan to review the interview videos after each researcher has done one, to give tips for improvement.
 
 ### Depreciated documents
 - ~02 TDM UX: [Usability Testing Discussion Guide](https://docs.google.com/document/d/1vxullaEgTGNxFlrKDOsGzYFSiOAazNgiubFYOxY6h30/edit#heading=h.oo7cvu53wf50)~
