@@ -74,7 +74,8 @@ We need to know what type of users will be in the sample pool and common journie
   - Description: Draft of the survey for target users/interviewees, purpose: gather personal and industry/size demographics to ensure that we had representatives from all user types. The actual survey was created in ArcGIS. 
   - [Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft
 - ArcGIS Survey
-  - Description: **NEED LINK, TBD**
+  - Description: 
+  - Link: https://lahubcom.maps.arcgis.com/home/content.html?view=table&sortOrder=desc&sortField=modified&folder=tdmux_lahubcom#content
 
 
 #### Analyze Survey Results
