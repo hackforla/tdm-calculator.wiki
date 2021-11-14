@@ -143,7 +143,7 @@ Used the TDM-UX@Hackforla.org to setup the following tools
 
 
 ### Results
-- [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/u/0/folders/1YRnPgeNAMMiO1I0bYUhCN77kkOR7QmzQ)
+- [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j)
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
 - **THERE SHOULD BE A PDF VERSION OF THE FINAL EXPERIENCE MAP**
 
