@@ -75,7 +75,9 @@ We need to know what type of users will be in the sample pool and common journie
   - [Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft
 - ArcGIS Survey
   - Description: 
-  - Link: https://lahubcom.maps.arcgis.com/home/content.html?view=table&sortOrder=desc&sortField=modified&folder=tdmux_lahubcom#content
+  - Links: 
+    - [Overview](https://lahubcom.maps.arcgis.com/home/content.html?view=table&sortOrder=desc&sortField=modified&folder=tdmux_lahubcom#content)
+
 
 
 #### Analyze Survey Results
