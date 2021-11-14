@@ -96,7 +96,7 @@ Used the TDM-UX@Hackforla.org to setup the following tools
 
 #### Create Interview Templates and Training Materials for Volunteer  UX Researchers (UXRs)
 #### Review Other Hack for LA project processes
-- [BOP Project WIKI])(https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
+- [BOP Project WIKI](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
 ##### Train UXRs with created templates to be used in actual interview
 - Created [Training Presentation outline](https://github.com/hackforla/tdm-calculator/issues/776) and determined what style guide to use.
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
