@@ -27,6 +27,7 @@ We need to know what type of users will be in the sample pool and common journie
   - Description: Case study log that was referenced when create sample projects. **TBD**
 - [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
   - Description: This document was last edited by Kevin H in Feb 2021.  It looks like we intended to use it to define  which  sample projects and landing pages fit each category so that we had good coverage of all user experiences regardless of the size of developer.  However, we did not connect the details in this workbook with any of the landing pages later created. **TBD**
+- [Final list of sample projects](https://docs.google.com/presentation/d/1wznzfoLwsPsEYT335iZlL0AzIAe-7mhwZplC390VBv0/edit#slide=id.p1) - this was used to make Landing Page Assets
 
 #### Landing Page Assets
 - We are in the process of migrating our folders from Google MyDrive to Google Shared Drive
