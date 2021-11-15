@@ -7,7 +7,7 @@ Here are the steps I took to deploy the TDM Application on my (John Darragh) per
 
 [[images/create-resource-group.png]]
 
-88 Create an App Service Plan:
+## Create an App Service Plan:
 
 [[images/create-app-service-plan.png]]
 
@@ -37,7 +37,7 @@ Click on the Configuration Menu Item on the left panel to set up your Applicatio
 
 [[images/app-service-dashboard-configuration.png]]
 
-You will need to clicn on "New Applcation Setting" and enter key-value pairs for each application setting / environment variable for the SQL Server connetion. (You should not fill out the Connection String section of this page.
+You will need to click on "New Application Setting" and enter key-value pairs for each application setting / environment variable for the SQL Server connection. (You should not fill out the Connection String section of this page.
 
 The SQL_* settings are the ones you will need to add. Use the appropriate connection information for the SQL Server Database.  (The port number will probably be 1433 for a typical SQL Server installation.) Be sure to press the Save button on this panel for your changes to be applied.
 
