@@ -25,6 +25,7 @@ We need to know what type of users will be in the sample pool and common journie
     - Description: **TBD**
   - [APPLICATION FOR BUILDING PERMIT OR GRADING & CERTIFICATE OF OCCUPANCY](https://www.ladbs.org/docs/default-source/forms/plan-check-2014/application-for-building-permit-or-grading-and-certificate-of-occupancy-pc-str-app01.pdf?sfvrsn=d6eceb53_33)
     - Description: **TBD**
+  - [other applications](https://www.ladbs.org/services/core-services/plan-check-permit)
 - Work with LADOT/LACP to create [sample project data](https://docs.google.com/spreadsheets/d/1Qi_GuJJSO6Y12r5LyqnrBN4spX0-SG3j0BNl50IKZog/edit#gid=2110000857)
   - Description: Case study log that was referenced when create sample projects. **TBD**
 - [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
