@@ -1,6 +1,4 @@
 # Process for Conducting Usability Tests in May of 2021
-- Prerequisites
-- Build website overview page
 
 ### Prerequisites
 - Dogfooding with internal users to identify easily solvable user experience issues 
