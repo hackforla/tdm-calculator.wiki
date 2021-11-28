@@ -4,11 +4,10 @@
 
 ### Contents
 1. Prerequisites
-2. Materials Preparation
-   
+2. Preparation
    1. Website Overview Page
-   2. Personas and Categories
-   3. Sample Project Landing Page
+   2. Target Users
+   3. Sample Project Landing Pages
 3. Recruitment
    1. Participants
    2. Volunteer UXRs
@@ -16,7 +15,7 @@
    1. TWRETQ
 5. Results
    1. QTRET
-6. 
+6. Resources
 
 
 
