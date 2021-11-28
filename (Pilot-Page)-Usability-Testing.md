@@ -1,6 +1,5 @@
 **TBD: Short paragraph on goal and purpose of this usability testing.**
 
-**TBD: Resources on understanding usability testing**
 
 ### Contents
 1. Prerequisites
@@ -11,11 +10,12 @@
 3. Recruitment
    1. Participants
    2. Volunteer UXRs
-4. 1:1 User Interviews
+4. Interview Logistics  
    1. TWRETQ
 5. Results
    1. QTRET
-6. Resources
+6. Additional Resources
+   1. **TBD: Resources on understanding usability testing**
 
 
 
