@@ -7,6 +7,7 @@
    1. Website Overview Page
    2. Target Users
    3. Sample Project Landing Pages
+   4. Training Materials for Volunteer UXRs
 3. Recruitment
    1. Participants
    2. Volunteer UXRs
