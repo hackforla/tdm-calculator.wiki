@@ -11,9 +11,9 @@
    1. Participants
    2. Volunteer UXRs
 4. Interview Logistics  
-   1. TWRETQ
+   1. TBD
 5. Results
-   1. QTRET
+   1. TBD
 6. Additional Resources
    1. **TBD: Resources on understanding usability testing**
 
