@@ -117,8 +117,6 @@
 
 ## Interview Logistics
 ### Interview Materials
-- Review Other Hack for LA project processes
-  - [BOP Project WIKI](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
 - Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
   - Description: Interview Script and Template for 1:1 interviews including intro, site testing, SUS scores and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews go.  A copy of this template is created for each interview and the link placed into the Usability Testing Session Table
 - [Background Image for interview](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view)
@@ -126,7 +124,36 @@
 - 02 Usability [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
   - Description: Contact management spreadsheet used by the Project team to understand the status of the outreach being done by LACP and LADOT and pairing each interview with the interviewer and all the information they required to conduct the interviews including their name and email, designated interviewee guides/notes, individual link to the websites (sample project info if they don't have one, login credentials, SUS and scale question outline), project type, username and passwords, and interview time
 ### Tool Setup
+- Used the TDM-UX@Hackforla.org to setup the following tools
+  - Zoom: Used to conduct interviews by UXRs
+  - OtterAi: to transcribe the interviews
+  - Calendly: Used to allow interviewees to select/add to calendar time slot they are available.
+  - Google Calendar: For the Calendly integration
+  - Slack (provided by HfLA)
+  - Zapier (free)? 
+  - Otter.ai (paid) -> KEVIN NEED TO WORK ON THIS!!!!!!!
+  - Doodle (free)? 
+
 ### UXRs Training
+#### Pre-Interview
+- Review Other Hack for LA project processes
+  - [BOP Project WIKI](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
+- Created [Training Presentation outline](https://github.com/hackforla/tdm-calculator/issues/776) and determined what style guide to use.
+- [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
+  - Description: Slides used to train volunteer User Experience Researchers to do 1:1 interviews
+#### Post-Interview
+- 06 TDM [Usability Testing - UX Team Lead Documentation / Responsibilities](https://docs.google.com/document/d/1ZPT6ZomhuYlRk8Spfl1nl5LOnsQaKZUoEcjrsOaU2W0)
+  - Description: UXR Team Lead overview of the responsibilities for each team member to ensure follow through with end user interviewees with guidance on the following topics: 
+    - How UXRs claim interviews as the interviewees sign up for time slots.  
+    - What UX team lead should do when time slots are not claimed.
+    - How Team Lead notes session responsibility in the Usability Testing Session Table
+    - How Team Lead handles zoom link not working for UXR
+- 07 TDM [Usability Testing - Researchers Documentation / Responsibilities](https://docs.google.com/document/d/1ov2DIESSAh8bhuv0UPrXwPSw5Jg4QQ0HuGUR5EgXyqc)  
+  - Description: Volunteer UXRs overview of the responsibilities to ensure follow through with end user interviewees with guidance on the following topics: 
+    - How UXRs respond to interviews' email invitation after being the first one claim timeslots
+    - Where UXRs find all the resources (included in the Usability Testing Session Table) to prepare and conduct the interviews
+    - How UXRs change Zoom background for interview sessions
+    - Additional resources to help UXRs understand the interview processes and TDM Calculator project, and get assistance
 
 ## Results
 ## Additional Resources
