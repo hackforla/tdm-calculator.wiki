@@ -19,7 +19,8 @@
 5. [Results](#Results)
    1. Interview Records
    2. Data Analysis (RENAME THIS?)
-   3. Live Issues
+   3. Identified Issues
+   4. Journey Map 
 6. [Additional Resources](#Additional-Resources)
    1. **TBD: Resources on understanding usability testing**
    2. **TBD: Project/Docs/etc. be referenced**
@@ -156,4 +157,16 @@
     - Additional resources to help UXRs understand the interview processes and TDM Calculator project, and get assistance
 
 ## Results
+### Interview Records
+- [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j)
+### Data Analysis (RENAME THIS?)
+- [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021] (https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
+  - RENAME THE DOCUMENT!!!!!!!!
+### Identified Issues
+- [See the Issues on the Project Board](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22epic%3A+ux+r1+feature+improvement%22)
+- [See total number of open issues](https://github.com/hackforla/tdm-calculator/labels/epic%3A%20UX%20R1%20feature%20improvement)
+- [See total number of closed issues](https://github.com/hackforla/tdm-calculator/issues?q=label%3A%22epic%3A+UX+R1+feature+improvement%22+is%3Aclosed)
+### Journey Map 
+- NEED TO UPLOAD IT TO DRIVE
+
 ## Additional Resources
