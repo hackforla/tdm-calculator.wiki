@@ -1,7 +1,7 @@
 **TBD: Short paragraph on goal and purpose of this usability testing.**
 
 
-### Contents
+## Contents
 1. [Prerequisites](#Prerequisites)
    1. Internal Testing
    2. Test Plan
@@ -26,8 +26,77 @@
    3. Slack Channel
 
 ## Prerequisites
+### Internal Testing
+- Dogfooding with internal users to identify easily solvable user experience issues 
+  - Reviewed with current project team [see issue 751](https://github.com/hackforla/tdm-calculator/issues/751)
+  - Reviewed with UI/UX community of practice [see issue 236](https://github.com/hackforla/tdm-calculator/issues/236)
+### Test Plan
+- **TBD: I NEED TO FIND THE LINK, IT IS AN ISSUE**
+
 ## Preparation
+### Website Overview Page
+- Built a webpage which describes the project to be used if needed: https://govcalc.org
+  - Future homepage for the HfLA TDM project (currently a landing page for interviews it introduces LA TDM Calculator Project: what is TDM, what is TDM Program, what is TDM Calculator, what is the current status of TDM Calculator, and other government resources.)  Future state of the website will be an overview of the project, details about HfLA's particpation, outcomes, etc.  The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators (see [figma](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962) for old design).
+### Target Users
+- Create Personas and Catagories: We need to know what type of users will be in the sample pool and common journies (Buckets) so that we can match interviewees with the appropriate landing page
+  - Created a workbook to define Users, buckets for users, their permissions and stories: [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
+  - Refined the user groups for the survey checkboxes [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
+### Sample Project Landing Pages
+- Review examples of LACP forms to understand how users of the TDM calculator are used to providing project information.  These forms are generally used during the planning process and are not being replaced or required by the TDM calculator and some fields in the forms share similarities to the questions asked by TDM calculator.
+  - [Planning Application](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf) 
+    - Description: **TBD**
+  - [Transportation Study Assessment](https://planning.lacity.org/odocument/2cfe7c08-54e2-4d73-8bab-58cc4a6cbe42/Transportation%20Study%20Assessment.pdf)
+    - Description: **TBD**
+  - [APPLICATION FOR BUILDING PERMIT OR GRADING & CERTIFICATE OF OCCUPANCY](https://www.ladbs.org/docs/default-source/forms/plan-check-2014/application-for-building-permit-or-grading-and-certificate-of-occupancy-pc-str-app01.pdf?sfvrsn=d6eceb53_33)
+    - Description: **TBD**
+  - [other applications](https://www.ladbs.org/services/core-services/plan-check-permit)
+- Work with LADOT/LACP to create [sample project data](https://docs.google.com/spreadsheets/d/1Qi_GuJJSO6Y12r5LyqnrBN4spX0-SG3j0BNl50IKZog/edit#gid=2110000857)
+  - Description: Case study log that was referenced when create sample projects. **TBD**
+- [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
+  - Description: This document was last edited by Kevin H in Feb 2021.  It looks like we intended to use it to define  which  sample projects and landing pages fit each category so that we had good coverage of all user experiences regardless of the size of developer.  However, we did not connect the details in this workbook with any of the landing pages later created. **TBD**
+- [Final list of sample projects](https://docs.google.com/presentation/d/1wznzfoLwsPsEYT335iZlL0AzIAe-7mhwZplC390VBv0/edit#slide=id.p1) - this was used to make Landing Page Assets
+  - We are in the process of migrating our folders from Google MyDrive to Google Shared Drive
+    - PDF's landing page assets are in the new drive
+    - The Google Site landing pages and TDM Calculator Usability Testing Discussion Guide per interview is currently in the old drive.
+      - [Old/Current](https://drive.google.com/drive/u/1/folders/1jWRsDzj6y_RsDujJMRn728Rgd8kSaGHl) 
+      - [New that we are migrating to](https://drive.google.com/drive/folders/1_sfRlhfhp7snXvkFXYMH8kqothG61jkD)
+
+- <details>
+  <summary>Landing Page Links</summary>
+  - 1 https://sites.google.com/view/la-tdm-calculator-45364536/
+  - 2 https://sites.google.com/view/la-tdm-calculator-55785578/
+    - 3 https://sites.google.com/view/la-tdm-calculator-99239923/
+    - 4 https://sites.google.com/view/la-tdm-calculator-88778877/
+    - 5 https://sites.google.com/view/la-tdm-calculator-66556655/
+    - 6 https://sites.google.com/view/la-tdm-calculator-33443344/
+    - 7 https://sites.google.com/view/la-tdm-calculator-11231123/
+    - 8 https://sites.google.com/view/la-tdm-calculator-66616661/
+    - 9 https://sites.google.com/view/la-tdm-calculator-45454545/
+    - 10 https://sites.google.com/view/la-tdm-calculator-19851985/
+    - 11 https://sites.google.com/view/la-tdm-calculator-19911991/
+    - 12 https://sites.google.com/view/la-tdm-calculator-19111911/
+    - 13 https://sites.google.com/view/la-tdm-calculator-18551855/
+    - 14 https://sites.google.com/view/la-tdm-calculator-12141214/
+    - 15 https://sites.google.com/view/la-tdmcalculator-16431643/
+    - 16 https://sites.google.com/view/la-tdm-calculator-76547654/
+    - 17 https://sites.google.com/view/la-tdm-calculator-11991199/
+    - 18 https://sites.google.com/view/la-tdmcalculator-11761176/
+    - 19 https://sites.google.com/view/la-tdm-calculator-33453345/
+    - 20 https://sites.google.com/view/la-tdmcalculator-22232223/
+    - 21 https://sites.google.com/view/la-tdmcalculator-56565656/
+    - 22 https://sites.google.com/view/la-tdm-calculator-33243324/
+    - 23 https://sites.google.com/view/la-tdmcalculator-92149214/
+    - 24 https://sites.google.com/view/la-tdm-calculator-44064406/
+    - 25 https://sites.google.com/view/la-tdm-calculator-11771177/
+    - 26 https://sites.google.com/view/la-tdm-calculator-88448844/
+
+  </details>
+
 ## Recruitment
+### Participants
+
+### Volunteer UXRs
+
 ## Interview Logistics
 ## Results
 ## Additional Resources
