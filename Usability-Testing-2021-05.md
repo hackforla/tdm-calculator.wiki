@@ -110,8 +110,7 @@ Used the TDM-UX@Hackforla.org to setup the following tools
 - [Background Image for interview](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view)
   - Description: Zoom background image for UXRs to use for interview sessions
 - 02 Usability [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
-  - Description: Contact management spreadsheet used by the Project team to understand the status of the outreach being done by LACP and LADOT and pairing each interview with the interviewer and all the information they required to conduct the interviews
- including their name and email, designated interviewee guides/notes, individual link to the websites (sample project info if they don't have one, login credentials, SUS and scale question outline), project type, username and passwords, and interview time
+  - Description: Contact management spreadsheet used by the Project team to understand the status of the outreach being done by LACP and LADOT and pairing each interview with the interviewer and all the information they required to conduct the interviews including their name and email, designated interviewee guides/notes, individual link to the websites (sample project info if they don't have one, login credentials, SUS and scale question outline), project type, username and passwords, and interview time
 
 ##### Recruit UX Researchers
 - 04 TDM Messaging for [Volunteer Recruitment](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M)
