@@ -12,7 +12,7 @@
 3. [Recruitment](#Recruitment)
    1. Participants
    2. Volunteer UXRs
-4. [Interview Logistics](#Interview Logistics)
+4. [Interview Logistics](#Interview-Logistics)
    1. Interview Materials
    2. Tool Setup
    3. UXRs Training
@@ -20,7 +20,7 @@
    1. Interview Records
    2. Data Analysis (RENAME THIS?)
    3. Live Issues
-6. [Additional Resources](#Additional Resources)
+6. [Additional Resources](#Additional-Resources)
    1. **TBD: Resources on understanding usability testing**
    2. **TBD: Project/Docs/etc. be referenced**
    3. Slack Channel
