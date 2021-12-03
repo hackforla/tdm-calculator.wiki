@@ -116,5 +116,17 @@
   - Description: User Researcher interest and experience form distributed to the HfLA UI/UX community to recruit the UXRs for training to conduct usability testing 1:1 interviews with end users provided by the stakeholders (LADOT/LACP).
 
 ## Interview Logistics
+### Interview Materials
+- Review Other Hack for LA project processes
+  - [BOP Project WIKI](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
+- Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
+  - Description: Interview Script and Template for 1:1 interviews including intro, site testing, SUS scores and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews go.  A copy of this template is created for each interview and the link placed into the Usability Testing Session Table
+- [Background Image for interview](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view)
+  - Description: Zoom background image for UXRs to use for interview sessions
+- 02 Usability [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
+  - Description: Contact management spreadsheet used by the Project team to understand the status of the outreach being done by LACP and LADOT and pairing each interview with the interviewer and all the information they required to conduct the interviews including their name and email, designated interviewee guides/notes, individual link to the websites (sample project info if they don't have one, login credentials, SUS and scale question outline), project type, username and passwords, and interview time
+### Tool Setup
+### UXRs Training
+
 ## Results
 ## Additional Resources
