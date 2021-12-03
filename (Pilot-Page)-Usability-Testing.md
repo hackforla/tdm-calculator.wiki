@@ -18,7 +18,7 @@
    3. [UXRs Training](#UXRs-Training)
 5. [Results](#Results)
    1. [Interview Records](#Interview-Records)
-   2. [Data Analysis(RENAME THIS?)](#Data-Analysis(RENAME THIS?))
+   2. [Data Analysis](#Data-Analysis)
    3. [Identified Issues](#Identified-Issues)
    4. [Journey Map](#Journey-Map)
 6. [Additional Resources](#Additional-Resources)
@@ -159,7 +159,7 @@
 ## Results
 ### Interview Records
 - [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j)
-### Data Analysis (RENAME THIS?)
+### Data Analysis
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
   - RENAME THE DOCUMENT!!!!!!!!
 ### Identified Issues
