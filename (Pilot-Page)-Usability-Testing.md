@@ -23,8 +23,8 @@
    4. [Journey Map](#Journey-Map)
 6. [Additional Resources](#Additional-Resources)
    1. [Guide to Usability Testing](#Guide-to-Usability-Testing**)
-   2. [**TBD: Project/Docs/etc. be referenced**](#**TBD: Project/Docs/etc. be referenced**)
-   3. [Slack Channel](#Slack-Channel)
+   2. [Referenced Resources](#Referenced-Resources)
+   3. [Contact Us](#Contact-Us)
 
 ## Prerequisites
 ### Internal Testing
@@ -172,9 +172,9 @@
 ## Additional Resources
 ### Guide to Usability Testing
 - [A Beginner's Guide to Usability Testing by Maze](https://maze.co/guides/usability-testing/)
-### **TBD: Project/Docs/etc. be referenced**
+### Referenced Resources
 - Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
-### Slack Channel
+### Contact Us
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G)
 
 **Return to [Contents](#contents)**
