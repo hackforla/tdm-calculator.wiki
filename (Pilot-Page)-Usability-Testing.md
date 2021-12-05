@@ -26,15 +26,27 @@
    2. [Referenced Resources](#Referenced-Resources)
    3. [Contact Us](#Contact-Us)
 
+
+
+
+
+
+
 ## Prerequisites
 ### Internal Testing
 - Dogfooding with internal users to identify easily solvable user experience issues 
-  - Reviewed with current project team [see issue 751](https://github.com/hackforla/tdm-calculator/issues/751)
+  - Reviewed with TDM project team [see issue 751](https://github.com/hackforla/tdm-calculator/issues/751)
   - Reviewed with UI/UX community of practice [see issue 236](https://github.com/hackforla/tdm-calculator/issues/236)
 ### Test Plan
 - Created a detailed test plan for end users to proceed with user interviews 
   - Referenced other Code of America and/or Hack for LA projects to help determine steps [see issue 733](https://github.com/hackforla/tdm-calculator/issues/733)
   - Presented test plan with [research brief](https://docs.google.com/presentation/d/1OjlK9bP_1TXZOV-y7ejve5848ijX4lAvkwfHFUEGD-0/edit#slide=id.g94b7b777b5_0_0)
+
+
+
+
+
+
 
 ## Preparation
 ### Website Overview Page
