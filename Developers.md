@@ -16,7 +16,6 @@
   * [[Releases]]
   * [[Deployment]]
   * [[Database Deployment]]
-
   * [Azure Deployment](https://github.com/hackforla/tdm-calculator/wiki/Azure-Deployment)
 
 ### Deliverables
