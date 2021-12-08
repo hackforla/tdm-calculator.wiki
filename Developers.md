@@ -4,7 +4,7 @@
   * [[Contributing]]
   * [[Monorepo Organization]]
   * [[Linting]]
-  * [[Docker]]
+  * [[Docker Basics]]
   * [[Testing]]
 
 ### Database Management
@@ -15,5 +15,4 @@
 ### Deployment
   * [[Development Environment URLs]]
   * [[Releases]]
-  * [[Deployment to Azure Development Environment]]
-  * [[Deployment to Azure Production Environment]]
+  * [[Deployment]]
