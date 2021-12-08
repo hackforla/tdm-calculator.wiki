@@ -1,7 +1,7 @@
 ### Technology
 
 ### Development
-  * [[Contributing Code]]
+  * [[Contributing]]
   * [[Monorepo Organization]]
   * [[Linting]]
   * [[Docker]]
