@@ -1,2 +1,5 @@
-* [[Home]]
-  * [[Developers]]
+[[Home]]
+
+***
+
+[[Developers]]
