@@ -1,4 +1,4 @@
-# Release and Hotfix Procedure
+# Release and Hotfix Procedures
 
 ## Creating a Release
 
