@@ -9,10 +9,9 @@
 
 ### Database Management
   * [[Local Database]]
-  * [[Microsoft SQL Server]]
   * [[Database Migrations]]
 
 ### Deployment
-  * [[Development Environment URLs]]
   * [[Releases]]
   * [[Deployment]]
+  * [[Database Deployment]]
