@@ -1,4 +1,4 @@
-# Contributing to the TDM Calculator Project - Getting Started
+# Contributing Code to the TDM Calculator Project - Getting Started
 
 If you are not going to do hands-on development, you can simply experiment
 with the test version of the application at [https://tdmdev.azurewebsites.net](https://tdmdev.azurewebsites.net).
