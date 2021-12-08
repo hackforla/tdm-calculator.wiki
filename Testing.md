@@ -1,5 +1,3 @@
-# Testing
-
 ## Unit Tests
 
 [Jest](https://jestjs.io/) is used for unit testing of non-react ES6 modules, such as the tdm-engine. These also get run when you type
