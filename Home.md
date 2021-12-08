@@ -8,7 +8,7 @@ Welcome to the tdm-calculator wiki!
 ### [Resources](https://github.com/hackforla/tdm-calculator/wiki/Resources)
 ### Agendas
 
-### [[Developers]]
+### [[Software Architecture and Development]]
 
 ### Project Terminology
 
