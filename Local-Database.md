@@ -1,5 +1,3 @@
-# Setting Up a Local Development Database
-
 If you are working on issues that require making changes to the database schema or reference data (i.e., data that is considered part of the application, such as lookup lists, or, in the case of TDM, CalculationRules),
 then you should work with a _copy_ of the shared development database on your local machine, which we will refer to as a `Local Database`.
 
