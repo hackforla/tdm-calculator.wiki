@@ -3,9 +3,9 @@
 ### Development
   * [[Contributing]]
   * [[Monorepo Organization]]
-  * [[Linting]]
   * [[Docker Basics]]
   * [[Testing]]
+  * [[Application Insights]]
 
 ### Database Management
   * [[Local Database]]
