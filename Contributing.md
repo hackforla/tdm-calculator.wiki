@@ -7,7 +7,7 @@ The version that LA DOT personnel use for user acceptance testing is deployed to
 
 The production site will be deployed to [https://tdm.ladot.lacity.org](https://tdm.ladot.lacity.org)
 
-If you wish to study or _contribute to the code base_, follow the [[Installation Instructions]] below to install a development environment on your machine.
+If you wish to study or _contribute to the code base_, follow the **Installation Instructions** below to install a development environment on your machine.
 
 If you intend to make _changes to the database_ structure or reference data, you will want connect to a local development database instead of the shared development database. See [[Local Database]].
 
