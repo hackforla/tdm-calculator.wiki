@@ -10,7 +10,6 @@
 
 ### Database Management
   * [[Local Database]]
-  * [[Database Migrations]]
 
 ### Deployment
   * [[Releases]]
