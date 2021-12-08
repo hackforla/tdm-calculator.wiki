@@ -6,6 +6,7 @@
   * [[Docker Basics]]
   * [[Testing]]
   * [[Application Insights]]
+  * [[Docker Development Environment]]
 
 ### Database Management
   * [[Local Database]]
