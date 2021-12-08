@@ -3,7 +3,7 @@
 ***
 [[App Documentation]]
 * [[User Roles]]
-* [[Registration]]
+* [[Registration and Login]]
 * [[Forgot Password]]
 * [[Calculation Engine]]
 
