@@ -1,7 +1,6 @@
 ### Technology
 
 ### Development
-  * [[Getting Started]]
   * [[Contributing Code]]
   * [[Monorepo Organization]]
   * [[Linting]]
