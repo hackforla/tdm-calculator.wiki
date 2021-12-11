@@ -42,6 +42,8 @@ You can click on individual tests to run, or click on `Run XX integration specs`
 
 You can read the [Cypress Test Runner](https://docs.cypress.io/guides/core-concepts/test-runner.html#Overview) docs to learn more about the tool and how to debug using the test runner.
 
+Note: If you get an error about Cypress not being installed or being unable to load V8, see [this Stack Overflow post.](https://stackoverflow.com/questions/66340131/cypress-failed-to-deserialize-the-v8-snapshot-blob)
+
 ##### Cypress in Terminal
 
 To run cypress tests headlessly in the terminal (i.e. non-interactively), you can either run
