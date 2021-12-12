@@ -5,6 +5,9 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - [ ] Create a [new page on the wiki](https://github.com/hackforla/tdm-calculator/wiki/_new) to start recording all the relevant information
 - [ ] Create labels and identify or create milestone
 - [ ] Copy the folder structure from _______[insert link to template folder structure]
+  - [ ] Go into each folder in the templates directory and
+    - [ ] copy the files
+    - [ ] move the file, one directory at a time, to the new folder structure you created
 - [ ] Create the Issues and documents. Use this [example](example-of-a-page-with-an-issue-template)
 - [ ] Start
 
