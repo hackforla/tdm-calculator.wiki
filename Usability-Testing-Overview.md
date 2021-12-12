@@ -1,11 +1,11 @@
 We have performed Usability Testing on the TDM Calculator Application, and we will be performing more in the future
 
 ## Guide to performing usability tests on this project
-- Create a record of your usability test below
-- create a [new page on the wiki](https://github.com/hackforla/tdm-calculator/wiki/_new) to start recording all the relevant information
-- Create labels and identify or create milestone
-- [Create Issues and documents](example-of-a-page-with-an-issue-template) from this page of issues and templates
-- Start
+- [ ] Create a record of your usability test below
+- [ ] Create a [new page on the wiki](https://github.com/hackforla/tdm-calculator/wiki/_new) to start recording all the relevant information
+- [ ] Create labels and identify or create milestone
+- [ ] [Create Issues and documents](example-of-a-page-with-an-issue-template) from this page of issues and templates
+- [ ] Start
 
 ## Usability tests
 ### Usability Test #1
