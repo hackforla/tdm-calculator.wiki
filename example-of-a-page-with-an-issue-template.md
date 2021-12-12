@@ -11,6 +11,7 @@ We need a session table to track, interviewees, outreach strategy, appointments,
 ### Action Items
 - [ ] Make a copy of the Session Table Template
 - [ ] Save copy in the ________ folder
+- [ ] Add a link to the new document in the Resources section below
 
 ### Resources/Instructions
 [Session Table template](https://docs.google.com/spreadsheets/d/10ERXyjYAabNeFMdNQ-ro-RCAaDhcSp5DVMY2T7MtTjQ/copy)
