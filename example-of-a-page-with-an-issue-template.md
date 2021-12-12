@@ -1,9 +1,8 @@
 
-Session table
-- Make a new issue
-  - Title of issue: create session table
-  - copy content of issue:
-  - add labels to the issue: 
+### Session table Issue
+ - Title of issue: create session table
+ - copy content of issue:
+ - add labels to the issue: 
 ```
 ### Overview
 We need a session table to track, interviewees, outreach strategy, appointments, and assigned interviewer.
