@@ -1,5 +1,8 @@
 
-Session table [new issue]
+Session table
+- Make a new issue
+  - Title of issue: create session table
+  - copy content of issue:
 ```
 ### Overview
 Create milestones based on LADOT timeline for the launch of TDM to the public
