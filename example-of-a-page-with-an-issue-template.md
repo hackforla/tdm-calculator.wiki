@@ -14,5 +14,6 @@ Create milestones based on LADOT timeline for the launch of TDM to the public
 
 
 ### Resources/Instructions
-https://github.com/hackforla/tdm-calculator/milestones 
+[Session Table template](https://docs.google.com/spreadsheets/d/10ERXyjYAabNeFMdNQ-ro-RCAaDhcSp5DVMY2T7MtTjQ/copy)
+[Example of session table from Usability Testin #1](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit?usp=sharing)
 ```
