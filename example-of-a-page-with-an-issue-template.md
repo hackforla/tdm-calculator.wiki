@@ -1,6 +1,6 @@
 
 ### Session table Issue
- - Title of issue: create session table
+ - Title of issue: Create Session Table
  - Labels: 
  - Content:
 
