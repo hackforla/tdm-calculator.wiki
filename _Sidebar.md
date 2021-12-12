@@ -1,6 +1,7 @@
 [[Home]]
 
 ***
+[[[Technical and Product Documentation]]]
 [[App Documentation]]
 * [[User Roles]]
 * [[Registration and Login]]
@@ -9,4 +10,6 @@
 
 [[Software Architecture and Development]]
 
+[[[Team Information]]]
+[[Usability Testing]]
 [[(Pilot Page) Usability Testing]]
