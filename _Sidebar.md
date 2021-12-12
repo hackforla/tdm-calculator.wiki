@@ -1,15 +1,16 @@
 [[Home]]
 
 ***
-[[[Technical and Product Documentation]]]
-[[App Documentation]]
+## Technical and Product Documentation
+
+### App Documentation
 * [[User Roles]]
 * [[Registration and Login]]
 * [[Forgot Password]]
 * [[Calculation Engine]]
 
-[[Software Architecture and Development]]
+### Software Architecture and Development
 
-[[[Team Information]]]
-[[Usability Testing]]
-[[(Pilot Page) Usability Testing]]
+## Team Information
+* Usability Testing Overview
+* (Pilot Page) Usability Testing
