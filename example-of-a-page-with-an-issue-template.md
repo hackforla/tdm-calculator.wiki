@@ -3,15 +3,14 @@ Session table
 - Make a new issue
   - Title of issue: create session table
   - copy content of issue:
+  - add labels to the issue: 
 ```
 ### Overview
-Create milestones based on LADOT timeline for the launch of TDM to the public
+We need a session table to track, interviewees, outreach strategy, appointments, and assigned interviewer.
 
 ### Action Items
-- [ ] Update existing milestones based on the LADOT timelines , add the tentative months for planning
-- [ ] Create new milestones for 2022 for us to phase out changes after going public
-- [ ] Review it with the team and Bonnie
-
+- [ ] Make a copy of the Session Table Template
+- [ ] Save copy in the ________ folder
 
 ### Resources/Instructions
 [Session Table template](https://docs.google.com/spreadsheets/d/10ERXyjYAabNeFMdNQ-ro-RCAaDhcSp5DVMY2T7MtTjQ/copy)
