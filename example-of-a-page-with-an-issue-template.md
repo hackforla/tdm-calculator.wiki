@@ -1,8 +1,9 @@
 
 ### Session table Issue
  - Title of issue: create session table
- - copy content of issue:
- - add labels to the issue: 
+ - Labels: 
+ - Content
+
 ```
 ### Overview
 We need a session table to track, interviewees, outreach strategy, appointments, and assigned interviewer.
