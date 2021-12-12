@@ -2,7 +2,7 @@
 ### Session table Issue
  - Title of issue: create session table
  - Labels: 
- - Content
+ - Content:
 
 ```
 ### Overview
