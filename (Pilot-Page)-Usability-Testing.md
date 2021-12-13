@@ -2,7 +2,7 @@
 
 
 # Contents
-1. [Prerequisites](#Prerequisites)
+1. [Prerequisites](#1.Prerequisites)
    1. [Internal Testing](#Internal-Testing)
    2. [Test Plan](#Test-Plan)
 2. [Preparation](#Preparation)
