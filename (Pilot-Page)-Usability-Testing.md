@@ -182,7 +182,7 @@
 - [See total number of open issues](https://github.com/hackforla/tdm-calculator/labels/epic%3A%20UX%20R1%20feature%20improvement)
 - [See total number of closed issues](https://github.com/hackforla/tdm-calculator/issues?q=label%3A%22epic%3A+UX+R1+feature+improvement%22+is%3Aclosed)
 ### iv - Journey Map 
-- NEED TO UPLOAD IT TO DRIVE
+- [Final journey Map](https://drive.google.com/file/d/1oTS5MPMdf4pk_MBbxKWbUP5KfXUx83Ox/view)
 
 ## 6 - Additional Resources
 ### i - Guide to Usability Testing
