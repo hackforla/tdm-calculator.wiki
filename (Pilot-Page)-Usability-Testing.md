@@ -33,7 +33,7 @@
 
 
 ## 1. Prerequisites
-### i. Internal Testing
+### i-Internal Testing
 - Tested with internal users to identify easily solvable user experience issues
   - Reviewed with TDM Project Team: [issue 751](https://github.com/hackforla/tdm-calculator/issues/751)
   - Reviewed with UI/UX Community of Practice: [issue 236](https://github.com/hackforla/tdm-calculator/issues/236)
