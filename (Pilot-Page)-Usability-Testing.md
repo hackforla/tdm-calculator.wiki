@@ -32,7 +32,7 @@
 
 
 
-## Prerequisites
+## 1. Prerequisites
 ### Internal Testing
 - Tested with internal users to identify easily solvable user experience issues
   - Reviewed with TDM Project Team: [issue 751](https://github.com/hackforla/tdm-calculator/issues/751)
@@ -49,7 +49,7 @@
 
 
 
-## Preparation
+## 2. Preparation
 ### Website Overview Page
 - Built a webpage which describes the project to be used if needed: https://govcalc.org
   - Future homepage for the HfLA TDM project (currently a landing page for interviews it introduces LA TDM Calculator Project: what is TDM, what is TDM Program, what is TDM Calculator, what is the current status of TDM Calculator, and other government resources.)  Future state of the website will be an overview of the project, details about HfLA's particpation, outcomes, etc.  The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators (see [figma](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962) for old design).
@@ -109,7 +109,7 @@
 
   </details>
 
-## Recruitment
+## 3. Recruitment
 ### Participants
 - Reviewed survey questions from another Hack for LA project [Open Community Survey/EmpowerLA survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit)
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
@@ -131,7 +131,7 @@
 - 03 UXR Interest Registration Form [edit form](https://docs.google.com/forms/d/1m8gGQXDY4sOrHaA2Ogt5V2SthI18X9AhH8X1CCIx5qs/edit) | [viewform](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform) | [responses](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035)
   - Description: User Researcher interest and experience form distributed to the HfLA UI/UX community to recruit the UXRs for training to conduct usability testing 1:1 interviews with end users provided by the stakeholders (LADOT/LACP).
 
-## Interview Logistics
+## 4. Interview Logistics
 ### Interview Materials
 - Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
   - Description: Interview Script and Template for 1:1 interviews including intro, site testing, SUS scores and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews go.  A copy of this template is created for each interview and the link placed into the Usability Testing Session Table
@@ -171,7 +171,7 @@
     - How UXRs change Zoom background for interview sessions
     - Additional resources to help UXRs understand the interview processes and TDM Calculator project, and get assistance
 
-## Results
+## 5. Results
 ### Interview Records
 - [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j)
 ### Data Analysis
@@ -184,7 +184,7 @@
 ### Journey Map 
 - NEED TO UPLOAD IT TO DRIVE
 
-## Additional Resources
+## 6. Additional Resources
 ### Guide to Usability Testing
 - [A Beginner's Guide to Usability Testing by Maze](https://maze.co/guides/usability-testing/)
 ### Referenced Resources
