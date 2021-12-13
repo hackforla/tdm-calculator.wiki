@@ -33,11 +33,11 @@
 
 
 ## 1. Prerequisites
-### Internal Testing
+### i. Internal Testing
 - Tested with internal users to identify easily solvable user experience issues
   - Reviewed with TDM Project Team: [issue 751](https://github.com/hackforla/tdm-calculator/issues/751)
   - Reviewed with UI/UX Community of Practice: [issue 236](https://github.com/hackforla/tdm-calculator/issues/236)
-### Test Plan
+### ii. Test Plan
 - Created a test plan that was tailored to the end users
   - Referenced other Code of America and/or Hack for LA projects to help determining the steps: [issue 733](https://github.com/hackforla/tdm-calculator/issues/733)
   - Determined the [test procedures](https://github.com/hackforla/tdm-calculator/issues/733#issuecomment-781535400) after discussion within TDM Project Team and coordination with LADOT
@@ -50,14 +50,14 @@
 
 
 ## 2. Preparation
-### Website Overview Page
+### i. Website Overview Page
 - Built a webpage which describes the project to be used if needed: https://govcalc.org
   - Future homepage for the HfLA TDM project (currently a landing page for interviews it introduces LA TDM Calculator Project: what is TDM, what is TDM Program, what is TDM Calculator, what is the current status of TDM Calculator, and other government resources.)  Future state of the website will be an overview of the project, details about HfLA's particpation, outcomes, etc.  The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators (see [figma](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962) for old design).
-### Target Users
+### ii. Target Users
 - Create Personas and Catagories: We need to know what type of users will be in the sample pool and common journies (Buckets) so that we can match interviewees with the appropriate landing page
   - Created a workbook to define Users, buckets for users, their permissions and stories: [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
   - Refined the user groups for the survey checkboxes [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
-### Sample Project Landing Pages
+### iii. Sample Project Landing Pages
 - Review examples of LACP forms to understand how users of the TDM calculator are used to providing project information.  These forms are generally used during the planning process and are not being replaced or required by the TDM calculator and some fields in the forms share similarities to the questions asked by TDM calculator.
   - [Planning Application](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf) 
     - Description: **TBD**
@@ -110,7 +110,7 @@
   </details>
 
 ## 3. Recruitment
-### Participants
+### i. Participants
 - Reviewed survey questions from another Hack for LA project [Open Community Survey/EmpowerLA survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit)
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
   - Description: Draft of the survey for target users/interviewees, purpose: gather personal and industry/size demographics to ensure that we had representatives from all user types. The actual survey was created in ArcGIS. 
@@ -125,21 +125,21 @@
   - Description: raw data demographic data from the User Survey Questions (used in above). 
 - LACP and LADOT connected via email with the potential respondents using the following email template [invitation sent to potential interviewees](https://docs.google.com/document/d/1T2kdLIlo-_BamIH3m_WPiBhQh2ILhpv-L7BJ7afGMsw/edit)
 - Status of the contacts were recorded in the [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
-### Volunteer UXRs
+### ii. Volunteer UXRs
 - 04 TDM Messaging for [Volunteer Recruitment](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M)
   - Description: Slack message text and formatting sent to HfLA UI/UX community to recruit UXRs for usability testing interviews
 - 03 UXR Interest Registration Form [edit form](https://docs.google.com/forms/d/1m8gGQXDY4sOrHaA2Ogt5V2SthI18X9AhH8X1CCIx5qs/edit) | [viewform](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform) | [responses](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035)
   - Description: User Researcher interest and experience form distributed to the HfLA UI/UX community to recruit the UXRs for training to conduct usability testing 1:1 interviews with end users provided by the stakeholders (LADOT/LACP).
 
 ## 4. Interview Logistics
-### Interview Materials
+### i. Interview Materials
 - Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
   - Description: Interview Script and Template for 1:1 interviews including intro, site testing, SUS scores and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews go.  A copy of this template is created for each interview and the link placed into the Usability Testing Session Table
 - [Background Image for interview](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view)
   - Description: Zoom background image for UXRs to use for interview sessions
 - 02 Usability [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
   - Description: Contact management spreadsheet used by the Project team to understand the status of the outreach being done by LACP and LADOT and pairing each interview with the interviewer and all the information they required to conduct the interviews including their name and email, designated interviewee guides/notes, individual link to the websites (sample project info if they don't have one, login credentials, SUS and scale question outline), project type, username and passwords, and interview time
-### Tool Setup
+### ii. Tool Setup
 - Used the TDM-UX@Hackforla.org to setup the following tools
   - Zoom: Used to conduct interviews by UXRs
   - OtterAi: to transcribe the interviews
@@ -150,7 +150,7 @@
   - Otter.ai (paid) -> KEVIN NEED TO WORK ON THIS!!!!!!!
   - Doodle (free)? 
 
-### UXRs Training
+### iii. UXRs Training
 #### Pre-Interview
 - Review Other Hack for LA project processes
   - [BOP Project WIKI](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
@@ -172,24 +172,24 @@
     - Additional resources to help UXRs understand the interview processes and TDM Calculator project, and get assistance
 
 ## 5. Results
-### Interview Records
+### i. Interview Records
 - [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j)
-### Data Analysis
+### ii. Data Analysis
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
   - RENAME THE DOCUMENT!!!!!!!!
-### Identified Issues
+### iii. Identified Issues
 - [See the Issues on the Project Board](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22epic%3A+ux+r1+feature+improvement%22)
 - [See total number of open issues](https://github.com/hackforla/tdm-calculator/labels/epic%3A%20UX%20R1%20feature%20improvement)
 - [See total number of closed issues](https://github.com/hackforla/tdm-calculator/issues?q=label%3A%22epic%3A+UX+R1+feature+improvement%22+is%3Aclosed)
-### Journey Map 
+### iv. Journey Map 
 - NEED TO UPLOAD IT TO DRIVE
 
 ## 6. Additional Resources
-### Guide to Usability Testing
+### i. Guide to Usability Testing
 - [A Beginner's Guide to Usability Testing by Maze](https://maze.co/guides/usability-testing/)
-### Referenced Resources
+### ii. Referenced Resources
 - Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
-### Contact Us
+### iii. Contact Us
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G)
 
 **Return to [Contents](#contents)**
