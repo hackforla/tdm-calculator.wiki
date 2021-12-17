@@ -42,7 +42,7 @@
 ### ii - Test Plan
 - Created a test plan which was tailored to the product end users
   - Referenced other [Code of America and/or HfLA projects](https://github.com/hackforla/tdm-calculator/issues/733)
-  - Determined [test procedures](https://github.com/hackforla/tdm-calculator/issues/733#issuecomment-781535400) after discussion with TDM Project Team, Los Angeles Department of Transportation (LADOT), and Los Angeles City Planning (LACP)
+  - Determined [usability testing procedures](https://github.com/hackforla/tdm-calculator/issues/733#issuecomment-781535400) after discussion with TDM Project Team, Los Angeles Department of Transportation (LADOT), and Los Angeles City Planning (LACP)
   - Presented [research brief](https://docs.google.com/presentation/d/1OjlK9bP_1TXZOV-y7ejve5848ijX4lAvkwfHFUEGD-0) to address product background, research objectives, research questions, and intended methodology
 
 
