@@ -44,11 +44,6 @@
   - Presented [research brief](https://docs.google.com/presentation/d/1OjlK9bP_1TXZOV-y7ejve5848ijX4lAvkwfHFUEGD-0) to address product background, research objectives, research questions, and intended methodology
 
 
-
-
-
-
-
 ## 2 - Preparation
 ### i - Website Overview Page
 - Built an [overview webpage](https://govcalc.org) which presents the LA TDM Calculator project  
@@ -67,6 +62,8 @@
 ### ii - Target Users
 - Identified and grouped [users types into buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8) that best represent end users
   - Specified [user permission levels](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w) and [user stories](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w)
+- Drafted [user survey questions](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g) that aimed to gather demographic information
+  - Referenced another HfLA project [Open Community Survey/EmpowerLA survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit)
 
 
 ### iii - Sample Project Landing Pages
@@ -123,7 +120,7 @@
 
 ## 3 - Recruitment
 ### i - End Users
-- Reviewed survey questions from another Hack for LA project [Open Community Survey/EmpowerLA survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit)
+
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
   - Description: Draft of the survey for target users/interviewees, purpose: gather personal and industry/size demographics to ensure that we had representatives from all user types. The actual survey was created in ArcGIS. 
   - [Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft
