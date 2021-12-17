@@ -10,7 +10,7 @@
    2. [Target Users](#ii---Target-Users)
    3. [Sample Project Landing Pages](#iii---Sample-Project-Landing-Pages)
 3. [Recruitment](#3---Recruitment)
-   1. [Participants](#i---Participants)
+   1. [End Users](#i---End-Users)
    2. [Volunteer UXRs](#ii---Volunteer-UXRs)
 4. [Interview Logistics](#4---Interview-Logistics)
    1. [Interview Materials](#i---Interview-Materials)
@@ -65,9 +65,8 @@
 
 
 ### ii - Target Users
-- Created [personas and categories](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424) that represent end users
-  - buckets for users, their permissions and stories: [User Stories for User Research]
-  - Refined the user groups for the survey checkboxes [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
+- Identified and grouped [users types into buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8) that best represent end users
+  - Specified user permission levels and user stories (https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w)
 
 
 ### iii - Sample Project Landing Pages
@@ -123,7 +122,7 @@
   </details>
 
 ## 3 - Recruitment
-### i - Participants
+### i - End Users
 - Reviewed survey questions from another Hack for LA project [Open Community Survey/EmpowerLA survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit)
 - TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
   - Description: Draft of the survey for target users/interviewees, purpose: gather personal and industry/size demographics to ensure that we had representatives from all user types. The actual survey was created in ArcGIS. 
