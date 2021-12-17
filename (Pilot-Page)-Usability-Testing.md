@@ -53,14 +53,15 @@
 ### i - Website Overview Page
 - Built an [overview webpage](https://govcalc.org) which presents the LA TDM Calculator project  
   - Serves as a current landing page for user interviews in usability testing
-  - Introduces LA TDM Calculator Project detailing:
+  - Introduces LA TDM Calculator Project detailing about:
     - TDM and TDM Calculator
     - TDM Program Update
     - Current status of TDM Calculator
     - Resources from LADOT 
   - Becomes future homepage for the HfLA TDM Calculator project
     - Future state of the website will be an overview of the project detailing about HfLA's contributions
-    - The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators (see [old design](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962))
+    - The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators
+      - [Old design](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962)
 
 
 ### ii - Target Users
