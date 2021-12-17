@@ -34,14 +34,14 @@
 
 ## 1 - Prerequisites
 ### i - Internal Testing
-- Tested with internal users to identify easily solvable user experience issues
-  - Reviewed with TDM Project Team: [issue 751](https://github.com/hackforla/tdm-calculator/issues/751)
-  - Reviewed with UI/UX Community of Practice: [issue 236](https://github.com/hackforla/tdm-calculator/issues/236)
+- Tested with internal users in Hack for LA to identify easily solvable user experience issues
+  - Reviewed [with TDM Project Team](https://github.com/hackforla/tdm-calculator/issues/751)
+  - Reviewed [with UI/UX Community of Practice](https://github.com/hackforla/tdm-calculator/issues/236)
 ### ii - Test Plan
-- Created a test plan that was tailored to the end users
-  - Referenced other Code of America and/or Hack for LA projects to help determining the steps: [issue 733](https://github.com/hackforla/tdm-calculator/issues/733)
-  - Determined the [test procedures](https://github.com/hackforla/tdm-calculator/issues/733#issuecomment-781535400) after discussion within TDM Project Team and coordination with LADOT
-  - Presented [research brief](https://docs.google.com/presentation/d/1OjlK9bP_1TXZOV-y7ejve5848ijX4lAvkwfHFUEGD-0/edit#slide=id.g94b7b777b5_0_0) to address objectives, research questions, and intended methodology
+- Created a test plan that was tailored to the product end users
+  - Referenced other [Code of America and/or Hack for LA projects](https://github.com/hackforla/tdm-calculator/issues/733)
+  - Determined [test procedures](https://github.com/hackforla/tdm-calculator/issues/733#issuecomment-781535400) after discussion with TDM Project Team and LADOT
+  - Presented [research brief](https://docs.google.com/presentation/d/1OjlK9bP_1TXZOV-y7ejve5848ijX4lAvkwfHFUEGD-0/edit#slide=id.g94b7b777b5_0_0) to address product background, research objectives, research questions, and intended methodology
 
 
 
