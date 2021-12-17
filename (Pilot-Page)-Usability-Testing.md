@@ -82,7 +82,7 @@
         - [New that we are migrating to](https://drive.google.com/drive/folders/1_sfRlhfhp7snXvkFXYMH8kqothG61jkD)
 
 - <details>
-  <summary>Landing Page Links</summary>
+  <summary>Landing Page Links for user interviews, including sample projects, login credentials, and likert scale</summary>
 
   - 1 https://sites.google.com/view/la-tdm-calculator-45364536/
   - 2 https://sites.google.com/view/la-tdm-calculator-55785578/
