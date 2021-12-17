@@ -51,15 +51,17 @@
 
 ## 2 - Preparation
 ### i - Website Overview Page
-- Built an [overview webpage](https://govcalc.org) which presents the LA TDM Calculator project
+- Built an [overview webpage](https://govcalc.org) which presents the LA TDM Calculator project  
+  - Served as a current landing page for user interviews 
   - Introduces LA TDM Calculator Project detailing:
     - TDM and TDM Calculator
     - TDM Program Update
     - Current status of TDM Calculator
     - Resources from LADOT 
-  Future state of the website will be an overview of the project, details about HfLA's participation, outcomes, etc.  The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators (see [figma](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962) for old design).
-  - Future homepage for the HfLA TDM Calculator project
-- Currently a landing page for interviews 
+  - Becomes future homepage for the HfLA TDM Calculator project
+    - Future state of the website will be an overview of the project detailing about HfLA's participation, outcomes, etc.
+    - The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators (see [old design](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962))
+
 
 ### ii - Target Users
 - Create Personas and Catagories: We need to know what type of users will be in the sample pool and common journies (Buckets) so that we can match interviewees with the appropriate landing page
