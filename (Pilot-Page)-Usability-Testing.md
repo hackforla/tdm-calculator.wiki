@@ -41,7 +41,7 @@
 - Created a test plan that was tailored to the product end users
   - Referenced other [Code of America and/or Hack for LA projects](https://github.com/hackforla/tdm-calculator/issues/733)
   - Determined [test procedures](https://github.com/hackforla/tdm-calculator/issues/733#issuecomment-781535400) after discussion with TDM Project Team and LADOT
-  - Presented [research brief](https://docs.google.com/presentation/d/1OjlK9bP_1TXZOV-y7ejve5848ijX4lAvkwfHFUEGD-0/edit#slide=id.g94b7b777b5_0_0) to address product background, research objectives, research questions, and intended methodology
+  - Presented [research brief](https://docs.google.com/presentation/d/1OjlK9bP_1TXZOV-y7ejve5848ijX4lAvkwfHFUEGD-0) to address product background, research objectives, research questions, and intended methodology
 
 
 
