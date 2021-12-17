@@ -65,9 +65,11 @@
 
 
 ### ii - Target Users
-- Create Personas and Catagories: We need to know what type of users will be in the sample pool and common journies (Buckets) so that we can match interviewees with the appropriate landing page
-  - Created a workbook to define Users, buckets for users, their permissions and stories: [User Stories for User Research](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424)
+- Created [personas and categories](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w/edit#gid=341192424) that represent end users
+  - buckets for users, their permissions and stories: [User Stories for User Research]
   - Refined the user groups for the survey checkboxes [User Types and User Group Buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8)
+
+
 ### iii - Sample Project Landing Pages
 - Review examples of LACP forms to understand how users of the TDM calculator are used to providing project information.  These forms are generally used during the planning process and are not being replaced or required by the TDM calculator and some fields in the forms share similarities to the questions asked by TDM calculator.
   - [Planning Application](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf) 
