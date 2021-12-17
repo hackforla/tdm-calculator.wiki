@@ -72,17 +72,15 @@
 - Worked with LADOT and LACP to create [sample projects](https://docs.google.com/presentation/d/1wznzfoLwsPsEYT335iZlL0AzIAe-7mhwZplC390VBv0/edit#slide=id.p1) for user interviews in usability testing
   - Reviewed some LACP forms to understand how TDM Calculator's target users are used to providing project information and what pieces of project information might be needed in the planning process. These forms are generally used during the planning process and are not being replaced or required by the TDM calculator and some fields in the forms share similarities to the questions asked by TDM calculator.
     - [Planning Application](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf), [Transportation Study Assessment](https://planning.lacity.org/odocument/2cfe7c08-54e2-4d73-8bab-58cc4a6cbe42/Transportation%20Study%20Assessment.pdf), [Application for Building Permit or Grading & Certificate of Occupancy](https://www.ladbs.org/docs/default-source/forms/plan-check-2014/application-for-building-permit-or-grading-and-certificate-of-occupancy-pc-str-app01.pdf?sfvrsn=d6eceb53_33), and [other applications/forms](https://www.ladbs.org/services/core-services/plan-check-permit)
+  - Utilized [case study log](https://docs.google.com/spreadsheets/d/1Qi_GuJJSO6Y12r5LyqnrBN4spX0-SG3j0BNl50IKZog/edit#gid=2110000857) and [references for sample projects](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0) was last edited by Kevin H in Feb 2021. It looks like we intended to use it to define which sample projects and landing pages fit each category so that we had good coverage of all user experiences regardless of the size of developer.  However, we did not connect the details in this workbook with any of the landing pages later created. **TBD**
 
-(https://docs.google.com/spreadsheets/d/1Qi_GuJJSO6Y12r5LyqnrBN4spX0-SG3j0BNl50IKZog/edit#gid=2110000857) 
+
   - Description: Case study log that was referenced when create sample projects. **TBD**
 
 
 
 
-
-- [Sample Projects List](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0)
-  - Description: This document was last edited by Kevin H in Feb 2021.  It looks like we intended to use it to define  which  sample projects and landing pages fit each category so that we had good coverage of all user experiences regardless of the size of developer.  However, we did not connect the details in this workbook with any of the landing pages later created. **TBD**
-- [Final list of sample projects](https://docs.google.com/presentation/d/1wznzfoLwsPsEYT335iZlL0AzIAe-7mhwZplC390VBv0/edit#slide=id.p1) - this was used to make Landing Page Assets
+- [Final list of sample projects]() - this was used to make Landing Page Assets
   - We are in the process of migrating our folders from Google MyDrive to Google Shared Drive
     - PDF's landing page assets are in the new drive
     - The Google Site landing pages and TDM Calculator Usability Testing Discussion Guide per interview is currently in the old drive.
