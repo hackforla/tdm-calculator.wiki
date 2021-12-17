@@ -38,7 +38,7 @@
   - Reviewed [with TDM Project Team](https://github.com/hackforla/tdm-calculator/issues/751)
   - Reviewed [with UI/UX Community of Practice](https://github.com/hackforla/tdm-calculator/issues/236)
 ### ii - Test Plan
-- Created a test plan that was tailored to the product end users
+- Created a test plan which was tailored to the product end users
   - Referenced other [Code of America and/or Hack for LA projects](https://github.com/hackforla/tdm-calculator/issues/733)
   - Determined [test procedures](https://github.com/hackforla/tdm-calculator/issues/733#issuecomment-781535400) after discussion with TDM Project Team and LADOT
   - Presented [research brief](https://docs.google.com/presentation/d/1OjlK9bP_1TXZOV-y7ejve5848ijX4lAvkwfHFUEGD-0) to address product background, research objectives, research questions, and intended methodology
@@ -51,7 +51,7 @@
 
 ## 2 - Preparation
 ### i - Website Overview Page
-- Built a webpage which describes the project to be used if needed: https://govcalc.org
+- Built an [overview webpage](https://govcalc.org) which details the TDM Calculator project
   - Future homepage for the HfLA TDM project (currently a landing page for interviews it introduces LA TDM Calculator Project: what is TDM, what is TDM Program, what is TDM Calculator, what is the current status of TDM Calculator, and other government resources.)  Future state of the website will be an overview of the project, details about HfLA's particpation, outcomes, etc.  The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators (see [figma](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962) for old design).
 ### ii - Target Users
 - Create Personas and Catagories: We need to know what type of users will be in the sample pool and common journies (Buckets) so that we can match interviewees with the appropriate landing page
