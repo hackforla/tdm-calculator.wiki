@@ -63,7 +63,7 @@
 - Identified and grouped [users types into buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8) that best represent end users
   - Specified [user permission levels](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w) and [user stories](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w)
 - Drafted [user survey questions](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g) that aimed to gather demographic information
-  - Referenced another HfLA project [Open Community Survey/EmpowerLA survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit)
+  - Referenced another HfLA project EmpowerLA's [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit)
 
 
 ### iii - Sample Project Landing Pages
