@@ -150,7 +150,7 @@
   - Calendly: Used to allow interviewees to select/add to calendar time slot they are available.
   - Google Calendar: For the Calendly integration
   - Slack (provided by HfLA)
-  - Zapier (free)? 
+  - Zapier (free): used to do the automated posting to our slack channel when someone chooses a time in Calendly
   - Otter.ai (paid) -> KEVIN NEED TO WORK ON THIS!!!!!!!
   - Doodle (free)? 
 
