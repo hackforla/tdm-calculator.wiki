@@ -82,7 +82,7 @@
         - [New that we are migrating to](https://drive.google.com/drive/folders/1_sfRlhfhp7snXvkFXYMH8kqothG61jkD)
 
 - <details>
-  <summary>Created landing page assets to use during user interviews, including sample projects, login credentials, and likert scale</summary>
+  <summary>Created landing page assets to use during user interviews, including sample projects, login credentials, and likert scales</summary>
 
   - 1 https://sites.google.com/view/la-tdm-calculator-45364536/
   - 2 https://sites.google.com/view/la-tdm-calculator-55785578/
