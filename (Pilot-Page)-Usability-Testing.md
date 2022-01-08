@@ -64,7 +64,7 @@
 ### ii - Target Users
 - Identified and grouped [users types into buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8) that best represent end users
   - Specified [user permission levels](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w) and [user stories](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w) in context of TDM Calculator to later match end users with the appropriate sample project landing pages
-- Drafted [user survey questions](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g) that aimed to gather demographic information to ensure representative samples
+- Drafted [user survey questions](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g) that aimed to gather personal and industrial demographic information to ensure representative samples from all user types
   - Referenced [survey from EmpowerLA](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit) which is another HfLA project 
 
 
@@ -114,21 +114,16 @@
   </details>
 
 ## 3 - Recruitment
-### i - End Users
-
-- TDM: User Survey Questions [Draft](https://docs.google.com/document/d/1O9tiP6poiuigJaAlinAaV6_y7fU5z7K4bsVFRzhmY3g)
-  - Description: Draft of the survey for target users/interviewees, purpose: gather personal and industry/size demographics to ensure that we had representatives from all user types. The actual survey was created in ArcGIS. 
-  - [Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft
-- ArcGIS Survey
-  - Description: 
-  - Links: 
-    - [Overview](https://lahubcom.maps.arcgis.com/home/content.html?view=table&sortOrder=desc&sortField=modified&folder=tdmux_lahubcom#content)
-- [Demographic Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
+### i - End Users **REPLACE SURVEY LINK**
+- Distributed [user survey](https://lahubcom.maps.arcgis.com/home/content.html?view=table&sortOrder=desc&sortField=modified&folder=tdmux_lahubcom#content) on ArcGIS platform through coordination with LADOT and LACP 
+  - [Demographic Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
   - Description: Summary charts displaying the demographic info of interviewees, to help group them into different user bucket/group for interviews and prepare sample project if they don't have one for the interview.
 - [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
   - Description: raw data demographic data from the User Survey Questions (used in above). 
 - LACP and LADOT connected via email with the potential respondents using the following email template [invitation sent to potential interviewees](https://docs.google.com/document/d/1T2kdLIlo-_BamIH3m_WPiBhQh2ILhpv-L7BJ7afGMsw/edit)
 - Status of the contacts were recorded in the [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
+
+
 ### ii - Volunteer UXRs
 - 04 TDM Messaging for [Volunteer Recruitment](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M)
   - Description: Slack message text and formatting sent to HfLA UI/UX community to recruit UXRs for usability testing interviews
@@ -137,6 +132,7 @@
 
 ## 4 - Interview Logistics
 ### i - Interview Materials
+- [Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft
 - Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
   - Description: Interview Script and Template for 1:1 interviews including intro, site testing, SUS scores and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews go.  A copy of this template is created for each interview and the link placed into the Usability Testing Session Table
 - [Background Image for interview](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view)
@@ -180,7 +176,6 @@
 - [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j)
 ### ii - Data Analysis
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
-  - RENAME THE DOCUMENT!!!!!!!!
 ### iii - Identified Issues
 - [See the Issues on the Project Board](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22epic%3A+ux+r1+feature+improvement%22)
 - [See total number of open issues](https://github.com/hackforla/tdm-calculator/labels/epic%3A%20UX%20R1%20feature%20improvement)
