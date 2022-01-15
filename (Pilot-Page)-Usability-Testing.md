@@ -115,13 +115,13 @@
 
 ## 3 - Recruitment
 ### i - End Users **REPLACE SURVEY LINK**
-- Distributed [user survey](https://lahubcom.maps.arcgis.com/home/content.html?view=table&sortOrder=desc&sortField=modified&folder=tdmux_lahubcom#content) on ArcGIS platform through coordination with LADOT and LACP 
+- Distributed [user survey](https://lahubcom.maps.arcgis.com/home/content.html?view=table&sortOrder=desc&sortField=modified&folder=tdmux_lahubcom#content) on ArcGIS platform  
   - Summarized [demographic information](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983) of all interested end users who responded to the user survey 
     - Intended to check if the sample is representative and help assigning interested end users into corresponding groups 
+- Sent [invitation to interview](https://docs.google.com/document/d/1T2kdLIlo-_BamIH3m_WPiBhQh2ILhpv-L7BJ7afGMsw/edit) to interested end users through coordination with LADOT and LACP 
   - Streamlined [survey results](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
     - Processed data/result of end users who actually registered for the interview sessions to help determining appropriate sample projects for each registered end users
-- LACP and LADOT connected via email with the potential respondents using the following email template [invitation sent to potential interviewees](https://docs.google.com/document/d/1T2kdLIlo-_BamIH3m_WPiBhQh2ILhpv-L7BJ7afGMsw/edit)
-- Status of the contacts were recorded in the [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
+  - Recorded the [status of reaching out and registering for interviews](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
 
 
 ### ii - Volunteer UXRs
