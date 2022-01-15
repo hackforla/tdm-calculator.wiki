@@ -125,8 +125,7 @@
 
 
 ### ii - Volunteer UXRs
-- Recruited [volunteering UXRs](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035) from HfLA UI/UX community for training to conduct 1:1 interviews with registered end users
-  - Reached out through sending [recruiting messages](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M) in UI/UX community attaching the link to [interest form](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)
+- Recruited [volunteering UXRs](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035) from HfLA UI/UX community for training to conduct 1:1 interviews with registered end users by sending [recruiting messages](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M) in UI/UX community with the link to [interest form](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)
 
 ## 4 - Interview Logistics
 ### i - Interview Materials
