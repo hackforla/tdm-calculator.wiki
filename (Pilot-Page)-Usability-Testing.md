@@ -115,7 +115,7 @@
 
 ## 3 - Recruitment
 ### i - End Users 
-- Distributed [user survey](https://arcg.is/0m1iem) on ArcGIS platform  
+- Recruited 31 interested end users via distributed [user survey](https://arcg.is/0m1iem) on ArcGIS platform 
   - Summarized [demographic information](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983) of all interested end users who responded to the user survey 
     - Intended to check if the sample is representative and help assigning interested end users into corresponding groups 
 - Sent [invitation to interview](https://docs.google.com/document/d/1T2kdLIlo-_BamIH3m_WPiBhQh2ILhpv-L7BJ7afGMsw/edit) to interested end users through coordination with LADOT and LACP 
