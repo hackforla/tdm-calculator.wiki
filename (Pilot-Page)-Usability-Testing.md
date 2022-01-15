@@ -125,10 +125,8 @@
 
 
 ### ii - Volunteer UXRs
-- 04 TDM Messaging for [Volunteer Recruitment](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M)
-  - Description: Slack message text and formatting sent to HfLA UI/UX community to recruit UXRs for usability testing interviews
-- 03 UXR Interest Registration Form [edit form](https://docs.google.com/forms/d/1m8gGQXDY4sOrHaA2Ogt5V2SthI18X9AhH8X1CCIx5qs/edit) | [viewform](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform) | [responses](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035)
-  - Description: User Researcher interest and experience form distributed to the HfLA UI/UX community to recruit the UXRs for training to conduct usability testing 1:1 interviews with end users provided by the stakeholders (LADOT/LACP).
+- Recruited [volunteering UXRs](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035) from HfLA UI/UX community for training to conduct 1:1 interviews with registered end users
+  - Reached out through sending [recruiting messages](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M) in UI/UX community attaching the link to [interest form](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)
 
 ## 4 - Interview Logistics
 ### i - Interview Materials
