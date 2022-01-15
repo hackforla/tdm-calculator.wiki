@@ -69,7 +69,7 @@
 
 
 ### iii - Sample Project Landing Pages
-- Worked with LADOT and LACP to create [sample projects](https://docs.google.com/presentation/d/1wznzfoLwsPsEYT335iZlL0AzIAe-7mhwZplC390VBv0/edit#slide=id.p1) which later were used to make landing page assets
+- Worked with LADOT and LACP to create [sample projects](https://docs.google.com/presentation/d/1wznzfoLwsPsEYT335iZlL0AzIAe-7mhwZplC390VBv0/edit#slide=id.p1), which later were used to make landing page assets
   - Reviewed some LACP forms to understand how TDM Calculator's target users are used to providing project information and what pieces of project information might be needed in the planning process. These forms are generally used during the planning process and are not being replaced or required by the TDM calculator and some fields in the forms share similarities to the questions asked by TDM calculator.
     - [Planning Application](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf), [Transportation Study Assessment](https://planning.lacity.org/odocument/2cfe7c08-54e2-4d73-8bab-58cc4a6cbe42/Transportation%20Study%20Assessment.pdf), [Application for Building Permit or Grading & Certificate of Occupancy](https://www.ladbs.org/docs/default-source/forms/plan-check-2014/application-for-building-permit-or-grading-and-certificate-of-occupancy-pc-str-app01.pdf?sfvrsn=d6eceb53_33), and [other applications/forms](https://www.ladbs.org/services/core-services/plan-check-permit)
   - Reviewed [references for sample projects](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0) to help determining project levels and applicable strategies  
@@ -116,10 +116,10 @@
 ## 3 - Recruitment
 ### i - End Users **REPLACE SURVEY LINK**
 - Distributed [user survey](https://lahubcom.maps.arcgis.com/home/content.html?view=table&sortOrder=desc&sortField=modified&folder=tdmux_lahubcom#content) on ArcGIS platform through coordination with LADOT and LACP 
-  - [Demographic Survey Results as of 3/27/21](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983)
-  - Description: Summary charts displaying the demographic info of interviewees, to help group them into different user bucket/group for interviews and prepare sample project if they don't have one for the interview.
-- [Final Survey Results - 4/13](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
-  - Description: raw data demographic data from the User Survey Questions (used in above). 
+  - Summarized [demographic information](https://docs.google.com/spreadsheets/d/1V-TczYvrI6dBqcrJXCn3rOqKPJ56eCsQrALZmXtN-30/edit#gid=214494983) of all interested end users who responded to the user survey 
+    - Intended to check if the sample is representative and help assigning interested end users into corresponding groups 
+  - Streamlined [survey results](https://docs.google.com/spreadsheets/d/14hVD2om7ET7dwhTvbi1hoXoupjllyNDcCXvqZpb3WEQ/edit#gid=722824021)
+    - Processed data/result of end users who actually registered for the interview sessions to help determining appropriate sample projects for each registered end users
 - LACP and LADOT connected via email with the potential respondents using the following email template [invitation sent to potential interviewees](https://docs.google.com/document/d/1T2kdLIlo-_BamIH3m_WPiBhQh2ILhpv-L7BJ7afGMsw/edit)
 - Status of the contacts were recorded in the [Testing Session Table](https://docs.google.com/spreadsheets/d/12gRid6DQ_7fK5-sNUM2L7L5mY4wYC52Pi70A60eDqVI/edit#gid=0)
 
