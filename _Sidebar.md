@@ -16,4 +16,4 @@
 
 ### UX Research
 * [[Usability Testing Overview]]
-* [(Pilot Page) Usability Testing](Usability-Test-1)
+* [Usability Testing](Usability-Test-1)
