@@ -173,5 +173,5 @@ We use the "Git Flow" workflow to manage source code. See [Vincent Driessen's se
 
 1. Click on "Create Pull Request" and wait for someone to review to merge your changes!
 
-1. Once your PR has been reviewed, accepted and merged to the develop branch, it will automatically be published to [https://tdm-calc-staging.herokuapp.com](https://tdm-calc-staging.herokuapp.com). Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
+1. Once your PR has been reviewed, accepted and merged to the develop branch, it will automatically be published to [https://tdmdev.azurewebsites.net](https://tdmdev.azurewebsites.net). Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
 
