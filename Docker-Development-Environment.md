@@ -12,7 +12,7 @@ replicate the production environment as far as node and npm versions and version
 
 This uses the `docker-compose.yml` docker compose script, which, in turn, uses the `dockerfile.dev` build instructions to build an image that is suitable for running
 during development. A production build uses a slimmed-down image defined in
-`dockerfile` and explained in the [Deployment](/docs/deployment.md) section`
+`dockerfile` and explained in the [Deployment](wiki/Deployment) section`
 
 ## Building a dev version of the web api server
 
