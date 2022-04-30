@@ -20,4 +20,4 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 ### Usability Test #2
 - Date: ????
 - UX lead: [Jane He](https://www.linkedin.com/in/yue-jane-he/)
-- Details: [Usability Test 2]()
+- Details: [Usability Test 2](Usability-Testing-Round-2)
