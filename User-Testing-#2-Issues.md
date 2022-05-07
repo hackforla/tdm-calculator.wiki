@@ -36,6 +36,8 @@
 
 [Update encouragement Program tooltip no.3](https://github.com/hackforla/tdm-calculator/issues/1124#:~:text=New%20issue-,Update%20encouragement%20Program%20tooltip%20no.3,-%231124)
 
+[Bike Parking checkbox fix](https://github.com/hackforla/tdm-calculator/issues/1149#:~:text=Bike%20Parking%20checkbox%20fix%20%231149)
+
 
 
 
