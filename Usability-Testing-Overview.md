@@ -13,11 +13,11 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 
 ## Usability tests
 ### Usability Test #1
-- Date: May 1-18, 2021
+- Date: May 1st - 18th, 2021
 - UX lead: [Anam Shaikh](https://www.linkedin.com/in/anam-s/)
 - Details: [Usability Test 1](Usability-Testing-Round1)
 
 ### Usability Test #2
-- Date: ????
+- Date: March 16th - April 1st, 2022
 - UX lead: [Jane He](https://www.linkedin.com/in/yue-jane-he/)
 - Details: [Usability Test 2](Usability-Testing-Round-2)
