@@ -136,11 +136,12 @@
 
 
 ### ii - Volunteer UXRs
-- Recruited [volunteering UXRs](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035) from HfLA UI/UX community for training to conduct 1:1 interviews with registered end users by sending [recruiting messages](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M) in UI/UX community with the link to [interest form](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)
+- ~Recruited [volunteering UXRs](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035) from HfLA UI/UX community for training to conduct 1:1 interviews with registered end users by sending [recruiting messages](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M) in UI/UX community with the link to [interest form](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)~ Didn't end up recruit any volunteer... but prepared the materials
+
 
 ## 4 - Interview Logistics
 ### i - Interview Materials
-- [Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft
+- ~[Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft~ referenced testing 1
 - Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](https://docs.google.com/spreadsheets/d/1kndkqEZsFldaV0sNWyHwO3cgnUnX2XYjGX5V8OtrXww/edit#gid=0)
   - Description: Interview Script and Template for 1:1 interviews including intro, site testing, SUS scores and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews go.  A copy of this template is created for each interview and the link placed into the Usability Testing Session Table
 - [Background Image for interview](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view)
