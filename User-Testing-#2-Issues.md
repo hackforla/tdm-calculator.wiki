@@ -10,7 +10,7 @@
 
 [Project submission visualization](https://github.com/hackforla/tdm-calculator/issues/1139#:~:text=Project%20submission%20visualization%20%231139)
 
-[Add prompt to print](https://github.com/hackforla/tdm-calculator/issues/1140#:~:text=Add%20prompt%20to%20print%20%231140)
+[Additional functions after project submission](https://github.com/hackforla/tdm-calculator/issues/1140#:~:text=Add%20prompt%20to%20print%20%231140)
 
 [Standard address format](https://github.com/hackforla/tdm-calculator/issues/1141#:~:text=Standard%20address%20format%20%231141)
 
