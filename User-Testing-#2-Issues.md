@@ -14,7 +14,7 @@
 
 [Standard address format](https://github.com/hackforla/tdm-calculator/issues/1141#:~:text=Standard%20address%20format%20%231141)
 
-[User Testing: Misc finding 1](https://github.com/hackforla/tdm-calculator/issues/1142#:~:text=User%20Testing%3A%20Misc%20Finding%201%20%231142)
+[Users want more categories on page 2](https://github.com/hackforla/tdm-calculator/issues/1142#:~:text=User%20Testing%3A%20Misc%20Finding%201%20%231142)
 
 [User Testing: Misc Finding 2 ](https://github.com/hackforla/tdm-calculator/issues/1147#:~:text=User%20Testing%3A%20Misc%20Finding%202%20%231147)
 
