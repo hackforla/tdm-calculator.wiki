@@ -73,7 +73,7 @@ For a list of _other development topics, see [[Development]].
 1. Install the client (React) dependencies:
 
    ```bash
-   npm install
+   npm install --legacy-peer-deps
    ```
 
 ### To Run the React/Node Application
