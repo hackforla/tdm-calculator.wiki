@@ -3,8 +3,7 @@
 
 # Contents
 1. [Prerequisites](#1---Prerequisites)
-   1. [Internal Testing](#i---Internal-Testing)
-   2. [Test Plan](#ii---Test-Plan)
+   1. [Test Plan](#i---Test-Plan)
 2. [Preparation](#2---Preparation)
    1. [Website Overview Page](#i---Website-Overview-Page)
    2. [Target Users](#ii---Target-Users)
@@ -31,12 +30,8 @@
 
 
 ## 1 - Prerequisites
-### i - Internal Testing
-- Tested with internal users in Hack for LA(HfLA) to identify easily solvable user experience issues
-  - Did not do this step this time.
 
-
-### ii - Test Plan
+### i - Test Plan
 - Created a test plan which was tailored to the product end users
   - Referenced [prior usability testing 1](Usability-Testing-Round1)
   - Discussed Recruitment with Stakeholder
