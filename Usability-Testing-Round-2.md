@@ -30,8 +30,6 @@
 
 
 
-
-
 ## 1 - Prerequisites
 ### i - Internal Testing
 - Tested with internal users in Hack for LA(HfLA) to identify easily solvable user experience issues
@@ -131,7 +129,7 @@
   - Recorded the [status of reaching out and registering for interviews]
 #### New for this usability test
 
------------
+
 
 
 
@@ -155,16 +153,19 @@
   - Calendly: Used to allow interviewees to select/add to calendar time slot they are available.
   - Google Calendar: For the Calendly integration
   - Slack (provided by HfLA)
-  - ~Zapier (free): used to do the automated posting to our slack channel when someone chooses a time in Calendly~ CUZ DIDN'T RECRUIT UXRs
-  - ~Doodle (free)?~ DIDN'T USE THIS TIME
+  - ArcGIS
+  - Mailchimp
 
-### iii - UXRs Training
+[LINK Figma file]
+
+### iii - UXRs Training [DIDN'T END UP TRAINING, BUT HAVE MATERIALS READY]
 #### Pre-Interview
-- Review Other Hack for LA project processes
-  - [BOP Project WIKI](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
+- ~Review Other Hack for LA project processes~
+  - ~[BOP Project WIKI](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)~
 - Created [Training Presentation outline](https://github.com/hackforla/tdm-calculator/issues/776) and determined what style guide to use.
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
   - Description: Slides used to train volunteer User Experience Researchers to do 1:1 interviews
+
 #### Post-Interview
 - 06 TDM [Usability Testing - UX Team Lead Documentation / Responsibilities](https://docs.google.com/document/d/1ZPT6ZomhuYlRk8Spfl1nl5LOnsQaKZUoEcjrsOaU2W0)
   - Description: UXR Team Lead overview of the responsibilities for each team member to ensure follow through with end user interviewees with guidance on the following topics: 
@@ -183,19 +184,20 @@
 ### i - Interview Records
 - [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j)
 ### ii - Data Analysis
-- [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
+- [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021] [Replace link to the stakeholder report](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
+- [ADD miro board]
 ### iii - Identified Issues
-- [See the Issues on the Project Board](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22epic%3A+ux+r1+feature+improvement%22)
+- [See the Issues on the Project Board](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22epic%3A+ux+r1+feature+improvement%22) [UPDATE LINK]
 - [See total number of open issues](https://github.com/hackforla/tdm-calculator/labels/epic%3A%20UX%20R1%20feature%20improvement)
 - [See total number of closed issues](https://github.com/hackforla/tdm-calculator/issues?q=label%3A%22epic%3A+UX+R1+feature+improvement%22+is%3Aclosed)
 ### iv - Journey Map 
-- [Final journey Map](https://drive.google.com/file/d/1oTS5MPMdf4pk_MBbxKWbUP5KfXUx83Ox/view)
+- [Final journey Map](https://drive.google.com/file/d/1oTS5MPMdf4pk_MBbxKWbUP5KfXUx83Ox/view) [UPDATE LINK]
 
 ## 6 - Additional Resources
 ### i - Guide to Usability Testing
 - [A Beginner's Guide to Usability Testing by Maze](https://maze.co/guides/usability-testing/)
 ### ii - Referenced Resources
-- Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))
+- ~Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))~
 ### iii - Contact Us
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G)
 
