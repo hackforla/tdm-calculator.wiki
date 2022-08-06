@@ -154,8 +154,7 @@
   - Google Calendar: For the Calendly integration
   - Slack (provided by HfLA)
   - ArcGIS
-  - Mailchimp
-
+  - MailChimp
 [LINK Figma file]
 
 ### iii - UXRs Training [DIDN'T END UP TRAINING, BUT HAVE MATERIALS READY]
@@ -182,7 +181,7 @@
 
 ## 5 - Results
 ### i - Interview Records
-- [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j)
+- [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j) [UPDATE LINK]
 ### ii - Data Analysis
 - [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021] [Replace link to the stakeholder report](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
 - [ADD miro board]
