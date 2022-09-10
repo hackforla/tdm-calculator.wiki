@@ -19,3 +19,4 @@
 
 ### Examples of other projects research wikis
 - https://github.com/hackforla/internship/wiki/Research
+- https://github.com/hackforla/YouthJusticeNav/wiki/Researcher
