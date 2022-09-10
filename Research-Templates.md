@@ -1,0 +1,25 @@
+### TWE Design Process Overview
+- [Design Process Overview]
+
+### UX Research Guides & Templates
+- [WIKI Template for Research Plan]
+- [WIKI template for Research Roadmap]
+- [TWE: Template: Report Template]
+- [TWE: Template: Research Roadmap]
+
+### Template issues
+- [Research: Roadmap] The start of a new roadmap
+- [Research: Setup Structure] The prework before a new research plan
+- [Research: Update] Guides you through updating the wiki with the research project info
+
+#### Hack for LA Guides (all wip)
+* [Create a Guide: Synthesizing Research](https://github.com/hackforla/UI-UX/issues/46)
+* [Guide: How to Present Your Work (UX Research) ](https://github.com/hackforla/UI-UX/issues/24)
+* [Guide: HOW TO - WRITE A RESEARCH PLAN](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
+* Research Plan Template [preview](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/preview) | [copy](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/copy)
+
+
+
+
+---
+[Research Home page](https://github.com/hackforla/internship/wiki/Research)
