@@ -77,7 +77,7 @@
         - [New that we are migrating to](https://drive.google.com/drive/folders/1_sfRlhfhp7snXvkFXYMH8kqothG61jkD)
 
 - <details>
-  <summary>Created landing page assets to use during user interviews, including sample projects, login credentials, and satisfaction questions and corresponding likert scales</summary>
+  <summary>Created landing page assets to use during user interviews, including sample projects, login credentials, and satisfaction questions and corresponding likert scales, and A/B Testing for Preference</summary>
 
   - 1 https://sites.google.com/view/la-tdm-calculator-45364536/
   - 2 https://sites.google.com/view/la-tdm-calculator-55785578/
@@ -156,6 +156,7 @@
 #### Pre-Interview
 - ~Review Other Hack for LA project processes~
   - ~[BOP Project WIKI](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)~
+- Review Slide deck from previous round
 - Created [Training Presentation outline](https://github.com/hackforla/tdm-calculator/issues/776) and determined what style guide to use.
 - [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
   - Description: Slides used to train volunteer User Experience Researchers to do 1:1 interviews
@@ -167,9 +168,8 @@
     - What UX team lead should do when time slots are not claimed.
     - How Team Lead notes session responsibility in the Usability Testing Session Table
     - How Team Lead handles zoom link not working for UXR
-- 07 TDM [Usability Testing - Researchers Documentation / Responsibilities](https://docs.google.com/document/d/1ov2DIESSAh8bhuv0UPrXwPSw5Jg4QQ0HuGUR5EgXyqc)  
+- [Usability Testing - Researchers Documentation / Responsibilities](https://docs.google.com/document/d/1ov2DIESSAh8bhuv0UPrXwPSw5Jg4QQ0HuGUR5EgXyqc)  
   - Description: Volunteer UXRs overview of the responsibilities to ensure follow through with end user interviewees with guidance on the following topics: 
-    - How UXRs respond to interviews' email invitation after being the first one claim timeslots
     - Where UXRs find all the resources (included in the Usability Testing Session Table) to prepare and conduct the interviews
     - How UXRs change Zoom background for interview sessions
     - Additional resources to help UXRs understand the interview processes and TDM Calculator project, and get assistance
