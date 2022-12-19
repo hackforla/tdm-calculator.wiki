@@ -41,7 +41,15 @@ docker rm --force tdmtest
 ```
 
 3. Create an container from the tdmcalc/tdmapp image and run it with
-   environment variables that connect to the local postgres instance. If postgres
+   environment variables that connect to the desired postgres instance. 
+
+If you want to use the shared development postgres instance on AWS, first make sure
+the correct connection string information is uncommented in the server/.env file, then use:
+```
+docker run -p 5001:5001 --env-file server/.env tdmcalc/tdmapp
+```
+
+If postgres
    is installed directly on your native (Windows) machine, use:
 
 ```
