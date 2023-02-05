@@ -93,6 +93,34 @@ In either case, note that:
   container by name as described in the previous 2 steps, or inspect the running container
   with `docker container inspect tdmtest`
 
+
+### Running a shell in the Running Container
+To dig into the running container, you can execute the sh command on the running instance:
+
+```
+$ docker ps
+CONTAINER ID   IMAGE            COMMAND                  CREATED          STATUS          PORTS                    NAMES
+6b2977675949   tdmcalc/tdmapp   "/usr/local/bin/node…"   33 seconds ago   Up 26 seconds   0.0.0.0:5001->5001/tcp   sad_edison
+
+johnc@John-ThinkPad MINGW64 /c/git/hackforla/tdm-calculator (develop)
+$ docker exec -it 6b2977 sh
+/ # ls
+app                package-lock.json
+bin                package.json
+client             proc
+dev                root
+etc                run
+home               sbin
+lib                server.js
+media              srv
+middleware         sys
+mnt                tmp
+node_modules       usr
+opt                var
+/ # 
+```
+In this example, you first use the ps command to get the Container Id of the running container, then use the exec command to run the shell command inside the container.  Then you can execute linux shell commands at the prompt.
+
 ## Publishing the Container to Docker Hub for the Development Environment
 
 There are two options for publishing the TDM container to Docker Hub: Manual and Github Action:
