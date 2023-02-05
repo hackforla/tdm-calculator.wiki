@@ -63,10 +63,10 @@ Committing code to the main branch like this will trigger a GitHub action which 
 
 While the above actions are taking place, perform database migrations to both environments (each uses ar different database). To do this, you will need to have the connection string information for the UAT and Production databases, and have sections in your /server/.env file for each.  The connection string information is highly sensitive, and therefore stored in the 1Password Vault "TDM Dev", so you will need to get this information and add it to the /server/.env file on your development machine:
 1. Edit the /server/.env file to uncomment the connection string environment variables for the UAT database. Make sure that all other connection string information for other database environments are commented out (i.e., lines that start with #).
-2. run the command `npm run flyway migrate` from the command line.
+2. run the command `npm run flyway:migrate` from the command line.
 3. In some cases, the terminal will tell you it is downloading the flyway packages. If so, you will need to run the same command again to get the migrations to actually run. Otherwise, you should get messages indicating that the migration ran successfully, indicating that none were needed, or telling you how many scripts were run.  If any errors occur, the migration failed and you will need to debug why the migrations failed. If the commit does  include a database migration script, running the migration may or may not run the script, since the developer may or may not have run the script against the shared development database prior to creating the pull request.
 4. Edit your /server/.env file again, commenting out the UAT connection string variables, and uncommenting the Production connection string variables.
-5. Run the command `npm run flyway migrate` again from the command line. You should see the same migrations applied as you saw for the UAT environment.
+5. Run the command `npm run flyway:migrate` again from the command line. You should see the same migrations applied as you saw for the UAT environment.
 6. Be sure to edit the /server/.env file to comment out the Production connection string variables and uncomment the connection string you would normally use (i.e., either to a local database or the shared development database).
 
 The release is now done and tagged for future reference.
