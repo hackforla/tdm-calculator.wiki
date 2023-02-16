@@ -8,6 +8,8 @@ When a user registers with the TDM Calculator, they are signed up as a **regular
 
 * **Unregistered** users should not see the Projects Menu Item - since they can't save projects and can't see other people's projects.
 
+**The passwords for these accounts can be found in https://docs.google.com/document/d/1GwPXsMuhhTGdjN0_WmGUAKJ2tHwZeOvk2RCuiqKk6kc/edit[this document] if you have access to the project Google Drive**
+
 [%header,cols=5*] 
 |===
 |Role
