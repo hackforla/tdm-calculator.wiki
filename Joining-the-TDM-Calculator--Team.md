@@ -1,38 +1,23 @@
-### Introduction
-
 Welcome to the Hack for LA website development team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
 
 ***
+**Who are you?**
 
-### Let's go!
-If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), please do so.  
-1. Join the [#tdm-calculator](https://hackforla.slack.com/archives/CKY65G266) slack channel and introduce yourself.
-2. Slack our PM [Kevin Howley](https://hackforla.slack.com/archives/DLK0QG2EM) with your email address.
-3. Accept your Google Drive invite to access the shared folder.
-4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit#gid=0). Then, Slack our PM with "Added to Roster".
-5. Read [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project).  
+**Web Developer or Data Scientist**
+1. Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started)
+2. Read the [Project Introduction]()
+3. Review the [Development](https://github.com/hackforla/tdm-calculator/wiki/Web-Developer)or [Data Scientist](https://github.com/hackforla/tdm-calculator/wiki/Data-Scientist) Board Prioritized Backlog, In-Progress, and Done lists to get a sense of current/recent tickets. Don't worry if you don't see anything at the correct difficulty level for you.
+4. If you like what you see, join the [project Slack channel](https://hackforla.slack.com/archives/CKY65G266)
+5. Post on Slack identifying that you read this part of the Wiki, why you like this project, how you'd like to contribute, and what relevant skills you have to offer; request a short onboarding meeting. Don't worry if you're green, we will find the right way for you to contribute while learning.
+6. During onboarding you will complete the following required actions: receive access to project's Google Drive and GitHub repo, enable Github 2FA
+7. Once you have access to the VRMS Google Drive, add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=sharing)
+Complete the steps in the Getting fully up to speed section below.
 
-*6. Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW].
-*This step is under development.
-***
-
-
-### Who are you?
-
-Click the link that applies to you to find a sequence of immediate action steps:
-
-!!!!None of these are live yet!!!!
-
-[Web Developer](https://github.com/hackforla/tdm-calculator/wiki/Web-Developer)
-
-[UI/UX Designer](https://github.com/hackforla/tdm-calculator/wiki/UI-UX-Designer)
-
-[Data Scientist](https://github.com/hackforla/tdm-calculator/wiki/Data-Scientist)
-
-[Copywriter](https://github.com/hackforla/tdm-calculator/wiki/Copywriter)
-
-[Project Manager](https://github.com/hackforla/tdm-calculator/wiki/Project-Manager)
-
-[Other Volunteer](https://github.com/hackforla/tdm-calculator/wiki/Other-Volunteer)
-
-***
+**UI/UX Designer, Product Manager, Copy Writer, and Other Volunteers**
+1. Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started)
+2. Read the [Project Introduction]()
+3. Review the [UI/UX Designer](https://github.com/hackforla/tdm-calculator/wiki/UI-UX-Designer)[Product Manager](https://github.com/hackforla/tdm-calculator/wiki/Project-Manager), [Copywriter](https://github.com/hackforla/tdm-calculator/wiki/Copywriter), [Other Volunteer](https://github.com/hackforla/tdm-calculator/wiki/Other-Volunteer)Prioritized Boards, Backlog, In-Progress, and Done lists to get a sense of current/recent tickets. Don't worry if you don't see anything at the correct difficulty level for you.
+4. If you like what you see, join the [project Slack channel](https://hackforla.slack.com/archives/CKY65G266)
+5. Post on Slack identifying that you read this part of the Wiki, why you like this project, how you'd like to contribute, and what relevant skills you have to offer; request a short onboarding meeting. Don't worry if you're green, we will find the right way for you to contribute while learning.
+6. During onboarding you will complete the following required actions: receive access to project's Google Drive and GitHub repo, enable Github 2FA
+7. Once you have access to the VRMS Google Drive, add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=sharing)
