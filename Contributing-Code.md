@@ -19,7 +19,7 @@ For a list of _other development topics, see [[Development]].
 
 ### Prerequisites
 
-1. Git - for working with Github source code
+1. Git - for working with Github source code. On Windows, you will need to install [[Git for Windows]]
 1. Node and npm - for running the web app
 
 ### Full-Stack React/Node Application Installation
@@ -135,6 +135,7 @@ We use the "Git Flow" workflow to manage source code. See [Vincent Driessen's se
    ```
 
    Pay close attention to the messages you get when you try to commit. There is a git commit hook that will run eslint and prettier on your code to check for compliance with our coding conventions, and any deviation will be flagged as errors and block the commit from completing. You will need to resolve these problems and then try again.
+NOTE: If you get an error `bash: lerna: command not found` on Windows 10, you may need to add %AppData%\npm to your PATH Environment Variable and re-start your bash shell.
 
 1. When an issue is completed and is ready for a pull request, first add and commit your latest changes as in Step 3 above, then make sure your code has the latest code from the _develop_ branch by pulling from the develop branch. This is to ensure merge conflicts are in your local envinronment, which is easier to clean up, than in GitHub:
 
