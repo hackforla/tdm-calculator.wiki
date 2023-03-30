@@ -19,7 +19,7 @@ For a list of _other development topics, see [[Development]].
 
 ### Prerequisites
 
-1. Git - for working with Github source code. On Windows, you will need to install [[Git for Windows]]
+1. Git - for working with Github source code. On Windows, you will need to install Git for Windows as described on the [[Git-for-Windows-Installation]] wiki page.
 1. Node and npm - for running the web app
 
 ### Full-Stack React/Node Application Installation
