@@ -16,4 +16,4 @@ and 2035 targets.
 ### [Software Architecture and Development](https://github.com/hackforla/tdm-calculator/wiki/Software-Architecture-and-Development)
 ### [Project Terminology](https://github.com/hackforla/tdm-calculator/wiki/Project-Terminology)
 ### [Team Meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meeetings)
-
+### [Style Guide](https://github.com/hackforla/tdm-calculator/wiki/Style-Guide)
