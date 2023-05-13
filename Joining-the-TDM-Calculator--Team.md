@@ -8,9 +8,9 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 * Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started)
 * Read the [Project Introduction]()
 * Join the [TDM calculator](https://hackforla.slack.com/archives/CKY65G266) Slack channel and introduce yourself.
-* Slack us in the #TDMCalculator channel with your Gmail address and we will setup an onboarding session for you which will include:
+* Slack us in the #TDMCalculator channel with your Gmail address and we will set up an onboarding session for you which will include:
 * * Adding you to our Shared Google Drive
-* * You filling out the roster
+* * You fill out the team roster
 * * Adding you to GitHub
 * * Adding you to Figma
 * * Adding you to 1Password (if needed)
@@ -18,7 +18,7 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 
 ## Meeting Times
 * All-team meeting Wednesday: 7pm PST
-* PM/Stakeholders Meetings: Bi-Monthly Tuesdays 4pm PST (only PMs must to attend, team leads will sometimes have to attend too)
+* PM/Stakeholders Meetings: Bi-Monthly Tuesdays 4pm PST (only PMs must attend, team leads will sometimes have to attend too)
 * PM Metings with Bonnie: Saturdays 10am PST
 
 ## How we work
@@ -27,7 +27,7 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 * Follow these guidelines
 * * Items in the prioritized backlog column are not assigned yet
 
-* * Items that are assigned should be in the In progress column
+* * Items that are assigned should be in the in progress column
 
 * * Only one person should be assigned to each issue (exception: multiple people can be assigned to an agenda)
 
@@ -46,7 +46,7 @@ Please provide update
 5. Pictures (if necessary): 
 ```
 > How to fill out the template
-Please provide update Progress: "What is the current status of your project? What have you completed and what is left to do?" Blockers: "Difficulties or errors encountered." Availability: "How much time will you have this week to work on this issue?" ETA: "When do you expect this issue to be completed?" Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
+Please provide an update Progress: "What is the current status of your project? What have you completed and what is left to do?" Blockers: "Difficulties or errors encountered." Availability: "How much time will you have this week to work on this issue?" ETA: "When do you expect this issue to be completed?" Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
 
 ## Getting fully up to speed
 Once you've onboarded, review the following documents in order to understand the purpose, objectives, features, and architecture of VRMS. No matter your role they'll all be valuable, but you can review them with varying degrees of depth depending on the expected focus of your contributions.
