@@ -19,6 +19,7 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 *  Review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that you know how to read issues
 
 ## Meeting Times
+See all Meeting Times for TDM in your timezone here: https://www.hackforla.org/projects/tdm-calculator
 * All-team meeting Wednesday: 7pm PST
 * PM/Stakeholders Meetings: Bi-Monthly Tuesdays 4pm PST (only PMs must attend, team leads will sometimes have to attend too)
 * PM Metings with Bonnie: Saturdays 10am PST
