@@ -7,13 +7,15 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 * Make sure that you can make the meeting times.
 * Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started)
 * Read the [Project Introduction]()
-* Join the [TDM calculator](https://hackforla.slack.com/archives/CKY65G266) Slack channel and introduce yourself.
-* Slack us in the #TDMCalculator channel with your Gmail address and we will set up an onboarding session for you which will include:
-* * Adding you to our Shared Google Drive
-* * You fill out the team roster
-* * Adding you to GitHub
-* * Adding you to Figma
-* * Adding you to 1Password (if needed)
+* Join the [#tdm-calculator](https://hackforla.slack.com/archives/CKY65G266) Slack channel
+  * introduce yourself
+  * send us your Gmail address 
+* We will set up an onboarding session for you which will include:
+  * Adding you to our Shared Google Drive
+  * You fill out the team roster
+  * Adding you to GitHub
+  * Adding you to Figma
+  * Adding you to 1Password (if needed)
 *  Review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that you know how to read issues
 
 ## Meeting Times
