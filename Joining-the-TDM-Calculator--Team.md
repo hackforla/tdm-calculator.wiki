@@ -20,6 +20,14 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 
 ## Meeting Times
 See all Meeting Times for TDM in your timezone here: https://www.hackforla.org/projects/tdm-calculator
+
+Meeting Name | Who Attends | Time | Day of the Week | Frequency
+-- | -- | -- | -- | --
+Team | All Team Members | 7PM Pacific | Wednesday | Weekly
+Stakeholders | LACP/LADOT Stakeholders and PMs (sometimes attended by team leads. Anyone from the team is welcome to observe) | 4PM Pacific | Tuesday | Every other week
+Stakeholders Prep and PM | Bonnie, PMs and sometimes leads | 10AM Pacific | Saturday | Weekly
+
+
 * Team, Wednesdays at 7pm Pacific Time, Attended by all team members
 * Stakeholders, Every other Tuesday at 4pm Pacific, Attended by LACP/LADOT Stakeholders and PMs (sometimes attended by team leads.  Anyone from the team is welcome to observe)
 * Stakeholder Prep and PM Meetings, Saturdays at 10am Pacific, Attended by Bonnie, PMs and sometimes leads.
