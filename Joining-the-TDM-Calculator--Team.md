@@ -28,7 +28,7 @@ Stakeholders | LACP/LADOT Stakeholders and PMs (sometimes attended by team leads
 Stakeholders Prep and PM | Bonnie, PMs and sometimes leads | 10AM Pacific | Saturday | Weekly
 
 ## How we work
-* Our [GitHub project board](https://github.com/hackforla/tdm-Calculator/projects) uses Kanban automation and methodology
+* Our [GitHub project board](https://github.com/hackforla/tdm-calculator/projects/1) uses Kanban automation and methodology
 * Read the [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
 * Follow these guidelines
 * * Items in the prioritized backlog column are not assigned yet
