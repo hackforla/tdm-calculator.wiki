@@ -27,11 +27,6 @@ Team | All Team Members | 7PM Pacific | Wednesday | Weekly
 Stakeholders | LACP/LADOT Stakeholders and PMs (sometimes attended by team leads. Anyone from the team is welcome to observe) | 4PM Pacific | Tuesday | Every other week
 Stakeholders Prep and PM | Bonnie, PMs and sometimes leads | 10AM Pacific | Saturday | Weekly
 
-
-* Team, Wednesdays at 7pm Pacific Time, Attended by all team members
-* Stakeholders, Every other Tuesday at 4pm Pacific, Attended by LACP/LADOT Stakeholders and PMs (sometimes attended by team leads.  Anyone from the team is welcome to observe)
-* Stakeholder Prep and PM Meetings, Saturdays at 10am Pacific, Attended by Bonnie, PMs and sometimes leads.
-
 ## How we work
 * Our [GitHub project board](https://github.com/hackforla/TDM-Calculator/projects) uses Kanban automation and methodology
 * Read the [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
