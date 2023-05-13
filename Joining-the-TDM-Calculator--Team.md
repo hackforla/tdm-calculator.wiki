@@ -20,9 +20,9 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 
 ## Meeting Times
 See all Meeting Times for TDM in your timezone here: https://www.hackforla.org/projects/tdm-calculator
-* All-team meeting Wednesday: 7pm PST
-* PM/Stakeholders Meetings: Bi-Monthly Tuesdays 4pm PST (only PMs must attend, team leads will sometimes have to attend too)
-* PM Metings with Bonnie: Saturdays 10am PST
+* All-team meeting,  Wednesdays at 7pm Pacific Time
+* PM/Stakeholders Meetings: Every other Tuesday at 4pm Pacific (only PMs must attend, team leads will sometimes have to attend, anyone is welcome to observe)
+* Stakeholder Prep and PM Meetings with Bonnie: Saturdays at 10am Pacific
 
 ## How we work
 * Our [GitHub project board](https://github.com/hackforla/TDM-Calculator/projects) uses Kanban automation and methodology
