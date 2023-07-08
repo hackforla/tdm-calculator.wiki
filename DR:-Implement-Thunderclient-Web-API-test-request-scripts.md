@@ -11,3 +11,6 @@ A good way to do this is to implement a test client application that exercises t
 
 #### Feasibility Determination
 The Thunderclient extension is no longer free - the GitSync feature costs $4/developer/month. I did a search and could not find any other Web API test tools that were free and allowed you to keep the test scripts in the GitHub repo, so I'm closing this issue as infeasible.
+
+--- 
+This page is part of the [Decision Record](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records) section of the wiki
