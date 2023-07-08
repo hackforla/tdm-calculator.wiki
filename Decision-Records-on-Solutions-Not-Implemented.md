@@ -14,4 +14,4 @@ This is a record in the [Decision Records on Solutions Not Implemented](https://
 ```
 
 ## Records
-- 
+- [DR: Implement Thunderclient Web API test request scripts](https://github.com/hackforla/tdm-calculator/wiki/DR:-Implement-Thunderclient-Web-API-test-request-scripts)
