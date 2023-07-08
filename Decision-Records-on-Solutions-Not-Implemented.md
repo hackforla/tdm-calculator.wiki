@@ -1,7 +1,7 @@
 # Decision Records on Solutions Not Implemented
 
 ## Instructions
-The title of the page should start with `DR:`. For example, see example from website team[DR: Use an existing add on converter called Docs to Markdown](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown).
+The title of the page should start with `DR:`. For example, see example from website team [DR: Use an existing add on converter called Docs to Markdown](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown).
 
 ## Template:
 ```
