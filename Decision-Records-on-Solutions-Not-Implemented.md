@@ -11,7 +11,15 @@ This is a record in the [Decision Records on Solutions Not Implemented](https://
 #### Problem Statement
 #### Potential Solution
 #### Feasibility Determination
+
+--- 
+This page is part of the [Decision Record](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records) section of the wiki
 ```
 
 ## Records
 - [DR: Implement Thunderclient Web API test request scripts](https://github.com/hackforla/tdm-calculator/wiki/DR:-Implement-Thunderclient-Web-API-test-request-scripts)
+
+
+
+--- 
+This page is part of the [Decision Record](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records) section of the wiki
