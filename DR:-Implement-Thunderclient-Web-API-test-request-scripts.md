@@ -1,7 +1,7 @@
 This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Not-Implemented).
 
 #### Issue 
-- #1373
+- #[1373](https://github.com/hackforla/tdm-calculator/issues/1373)
 
 #### Problem Statement
 We want to be able to quickly and easily test that all the web API server endpoints are working properly. 
