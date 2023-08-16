@@ -1,0 +1,1 @@
+[Slidedeck Creation Guideline](https://docs.google.com/document/d/192urkxetZHsw5e1gO0Y4EFQooJwc_ids68Oa-uhnqDA/edit?usp=sharing)
