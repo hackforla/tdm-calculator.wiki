@@ -3,6 +3,10 @@
 
 Here are the steps I took to deploy the TDM Application on my (John Darragh) personal Azure account.
 
+NOTE: Since this procedure was first written, we have decommissioned the personal Azure account, and moved all server
+environments to the City's Azure account. These instructions are retained as a tutorial on how you might set up the
+Azure services for your own deployment of the application.
+
 ## Create a Resource Group
 
 [[images/create-resource-group.png]]
