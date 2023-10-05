@@ -1,9 +1,9 @@
 # Contributing Code to the TDM Calculator Project - Getting Started
 
 If you are not going to do hands-on development, you can simply experiment
-with the test version of the application at [https://tdmdev.azurewebsites.net](https://tdmdev.azurewebsites.net).
+with the test version of the application at [https://tdm-dev.azurewebsites.net](https://tdmdev.azurewebsites.net).
 
-The version that LA DOT personnel use for user acceptance testing is deployed to  [https://tdmuat.azurewebsites.net](https://tdmuat.azurewebsites.net).
+The version that LA DOT personnel use for user acceptance testing is deployed to  [https://tdm-uat.azurewebsites.net](https://tdmuat.azurewebsites.net).
 
 The production site will be deployed to [https://tdm.ladot.lacity.org](https://tdm.ladot.lacity.org)
 
@@ -175,5 +175,5 @@ We use the "Git Flow" workflow to manage source code. See [Vincent Driessen's se
 
 1. Click on "Create Pull Request" and wait for someone to review to merge your changes!
 
-1. Once your PR has been reviewed, accepted and merged to the develop branch, it will automatically be published to [https://tdmdev.azurewebsites.net](https://tdmdev.azurewebsites.net). Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
+1. Once your PR has been reviewed, accepted and merged to the develop branch, it will automatically be published to [https://tdmdev.azurewebsites.net](https://tdm-dev.azurewebsites.net). Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
 
