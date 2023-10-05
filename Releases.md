@@ -1,14 +1,14 @@
 # Release and Hotfix Procedures
-A release consists of packaging and deploying the application from the Development Environment (tdmdev.azurewebsites.net) (which runs the _deploy_ branch of the client and web api server code against the shared development database) to the User Acceptance Test UAT (tdmuat.azurewebsites.net) and Production (tdm.ladot.lacity.org) environments.
+A release consists of packaging and deploying the application from the Development Environment (tdm-dev.azurewebsites.net) (which runs the _deploy_ branch of the client and web api server code against the shared development database) to the User Acceptance Test UAT (tdm-uat.azurewebsites.net) and Production (tdm.ladot.lacity.org) environments.
 
 ## Automated (Well, Mostly Automated) Deployment to the Development Environment
-Changes to the develop code branch in GitHub triggers a GitHub Action that builds a Docker container from the develop branch code and publishes it to Docker Hub (a public Docker Container repository).  We have a Microsoft Azure account (owned and managed by John Darragh) that detects publication of a new version of the application Docker container, then pulls it from Docker Hub and automatically replaces the prior container in an Azure App Service on this Azure account to deploy the new application version to tdmdev.azurewebsites.net. Progress of the container build can be verified from the Actions Tab in the GitHub repo. The part that is not automated is scripts required to make changes to the structure or content of the database.  These are effected by Database Migration scripts, and need to be run manually by a developer from a command line terminal with the current directory set to the /server folder of the project on his/her local machine. The steps are:
+Changes to the develop code branch in GitHub triggers a GitHub Action that builds a Docker container from the develop branch code and publishes it to Docker Hub (a public Docker Container repository).  We have a Microsoft Azure account (owned and managed by John Darragh) that detects publication of a new version of the application Docker container, then pulls it from Docker Hub and automatically replaces the prior container in an Azure App Service on this Azure account to deploy the new application version to tdm-dev.azurewebsites.net. Progress of the container build can be verified from the Actions Tab in the GitHub repo. The part that is not automated is scripts required to make changes to the structure or content of the database.  These are effected by Database Migration scripts, and need to be run manually by a developer from a command line terminal with the current directory set to the /server folder of the project on his/her local machine. The steps are:
 ```
 1. Edit the /server/.env file to uncomment the connection string environment variables for the shared Azure database. Make sure that all other connection string information for other database environments are commented out (i.e., lines that start with #).
 2. run the command `npm run flyway migrate` from the command line.
 3. In some cases, the terminal will tell you it is downloading the flyway packages. If so, you will need to run the same command again to get the migrations to actually run. Otherwise, you should get messages indicating that the migration ran successfully, indicating that none were needed, or telling you how many scripts were run.  If any errors occur, the migration failed and you will need to debug why the migrations failed. If the commit does  include a database migration script, running the migration may or may not run the script, since the developer may or may not have run the script against the shared development database prior to creating the pull request.
 ```
-A few minutes after the GitHub action is complete, you should be able to run the application at tdmdev.azurewebsites.org and verify that the new changes are complete (by noting the description of the commit and verifying any observable change in behavior).
+A few minutes after the GitHub action is complete, you should be able to run the application at tdm-dev.azurewebsites.org and verify that the new changes are complete (by noting the description of the commit and verifying any observable change in behavior).
 
 Developers who merge PRs should always check to see if a database migration is part of the PR and, if so, run the database migration.  If the PR includes other code changes, the developer doing the merging should verify that the GitHub action runs without errors, to be sure that the container has been built and deployed.
 
@@ -56,7 +56,7 @@ git push origin HEAD
 git push origin 1.0.1
 ```
 
-Committing code to the main branch like this will trigger a GitHub action which builds the UAT/Production Docker container and publishes it to the TDM Docker Hub repository.  Both UAT and Production environments are hosted on a Microsoft Azure account that is owned and managed by the city. Lon Soh is the point of contact for information and requests related to the Azure account, but you generally will not need Access to this Azure account to perform a release.  There are separate Azure App Services for UAT (tdm.azurewebsites.org) and Production (tdm.ladot.lacity.org) sites, but both are configured to detect publication of a new release container of TDM and automatically deploy them.
+Committing code to the main branch like this will trigger a GitHub action which builds the UAT/Production Docker container and publishes it to the TDM Docker Hub repository.  Both UAT and Production environments are hosted on a Microsoft Azure account that is owned and managed by the city. Lon Soh is the point of contact for information and requests related to the Azure account, but you generally will not need Access to this Azure account to perform a release.  There are separate Azure App Services for UAT (tdm-uat.azurewebsites.org) and Production (tdm.ladot.lacity.org) sites, but both are configured to detect publication of a new release container of TDM and automatically deploy them.
 
 - Go to the GitHub Actions Tab and verify that the container build completes successfully (this may take a few minutes.
 - After completion of the GitHub action it may take several more minutes for the application to be deployed to Azure. You can verify this by launching the sites and verifying that the release number on the About page is updated with the new release number.
@@ -84,7 +84,7 @@ git merge --no-ff release-1.0.1
 git push origin HEAD
 ```
 
-It will automatically be published to <a href="https://tdmdev.azurewebsites.net"> https://tdmdev.azurewebsites.net</a>. Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
+It will automatically be published to <a href="https://tdm-dev.azurewebsites.net"> https://tdm-dev.azurewebsites.net</a>. Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
 
 - We are now done with this release and can delete the release branch:
 
@@ -151,7 +151,7 @@ git tag -a 34.67.23 -m "Release version 34.67.23"
 git push origin HEAD
 ```
 
-At present, Heroku is configured to detect the commit to _main_ and automatically deploy the application to production. You should navigate to <a href="https://tdmuat.azurewebsites.net"> https://tdmuat.azurewebsites.net</a> after giving Heroku time to deploy and verify that the application runs, and any visible release # has been incremented.
+At present, a github action is configured to detect the commit to _main_ and automatically deploy the application to production. You should navigate to <a href="https://tdm-uat.azurewebsites.net"> https://tdm-uat.azurewebsites.net</a> after giving the Docker webhook time to deploy and verify that the application runs, and any visible release # has been incremented.
 
 The hotfix is now done and tagged for future reference.
 
@@ -168,7 +168,7 @@ git merge --no-ff hotfix-34.67.23
 git push origin HEAD
 ```
 
-It will automatically be published to <a href="https://tdmdev.azurewebsites.net"> https://tdmdev.azurewebsites.net</a>. Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
+It will automatically be published to <a href="https://tdm-dev.azurewebsites.net"> https://tdm-dev.azurewebsites.net</a>. Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
 
 - We are now done with this release and can delete the release branch:
 
