@@ -199,11 +199,8 @@ docker push tdmcalc/tdmapp:2.0.14
 ## Setting up a Container App Service in Azure
 
 The final step in deploying the application is to deploy the container to the hosting environment. The TDM project is for the Los Angeles Department of Transportation, and
-their production hosting environment will be on
-Microsoft Azure, so we created a TDM Azure account for
-hosting the DEV environment, and collaborated with
-Lon Soh at LADOT to get access to the city's Azure
-account for hosting the UAT environment.
+all three environments (DEV, UAT, PROD) have their server-side deployment on the City's Azure account.
+Lon Soh is the contact at the City's ITA department for managing access to the Azure resources.
 
 The wiki page [Azure Deployment](https://github.com/hackforla/tdm-calculator/wiki/Azure-Deployment) has a
 walk-through of how to create an Azure account and set
@@ -211,5 +208,6 @@ up deployment.
 
 The current environments are deployed to:
 
-- DEV: [tdmdev.azurewebsites.net](https://tdmdev.azurewebsites.net)
-- UAT: [tdmuat.azurewebsites.net](https://tdmuat.azurewebsites.net)
+- DEV: [tdm-dev.azurewebsites.net](https://tdmdev.azurewebsites.net)
+- UAT: [tdm-uat.azurewebsites.net](https://tdmuat.azurewebsites.net)
+- PROD: [tdm.ladot.lacity.org](https://tdm.ladot.lacity.org)
