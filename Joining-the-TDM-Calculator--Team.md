@@ -64,14 +64,16 @@ Please provide update
 Please provide an update Progress: "What is the current status of your project? What have you completed and what is left to do?" Blockers: "Difficulties or errors encountered." Availability: "How much time will you have this week to work on this issue?" ETA: "When do you expect this issue to be completed?" Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
 
 ## Getting fully up to speed
-Once you've onboarded, review the following documents in order to understand the purpose, objectives, features, and architecture of VRMS. No matter your role they'll all be valuable, but you can review them with varying degrees of depth depending on the expected focus of your contributions.
+Once you've onboarded, review the following documents in order to understand the purpose, objectives, features, and architecture of TDM Calculator. No matter your role they'll all be valuable, but you can review them with varying degrees of depth depending on the expected focus of your contributions.
 
-Product One Sheet: Get a quick sense of the overall product.
-Interactive Mockup: Familiarize yourself with the functionality and UI/UX of the upcoming release.
-Strategy & Vision: Learn why VRMS should exist and what it is built to accomplish.
-Roadmap & Release Plan: Learn what functionality will be developed in the current and upcoming versions.
-Product Requirements: Review the specific functionality being developed in the current release.
-Database Schema: Review the types of and relationships among data referenced in the product requirements
+1. [Product One Sheet](https://docs.google.com/document/d/1r7nEv7YIFd7yEuFIKb1HJEjDoV7SNhtwtORaG_bfOyk/edit?usp=sharing) to get a quick sense of the overall product.
+2. [Volunteers Training Deck](https://docs.google.com/presentation/d/1ksJ-db3Ot51OgIEHnmUQSHjDp1XlG52XsieIvGtzse0/edit?usp=sharing)
+
+3. Roadmap & Release Plan: Learn what functionality will be developed in the current and upcoming versions
+4. Interactive Mockup: Familiarize yourself with the functionality and UI/UX of the upcoming release.
+5. Strategy & Vision: Learn why TDM CAlculator should exist and what it is built to accomplish.
+6. Product Requirements: Review the specific functionality being developed in the current release.
+7. Database Schema: Review the types of and relationships among data referenced in the product requirements
 
 Good to go!
 ***
