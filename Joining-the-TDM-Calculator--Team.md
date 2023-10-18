@@ -24,8 +24,8 @@ See all Meeting Times for TDM in your timezone here: https://www.hackforla.org/p
 Meeting Name | Who Attends | Time | Day of the Week | Frequency
 -- | -- | -- | -- | --
 Team | All Team Members | 7PM Pacific | Wednesday | Weekly
-Stakeholders | LACP/LADOT Stakeholders and PMs (sometimes attended by team leads. Anyone from the team is welcome to observe) | 4PM Pacific | Tuesday | Every other week
-Stakeholders Prep and PM | Bonnie, PMs and sometimes leads | 10AM Pacific | Saturday | Weekly
+Stakeholders | LACP/LADOT Stakeholders and PMs (sometimes attended by team leads. Anyone from the team is welcome to observe) | 4PM Pacific | Tuesday | Every Two weeks
+Stakeholders Prep and PM | Bonnie, PMs and sometimes leads | IPM Pacific | Thursday | Weekly
 
 ## How we work
 * Our [GitHub project board](https://github.com/hackforla/tdm-calculator/projects/1) uses Kanban automation and methodology
