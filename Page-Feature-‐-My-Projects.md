@@ -1,1 +1,0 @@
-[My Projects](https://tdm-dev.azurewebsites.net/projects)
