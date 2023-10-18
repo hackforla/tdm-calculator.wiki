@@ -13,9 +13,9 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 * We will set up an onboarding session for you which will include:
   * Adding you to our Shared Google Drive so that you can fill out the roster
     * You fill out the team roster
-  * We Add you to our TDM GitHub teams (read and write)
+  * Adding you to our TDM GitHub teams (read and write)
   * Adding you to TDM Figma
-  * Adding you to TDM 1Password valt (if needed)
+  * Adding you to TDM 1Password vault (if needed)
 *  Review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that you know how to read issues
 
 ## Meeting Times
