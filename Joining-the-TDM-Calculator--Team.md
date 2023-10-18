@@ -6,7 +6,7 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 
 * Make sure that you can make the [meetings times](https://github.com/hackforla/tdm-calculator/wiki/Team-Meeetings).
 * Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started)
-* Read the [Project Introduction](https://github.com/hackforla/tdm-calculator/wiki#:~:text=and%202035%20targets.-,Introduction%20to%20the%20Project,-Joining%20the%20TDM)
+* Read the [Project Introduction](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
 * Join the [#tdm-calculator](https://hackforla.slack.com/archives/CKY65G266) Slack channel
   * introduce yourself
   * send us your Gmail address 
