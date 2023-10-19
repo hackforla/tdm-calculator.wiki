@@ -23,7 +23,7 @@ For a list of _other development topics, see [[Development]].
 1. Node and npm - for running the web app
 1. lerna - for managing JavaScript projects with multiple packages. [Setup instructions](https://formulae.brew.sh/formula/lerna#default)
 
-
+Run the lerna install command in the root directory of your project
 ```bash
 brew install lerna
 ```
