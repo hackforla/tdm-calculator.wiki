@@ -21,12 +21,6 @@ For a list of _other development topics, see [[Development]].
 
 1. Git - for working with Github source code. On Windows, you will need to install Git for Windows as described on the [[Git-for-Windows-Installation]] wiki page.
 1. Node and npm - for running the web app
-1. lerna - for managining JavaScript projects with multiple packages. [lerna Homebrew](https://formulae.brew.sh/formula/lerna#default)
-
-Navigate to your root directory and run the command below.
-```bash
-brew install lerna
-```
 
 ### Full-Stack React/Node Application Installation
 
