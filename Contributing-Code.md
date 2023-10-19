@@ -23,6 +23,11 @@ For a list of _other development topics, see [[Development]].
 1. Node and npm - for running the web app
 1. lerna - for managing JavaScript projects with multiple packages. [Setup instructions](https://formulae.brew.sh/formula/lerna#default)
 
+
+```bash
+brew install lerna
+```
+
 ### Full-Stack React/Node Application Installation
 
 1. Start a terminal app, such as a Git bash shell on Windows or Terminal on Mac OS
