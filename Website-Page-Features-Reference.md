@@ -14,3 +14,8 @@
 
 
 ### [Feedback Page](https://tdm-dev.azurewebsites.net/publiccomment)
+
+### [Terms and Conditions]
+### [Privacy Policy]
+### [Check list]
+
