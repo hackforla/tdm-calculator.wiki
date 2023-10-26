@@ -1,3 +1,6 @@
+# Testing the TDM Client
+
+This guide will help you set up and run tests for the TDM Client
 ## Unit Tests
 
 [Jest](https://jestjs.io/) is used for unit testing of non-react ES6 modules, such as the tdm-engine. These also get run when you type
@@ -61,3 +64,156 @@ npm run cypress:run`
 ```
 
 to only run tests in the terminal.
+
+
+
+# Testing the TDM Server
+
+This guide will help you set up and run tests for the TDM Server API using Docker-Desktop, Jest, and Supertest. The tests are written in JavaScript and use the Jest testing framework. The tests are located in the `__tests__` directory within the `server` directory.
+
+
+## Tests, Configuration, and Testing Goals for the TDM Server
+
+This section delves into the tests, configurations, and testing goals specifically for the TDM Server. It provides an overview of the tests and what they encompass within this context.
+
+### Integration Tests
+
+Integration tests evaluate the interaction of different parts of the application to ensure they work correctly together. TDM Server Tests, test the API endpoints to evaluate the authentication middleware, third-party API calls, and database operations to ensure the entire request-response cycle is working as expected from the route -> middleware -> controller -> service.
+
+### Directory Structure and File Breakdown
+
+```
+server
+├── __tests__                 # Directory containing all test files
+│   └── account.test.js
+├── _jest-setup_              # Setup files for the testing environment
+│   ├── global-setup.js
+│   ├── global-teardown.js
+│   ├── mssql-container-setup.js
+│   ├── server-setup.js
+│   └── setup-after-env.js
+├── app
+│   ├── controllers
+│   ├── routes
+│   ├── schemas
+│   └── services
+├── db
+├── jest.config.js            # Jest configuration file
+├── middleware
+├── package.json              # Script to configure 'npm test'
+└── server.js
+```
+
+### `_jest-setup_` Directory
+
+- **mssql-container-setup.js**: Logic to initialize a Docker container with an MS SQL Server Database using the testcontainers library.
+- **server-setup.js**: Contains logic for starting a real instance of the server.
+- **global-setup.js**: Calls the `mssql-container-setup` code to initiate a Dockerized MS SQL Server Database for all tests. This file is referred to in the `jest.config.js` for global setup.
+- **global-teardown.js**: Gracefully shuts down the Docker container and manages any other cleanup operations.
+- **set-up-after-env.js**: Sets up the server after Jest initializes a node environment.
+
+### `__tests__` Directory
+
+This directory houses all test files. When adding new tests, ensure they are placed here.
+
+### `jest.config.js` Configuration File
+
+Current configurations include:
+- **globalSetup:** Initializes resources before all tests start. For TDM Server, it might start a Docker container with an MS SQL Server Database.
+- **globalTeardown:** Cleans up resources after all tests finish. For TDM Server, it could shut down the previously started Docker container.
+- **setupFilesAfterEnv:** Modules that run after the test framework sets up but before tests run. Used to configure or modify the testing environment for each test file.
+- **verbose:** When true, provides detailed individual test results. Useful for debugging specific test outcomes.
+
+## Adding New Tests
+
+1. Consider a testing goal for the API endpoints. For example, for the 'account' routes, we tested the user management workflow functions end-to-end and we included edge cases.
+2. Create a new test file in the `__tests__` directory. The file name should be in the format `<file-name>.test.js`
+
+*Note:* Tests should be written similar to the `_tests_/account.test.js` file. The test file should contain a `describe` block that contains the name of the file and a `beforeAll` block that sets up the testing environment. The `beforeAll` block may contain the following:
+
+```javascript
+const request = require("supertest");
+const sgMail = require("@sendgrid/mail");
+const { setupServer, teardownServer } = require("../../_jest-setup_/server-setup");
+
+let server;
+
+beforeAll(async () => {
+    server = await setupServer();
+});
+
+afterAll(async () => {
+    await teardownServer();
+});
+
+```
+
+
+## Prerequisites
+
+### Windows Users:
+
+1. Ensure you have Docker Desktop installed and running.
+2. If using WSL2, make sure the Docker daemon is running within WSL2.
+   - **Verification**: Execute the command `sudo docker run hello-world`. 
+     - If you see a success message, your Docker setup is correct.
+     - If there's an error, ensure your Docker daemon is active.
+
+## Setting Up the Environment
+
+1. Navigate to the `.env` file and comment out all variables located above the 'testing' section.
+2. Ensure no other instances of SQL Server are running on your machine. You can stop any running SQL Server services via the Windows services panel.
+3. For firewall configurations, add the port specified as `HOST_PORT` in `_jest-setup_/mssql-container.js` to the inbound rules as a TCP port. This ensures unrestricted communication between your machine and the Docker container.
+
+## Running the Tests
+
+1. Navigate to the `server` directory from the root directory.  
+```
+cd server/
+```
+2. Install all dependencies     
+```
+npm install
+```  
+3. Run all test suites
+```
+npm test
+```  
+*Optional:* Run a single test suite
+```
+npm test -- <test-file-name>
+```
+
+## Troubleshooting
+
+1. If encountering issues with Docker:
+   - Test your Docker daemon using the command: 
+   ```bash
+   sudo docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=tdmTestingPassword1!" -p 1433:1434 --name sqldb --hostname sqldb -d mcr.microsoft.com/mssql/server
+   ```
+2. Set the `HOST_PORT` variable in `_jest-setup_/mssql-container.js` to `1433` and run the tests again.
+3. Turn off any VPNs, as they might interfere with the Docker network.
+4. Ensure the required ports (especially 1433 and 1434) aren't being used by other services. If on Windows, you can check the services panel to see if any SQL Server services are running.
+
+## Understanding the Tests
+
+The testing framework is set up to:
+
+1. Spin up a Docker container running SQL Server.
+2. Create a database within this container.
+3. Execute migrations and seed the created database.
+4. Use this container and database setup for all tests to ensure robust testing.
+5. Set up a server instance for testing or use an in-memory representation server from Supertest.
+
+## Testing Tools
+
+- **Jest**: JavaScript Testing Framework.
+- **Supertest**: A high-level abstraction for testing HTTP. We use this for an in-memory representation server using a function or an instance of our server. We can use this to test our API endpoints.
+- **Testcontainers**: Provides throwaway instances services that can run in Docker containers such as our SQL Server Database.
+
+## Additional Resources
+
+- [TDM Local Database Information](https://github.com/hackforla/tdm-calculator/wiki/Local-Database)
+- [Jest Documentation](https://jestjs.io/docs/en/getting-started)
+- [Supertest Documentation](https://www.npmjs.com/package/supertest)
+- [Testcontainers Documentation](https://testcontainers.com/)
