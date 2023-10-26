@@ -1,3 +1,28 @@
+
+# Table of Contents
+
+1. [Testing the TDM Client](#testing-the-tdm-client)
+    - [Unit Tests](#unit-tests)
+    - [Cypress Integration Tests](#cypress-integration-tests)
+        - [Running Cypress Tests](#running-cypress-tests)
+            - [Cypress in Browser](#cypress-in-browser)
+            - [Cypress in Terminal](#cypress-in-terminal)
+2. [Testing the TDM Server](#testing-the-tdm-server)
+    - [Tests, Configuration, and Testing Goals for the TDM Server](#tests-configuration-and-testing-goals-for-the-tdm-server)
+        - [Integration Tests](#integration-tests)
+        - [Directory Structure and File Breakdown](#directory-structure-and-file-breakdown)
+        - [`_jest-setup_` Directory](#_jest-setup_-directory)
+        - [`__tests__` Directory](#__tests__-directory)
+        - [`jest.config.js` Configuration File](#jestconfigjs-configuration-file)
+    - [Adding New Tests](#adding-new-tests)
+    - [Prerequisites](#prerequisites)
+    - [Setting Up the Environment](#setting-up-the-environment)
+    - [Running the Tests](#running-the-tests)
+    - [Troubleshooting](#troubleshooting)
+    - [Understanding the Tests](#understanding-the-tests)
+    - [Testing Tools](#testing-tools)
+    - [Additional Resources](#additional-resources)
+
 # Testing the TDM Client
 
 This guide will help you set up and run tests for the TDM Client
