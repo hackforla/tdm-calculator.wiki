@@ -87,11 +87,14 @@ server
 ├── __tests__                 # Directory containing all test files
 │   └── account.test.js
 ├── _jest-setup_              # Setup files for the testing environment
-│   ├── global-setup.js
-│   ├── global-teardown.js
-│   ├── mssql-container-setup.js
-│   ├── server-setup.js
-│   └── setup-after-env.js
+│   ├── global-setup          # Global setup files
+│   │   ├── global-setup.js
+│   │   └── global-teardown.js
+│   ├── local-setup           # Local environment setup files
+│   │   └── setup-after-env.js
+│   ├── utils                 # Utility scripts for test setup
+│   │   ├── mssql-container-setup.js
+│   │   └── server-setup.js
 ├── app
 │   ├── controllers
 │   ├── routes
@@ -106,11 +109,16 @@ server
 
 ### `_jest-setup_` Directory
 
-- **mssql-container-setup.js**: Logic to initialize a Docker container with an MS SQL Server Database using the testcontainers library.
-- **server-setup.js**: Contains logic for starting a real instance of the server.
+#### `global-setup` Sub-directory
 - **global-setup.js**: Calls the `mssql-container-setup` code to initiate a Dockerized MS SQL Server Database for all tests. This file is referred to in the `jest.config.js` for global setup.
 - **global-teardown.js**: Gracefully shuts down the Docker container and manages any other cleanup operations.
+
+#### `local-setup` Sub-directory
 - **set-up-after-env.js**: Sets up the server after Jest initializes a node environment.
+
+#### `utils` Sub-directory
+- **mssql-container-setup.js**: Logic to initialize a Docker container with an MS SQL Server Database using the testcontainers library.
+- **server-setup.js**: Contains logic for starting a real instance of the server.
 
 ### `__tests__` Directory
 
@@ -122,7 +130,7 @@ Current configurations include:
 - **globalSetup:** Initializes resources before all tests start. For TDM Server, it might start a Docker container with an MS SQL Server Database.
 - **globalTeardown:** Cleans up resources after all tests finish. For TDM Server, it could shut down the previously started Docker container.
 - **setupFilesAfterEnv:** Modules that run after the test framework sets up but before tests run. Used to configure or modify the testing environment for each test file.
-- **verbose:** When true, provides detailed individual test results. Useful for debugging specific test outcomes.
+- **verbose:** When true, provides detailed individual test results. 
 
 ## Adding New Tests
 
@@ -134,18 +142,43 @@ Current configurations include:
 ```javascript
 const request = require("supertest");
 const sgMail = require("@sendgrid/mail");
-const { setupServer, teardownServer } = require("../../_jest-setup_/server-setup");
+const {
+  setupServer,
+  teardownServer
+} = require("../_jest-setup_/utils/server-setup");
 
 let server;
+let originalSendgrid = sgMail.send;
 
 beforeAll(async () => {
-    server = await setupServer();
+  server = await setupServer();
 });
 
 afterAll(async () => {
-    await teardownServer();
+  await teardownServer();
 });
 
+beforeEach(() => {
+  sgMail.send = jest.fn(async () => {
+    return { statusCode: 202 };
+  });
+});
+
+afterEach(() => {
+  sgMail.send = originalSendgrid;
+});
+
+describe("TDM Test Example", () => {
+
+    it("should...", async () => {
+        // Test logic
+    });
+
+    it("should NOT...", async () => {
+        // Test logic
+    });
+
+});
 ```
 
 
@@ -163,7 +196,7 @@ afterAll(async () => {
 
 1. Navigate to the `.env` file and comment out all variables located above the 'testing' section.
 2. Ensure no other instances of SQL Server are running on your machine. You can stop any running SQL Server services via the Windows services panel.
-3. For firewall configurations, add the port specified as `HOST_PORT` in `_jest-setup_/mssql-container.js` to the inbound rules as a TCP port. This ensures unrestricted communication between your machine and the Docker container.
+3. For firewall configurations, add the port specified as `HOST_PORT` in `_jest-setup_/utils/mssql-container-setup.js` to the inbound rules as a TCP port. This ensures unrestricted communication between your machine and the Docker container.
 
 ## Running the Tests
 
@@ -191,7 +224,7 @@ npm test -- <test-file-name>
    ```bash
    sudo docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=tdmTestingPassword1!" -p 1433:1434 --name sqldb --hostname sqldb -d mcr.microsoft.com/mssql/server
    ```
-2. Set the `HOST_PORT` variable in `_jest-setup_/mssql-container.js` to `1433` and run the tests again.
+2. Set the `HOST_PORT` variable in `_jest-setup_/utils/mssql-container-setup.js` to `1433` and run the tests again.
 3. Turn off any VPNs, as they might interfere with the Docker network.
 4. Ensure the required ports (especially 1433 and 1434) aren't being used by other services. If on Windows, you can check the services panel to see if any SQL Server services are running.
 
