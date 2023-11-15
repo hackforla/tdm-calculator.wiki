@@ -46,7 +46,7 @@ There are a few different ways to start up the Cypress tests depending on if the
 
 ### Running Cypress Tests
 
-Open a terminal window, and change directories into in the cypress folder. Make sure the npm dependencies are installed with `npm install`.
+Open a terminal window, and change directories into in the cypress folder. Make sure the npm dependencies are installed with `npm install --legacy-peer-deps`.
 
 ##### Cypress in Browser
 
