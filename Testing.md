@@ -161,6 +161,8 @@ Current configurations include:
 
 1. Consider a testing goal for the API endpoints. For example, for the 'account' routes, we tested the user management workflow functions end-to-end and we included edge cases.
 2. Create a new test file in the `__tests__` directory. The file name should be in the format `<file-name>.test.js`
+3. Parse through the `client/src/services/` directory and go to the respective file for the new tests to find the base URL needed for testing e.g. `/api/accounts/`
+
 
 *Note:* Tests should be written similar to the `_tests_/account.test.js` file. The test file should contain a `describe` block that contains the name of the file and a `beforeAll` block that sets up the testing environment. The `beforeAll` block may contain the following:
 
