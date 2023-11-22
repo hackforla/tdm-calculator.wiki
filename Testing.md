@@ -119,6 +119,7 @@ server
 │   │   └── setup-after-env.js
 │   ├── utils                 # Utility scripts for test setup
 │   │   ├── mssql-container-setup.js
+│   │   ├── env-setup.js
 │   │   └── server-setup.js
 ├── app
 │   ├── controllers
@@ -221,8 +222,8 @@ describe("TDM Test Example", () => {
 
 ## Setting Up the Environment
 
-1. Navigate to the `.env` file and comment out all variables located above the 'testing' section.
-2. Ensure no other instances of SQL Server are running on your machine. You can stop any running SQL Server services via the Windows services panel.
+1. Start up docker on your machine
+2. Ensure no other instances of SQL Server are running on your machine on PORT 1434. You can stop any running SQL Server services via the Windows services panel.
 3. For firewall configurations, add the port specified as `HOST_PORT` in `_jest-setup_/utils/mssql-container-setup.js` to the inbound rules as a TCP port. This ensures unrestricted communication between your machine and the Docker container.
 
 ## Running the Tests
@@ -249,10 +250,10 @@ npm test -- <test-file-name>
 1. If encountering issues with Docker:
    - Test your Docker daemon using the command: 
    ```bash
-   sudo docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=tdmTestingPassword1!" -p 1433:1434 --name sqldb --hostname sqldb -d mcr.microsoft.com/mssql/server
+   docker info
    ```
 2. Set the `HOST_PORT` variable in `_jest-setup_/utils/mssql-container-setup.js` to `1433` and run the tests again.
-3. Turn off any VPNs, as they might interfere with the Docker network.
+3. Turn off any VPNs, as they might interfere
 4. Ensure the required ports (especially 1433 and 1434) aren't being used by other services. If on Windows, you can check the services panel to see if any SQL Server services are running.
 
 ## Understanding the Tests
