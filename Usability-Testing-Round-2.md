@@ -35,14 +35,13 @@
 - Created a test plan which was tailored to the product end users
   - Referenced [prior usability testing 1](Usability-Testing-Round1)
   - Discussed Recruitment with Stakeholder
-  - ~Presented [research brief] to address product background, research objectives, research questions, and intended methodology~ See test plan instead
-  - [Test Plan]
+  - See test plan **(TODO: LINK[Test Plan])**
 
 
 ## 2 - Preparation
 ### i - Website Overview Page
 - Reused the [overview webpage](https://govcalc.org) which presents the LA TDM Calculator project  
-  - Serves as a current landing page for user interviews in usability testing
+  - Serves as a landing page for user recruitment in usability testing
   - Introduces LA TDM Calculator Project detailing about:
     - TDM and TDM Calculator
     - TDM Program Update
@@ -60,7 +59,7 @@
   - Specified [user permission levels](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w) and [user stories](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w) in context of TDM Calculator to later match end users with the appropriate sample project landing pages
   - Referenced [survey from EmpowerLA](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit) which is another HfLA project 
 #### New for this usability test
-- Drafted [user survey questions] that aimed to gather personal and industrial demographic information to ensure representative samples from all user types
+- Revised **(TODO: LINK[user survey questions])** that aimed to gather personal and industrial demographic information to ensure representative samples from all user types
 
 ### iii - Sample Project Landing Pages
 #### Reused work from prior usability testing
@@ -75,9 +74,9 @@
       - The Google Site landing pages and TDM Calculator Usability Testing Discussion Guide per interview is currently in the old drive.
         - [Old/Current](https://drive.google.com/drive/u/1/folders/1jWRsDzj6y_RsDujJMRn728Rgd8kSaGHl) 
         - [New that we are migrating to](https://drive.google.com/drive/folders/1_sfRlhfhp7snXvkFXYMH8kqothG61jkD)
-
+[TODO: UPDATE LINKS TO LANDING PAGES]
 - <details>
-  <summary>Created landing page assets to use during user interviews, including sample projects, login credentials, and satisfaction questions and corresponding likert scales, and A/B Testing for Preference</summary>
+  <summary>Created landing page assets to use during user interviews, including sample projects that best match users' experience, login credentials, and satisfaction questions and corresponding likert scales, and A/B Testing for design preference</summary>
 
   - 1 https://sites.google.com/view/la-tdm-calculator-45364536/
   - 2 https://sites.google.com/view/la-tdm-calculator-55785578/
@@ -115,21 +114,23 @@
 ## 3 - Recruitment
 ### i - End Users 
 #### Reused work from prior usability testing
-- Recruited 31 interested end users via distributed [user survey] on ArcGIS platform 
-  - Need to summariz [demographic information] of all interested end users who responded to the user survey 
+- Recruited 31 **(TODO: DOUBLE CHECK NUMBER)** interested end users via distributed [user survey] on ArcGIS platform 
+  - Summarized [demographic information] of all interested end users who responded to the user survey 
     - Intended to check if the sample is representative and help assigning interested end users into corresponding groups 
-- Sent [invitation to interview] to interested end users through coordination with LADOT and LACP 
-  - Streamlined [survey results]
-    - Need to processe data/result of end users who actually registered for the interview sessions to help determining appropriate sample projects for each registered end users
+- Sent [invitation to interview] to interested end users through MailChimp 
+  - Coordinated and carbon copied with LADOT and LACP in the process
+  - ~Streamlined [survey results]~
+    - ~Need to processe data/result of end users who actually registered for the interview sessions to help determining appropriate sample projects for each registered end users~
   - Recorded the [status of reaching out and registering for interviews]
-#### New for this usability test
+#### New for this usability test -- CHECK MAILCHIMP
 
 
 
 
 
 ### ii - Volunteer UXRs
-- ~Recruited [volunteering UXRs](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035) from HfLA UI/UX community for training to conduct 1:1 interviews with registered end users by sending [recruiting messages](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M) in UI/UX community with the link to [interest form](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)~ Didn't end up recruit any volunteer... but prepared the materials
+- ~Recruited [volunteering UXRs](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035) from HfLA UI/UX community for training to conduct 1:1 interviews with registered end users by sending [recruiting messages](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M) in UI/UX community with the link to [interest form](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)~ 
+Didn't end up recruit any volunteer... but prepared the materials **(TODO: ADD LINK To TRAINING DECK)**
 
 
 ## 4 - Interview Logistics
