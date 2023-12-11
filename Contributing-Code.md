@@ -20,7 +20,7 @@ For a list of _other development topics, see [[Development]].
 ### Prerequisites
 
 1. Git - for working with Github source code. On Windows, you will need to install Git for Windows as described on the [[Git-for-Windows-Installation]] wiki page.
-1. Node and npm - for running the web app
+1. Node and npm - we use Node LTS for running the web app (via lts-alpine on docker). We prefer installing [Volta](https://docs.volta.sh/guide/getting-started) as a node/npm version manager. If you use volta then the TDM repo can use repo specific versioning instead of the machine default.
 
 ### Full-Stack React/Node Application Installation
 
