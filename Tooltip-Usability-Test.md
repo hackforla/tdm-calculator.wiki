@@ -29,9 +29,11 @@
 
 ### i - Test Plan
 - Created a test plan which was tailored to the product end users
-  - Referenced [prior usability testing 1](Usability-Testing-Round1)
-  - Discussed Recruitment with Stakeholder
+  - Referenced [prior usability testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan)
+  - Discussed Recruitment with Stakeholder: Recruited via HfLA Slack channel and outreach to friends and family
   - See test plan **(TODO: LINK[Test Plan])**
+  - [~Test Plan (depreciated)~](https://docs.google.com/document/d/1r8gj_tc7MYF1_qLgiappCu2WP9cQTe3ho5ohwaVltdY/edit) - team never created but the research was done  
+  - [Participant Tracker](https://docs.google.com/spreadsheets/u/0/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit) - contains PII stored in the PII drive
 
 
 ## 2 - Preparation
