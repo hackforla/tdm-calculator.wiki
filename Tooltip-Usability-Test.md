@@ -38,7 +38,7 @@
 
 ## 2 - Preparation
 ### i - Website Overview Page
-- Reused the [overview webpage](https://govcalc.org) which presents the LA TDM Calculator project  
+- Reused the [overview webpage](https://govcalc.org) [website needs update] which presents the LA TDM Calculator project  
   - Serves as a landing page for user recruitment in usability testing
   - Introduces LA TDM Calculator Project detailing about:
     - TDM and TDM Calculator
