@@ -46,87 +46,45 @@
     - TDM Program Update
     - Current status of TDM Calculator
     - Resources from LADOT 
-  - Becomes future homepage for the HfLA TDM Calculator project
-    - Future state of the website will be an overview of the project detailing about HfLA's contributions
-    - The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators
-      - [Old design](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962)
 
 
 ### ii - Target Users
-#### Reused work from prior usability testing
-- Identified and grouped [users types into buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8) that best represent end users
-  - Specified [user permission levels](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w) and [user stories](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w) in context of TDM Calculator to later match end users with the appropriate sample project landing pages
-  - Referenced [survey from EmpowerLA](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit) which is another HfLA project 
+#### ~Reused work from prior usability testing~
+- ~Identified and grouped [users types into buckets](https://docs.google.com/document/d/13ct5rS3FsQQpMBQ_minqDklFLcXCWffGlZ2XePKe3c8) that best represent end users~
+     - ~Specified [user permission levels](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w)~ ~and [user stories](https://docs.google.com/spreadsheets/d/1xD63IrmpHGugSxOiLLZbuUUow2i0EFUDotkQ1UkBg1w)~ ~in context of TDM Calculator to later match end users with the appropriate sample project landing pages~
+  - ~Referenced [survey from EmpowerLA](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit) which is another HfLA project~ 
 #### New for this usability test
-- Revised **(TODO: LINK[user survey questions])** that aimed to gather personal and industrial demographic information to ensure representative samples from all user types
+  - Utilized HfLA community to represent users for usability testing 
 
 ### iii - Sample Project Landing Pages
-#### Reused work from prior usability testing
-- Worked with LADOT and LACP to create [sample projects](https://docs.google.com/presentation/d/1wznzfoLwsPsEYT335iZlL0AzIAe-7mhwZplC390VBv0/edit#slide=id.p1), which later were used to make landing page assets
-  - Reviewed some LACP forms to understand how TDM Calculator's target users are used to providing project information and what pieces of project information might be needed in the planning process. These forms are generally used during the planning process and are not being replaced or required by the TDM calculator and some fields in the forms share similarities to the questions asked by TDM calculator.
-    - [Planning Application](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf), [Transportation Study Assessment](https://planning.lacity.org/odocument/2cfe7c08-54e2-4d73-8bab-58cc4a6cbe42/Transportation%20Study%20Assessment.pdf), [Application for Building Permit or Grading & Certificate of Occupancy](https://www.ladbs.org/docs/default-source/forms/plan-check-2014/application-for-building-permit-or-grading-and-certificate-of-occupancy-pc-str-app01.pdf?sfvrsn=d6eceb53_33), and [other applications/forms](https://www.ladbs.org/services/core-services/plan-check-permit)
-  - Reviewed [references for sample projects](https://docs.google.com/spreadsheets/d/1x-Hx_bNZ8d6YjRIU6kog37tFaB3j1DZ7ZCh1a3W8fW4/edit#gid=0) to help determining project levels and applicable strategies  
-    - This was last edited by Kevin H in Feb 2021. It looks like we intended to use it to define which sample projects and landing pages fit each category so that we had good coverage of all user experiences regardless of the size of developer.  However, we did not connect the details in this workbook with any of the landing pages later created.
-  - Utilized [case study log](https://docs.google.com/spreadsheets/d/1Qi_GuJJSO6Y12r5LyqnrBN4spX0-SG3j0BNl50IKZog/edit#gid=2110000857) to determine detailed sample project information
-    - We are in the process of migrating our folders from Google MyDrive to Google Shared Drive
-      - PDF's landing page assets are in the new drive
-      - The Google Site landing pages and TDM Calculator Usability Testing Discussion Guide per interview is currently in the old drive.
-        - [Old/Current](https://drive.google.com/drive/u/1/folders/1jWRsDzj6y_RsDujJMRn728Rgd8kSaGHl) 
-        - [New that we are migrating to](https://drive.google.com/drive/folders/1_sfRlhfhp7snXvkFXYMH8kqothG61jkD)
-[TODO: UPDATE LINKS TO LANDING PAGES]
-- <details>
-  <summary>Created landing page assets to use during user interviews, including sample projects that best match users' experience, login credentials, and satisfaction questions and corresponding likert scales, and A/B Testing for design preference</summary>
+- ~Worked with LADOT and LACP to~ Created landing page assets
+  - ~Reviewed content of the LADOT/LACP landing pages~
+  - Referenced Landing page content from [previous research](https://drive.google.com/drive/folders/1Aa8L2AxzEqspSzzrEGmSeYObgKpEaF6W)
+  - Referenced [sample test cases](https://docs.google.com/document/d/1yqLG-cOgrRUifaIPCbPXZwPpYpoW9W9OL44HBcFgCi4/edit) to determine sample project information  
+- Created Landing page assets to use during user interviews. Text in both landing pages is the same, however the Green Boxes with the  “LA TDM Calculator Website” text on each page go to different versions of the calculator (UAT & Dev). Purpose of the two environments was to test the before and after with the same user, to see if the users from both groups had the same experience or if the changes led to easier discovery of the tooltips.   
+  - [Landing Page - UAT](https://sites.google.com/d/18Ry16WLqigrN3VRB6gAqx8HXV6bHYgzA/p/1gh2Zl9qjHfqEKBZsOjScYlGeVLVAko9s/edit?pli=1)
+      - Get image of create project page from [TDM Calculator Usability Testing Discussion Guide [TEMPLATE]-Current Active](https://docs.google.com/spreadsheets/d/1R0i1zqdsbdOVCGSd54nud0UFhLjOepjuNq-JZi8tb4s/edit#gid=1460857058) to show the Before version
+  - [Landing Page - Dev](https://sites.google.com/d/18Ry16WLqigrN3VRB6gAqx8HXV6bHYgzA/p/1gh2Zl9qjHfqEKBZsOjScYlGeVLVAko9s/edit?pli=1)
+      - Get image of create project page from [[3-18-23] Tooltip Discoverability - Presentation Fina](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.g1f02d9ebf7e_0_9)l to show the After changes were
+  - ~[Instruction Landing Pages](https://drive.google.com/drive/folders/1Aa8L2AxzEqspSzzrEGmSeYObgKpEaF6W) created for individual user tests - these are from Research #2~
 
-  - 1 https://sites.google.com/view/la-tdm-calculator-45364536/
-  - 2 https://sites.google.com/view/la-tdm-calculator-55785578/
-  - 3 https://sites.google.com/view/la-tdm-calculator-99239923/
-  - 4 https://sites.google.com/view/la-tdm-calculator-88778877/
-  - 5 https://sites.google.com/view/la-tdm-calculator-66556655/
-  - 6 https://sites.google.com/view/la-tdm-calculator-33443344/
-  - 7 https://sites.google.com/view/la-tdm-calculator-11231123/
-  - 8 https://sites.google.com/view/la-tdm-calculator-66616661/
-  - 9 https://sites.google.com/view/la-tdm-calculator-45454545/
-  - 10 https://sites.google.com/view/la-tdm-calculator-19851985/
-  - 11 https://sites.google.com/view/la-tdm-calculator-19911991/
-  - 12 https://sites.google.com/view/la-tdm-calculator-19111911/
-  - 13 https://sites.google.com/view/la-tdm-calculator-18551855/
-  - 14 https://sites.google.com/view/la-tdm-calculator-12141214/
-  - 15 https://sites.google.com/view/la-tdmcalculator-16431643/
-  - 16 https://sites.google.com/view/la-tdm-calculator-76547654/
-  - 17 https://sites.google.com/view/la-tdm-calculator-11991199/
-  - 18 https://sites.google.com/view/la-tdmcalculator-11761176/
-  - 19 https://sites.google.com/view/la-tdm-calculator-33453345/
-  - 20 https://sites.google.com/view/la-tdmcalculator-22232223/
-  - 21 https://sites.google.com/view/la-tdmcalculator-56565656/
-  - 22 https://sites.google.com/view/la-tdm-calculator-33243324/
-  - 23 https://sites.google.com/view/la-tdmcalculator-92149214/
-  - 24 https://sites.google.com/view/la-tdm-calculator-44064406/
-  - 25 https://sites.google.com/view/la-tdm-calculator-11771177/
-  - 26 https://sites.google.com/view/la-tdm-calculator-88448844/
-
-  </details>
-
-#### New for this usability test
-- Updated landing pages to have design preference information between two live versions of application (sidebar)
-- new [TDM Calculator Usability Testing Discussion Guide] is in the new drive folder
 
 ## 3 - Recruitment
 ### i - End Users 
 #### Reused work from prior usability testing
-- Recruited 31 **(TODO: DOUBLE CHECK NUMBER)** interested end users via distributed [user survey] on ArcGIS platform 
-  - Summarized [demographic information] of all interested end users who responded to the user survey 
-    - Intended to check if the sample is representative and help assigning interested end users into corresponding groups 
-- Sent [invitation to interview] to interested end users through MailChimp 
-  - Coordinated and carbon copied with LADOT and LACP in the process
-  - ~Streamlined [survey results]~
-    - ~Need to processe data/result of end users who actually registered for the interview sessions to help determining appropriate sample projects for each registered end users~
-  - Recorded the [status of reaching out and registering for interviews]
-#### New for this usability test -- CHECK MAILCHIMP
+- Sent out [slack messages](https://docs.google.com/document/d/1ScKC7WQkcdHAzSoMhA9p-7cajN0HafgL9xfyluhYHGA/edit#heading=h.m5cw4xjzmoaa) with a [recruitment form](https://docs.google.com/forms/d/17mLo83jXTKCyhdCeszglErYMD1ZUGw1QMGOj6UCKBEo/edit#responses) on HfLA slack channels for internal usability testing and received 11 responses from the HfLA community 
+- ~Conducted internal usability tests within the HfLA community. Recruited 11 surveyed users interested end users via distributed [TDM Internal Testing](https://docs.google.com/forms/d/17mLo83jXTKCyhdCeszglErYMD1ZUGw1QMGOj6UCKBEo/edit) on HfLA platform
+Summarized [demographic information](https://docs.google.com/document/u/0/d/1NmSVkpteyHUQcCv-Hv5vHJ_OKIjMfHo8oSg3yErt8W4/edit) of all interested end users who responded to the user survey~
+  - ~Intended to check if the sample is representative and help assigning interested end users into corresponding groups~
+- ~Sent invitation to interview to interested end users through coordination with HfLA interviewers~ 
+- Contacted participants directly on slack to schedule and confirm testing session time
+- Organized scheduling and testing information on a [participant tracker](https://docs.google.com/spreadsheets/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit#gid=1190479513)
+  - Enrollment Log: contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status
+- ~Need to process data/result of end users who actually registered for the interview sessions to help determining appropriate sample projects for each registered end users~
 
-
-### ii - Volunteer UXRs
-- ~Recruited [volunteering UXRs](https://docs.google.com/spreadsheets/d/1BvBV0od9iQ7z_ocSkbud3VCqnaLbkfrk1u-Pos9VejQ/edit#gid=883346035) from HfLA UI/UX community for training to conduct 1:1 interviews with registered end users by sending [recruiting messages](https://docs.google.com/document/d/1bXCY15yIwbvHUEBSlsROsglqhijCG5vT3jlmBotGJ2M) in UI/UX community with the link to [interest form](https://docs.google.com/forms/d/e/1FAIpQLScLnLLBjbxHZVj4EKURyriEgEAtAUUOBgWSLjc-dDbtNcgkPg/viewform)~ 
-Didn't end up recruit any volunteer... but prepared the materials **(TODO: ADD LINK To TRAINING DECK)**
+### ii - ~Volunteer UXRs~
+- ~Prepared materials to [interview volunteers](https://docs.google.com/document/d/1QgNWqlRpvggxWttXIesX2A0F_TGyVpGyskp2HhS9mRo/edit#heading=h.m5cw4xjzmoaa) from HfLA UX/UI community~
+- ~Prepared survey for [UXR volunteer interest](https://docs.google.com/forms/d/1td--0JF6Q5o-5i9c1Ma296gA6ZhheieqM3yMR9L4lgg/edit). Did not utilize the survey.~
 
 
 ## 4 - Interview Logistics
