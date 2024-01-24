@@ -89,64 +89,41 @@ Summarized [demographic information](https://docs.google.com/document/u/0/d/1NmS
 
 ## 4 - Interview Logistics
 ### i - Interview Materials
-- ~[Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft~ referenced testing 1
-- Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](): ADD LINK
-  - Description: Interview Script and Template for 1:1 interviews including intro, site testing, SUS scores and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews go.  A copy of this template is created for each interview and the link placed into the Usability Testing Session Table
-- [Background Image for interview](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view)
-  - Description: Zoom background image for UXRs to use for interview sessions
-- 02 Usability [Testing Session Table]() ADD LINK, made modifications on top of testing 1 materials 
-  - Description: Contact management spreadsheet used by the Project team to understand the status of the outreach being done by LACP and LADOT and pairing each interview with the interviewer and all the information they required to conduct the interviews including their name and email, designated interviewee guides/notes, individual link to the websites (sample project info if they don't have one, login credentials, SUS and scale question outline), project type, username and passwords, and interview time
+- Referenced usability testing 2
+ - [Script template for interviews](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829)
+  - Description: Interview Script and Template for 1:1 interviews including intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table. 
+- [Background image for interviews](https://drive.google.com/drive/u/0/folders/1jUAOmxZxp_tBkiBFd1SIerIKlMtr1pWZ?ths=true) - zoom background image for UXR interview sessions
+- [Enrollment Log:](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819) contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status
+
 ### ii - Tool Setup
 - Used the TDM-UX@Hackforla.org to setup the following tools
   - Zoom: Used to conduct interviews by UXRs
-  - OtterAi (paid): to transcribe the interviews
-  - Calendly: Used to allow interviewees to select/add to calendar time slot they are available.
-  - Google Calendar: For the Calendly integration
+  - ~OtterAi (paid): to transcribe the interviews~
+  - ~Calendly: Used to allow interviewees to select/add to calendar time slot they are available.~
+  - Google Calendar: sent out calendar invites
   - Slack (provided by HfLA)
-  - ArcGIS
-  - MailChimp
-[LINK Figma file]
 
-### iii - UXRs Training [DIDN'T END UP TRAINING, BUT HAVE MATERIALS READY]
-#### Pre-Interview
-- ~Review Other Hack for LA project processes~
-  - ~[BOP Project WIKI](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)~
-- Review Slide deck from previous round
-- Created [Training Presentation outline](https://github.com/hackforla/tdm-calculator/issues/776) and determined what style guide to use.
-- [Slide deck for UXR training](https://docs.google.com/presentation/d/1Cy5f1uDY7vW1vlsuDXdDvCpygUcQoct24VD6k0pRMGs)
-  - Description: Slides used to train volunteer User Experience Researchers to do 1:1 interviews
-
-#### Post-Interview
-- 06 TDM [Usability Testing - UX Team Lead Documentation / Responsibilities](https://docs.google.com/document/d/1ZPT6ZomhuYlRk8Spfl1nl5LOnsQaKZUoEcjrsOaU2W0)
-  - Description: UXR Team Lead overview of the responsibilities for each team member to ensure follow through with end user interviewees with guidance on the following topics: 
-    - How UXRs claim interviews as the interviewees sign up for time slots.  
-    - What UX team lead should do when time slots are not claimed.
-    - How Team Lead notes session responsibility in the Usability Testing Session Table
-    - How Team Lead handles zoom link not working for UXR
-- [Usability Testing - Researchers Documentation / Responsibilities](https://docs.google.com/document/d/1ov2DIESSAh8bhuv0UPrXwPSw5Jg4QQ0HuGUR5EgXyqc)  
-  - Description: Volunteer UXRs overview of the responsibilities to ensure follow through with end user interviewees with guidance on the following topics: 
-    - Where UXRs find all the resources (included in the Usability Testing Session Table) to prepare and conduct the interviews
-    - How UXRs change Zoom background for interview sessions
-    - Additional resources to help UXRs understand the interview processes and TDM Calculator project, and get assistance
+### iii - UXRs Training 
+- No training was conducted specific to this round because training was smaller in scale, internal, and there were no new UXR volunteers.
+- Current UXRs reviewed [prior usability testing documentation ](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing and the tooltip usability testing.
 
 ## 5 - Results
 ### i - Interview Records
-- [Usability Test Transcript - Otter.Ai](https://drive.google.com/drive/folders/1FZ5gMMxZbo5K4PZapZ2I3EU0Q4SyBP6j) [UPDATE LINK]
-### ii - Data Analysis
-- [TDM - Usability Testing  - Problems Identified and User Scores  05/20/2021] [Replace link to the stakeholder report](https://docs.google.com/spreadsheets/d/1SEd8uPOwOmEMdsDR_pylZ2tiByopzPrmlqB5Y4Ka4xc/edit#gid=2003118427)
-- [ADD miro board]
-### iii - Identified Issues
-- [See the Issues on the Project Board](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22epic%3A+ux+r1+feature+improvement%22) [UPDATE LINK]
-- [See total number of open issues](https://github.com/hackforla/tdm-calculator/labels/epic%3A%20UX%20R1%20feature%20improvement)
-- [See total number of closed issues](https://github.com/hackforla/tdm-calculator/issues?q=label%3A%22epic%3A+UX+R1+feature+improvement%22+is%3Aclosed)
-### iv - Journey Map 
-- [Final journey Map](https://drive.google.com/file/d/1oTS5MPMdf4pk_MBbxKWbUP5KfXUx83Ox/view) [UPDATE LINK]
+- [Interview Records](https://drive.google.com/drive/u/0/folders/1m0X7ONBl0GdKDY8Ebzdi6107VtDg-N6u?ths=true) - link to interview recordings
+- [Data Management Cleaning and Analysis](https://docs.google.com/spreadsheets/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit#gid=1190479513)
+- [Finding Report](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.p) - link to stakeholder report
+- [Identified Issues](https://docs.google.com/spreadsheets/d/1zFDBqbskpOWHk3dhgYP0TiLp0Yy5wyuxfJeGQBdUjs8/edit#gid=898344401) - link to Issue Tracker
+  - [Proposed solution](https://drive.google.com/drive/u/0/folders/18ImpGbdf3Kko5BtLPzVedffbnuE2IWOc) - link to design presentation
+
 
 ## 6 - Additional Resources
 ### i - Guide to Usability Testing
-- [A Beginner's Guide to Usability Testing by Maze](https://maze.co/guides/usability-testing/)
+- [Guide to Usability Testing](https://maze.co/guides/usability-testing/) - Beginner’s Guide to Usability Testing by Maze
 ### ii - Referenced Resources
-- ~Our survey questions were informed by the survey work Hack for LA's Open Community Survey project did with EmpowerLA (see their [survey](https://docs.google.com/document/d/13iI-GPFDMn99Mv74iNifvADyXqRwtQ59xcRB_j94U2o/edit))~
+- [Dogfooding GitHub Issue](https://github.com/hackforla/tdm-calculator/issues/1219) - link to GitHub
+- [Previous Research](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview) - link to Github Wiki page
+- [Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/)- link to Miro Board
+- Technology Guidelines 
 ### iii - Contact Us
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G)
 
