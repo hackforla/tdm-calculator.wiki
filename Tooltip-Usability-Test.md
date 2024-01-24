@@ -10,16 +10,14 @@
    3. [Sample Project Landing Pages](#iii---Sample-Project-Landing-Pages)
 3. [Recruitment](#3---Recruitment)
    1. [End Users](#i---End-Users)
-   2. [Volunteer UXRs](#ii---Volunteer-UXRs)
+   2. ~[Volunteer UXRs](#ii---Volunteer-UXRs)~
 4. [Interview Logistics](#4---Interview-Logistics)
    1. [Interview Materials](#i---Interview-Materials)
    2. [Tool Setup](#ii---Tool-Setup)
    3. [UXRs Training](#iii---UXRs-Training)
 5. [Results](#5---Results)
    1. [Interview Records](#i---Interview-Records)
-   2. [Data Analysis](#ii---Data-Analysis)
-   3. [Identified Issues](#iii---Identified-Issues)
-   4. [Journey Map](#iv---Journey-Map)
+   2. [Identified Issues](#ii---Identified-Issues)
 6. [Additional Resources](#6---Additional-Resources)
    1. [Guide to Usability Testing](#i---Guide-to-Usability-Testing**)
    2. [Referenced Resources](#ii---Referenced-Resources)
@@ -112,6 +110,7 @@ Summarized [demographic information](https://docs.google.com/document/u/0/d/1NmS
 - [Interview Records](https://drive.google.com/drive/u/0/folders/1m0X7ONBl0GdKDY8Ebzdi6107VtDg-N6u?ths=true) - link to interview recordings
 - [Data Management Cleaning and Analysis](https://docs.google.com/spreadsheets/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit#gid=1190479513)
 - [Finding Report](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.p) - link to stakeholder report
+### ii - Identified Issues
 - [Identified Issues](https://docs.google.com/spreadsheets/d/1zFDBqbskpOWHk3dhgYP0TiLp0Yy5wyuxfJeGQBdUjs8/edit#gid=898344401) - link to Issue Tracker
   - [Proposed solution](https://drive.google.com/drive/u/0/folders/18ImpGbdf3Kko5BtLPzVedffbnuE2IWOc) - link to design presentation
 
