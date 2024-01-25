@@ -27,7 +27,7 @@
 
 ### i - Test Plan
 - Created a test plan which was tailored to the product end users
-  - Referenced [prior usability testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan)
+  - Referenced RP002 [prior usability testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan)
   - Discussed Recruitment with Stakeholder
      - Recruited via HfLA Slack channel and outreach to friends and family
   - Research Plan: Usability Testing 2: [Study Plan - TDM](https://docs.google.com/document/d/1PpW7Kd_gpwmUaVTAcOjnWhpjQSD_ND5-J5qlEqlG7IA/edit) Internal testing within HfLA [Brainstorming Phase - can use for next round of testing]
