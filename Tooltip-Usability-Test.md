@@ -14,7 +14,6 @@
 4. [Interview Logistics](#4---Interview-Logistics)
    1. [Interview Materials](#i---Interview-Materials)
    2. [Tool Setup](#ii---Tool-Setup)
-   3. [UXRs Training](#iii---UXRs-Training)
 5. [Results](#5---Results)
    1. [Interview Records](#i---Interview-Records)
    2. [Data Analysis](#ii---Data-Analysis)
