@@ -54,7 +54,7 @@
 
 ### ii - Target Users
 - Utilized HfLA community to represent users for usability testing
- - link to Decision Record on how user group was chosen 
+  - link to Decision Record on how user group was chosen 
 
 ### iii - Sample Project Landing Pages
 #### Created landing page assets
