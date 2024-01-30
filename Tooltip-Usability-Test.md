@@ -72,8 +72,8 @@
 ### i - End Users 
 - Sent out [Slack messages](https://docs.google.com/document/d/1ScKC7WQkcdHAzSoMhA9p-7cajN0HafgL9xfyluhYHGA/edit#heading=h.m5cw4xjzmoaa) with a [recruitment form](https://docs.google.com/forms/d/17mLo83jXTKCyhdCeszglErYMD1ZUGw1QMGOj6UCKBEo/edit#responses) on HfLA slack channels for internal usability testing and received 11 responses from the HfLA community 
 - Contacted participants directly on slack to schedule and confirm testing session time
-- Organized scheduling and testing information on a [participant tracker](https://docs.google.com/spreadsheets/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit#gid=1190479513)
-  - Enrollment Log: contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status
+- Organized scheduling and testing information on a [participant tracker](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819)
+  - Full participant tracker in the PII drive contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status
 
 
 ## 4 - Interview Logistics
