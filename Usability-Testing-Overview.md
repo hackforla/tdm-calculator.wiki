@@ -25,6 +25,6 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 
 ### RP003: Tooltip Discoverability Usability Test
 - Date: April 14th - May 4th, 2023
-- UX lead: Anousha Shadrach
+- UX lead: Pranav Meda, Jill Armitage, and Anousha Shadrach
 - Details: [Tooltip Usability Test](Tooltip-Usability-Test)
 
