@@ -34,11 +34,10 @@
 - Created a test plan that was tailored to the product end users
   - Referenced [prior usability testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan)
   - Discussed Recruitment with Stakeholder
-    - Recruited via HfLA Slack channel and outreach to friends and family
-  - [Study Plan - TDM](https://docs.google.com/document/d/1PpW7Kd_gpwmUaVTAcOjnWhpjQSD_ND5-J5qlEqlG7IA/edit) - Internal testing within HfLA [Brainstorming Phase - can use for next round of testing]
+  - [Study Plan - TDM](https://docs.google.com/document/d/1PpW7Kd_gpwmUaVTAcOjnWhpjQSD_ND5-J5qlEqlG7IA/edit) [Brainstorming Phase - can use for next round of testing]
   - ~[Test Plan (depreciated) ](https://docs.google.com/document/d/1r8gj_tc7MYF1_qLgiappCu2WP9cQTe3ho5ohwaVltdY/edit)~ - team never created but the research was done anyway
   - [De-Identified Participant Tracker](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819)
-    - Full participant tracker stores in the PII drive. Contact research lead for access if needed. 
+    - Full participant tracker stored in the PII drive. Contact research lead for access if needed. 
     - [Participant Tracker Template](https://docs.google.com/spreadsheets/d/1Ye7jOaZ7_nDwAhX-P8H3NVzVdfJ7OOqB__dquHj6ikw/edit#gid=1710408819)
   - RP003 Research Plan - need to retro-actively create
 
@@ -55,6 +54,7 @@
 
 ### ii - Target Users
 #### Utilized HfLA community to represent users for usability testing
+- link to Decision Record on how user group was chosen 
 
 ### iii - Sample Project Landing Pages
 #### Created landing page assets
