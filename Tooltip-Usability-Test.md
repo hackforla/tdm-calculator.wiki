@@ -80,18 +80,18 @@
 ### i - Interview Materials
 - Referenced RP003 usability testing 2
 - [Script template for interviews](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829)
-  - Description: Interview Script and Template for 1:1 interviews including intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table. 
+  - Interview Script and Template for 1:1 interviews include intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table. 
 - [Background image for interviews](https://drive.google.com/drive/u/0/folders/1jUAOmxZxp_tBkiBFd1SIerIKlMtr1pWZ?ths=true) - zoom background image for UXR interview sessions
 
 ### ii - Tool Setup
-- Used the TDM-UX@Hackforla.org to setup the following tools
-  - Zoom: Used to conduct interviews by UXRs
-  - Google Calendar: sent out calendar invites
-  - Slack (provided by HfLA)
+- Used HfLA Slack channels for recruitment
+- Used the TDM-UX@Hackforla.org email address to set up the following tools:
+  - Zoom: used to conduct interviews by UXRs
+  - Google Calendar: used to send out calendar invites
 
 ### iii - UXRs Training 
 - No training was conducted specific to this round because training was smaller in scale, internal, and there were no new UXR volunteers.
-- Current UXRs reviewed [prior usability testing documentation ](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing and the tooltip usability testing.
+- Current UXRs reviewed [prior usability testing documentation (https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing and the tooltip usability testing.
 
 
 ## 5 - Results
