@@ -82,7 +82,6 @@
 - [Script template for interviews](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829)
   - Description: Interview Script and Template for 1:1 interviews including intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table. 
 - [Background image for interviews](https://drive.google.com/drive/u/0/folders/1jUAOmxZxp_tBkiBFd1SIerIKlMtr1pWZ?ths=true) - zoom background image for UXR interview sessions
-- [Enrollment Log:](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819) contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status
 
 ### ii - Tool Setup
 - Used the TDM-UX@Hackforla.org to setup the following tools
