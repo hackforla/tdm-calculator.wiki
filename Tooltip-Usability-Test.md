@@ -51,10 +51,6 @@
     - TDM Program Update
     - Current status of TDM Calculator
     - Resources from LADOT 
-  - Becomes future homepage for the HfLA TDM Calculator project
-    - Future state of the website will be an overview of the project detailing about HfLA's contributions
-    - The design will have to be reworked to make a clear distinction from the TDM calculator and our project which seeks to work on government calculators
-      - [Old design](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?node-id=3062%3A11962)
 
 
 ### ii - Target Users
