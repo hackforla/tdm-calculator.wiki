@@ -69,8 +69,8 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ## 3 - Recruitment
 ### i - End Users 
-- Sent out [Slack messages](https://docs.google.com/document/d/1ScKC7WQkcdHAzSoMhA9p-7cajN0HafgL9xfyluhYHGA/edit#heading=h.m5cw4xjzmoaa) with a [recruitment form](https://docs.google.com/forms/d/17mLo83jXTKCyhdCeszglErYMD1ZUGw1QMGOj6UCKBEo/edit#responses) on HfLA slack channels for internal usability testing and received 11 responses from the HfLA community 
-- Contacted participants directly on slack to schedule and confirm testing session time
+- Sent out [Slack messages](https://docs.google.com/document/d/1ScKC7WQkcdHAzSoMhA9p-7cajN0HafgL9xfyluhYHGA/edit#heading=h.m5cw4xjzmoaa) with a [recruitment form](https://docs.google.com/forms/d/17mLo83jXTKCyhdCeszglErYMD1ZUGw1QMGOj6UCKBEo/edit#responses) on HfLA Slack channels for internal usability testing and received 11 responses from the HfLA community 
+- Contacted participants directly on Slack to schedule and confirm testing session time
 - Organized scheduling and testing information on a [participant tracker](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819)
   - Full participant tracker in the PII drive contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status
 
@@ -86,7 +86,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 - Used HfLA Slack channels for recruitment
 - Used the TDM-UX@Hackforla.org email address to set up the following tools:
   - Zoom: used to conduct interviews by UXRs
-  - Google Calendar: used to send out calendar invites
+  - Google Calendar: used to send out calendar invites to participants
 
 ### iii - UXRs Training 
 - No training was conducted specific to this round because training was smaller in scale, internal, and there were no new UXR volunteers.
