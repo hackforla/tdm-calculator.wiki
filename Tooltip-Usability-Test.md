@@ -1,5 +1,4 @@
-**TBD: Short paragraph on goal and purpose of this usability testing.**
-
+The UXR Team learned during previous rounds of testing (RP001 and RP002) that users didn't notice tooltips and were confused about TDM calculator content. The UXR and design teams attempted to create solutions to this issue between RP001 and RP002 rounds of testing; however, users still struggled with identifying tooltips. Therefore, the UXR team determined that more focused testing on tooltip discoverability was needed to determine why this issue had not been resolved in the previous two rounds of testing.
 
 # Contents
 1. [Prerequisites](#1---Prerequisites)
