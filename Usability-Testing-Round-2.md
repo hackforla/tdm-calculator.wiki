@@ -136,7 +136,7 @@ Didn't end up recruit any volunteer... but prepared the materials **(TODO: ADD L
 ## 4 - Interview Logistics
 ### i - Interview Materials
 - ~[Steps](https://github.com/hackforla/tdm-calculator/issues/742) used in finalizing the draft~ referenced testing 1
-- Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide](): ADD LINK
+- Script Template for Interviews: [Template - TDM Calculator Usability Testing Discussion Guide]: ADD LINK
   - Description: Interview Script and Template for 1:1 interviews including intro, site testing, SUS scores and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews go.  A copy of this template is created for each interview and the link placed into the Usability Testing Session Table
 - [Background Image for interview](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view)
   - Description: Zoom background image for UXRs to use for interview sessions
