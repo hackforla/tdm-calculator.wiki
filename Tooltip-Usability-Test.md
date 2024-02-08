@@ -53,7 +53,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ### ii - Target Users
 - Utilized HfLA community to represent users for usability testing
-  - link to Decision Record on how user group was chosen 
+  - [RP003: DR: Issue #1219](https://docs.google.com/document/d/1i85k9M-iFr3F5iSUoHs4liNDbs--unJ6p-I628V0uas/edit) - link to Decision Record on how user group was chosen 
 
 ### iii - Sample Project Landing Pages
 - Created landing page assets
