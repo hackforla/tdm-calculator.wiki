@@ -28,7 +28,10 @@ Shaeeka Salauddin | UX Designer | linkedin.com/in/salauddins
 
 
 
-
+<br>
+<p>
+</p>
+<br>
 ### Former Team Members
 Name | Role | LinkedIn
 -- | -- | --
