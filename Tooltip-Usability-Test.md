@@ -32,8 +32,8 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 ### i - Test Plan
 - Created a test plan that was tailored to the product end users
   - Referenced [prior usability testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan)
-  - Discussed Recruitment with Stakeholder
     - [RP003: DR: Issue #1179](https://docs.google.com/document/d/1mLtlvxemQXj4zUqm5E3OIK88tQq3C0KMAwR6-Gu1t0M/edit) - Link to Decision Record
+  - Discussed Recruitment with Stakeholder
   - RP003 Research Plan - need to retro-actively create
     - [Study Plan - TDM](https://docs.google.com/document/d/1PpW7Kd_gpwmUaVTAcOjnWhpjQSD_ND5-J5qlEqlG7IA/edit) [Brainstorming Phase - can use for next round of testing]
   - ~[Test Plan (depreciated) ](https://docs.google.com/document/d/1r8gj_tc7MYF1_qLgiappCu2WP9cQTe3ho5ohwaVltdY/edit)~ - team never created but the research was done anyway
