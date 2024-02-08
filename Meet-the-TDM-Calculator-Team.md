@@ -27,6 +27,8 @@ Meenakshi Gangopadhyay | Product manager | linkedin.com/in/meenakshi-gangopadhya
 Shaeeka Salauddin | UX Designer | linkedin.com/in/salauddins
 
 
+
+
 ### Former Team Members
 Name | Role | LinkedIn
 -- | -- | --
