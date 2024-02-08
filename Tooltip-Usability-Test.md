@@ -42,7 +42,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ## 2 - Preparation
 ### i - Website Overview Page
-- Reused the [overview webpage](https://govcalc.org/) [webpage needs update], which presents the LA TDM Calculator project 
+- Reused the [overview webpage](https://govcalc.org/) [webpage needs update], which presents the TDM Calculator project 
   - Serves as a current landing page for user interviews in usability testing
   - Introduces LA TDM Calculator Project detailing about:
     - TDM and TDM Calculator
@@ -109,7 +109,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 - [Guide to Usability Testing](https://maze.co/guides/usability-testing/) - Beginner’s Guide to Usability Testing by Maze
 ### ii - Referenced Resources
 - [Dogfooding GitHub Issue](https://github.com/hackforla/tdm-calculator/issues/1219) - link to GitHub
-- [Previous Research](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview) - link to Github Wiki page
+- [Previous Research](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview) - link to GitHub Wiki page
 - [Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/)- link to Miro Board
 - Technology Guidelines 
 ### iii - Contact Us
