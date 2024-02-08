@@ -61,7 +61,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
   - Referenced [Sample test cases](https://docs.google.com/document/d/1yqLG-cOgrRUifaIPCbPXZwPpYpoW9W9OL44HBcFgCi4/edit) to determine sample project information
   - Created Landing page assets to use during user interviews. Text in both landing pages is the same, however the Green Boxes with the  “LA TDM Calculator Website” text on each page go to different versions of the calculator (UAT & Dev). Purpose of the two environments was to test the before and after with the same user, to see if the users from both groups had the same experience or if the changes led to easier discovery of the tooltips. 
     - [Landing Page - UAT](https://sites.google.com/d/18Ry16WLqigrN3VRB6gAqx8HXV6bHYgzA/p/1gh2Zl9qjHfqEKBZsOjScYlGeVLVAko9s/edit?pli=1)
-      - [Landing Page Before RP003 Testing Images](https://docs.google.com/presentation/d/1zJ120noXpV3qZSYhgPJzqqZP5A1oSUmEfNN4GwvydGA/edit#slide=id.p) to show the Before version
+      - [Landing Page Before RP003 Testing Images](https://docs.google.com/presentation/d/1zJ120noXpV3qZSYhgPJzqqZP5A1oSUmEfNN4GwvydGA/edit#slide=id.p)
     - [Landing Page - Dev](https://sites.google.com/d/196Mp-VdLmwGNEdDVKPfZMQ-Ryxe4iDVw/p/12JYley9IKpTg59PcEIvz9qIqJArGbIcR/edit) 
       - Get image of create project page from [[3-18-23] Tooltip Discoverability - Presentation Fina](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.g1f02d9ebf7e_0_9)l to show the After changes were made version
   - ~[Instruction Landing Pages](https://drive.google.com/drive/folders/1Aa8L2AxzEqspSzzrEGmSeYObgKpEaF6W) created for individual user tests~ - these are from Research #2
