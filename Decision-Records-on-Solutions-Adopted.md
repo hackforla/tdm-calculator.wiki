@@ -15,8 +15,9 @@ This page is part of the [Decision Record](https://github.com/hackforla/tdm-calc
 ```
 
 ## Records
-- [RP003: DR: Issue #1179](https://docs.google.com/document/d/1mLtlvxemQXj4zUqm5E3OIK88tQq3C0KMAwR6-Gu1t0M/edit)
-- [RP003: DR: Issue #1219](https://docs.google.com/document/d/1i85k9M-iFr3F5iSUoHs4liNDbs--unJ6p-I628V0uas/edit)
+- [RP003: Tooltip Discoverability Usability Test](https://github.com/hackforla/tdm-calculator/wiki/Tooltip-Usability-Test)
+  - [RP003: DR: Issue #1179](https://docs.google.com/document/d/1mLtlvxemQXj4zUqm5E3OIK88tQq3C0KMAwR6-Gu1t0M/edit)
+  - [RP003: DR: Issue #1219](https://docs.google.com/document/d/1i85k9M-iFr3F5iSUoHs4liNDbs--unJ6p-I628V0uas/edit)
 
 
 --- 
