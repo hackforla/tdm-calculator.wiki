@@ -46,7 +46,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 ### i - Website Overview Page
 - Reused the [overview webpage](https://govcalc.org/) [webpage needs update], which presents the TDM Calculator project 
   - Serves as a current landing page for user interviews in usability testing
-  - Introduces LA TDM Calculator Project detailing about:
+  - Introduces LA TDM Calculator Project with details about:
     - TDM and TDM Calculator
     - TDM Program Update
     - Current status of TDM Calculator
@@ -59,8 +59,8 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ### iii - Sample Project Landing Pages
 - Created landing page assets
-  - Referenced landing page content from [previous research](https://drive.google.com/drive/folders/1Aa8L2AxzEqspSzzrEGmSeYObgKpEaF6W) **- may need to create blank landing page to link to, current link leads to non- de-identified instruction pages for RP002**
-  - Referenced [sample test cases](https://docs.google.com/document/d/1yqLG-cOgrRUifaIPCbPXZwPpYpoW9W9OL44HBcFgCi4/edit) to determine sample project information
+  - Referenced landing page content from [previous research](https://drive.google.com/drive/folders/1Aa8L2AxzEqspSzzrEGmSeYObgKpEaF6W) **- may need to create blank landing page to link to, current link leads to non- de-identified instruction pages for RP002**. 
+  - Referenced [sample test cases](https://docs.google.com/document/d/1yqLG-cOgrRUifaIPCbPXZwPpYpoW9W9OL44HBcFgCi4/edit) to determine sample project information. 
   - Reused landing page assets from RP002 to use during user interviews. Text in both landing pages is the same, however the Green Boxes with the  “LA TDM Calculator Website” text on each page go to different versions of the calculator (UAT & Dev). Purpose of the two environments was to test the before and after with the same user, to see if the users from both groups had the same experience or if the changes led to easier discovery of the tooltips. 
     - [Landing Page - UAT](https://sites.google.com/d/18Ry16WLqigrN3VRB6gAqx8HXV6bHYgzA/p/1gh2Zl9qjHfqEKBZsOjScYlGeVLVAko9s/edit?pli=1)
       - [Landing Page Images: Before RP003 Testing](https://docs.google.com/presentation/d/1zJ120noXpV3qZSYhgPJzqqZP5A1oSUmEfNN4GwvydGA/edit#slide=id.p)
@@ -70,10 +70,10 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ## 3 - Recruitment
 ### i - End Users 
-- Sent out [Slack messages](https://docs.google.com/document/d/1ScKC7WQkcdHAzSoMhA9p-7cajN0HafgL9xfyluhYHGA/edit#heading=h.m5cw4xjzmoaa) with a [recruitment form](https://docs.google.com/forms/d/17mLo83jXTKCyhdCeszglErYMD1ZUGw1QMGOj6UCKBEo/edit#responses) on HfLA Slack channels for internal usability testing and received 11 responses from the HfLA community 
-- Contacted participants directly on Slack to schedule and confirm testing session time
-- Organized scheduling and testing information on a [TDM Tooltip Discoverability Participant Tracker De-Identified ](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819)
-  - Full participant tracker in the PII drive contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status
+- Sent out [Slack messages](https://docs.google.com/document/d/1ScKC7WQkcdHAzSoMhA9p-7cajN0HafgL9xfyluhYHGA/edit#heading=h.m5cw4xjzmoaa) with a [recruitment form](https://docs.google.com/forms/d/17mLo83jXTKCyhdCeszglErYMD1ZUGw1QMGOj6UCKBEo/edit#responses) on HfLA Slack channels for internal usability testing and received 11 responses from the HfLA community. 
+- Contacted participants directly on Slack to schedule and confirm testing session time.
+- Organized scheduling and testing information on a [TDM Tooltip Discoverability Participant Tracker De-Identified ](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819).
+  - Full participant tracker in the PII drive contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status.
 
 
 ## 4 - Interview Logistics
