@@ -59,7 +59,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ### iii - Sample Project Landing Pages
 - Created landing page assets
-  - Referenced Landing page content from [previous research](https://drive.google.com/drive/folders/1Aa8L2AxzEqspSzzrEGmSeYObgKpEaF6W)
+  - Referenced landing page content from [previous research](https://drive.google.com/drive/folders/1Aa8L2AxzEqspSzzrEGmSeYObgKpEaF6W)
   - Referenced [Sample test cases](https://docs.google.com/document/d/1yqLG-cOgrRUifaIPCbPXZwPpYpoW9W9OL44HBcFgCi4/edit) to determine sample project information
   - Created Landing page assets to use during user interviews. Text in both landing pages is the same, however the Green Boxes with the  “LA TDM Calculator Website” text on each page go to different versions of the calculator (UAT & Dev). Purpose of the two environments was to test the before and after with the same user, to see if the users from both groups had the same experience or if the changes led to easier discovery of the tooltips. 
     - [Landing Page - UAT](https://sites.google.com/d/18Ry16WLqigrN3VRB6gAqx8HXV6bHYgzA/p/1gh2Zl9qjHfqEKBZsOjScYlGeVLVAko9s/edit?pli=1)
