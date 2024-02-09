@@ -78,7 +78,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ## 4 - Interview Logistics
 ### i - Interview Materials
-- Referenced RP002 - Usability Testing 2.
+- Referenced [RP002: Usability Test #2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2).
 - [Script template for interviews](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829).
   - Interview script and template for 1:1 interviews include intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table. 
 - [Background image for interviews](https://docs.google.com/presentation/d/1Q0v4Nwj82IuGrpW2OS-UxFzse4wpoph5qr_Y4Hk6X0E/edit#slide=id.gd0972539ea_0_1) - zoom background image for UXR interview sessions.
