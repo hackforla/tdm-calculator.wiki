@@ -65,7 +65,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
     - [Landing Page - UAT](https://sites.google.com/d/18Ry16WLqigrN3VRB6gAqx8HXV6bHYgzA/p/1gh2Zl9qjHfqEKBZsOjScYlGeVLVAko9s/edit?pli=1).
       - [Landing Page Images: Before RP003 Testing](https://docs.google.com/presentation/d/1zJ120noXpV3qZSYhgPJzqqZP5A1oSUmEfNN4GwvydGA/edit#slide=id.p).
     - [Landing Page - Dev](https://sites.google.com/d/196Mp-VdLmwGNEdDVKPfZMQ-Ryxe4iDVw/p/12JYley9IKpTg59PcEIvz9qIqJArGbIcR/edit). 
-      - Get image of create project page from [[3-18-23] Tooltip Discoverability - Presentation Fina](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.g1f02d9ebf7e_0_9)l to show the After changes were made version.
+      - [Landing Page Images: After RP003 Testing](https://docs.google.com/presentation/d/1RXXA71othlsZL8UNlmo1pDUC-8FDNYTb8Xdk_C8DvJ4/edit#slide=id.g26727b1b759_0_5)
 
 
 ## 3 - Recruitment
