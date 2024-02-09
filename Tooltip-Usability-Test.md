@@ -31,7 +31,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ### i - Test Plan
 - Created a test plan that was tailored to the product end users.
-  - Referenced [prior usability testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan)
+  - Referenced [prior usability testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan).
     - [RP003: DR: Issue #1179](https://docs.google.com/document/d/1mLtlvxemQXj4zUqm5E3OIK88tQq3C0KMAwR6-Gu1t0M/edit) - Link to Decision Record.
   - Discussed Recruitment with Stakeholder.
   - [TDM: RP003 Tooltip Discoverability Research Plan](https://docs.google.com/document/d/1VTJnYr4C--v2zKEHkSww_-oc07JTg4P0VkiV1jTauGQ/edit).
