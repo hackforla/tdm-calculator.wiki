@@ -36,7 +36,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
   - Discussed Recruitment with Stakeholder.
   - [TDM: RP003 Tooltip Discoverability Research Plan](https://docs.google.com/document/d/1VTJnYr4C--v2zKEHkSww_-oc07JTg4P0VkiV1jTauGQ/edit).
     - [RP003: Brainstorming Phase - TDM](https://docs.google.com/document/d/1PpW7Kd_gpwmUaVTAcOjnWhpjQSD_ND5-J5qlEqlG7IA/edit) - can use for next round of testing.
-  - ~[Test Plan (depreciated) ](https://docs.google.com/document/d/1r8gj_tc7MYF1_qLgiappCu2WP9cQTe3ho5ohwaVltdY/edit)~ - team never created but the research was done anyway.
+    - ~[Test Plan (depreciated) ](https://docs.google.com/document/d/1r8gj_tc7MYF1_qLgiappCu2WP9cQTe3ho5ohwaVltdY/edit)~ - team never created but the research was done anyway.
   - [De-Identified Participant Tracker](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819).
     - Full participant tracker stored in the PII drive. Contact research lead for access if needed. 
     - [Participant Tracker Template](https://docs.google.com/spreadsheets/d/1Ye7jOaZ7_nDwAhX-P8H3NVzVdfJ7OOqB__dquHj6ikw/edit#gid=1710408819).
