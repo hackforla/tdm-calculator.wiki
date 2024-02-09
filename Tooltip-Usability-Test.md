@@ -66,7 +66,6 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
       - [Landing Page Images: Before RP003 Testing](https://docs.google.com/presentation/d/1zJ120noXpV3qZSYhgPJzqqZP5A1oSUmEfNN4GwvydGA/edit#slide=id.p)
     - [Landing Page - Dev](https://sites.google.com/d/196Mp-VdLmwGNEdDVKPfZMQ-Ryxe4iDVw/p/12JYley9IKpTg59PcEIvz9qIqJArGbIcR/edit) 
       - Get image of create project page from [[3-18-23] Tooltip Discoverability - Presentation Fina](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.g1f02d9ebf7e_0_9)l to show the After changes were made version
-  - ~[Instruction Landing Pages](https://drive.google.com/drive/folders/1Aa8L2AxzEqspSzzrEGmSeYObgKpEaF6W) created for individual user tests~ - these are from Research #2
 
 
 ## 3 - Recruitment
