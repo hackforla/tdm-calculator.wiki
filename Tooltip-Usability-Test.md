@@ -87,7 +87,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ### iii - UXRs Training 
 - No training was conducted specific to this round because training was smaller in scale, internal, and there were no new UXR volunteers.
-- UXRs reviewed [prior usability testing documentation](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz) to ensure consistency between previous testing and the tooltip usability testing.
+- UXR training reviewed [prior usability testing documentation](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz) to ensure consistency between previous testing and the tooltip usability testing.
 
 
 ## 5 - Results
