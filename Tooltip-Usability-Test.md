@@ -31,12 +31,12 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ### i - Test Plan
 - Created a test plan that was tailored to the product end users.
-  - Referenced [RP002: Usability Test #2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan).
+  - Referenced [prior usability testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan).
     - [RP003: DR: Issue #1179](https://docs.google.com/document/d/1mLtlvxemQXj4zUqm5E3OIK88tQq3C0KMAwR6-Gu1t0M/edit) - Link to Decision Record.
   - Discussed Recruitment with Stakeholder.
   - [TDM: RP003 Tooltip Discoverability Research Plan](https://docs.google.com/document/d/1VTJnYr4C--v2zKEHkSww_-oc07JTg4P0VkiV1jTauGQ/edit).
     - [RP003: Brainstorming Phase - TDM](https://docs.google.com/document/d/1PpW7Kd_gpwmUaVTAcOjnWhpjQSD_ND5-J5qlEqlG7IA/edit) - can use for next round of testing.
-    - ~[Test Plan (depreciated) ](https://docs.google.com/document/d/1r8gj_tc7MYF1_qLgiappCu2WP9cQTe3ho5ohwaVltdY/edit)~ - team never created but the research was done anyway.
+  - ~[Test Plan (depreciated) ](https://docs.google.com/document/d/1r8gj_tc7MYF1_qLgiappCu2WP9cQTe3ho5ohwaVltdY/edit)~ - team never created but the research was done anyway.
   - [De-Identified Participant Tracker](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819).
     - Full participant tracker stored in the PII drive. Contact research lead for access if needed. 
     - [Participant Tracker Template](https://docs.google.com/spreadsheets/d/1Ye7jOaZ7_nDwAhX-P8H3NVzVdfJ7OOqB__dquHj6ikw/edit#gid=1710408819).
@@ -65,7 +65,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
     - [Landing Page - UAT](https://sites.google.com/d/18Ry16WLqigrN3VRB6gAqx8HXV6bHYgzA/p/1gh2Zl9qjHfqEKBZsOjScYlGeVLVAko9s/edit?pli=1).
       - [Landing Page Images: Before RP003 Testing](https://docs.google.com/presentation/d/1zJ120noXpV3qZSYhgPJzqqZP5A1oSUmEfNN4GwvydGA/edit#slide=id.p).
     - [Landing Page - Dev](https://sites.google.com/d/196Mp-VdLmwGNEdDVKPfZMQ-Ryxe4iDVw/p/12JYley9IKpTg59PcEIvz9qIqJArGbIcR/edit). 
-      - [Landing Page Images: After RP003 Testing](https://docs.google.com/presentation/d/1RXXA71othlsZL8UNlmo1pDUC-8FDNYTb8Xdk_C8DvJ4/edit#slide=id.g26727b1b759_0_5)
+      - Get image of create project page from [[3-18-23] Tooltip Discoverability - Presentation Fina](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.g1f02d9ebf7e_0_9)l to show the After changes were made version.
 
 
 ## 3 - Recruitment
@@ -78,10 +78,10 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ## 4 - Interview Logistics
 ### i - Interview Materials
-- Referenced [RP002: Usability Test #2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2).
+- Referenced RP002 - Usability Testing 2.
 - [Script template for interviews](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829).
   - Interview script and template for 1:1 interviews include intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table. 
-- [Background image for interviews](https://docs.google.com/presentation/d/1Q0v4Nwj82IuGrpW2OS-UxFzse4wpoph5qr_Y4Hk6X0E/edit#slide=id.gd0972539ea_0_1) - zoom background image for UXR interview sessions.
+- [Background image for interviews](https://drive.google.com/drive/u/0/folders/1jUAOmxZxp_tBkiBFd1SIerIKlMtr1pWZ?ths=true) - zoom background image for UXR interview sessions.
 
 ### ii - Tool Setup
 - Used HfLA Slack channels for recruitment.
