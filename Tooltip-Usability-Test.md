@@ -31,14 +31,12 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ### i - Test Plan
 - Created a test plan that was tailored to the product end users.
-  - Referenced [RP002: Usability Test #2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan).
-    - [RP003: DR: Issue #1179](https://docs.google.com/document/d/1mLtlvxemQXj4zUqm5E3OIK88tQq3C0KMAwR6-Gu1t0M/edit) - Link to Decision Record.
-  - Discussed Recruitment with Stakeholder.
   - [TDM: RP003 Tooltip Discoverability Research Plan](https://docs.google.com/document/d/1VTJnYr4C--v2zKEHkSww_-oc07JTg4P0VkiV1jTauGQ/edit).
+    - Referenced [RP002: Usability Test #2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan).
+      - [RP003: DR: Issue #1179](https://docs.google.com/document/d/1mLtlvxemQXj4zUqm5E3OIK88tQq3C0KMAwR6-Gu1t0M/edit) - Link to Decision Record.
+    - Discussed Recruitment with Stakeholder.
     - [RP003: Brainstorming Phase - TDM](https://docs.google.com/document/d/1PpW7Kd_gpwmUaVTAcOjnWhpjQSD_ND5-J5qlEqlG7IA/edit) - can use for next round of testing.
-  - ~[Test Plan (depreciated) ](https://docs.google.com/document/d/1r8gj_tc7MYF1_qLgiappCu2WP9cQTe3ho5ohwaVltdY/edit)~ - team never created but the research was done anyway.
-  - [De-Identified Participant Tracker](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819).
-    - Full participant tracker stored in the PII drive. Contact research lead for access if needed. 
+    - ~[Test Plan (depreciated) ](https://docs.google.com/document/d/1r8gj_tc7MYF1_qLgiappCu2WP9cQTe3ho5ohwaVltdY/edit)~ - team never created but the research was done anyway.
     - [Participant Tracker Template](https://docs.google.com/spreadsheets/d/1Ye7jOaZ7_nDwAhX-P8H3NVzVdfJ7OOqB__dquHj6ikw/edit#gid=1710408819).
 
 
@@ -73,7 +71,8 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 - Sent out [Slack messages](https://docs.google.com/document/d/1ScKC7WQkcdHAzSoMhA9p-7cajN0HafgL9xfyluhYHGA/edit#heading=h.m5cw4xjzmoaa) with a [recruitment form](https://docs.google.com/forms/d/17mLo83jXTKCyhdCeszglErYMD1ZUGw1QMGOj6UCKBEo/edit#responses) on HfLA Slack channels for internal usability testing and received 11 responses from the HfLA community. 
 - Contacted participants directly on Slack to schedule and confirm testing session time.
 - Organized scheduling and testing information on a [TDM Tooltip Discoverability Participant Tracker De-Identified ](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819).
-  - Full participant tracker in the PII drive contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status.
+  -[De-Identified Participant Tracker](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819).
+    - Full participant tracker in the PII drive contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status. Contact research lead for access if needed.
 
 
 ## 4 - Interview Logistics
