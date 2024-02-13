@@ -77,13 +77,13 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 - Referenced [RP002 - Usability Testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2).
 - [Script template for interviews](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829).
   - Interview script and template for 1:1 interviews include intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table. 
-- [Background image for interviews](https://drive.google.com/drive/u/0/folders/1jUAOmxZxp_tBkiBFd1SIerIKlMtr1pWZ?ths=true) - zoom background image for UXR interview sessions.
+- [Background image for interviews](https://drive.google.com/drive/u/0/folders/1jUAOmxZxp_tBkiBFd1SIerIKlMtr1pWZ?ths=true) - Zoom background image for UXR interview sessions.
 
 ### ii - Tool Setup
 - Used HfLA Slack channels for recruitment.
-- Used the TDM-UX@Hackforla.org email address to set up the following tools:
-  - Zoom: used to conduct interviews by UXRs.
-  - Google Calendar: used to send out calendar invites to participants.
+- Used the TDM-UX@Hackforla.org email address to send out calendar invites to participants via Google Calendar. 
+- Used Hack for LA Zoom account to conduct interviews.
+
 
 ### iii - UXRs Training 
 - No training was conducted specific to this round because training was smaller in scale, internal, and there were no new UXR volunteers.
