@@ -108,7 +108,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 ### ii - Referenced Resources
 - [Dogfooding GitHub Issue](https://github.com/hackforla/tdm-calculator/issues/1219) - link to GitHub.
 - [Previous Research](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview) - link to GitHub Wiki page.
-- [Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/)- link to Miro Board.
+- Analyzed data on [Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/)- link to Miro Board.
 - Technology Guidelines. 
 ### iii - Contact Us
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G).
