@@ -109,7 +109,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 - [Previous Research](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview) - link to GitHub Wiki page.
 - [Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/)- link to Miro Board.
 - Technology Guidelines. 
-- [Decision Records](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted)
+- [Decision Records](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
 ### iii - Contact Us
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G).
 
