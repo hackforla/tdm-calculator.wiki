@@ -97,7 +97,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 - Coded participant responses using [RP003: Interview Coding & Analysis](https://docs.google.com/spreadsheets/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit#gid=1190479513).
 - Utilized Miro Board to analyze data:
    - Created affinity diagrams to further decode interviews for analysis purposes.
-   - Created [RP003: Tooltip Testing Miro Board Quick Impressions ](https://drive.google.com/file/d/1iec-soKbKxTTBz79PyXsbAwm25Ur6wRJ/view?usp=sharing).
+   - Created [RP003: Tooltip Testing Miro Board Quick Impressions ](https://drive.google.com/file/d/1iec-soKbKxTTBz79PyXsbAwm25Ur6wRJ/view?usp=sharing) to synthesize and document initial coded participant responses.
  
 - [Identified Issues](https://docs.google.com/spreadsheets/d/1zFDBqbskpOWHk3dhgYP0TiLp0Yy5wyuxfJeGQBdUjs8/edit#gid=898344401) - link to Issue Tracker.
 ### iii - Findings
