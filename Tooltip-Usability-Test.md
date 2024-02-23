@@ -95,7 +95,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 - [Interview Records](https://drive.google.com/drive/u/0/folders/1m0X7ONBl0GdKDY8Ebzdi6107VtDg-N6u?ths=true) - interview recordings are in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
 - Coded participant responses using [RP003: Interview Coding & Analysis](https://docs.google.com/spreadsheets/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit#gid=1190479513).
-- Created affinity map utilizing [Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/).
+- Created affinity map utilizing [RP003: Tooltip Testing Miro Board Quick Impressions ](https://drive.google.com/drive/folders/1-6aYPZdDj-Yg4INbA56us9iwP8zWExQe).
 - [Identified Issues](https://docs.google.com/spreadsheets/d/1zFDBqbskpOWHk3dhgYP0TiLp0Yy5wyuxfJeGQBdUjs8/edit#gid=898344401) - link to Issue Tracker.
 ### iii - Findings
 - [Finding Report](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.p) - link to stakeholder report.
