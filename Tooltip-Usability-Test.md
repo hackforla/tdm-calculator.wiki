@@ -98,9 +98,9 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
    - Created affinity diagrams to further code interview responses for analysis purposes.
    - Created [RP003: Tooltip Testing Miro Board Quick Impressions ](https://drive.google.com/file/d/1iec-soKbKxTTBz79PyXsbAwm25Ur6wRJ/view?usp=sharing) to synthesize and document initial findings from the coded participant responses.
  
-- Created an [Identified Issues](https://docs.google.com/spreadsheets/d/1zFDBqbskpOWHk3dhgYP0TiLp0Yy5wyuxfJeGQBdUjs8/edit#gid=898344401) spreadsheet to prioritize the issues. 
+- Created the [RP003: Identified Issues](https://docs.google.com/spreadsheets/d/1zFDBqbskpOWHk3dhgYP0TiLp0Yy5wyuxfJeGQBdUjs8/edit#gid=898344401) spreadsheet to assess the impact level of the issues that arose during testing. 
 ### iii - Findings
-- Created a [Findings Report](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.p) to present to stakeholders. 
+- Created the [PR003: Findings Report](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.p) to present to stakeholders. 
   - [Proposed solution](https://drive.google.com/drive/u/0/folders/18ImpGbdf3Kko5BtLPzVedffbnuE2IWOc) - link to design presentation.
 
 
