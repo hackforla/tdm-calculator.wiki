@@ -1,7 +1,7 @@
 This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
 
 #### Issue 
-Issue #1219 - user test for tooltip discoverability
+- [Issue #1219 - user test for tooltip discoverability](https://github.com/hackforla/tdm-calculator/issues/1219)
 #### Problem Statement
 Determining who to recruit for the tooltip discoverability testing 
 #### Potential Solution
