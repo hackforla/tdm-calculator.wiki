@@ -75,9 +75,9 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 ## 4 - Interview Logistics
 ### i - Interview Materials
 - Referenced prior usability testing [RP002 - Usability Testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2).
-- [Script template for interviews](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829).
+- Created [Script template for interviews](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829).
   - Interview script and template for 1:1 interviews include intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table. 
-- [Background image for interviews](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) - Zoom background image for UXR interview sessions.
+- Used the TDM [Background image for interviews](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session. 
 
 ### ii - Tool Setup
 - Used HfLA Slack channels for recruitment.
@@ -86,22 +86,21 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 
 ### iii - UXRs Training 
-- No training was conducted specific to this round because training was smaller in scale, internal, and there were no new UXR volunteers.
 - UXR leads reviewed [prior usability testing documentation](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit?usp=sharing) to ensure consistency between previous testing procedures and the tooltip usability testing.
-
+- No training was conducted specific to this round because training was smaller in scale, internal, and there were no new UXR volunteers.
 
 ## 5 - Results
 ### i - Interview Records
-- [Interview Records](https://drive.google.com/drive/u/0/folders/1m0X7ONBl0GdKDY8Ebzdi6107VtDg-N6u?ths=true) - interview recordings are in the PII drive. Contact research lead for access if needed. 
+- Saved [interview records](https://drive.google.com/drive/u/0/folders/1m0X7ONBl0GdKDY8Ebzdi6107VtDg-N6u?ths=true) in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
 - Coded participant responses using [RP003: Interview Coding & Analysis](https://docs.google.com/spreadsheets/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit#gid=1190479513).
 - Utilized Miro Board to analyze data:
    - Created affinity diagrams to further code interview responses for analysis purposes.
    - Created [RP003: Tooltip Testing Miro Board Quick Impressions ](https://drive.google.com/file/d/1iec-soKbKxTTBz79PyXsbAwm25Ur6wRJ/view?usp=sharing) to synthesize and document initial findings from the coded participant responses.
  
-- [Identified Issues](https://docs.google.com/spreadsheets/d/1zFDBqbskpOWHk3dhgYP0TiLp0Yy5wyuxfJeGQBdUjs8/edit#gid=898344401) - link to Issue Tracker.
+- Created an [Identified Issues](https://docs.google.com/spreadsheets/d/1zFDBqbskpOWHk3dhgYP0TiLp0Yy5wyuxfJeGQBdUjs8/edit#gid=898344401) spreadsheet to prioritize the issues. 
 ### iii - Findings
-- [Finding Report](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.p) - link to stakeholder report.
+- Created a [Findings Report](https://docs.google.com/presentation/d/1frCKnFvf-q5EioQ8-8vdH1cbwpidTLf3I7jrTbeMaxU/edit#slide=id.p) to present to stakeholders. 
   - [Proposed solution](https://drive.google.com/drive/u/0/folders/18ImpGbdf3Kko5BtLPzVedffbnuE2IWOc) - link to design presentation.
 
 
