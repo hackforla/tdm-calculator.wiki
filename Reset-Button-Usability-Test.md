@@ -47,9 +47,7 @@
 
 
 ### ii - Tool Setup
-- Used HfLA Slack channels for recruitment.
-- Used the TDM-UX@&#65279;Hackforla.org email address to send out calendar invites to participants via Google Calendar. 
-- Used HfLA Zoom account to conduct interviews.
+
 
 
 ### iii - UXRs Training 
