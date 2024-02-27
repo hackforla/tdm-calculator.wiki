@@ -2,8 +2,8 @@ Decision Records:
 This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
 
 #### Issue 
-Original Issue: Issue #1179 - users didn’t notice tooltips
-Other resulting issue: Issue #1219 - user test for tooltip discoverability
+- Original Issue: [Issue #1179 - users didn’t notice tooltips](https://github.com/hackforla/tdm-calculator/issues/1179)
+- Other resulting issue: [Issue #1219 - user test for tooltip discoverability](https://github.com/hackforla/tdm-calculator/issues/1219)
 #### Problem Statement
 Tooltip is not visible to users as discovered in previous two rounds of testing. The UXR team and Design Team attempted to create solutions to this issue between rounds of testing however users still struggled with identifying tooltips.Therefore, the UXR team determined that a more focused testing on Tooltip discoverability is needed to determine why this issue has not been resolved in the previous two rounds of testing. 
 Find issue in github to reference
