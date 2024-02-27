@@ -75,7 +75,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 ## 4 - Interview Logistics
 ### i - Interview Materials
 - Referenced prior usability testing [RP002 - Usability Testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2).
-- Created [Script template for interviews](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829).
+- Created [script template for interviews](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829).
   - Interview script and template for 1:1 interviews include intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table. 
 - Used the TDM [background image for interviews](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session. 
 
@@ -93,7 +93,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 ### i - Interview Records
 - Saved [interview records](https://drive.google.com/drive/u/0/folders/1m0X7ONBl0GdKDY8Ebzdi6107VtDg-N6u?ths=true) in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
-- Coded participant responses using [RP003: Interview Coding & Analysis](https://docs.google.com/spreadsheets/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit#gid=1190479513).
+- Coded participant responses using [RP003: Interview Coding & Analysis](https://docs.google.com/spreadsheets/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit#gid=1190479513) spreadsheet.
 - Utilized Miro Board to analyze data:
    - Created affinity diagrams to further code interview responses for analysis purposes.
    - Created [RP003: Tooltip Testing Miro Board Quick Impressions ](https://drive.google.com/file/d/1iec-soKbKxTTBz79PyXsbAwm25Ur6wRJ/view?usp=sharing) to synthesize and document initial findings from the coded participant responses.
