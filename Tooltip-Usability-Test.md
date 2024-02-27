@@ -81,7 +81,7 @@ The UXR Team learned during previous rounds of testing (RP001 and RP002) that us
 
 ### ii - Tool Setup
 - Used HfLA Slack channels for recruitment.
-- Used the TDM-UX@Hackforla.org email address to send out calendar invites to participants via Google Calendar. 
+- Used the TDM-UX@&#65279;Hackforla.org email address to send out calendar invites to participants via Google Calendar. 
 - Used HfLA Zoom account to conduct interviews.
 
 
