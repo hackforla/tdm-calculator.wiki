@@ -31,4 +31,4 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 ### RP004: Reset Button Usability Test
 - Date: January 25th - 
 - UX lead: Melissa Perry and Abby Rivard
-- Details: [Tooltip Usability Test](Tooltip-Usability-Test)
+- Details: [Reset Button Usability Test](Reset-Button-Usability-Test)
