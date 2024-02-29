@@ -109,8 +109,8 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
 - [Guide to Usability Testing](https://maze.co/guides/usability-testing/) - Beginner’s Guide to Usability Testing by Maze.
 ### ii - Referenced Resources
 - [GitHub Issue #1219 - user test for tooltip discoverability](https://github.com/hackforla/tdm-calculator/issues/1219)
-- [GitHub Wiki page for Previous Research](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview) - link to GitHub Wiki page.
-- [Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/)- link to Miro Board.
+- [GitHub Wiki page for all prior TDM Calculator usability testing](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview)
+- [Usability Testing Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/)
 - Technology Guidelines. 
 - [Decision Records](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
 ### iii - Contact Us
