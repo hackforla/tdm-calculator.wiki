@@ -86,7 +86,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
 
 
 ### iii - UXRs Training 
-- UXR leads reviewed [RP002: TDM UXR Team Lead Responsibilities for Usability Testing] document (https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit?usp=sharing) to ensure consistency between previous testing procedures and the tooltip usability testing.
+- UXR leads reviewed [RP002: TDM UXR Team Lead Responsibilities for Usability Testing] document(https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit?usp=sharing) to ensure consistency between previous testing procedures and the tooltip usability testing.
 - No training was conducted specific to this round because training was smaller in scale, internal, and there were no new UXR volunteers.
 
 ## 5 - Results
