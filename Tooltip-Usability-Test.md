@@ -50,7 +50,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
 
 ### ii - Target Users
 - Utilized HfLA community to represent users for usability testing.
-  - [RP003: DR: Issue #1219](https://docs.google.com/document/d/1i85k9M-iFr3F5iSUoHs4liNDbs--unJ6p-I628V0uas/edit) - link to Decision Record on how user group was chosen.
+  - [DR: Determining who to recruit for the tooltip discoverability testing](https://github.com/hackforla/tdm-calculator/wiki/DR:-Determining-who-to-recruit-for-the-tooltip-discoverability-testing) - link to Decision Record on how user group was chosen.
 
 ### iii - Sample Project Landing Pages
 - Created landing page assets.
