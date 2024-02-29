@@ -106,7 +106,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
 
 ## 6 - Additional Resources
 ### i - Guide to Usability Testing
-- [Guide to Usability Testing](https://maze.co/guides/usability-testing/) - Beginner’s Guide to Usability Testing by Maze.
+- [Beginner's Guide to Usability Testing by Maze](https://maze.co/guides/usability-testing/)
 ### ii - Referenced Resources
 - [GitHub Issue #1219 - user test for tooltip discoverability](https://github.com/hackforla/tdm-calculator/issues/1219)
 - [GitHub Wiki page for all prior TDM Calculator usability testing](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview)
