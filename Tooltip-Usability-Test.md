@@ -111,7 +111,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
 - [GitHub Issue #1219 - user test for tooltip discoverability](https://github.com/hackforla/tdm-calculator/issues/1219)
 - [GitHub Wiki page for all prior TDM Calculator usability testing](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview)
 - [Usability Testing Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/)
-- Technology Guidelines. 
+- Technology Guidelines
 - [Decision Records](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
 ### iii - Contact Us
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G).
