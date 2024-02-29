@@ -108,7 +108,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
 ### i - Guide to Usability Testing
 - [Guide to Usability Testing](https://maze.co/guides/usability-testing/) - Beginner’s Guide to Usability Testing by Maze.
 ### ii - Referenced Resources
-- [Dogfooding GitHub Issue](https://github.com/hackforla/tdm-calculator/issues/1219) - link to GitHub.
+- [Dogfooding GitHub Issue #1219](https://github.com/hackforla/tdm-calculator/issues/1219)
 - [Previous Research](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview) - link to GitHub Wiki page.
 - [Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/)- link to Miro Board.
 - Technology Guidelines. 
