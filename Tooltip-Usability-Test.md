@@ -33,7 +33,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
   - [TDM: RP003 Tooltip Discoverability Research Plan](https://docs.google.com/document/d/1VTJnYr4C--v2zKEHkSww_-oc07JTg4P0VkiV1jTauGQ/edit).  
     - Referenced prior usability test [RP002: Usability Test #2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan) to reuse and update relevant testing materials and tools. 
     - Discussed recruitment with stakeholder.
-    - Conducted [RP003: Brainstorming Phase - TDM](https://docs.google.com/document/d/1PpW7Kd_gpwmUaVTAcOjnWhpjQSD_ND5-J5qlEqlG7IA/edit) - can use for next round of testing.
+    - Conducted [RP003: Brainstorming Phase - TDM](https://docs.google.com/document/d/1PpW7Kd_gpwmUaVTAcOjnWhpjQSD_ND5-J5qlEqlG7IA/edit)
     - Created [RP003: Participant Tracker Template](https://docs.google.com/spreadsheets/d/1Ye7jOaZ7_nDwAhX-P8H3NVzVdfJ7OOqB__dquHj6ikw/edit#gid=1710408819).
 
 
