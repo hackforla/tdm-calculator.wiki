@@ -29,7 +29,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
 ## 1 - Prerequisites
 
 ### i - Test Plan
-- Created a test plan in response to [DR: Enhanced tooltip discoverability testing needed to assess current design limitations](https://github.com/hackforla/tdm-calculator/wiki/DR:-More-focused-testing-on-tooltip-discoverability-is-needed-to-determine-why-previous-design-iterations-did-not-resolve-this-issue).
+- Created a test plan in response to [DR: Enhanced tooltip discoverability testing needed to assess current design limitations](https://github.com/hackforla/tdm-calculator/wiki/DR:-Enhanced-tooltip-discoverability-testing-needed-to-assess-current-design-limitations).
   - [TDM: RP003 Tooltip Discoverability Research Plan](https://docs.google.com/document/d/1VTJnYr4C--v2zKEHkSww_-oc07JTg4P0VkiV1jTauGQ/edit).  
     - Referenced prior usability test [RP002: Usability Test #2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan) to reuse and update relevant testing materials and tools. 
     - Discussed recruitment with stakeholder.
