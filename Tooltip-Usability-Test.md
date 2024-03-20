@@ -12,7 +12,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
 4. [Interview Logistics](#4---Interview-Logistics)
    1. [Interview Materials](#i---Interview-Materials)
    2. [Tool Setup](#ii---Tool-Setup)
-   3. [UXR Training](#iii---UXR-Training)
+   3. [UXRs Training](#iii---UXRs-Training)
 5. [Results](#5---Results)
    1. [Interview Records](#i---Interview-Records)
    2. [Data Analysis](#ii---Data-Analysis)
