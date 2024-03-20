@@ -18,7 +18,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
    2. [Data Analysis](#ii---Data-Analysis)
    3. [Findings](#iii---Findings)
 6. [Additional Resources](#6---Additional-Resources)
-   1. [Guide to Usability Testing](#i---Guide-to-Usability-Testing**)
+   1. [Guide to Usability Testing](#i---Guide-to-Usability-Testing)
    2. [Referenced Resources](#ii---Referenced-Resources)
    3. [Contact Us](#iii---Contact-Us)
 
