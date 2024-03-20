@@ -75,7 +75,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
 ## 4 - Interview Logistics
 ### i - Interview Materials
 - Referenced prior usability testing [RP002 - Usability Testing 2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2).
-- Created [PR003: Dogfooding Script](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829).
+- Created [RP003: Dogfooding Script](https://docs.google.com/spreadsheets/d/1PkavzNwvh6435Vz6Imj5P-8Rh3yp5JazMc-LGelUk0M/edit#gid=613097829).
   - Interview script for 1:1 interviews includes intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table. 
 - Used the TDM [background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session. 
 
