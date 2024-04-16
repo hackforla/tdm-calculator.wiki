@@ -69,7 +69,8 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 
 
 ### iii - UXRs Training 
-
+   - UXR leads reviewed [RP002: TDM UXR Team Lead Responsibilities for Usability Testing ](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing procedures and the reset button testing.
+   - Created [TDM: IS24: RP004: TMD Intake Interviews Instructions](https://docs.google.com/document/d/1Y-f8mdQu8BNT5Bu7o0qjXGZAvBIW2rTOYQw1FFMJ8nk/edit#heading=h.k3tavv3hs4lg) to ensure all interview procedures follow the same format and to address any issues with the process before conducting live interviews.
 
 ## 5 - Results
 ### i - Interview Records
