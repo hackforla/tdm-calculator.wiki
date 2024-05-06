@@ -18,7 +18,7 @@ This page is part of the [Decision Record](https://github.com/hackforla/tdm-calc
 - [RP003: Tooltip Discoverability Usability Test](https://github.com/hackforla/tdm-calculator/wiki/Tooltip-Usability-Test)
   - [DR: Enhanced tooltip discoverability testing needed to assess current design limitations](https://github.com/hackforla/tdm-calculator/wiki/DR:-Enhanced-tooltip-discoverability-testing-needed-to-assess-current-design-limitations)
   - [DR: Determining who to recruit for the tooltip discoverability testing](https://github.com/hackforla/tdm-calculator/wiki/DR:-Determining-who-to-recruit-for-the-tooltip-discoverability-testing)
-- RP004: Reset Button Usability Testing [need to add link when wiki page created]
+- [RP004: Reset Button Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/Reset-Button-Usability-Test)
   - [DR: Addressing issue raised in previous iterations of testing suggesting users are unsure how to start over projects completely](https://github.com/hackforla/tdm-calculator/wiki/DR:-Addressing-issue-raised-in-previous-iterations-of-testing-suggesting-users-are-unsure-how-to-start-over-projects-completely)
 
 
