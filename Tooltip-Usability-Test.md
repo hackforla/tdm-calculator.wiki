@@ -100,7 +100,7 @@ The UXR team learned during previous rounds of testing (RP001 and RP002) that us
  
 - Created the [RP003: Identified Issues](https://docs.google.com/spreadsheets/d/1zFDBqbskpOWHk3dhgYP0TiLp0Yy5wyuxfJeGQBdUjs8/edit#gid=898344401) spreadsheet to assess the impact level of the issues that arose during testing. 
 ### iii - Findings
-- Created [PR003: Findings Report](https://drive.google.com/file/d/195OfQTz8budjo92RydHnwar743fWwPqf/view?usp=sharing) to present to stakeholders. 
+- Created [PR003: Tooltip DiscoverabilityFindings Report](https://drive.google.com/file/d/195OfQTz8budjo92RydHnwar743fWwPqf/view?usp=sharing) to present to stakeholders. 
 - Created [RP003: Proposed Solution](https://drive.google.com/file/d/1Pg2qwSvG8CAfDGsCnAtzp-_FdBOsRY1B/view?usp=sharing) to present to stakeholders.
 
 
