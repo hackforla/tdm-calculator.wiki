@@ -47,14 +47,14 @@ The purpose of this study is to understand user behaviors, expectations, and exp
       
 
 ### iii - Sample Project Landing Pages
-
+   - Reused dev landing page from RP003: Tooltip Usability Testing.
+   - Created two versions of the landing page to determine if participant feelings about the reset button differed based on the amount of effort needed to input the test case project description. 
+      - [RP004: Landing Page 1](https://sites.google.com/hackforla.org/tdmcalculatorresetbutton1/resources?authuser=2) - contains a simplified test case project description. 
+      - [RP004: Landing Page 2](https://sites.google.com/hackforla.org/tdmcalculatorresetbutton2/resources?authuser=2) - contains a full test case project description. 
 
 
 ## 3 - Recruitment
 ### i - End Users 
-   - Sent out Slack messages with a recruitment form on HfLA Slack channels for internal usability testing and received 11 responses from the HfLA community.
-   - Contacted participants directly on Slack to schedule and confirm testing session time.
-
 
 
 ## 4 - Interview Logistics
@@ -65,7 +65,7 @@ The purpose of this study is to understand user behaviors, expectations, and exp
    - Used the TDM [background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session. 
 
 ### ii - Tool Setup
-
+   - Used tdm-ux@hackforla.org email address to set up Google Calendar to organize researcher availability and and create appointment slots for participants 
 
 
 ### iii - UXRs Training 
