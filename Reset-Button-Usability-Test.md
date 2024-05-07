@@ -65,7 +65,9 @@ The purpose of this study is to understand user behaviors, expectations, and exp
    - Used the TDM [background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session. 
 
 ### ii - Tool Setup
-   - Used tdm-ux@hackforla.org email address to set up Google Calendar to organize researcher availability and and create appointment slots for participants 
+ - Used HfLA Slack channels for recruitment.
+ - Used the TDM-UX@&#65279;Hackforla.org email address to send out calendar invites to participants via Google Calendar. 
+ - Used HfLA Zoom account to conduct interviews.
 
 
 ### iii - UXRs Training 
