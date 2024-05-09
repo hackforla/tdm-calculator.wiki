@@ -49,8 +49,8 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 ### iii - Sample Project Landing Pages
    - Reused dev landing page from RP003: Tooltip Usability Testing.
    - Created two versions of the landing page to determine if participant feelings about the reset button differed based on the amount of effort needed to input the test case project description. 
-      - [RP004: Landing Page 1](https://sites.google.com/hackforla.org/tdmcalculatorresetbutton1/resources?authuser=2) - contains a simplified test case project description. 
-      - [RP004: Landing Page 2](https://sites.google.com/hackforla.org/tdmcalculatorresetbutton2/resources?authuser=2) - contains a full test case project description. 
+      - [RP004: Landing Page 1](https://sites.google.com/hackforla.org/tdmcalculatorresetbutton1/resources) - contains a simplified test case project description. 
+      - [RP004: Landing Page 2](https://sites.google.com/hackforla.org/tdmcalculatorresetbutton2/resources) - contains a full test case project description. 
 
 
 ## 3 - Recruitment
