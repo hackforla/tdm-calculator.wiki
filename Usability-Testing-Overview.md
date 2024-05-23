@@ -15,7 +15,7 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 ### RP001: Usability Test #1
 - Date: May 1st - 18th, 2021
 - UX lead: [Anam Shaikh](https://www.linkedin.com/in/anam-s/)
-- Details: [RP001 Usability Test 1](RP001 Usability-Testing-Round1)
+- Details: [RP001 Usability Test 1](RP001-Usability-Testing-Round1)
 
 ### RP002: Usability Test #2
 - Date: March 16th - April 1st, 2022
