@@ -20,15 +20,15 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 ### RP002: Usability Test #2
 - Date: March 16th - April 1st, 2022
 - UX lead: [Jane He](https://www.linkedin.com/in/yue-jane-he/)
-- Details: [RP002 Usability Test 2](Usability-Testing-Round-2)
+- Details: [RP002 Usability Test 2](RP002-Usability-Testing-Round-2)
 
 
 ### RP003: Tooltip Discoverability Usability Test
 - Date: April 14th - May 4th, 2023
 - UX lead: Pranav Meda, Jill Armitage, and Anousha Shadrach
-- Details: [Tooltip Usability Test](Tooltip-Usability-Test)
+- Details: [RP003 Tooltip Usability Test](RP003-Tooltip-Usability-Test)
 
 ### RP004: Reset Button Usability Test
 - Date: TBD 
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
-- Details: [Reset Button Usability Test](Reset-Button-Usability-Test)
+- Details: [RP004 Reset Button Usability Test](RP004-Reset-Button-Usability-Test)
