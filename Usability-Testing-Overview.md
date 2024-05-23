@@ -20,7 +20,7 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 ### RP002: Usability Test #2
 - Date: March 16th - April 1st, 2022
 - UX lead: [Jane He](https://www.linkedin.com/in/yue-jane-he/)
-- Details: [Usability Test 2](Usability-Testing-Round-2)
+- Details: [RP002 Usability Test 2](Usability-Testing-Round-2)
 
 
 ### RP003: Tooltip Discoverability Usability Test
