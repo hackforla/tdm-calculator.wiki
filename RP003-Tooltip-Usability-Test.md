@@ -34,8 +34,7 @@ The UXR team learned during previous rounds of testing ([RP001](https://github.c
     - Referenced prior usability test [RP002: Usability Test #2](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Round-2#i---test-plan) to reuse and update relevant testing materials and tools. 
     - Discussed recruitment with stakeholder.  See Target Users and Recruitment sections below for details
     - Conducted [RP003: Brainstorming Phase - TDM](https://docs.google.com/document/d/1PpW7Kd_gpwmUaVTAcOjnWhpjQSD_ND5-J5qlEqlG7IA/edit) to inform research plan for this usability testing.
-    - Created [RP003: Participant Tracker Template](https://docs.google.com/spreadsheets/d/1Ye7jOaZ7_nDwAhX-P8H3NVzVdfJ7OOqB__dquHj6ikw/edit?usp=sharing).
-
+  
 
 ## 2 - Preparation
 ### i - Website Overview Page
@@ -68,7 +67,7 @@ The UXR team learned during previous rounds of testing ([RP001](https://github.c
 ### i - End Users 
 - Sent out [Slack messages](https://docs.google.com/document/d/1ScKC7WQkcdHAzSoMhA9p-7cajN0HafgL9xfyluhYHGA/edit#heading=h.m5cw4xjzmoaa) with a [recruitment form](https://docs.google.com/forms/d/e/1FAIpQLSd-ExsBjlQTUsK19oQSuQQwLFuBnp-6nj2ff1SlGd0R0NYYWg/viewform) on HfLA Slack channels for internal usability testing and received 11 responses from the HfLA community. 
 - Contacted participants directly on Slack to schedule and confirm testing session time.
-- Organized scheduling and testing information on a [RP003: TDM Tooltip Discoverability Participant Tracker - De-Identified ](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819).
+- Organized scheduling and testing information on a [RP003: TDM Tooltip Discoverability Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819).
     - Full participant tracker in the PII drive contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status. Contact research lead for access if needed.
 
 
@@ -112,6 +111,7 @@ The UXR team learned during previous rounds of testing ([RP001](https://github.c
 - [GitHub Wiki page for all prior TDM Calculator usability testing](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview)
 - [Usability testing Miro Board ](https://miro.com/app/board/uXjVO_hT9d0=/)
 - [Decision Records ](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted)
+- [TDM Calculator Participant Tracker Template](https://docs.google.com/spreadsheets/d/1oA0i5ZisjiDFe4X4OriuYKdGrnHoAnP8VQ5GsNKgN6o/edit#gid=2116877320)
 ### iii - Contact Us
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G).
 
