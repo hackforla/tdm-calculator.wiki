@@ -53,7 +53,7 @@ The UXR team learned during previous rounds of testing ([RP001](https://github.c
 
 ### iii - Sample Project Landing Pages
 - Created landing page assets.
-  - Referenced landing page content from RP002 - [Instruction Page Template](https://sites.google.com/hackforla.org/losangelestdmcalculator/resources). 
+  - Referenced landing page content from RP002 - See [Instruction Page Template](https://sites.google.com/hackforla.org/losangelestdmcalculator/resources). 
   - Referenced [sample test cases](https://docs.google.com/document/d/1yqLG-cOgrRUifaIPCbPXZwPpYpoW9W9OL44HBcFgCi4/edit) to determine sample project information. 
   - Reused landing page assets from RP002 to use during user interviews. 
     - Text in both landing pages is the same; however, the green boxes with the  “LA TDM Calculator Website” text on each page go to different versions of the calculator (UAT & Dev). Purpose of the two environments was to test the before and after with the same user, to see if the users from both groups had the same experience or if the changes led to easier discovery of the tooltips. 
