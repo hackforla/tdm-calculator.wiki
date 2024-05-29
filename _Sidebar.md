@@ -6,15 +6,22 @@
 ### App Documentation
 * [[User Roles]]
 * [[Registration and Login]]
+* [[Update Account]]
 * [[Forgot Password]]
 * [[Calculation Engine]]
 * [[My Projects]]
 * [[Create Projects]]
 * [[About]]
+* [[Security]]
 * [[FAQ]]
-* [[feedback]]
+* [[Feedback]]
 * [[Terms and Conditions]]
 * [[Privacy Policy]]
+* [[Glossary]]
+* [[Checklist]]
+* [[LADOT]]
+* [[City Services]]
+* [[City Directory]]
 
 ### Software Architecture and Development
 * [Overview](Software-Architecture-and-Development)
