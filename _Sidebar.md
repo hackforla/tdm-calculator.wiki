@@ -8,7 +8,7 @@
 
 * [[Calculation Engine]]
 
-#### Pages on the website
+#### Pages/elements on the website
 * [[Login]]
   * [[Registration and Login]]
   * [[Update Account]]
@@ -23,16 +23,10 @@
 * [[Privacy Policy]]
 * [[Glossary]]
 * [[Checklist]]
+* [[Navigation]]
 
 ### Software Architecture and Development
 * [Overview](Software-Architecture-and-Development)
-
-## Other
-* Stakeholder information
-  - LADOT
-  - City Services
-  - City Directory
-
 
 ## Team Information
 
