@@ -4,7 +4,7 @@ Page Name
 - 
 
 ### URLS
-- Dev URL: http://tdm-dev.azurewebsites.net/[Replace with PAGE URL NAME]
+- Dev URL: https://tdm-dev.azurewebsites.net/updateaccount/tdm-dev+admin@hackforla.org
 - Prod URL: https://tdm.ladot.lacity.org/[Replace with PAGE URL NAME]
 - GitHub location: 
 - Figma Design: 
