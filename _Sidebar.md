@@ -23,14 +23,15 @@
 * [[Privacy Policy]]
 * [[Glossary]]
 * [[Checklist]]
-* [[LADOT]]
-* [[City Services]]
-* [[City Directory]]
 
 ### Software Architecture and Development
 * [Overview](Software-Architecture-and-Development)
 
-
+## Other
+* Stakeholder information
+  - LADOT
+  - City Services
+  - City Directory
 
 
 ## Team Information
@@ -38,3 +39,5 @@
 ### UX Research
 * [[Research Home Page]]
 * [[Usability Testing Overview]]
+
+
