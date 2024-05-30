@@ -95,7 +95,7 @@ The UXR team learned during previous rounds of testing ([RP001](https://github.c
 - Coded participant responses using [RP003: Interview Coding & Analysis](https://docs.google.com/spreadsheets/d/17LQ3DE9B6MUcHY5Jgg999Yx7DLn-ktACucb0tOa4-7g/edit#gid=1190479513) spreadsheet.
 - Utilized Miro Board to analyze data:
    - Created affinity diagrams to further code interview responses for analysis purposes.
-   - Created [RP003: Tooltip Testing Miro Board Quick Impressions ](https://drive.google.com/file/d/1iec-soKbKxTTBz79PyXsbAwm25Ur6wRJ/view?usp=sharing) to synthesize and document initial findings from the coded participant responses.
+   - Created [RP003: Tooltip Testing Miro Board Quick Impressions ](https://drive.google.com/file/d/1gjwDhuf4lP_4-rwf8MK0nKkzvDlcxAm5/view?usp=sharing) to synthesize and document initial findings from the coded participant responses.
  
 - Created the [RP003: Identified Issues](https://docs.google.com/spreadsheets/d/1zFDBqbskpOWHk3dhgYP0TiLp0Yy5wyuxfJeGQBdUjs8/edit#gid=898344401) spreadsheet to assess the impact level of the issues that arose during testing. 
 ### iii - Findings
