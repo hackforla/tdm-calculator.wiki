@@ -5,12 +5,14 @@
 
 ### App Documentation
 * [[User Roles]]
-* [[Registration and Login]]
-* [[Update Account]]
-* [[Forgot Password]]
+
 * [[Calculation Engine]]
 
 #### Pages on the website
+* [[Login]]
+  * [[Registration and Login]]
+  * [[Update Account]]
+  * [[Forgot Password]]
 * [[My Projects]]
 * [[Create Projects]]
 * [[About]]
