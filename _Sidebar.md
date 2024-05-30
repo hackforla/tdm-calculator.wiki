@@ -21,7 +21,6 @@
 * [[Feedback]]
 * [[Terms and Conditions]]
 * [[Privacy Policy]]
-* [[Glossary]]
 * [[Checklist]]
 * [[Navigation]]
 
