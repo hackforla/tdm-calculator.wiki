@@ -4,7 +4,7 @@
   - Research Plan by Process: [Future Research]
   - Research Plan by Number: [All Research Plans]
 - [Google Drive, Research Folder]
-- [UX Research Guides and Templates for the TDM Team](UX-Research-Guides-Templates)
+- [UX Research Guides and Templates for the TDM Team]
 - [Research Glossary]
 - Project Board (where you can find issues)
   - [Project Board filtered by UI/UX research label]
