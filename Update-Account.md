@@ -1,0 +1,19 @@
+Page Name
+### Purpose of page
+- 
+- 
+
+### URLS
+- Dev URL: http://tdm-dev.azurewebsites.net/[Replace with PAGE URL NAME]
+- Prod URL: https://tdm.ladot.lacity.org/[Replace with PAGE URL NAME]
+- GitHub location: 
+- Figma Design: 
+
+### Issue label
+- Issue Label on Issue tab: [p-feature: ????]
+- Issue label on Project Board: [p-feature: ????]
+
+### Screen shots of page
+
+### Technical Details
+[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
