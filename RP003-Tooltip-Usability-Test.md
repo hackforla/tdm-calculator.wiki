@@ -67,7 +67,7 @@ The UXR team learned during previous rounds of testing ([RP001](https://github.c
 ### i - End Users 
 - Sent out [Slack messages](https://docs.google.com/document/d/1ScKC7WQkcdHAzSoMhA9p-7cajN0HafgL9xfyluhYHGA/edit#heading=h.m5cw4xjzmoaa) with a [recruitment form](https://docs.google.com/forms/d/e/1FAIpQLSd-ExsBjlQTUsK19oQSuQQwLFuBnp-6nj2ff1SlGd0R0NYYWg/viewform) on HfLA Slack channels for internal usability testing and received 11 responses from the HfLA community. 
 - Contacted participants directly on Slack to schedule and confirm testing session time.
-- Organized scheduling and testing information on a [RP003: TDM Tooltip Discoverability Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/19rDSssSnMhhTlVTxorZIAIjYiKtG5la7-P1nK2pVyIs/edit#gid=1710408819).
+- Organized scheduling and testing information on a [RP003: TDM Tooltip Discoverability Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1Qz88UJ7JyWlQyJe7m-ZkVHw6xq-T-znHZv64bvSw4WY/edit#gid=1710408819).
     - [Full participant tracker in the PII drive](https://docs.google.com/spreadsheets/d/1hrK7ulfJm88JP5B8Dyn4UeA2Cu7YKTEh1_ntdrDfOeA/edit#gid=0) contains information about each participant’s name and email, interviewer, testing date and time, and confirmation status. Contact research lead for access if needed.
 
 
