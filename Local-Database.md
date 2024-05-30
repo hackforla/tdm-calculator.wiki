@@ -289,7 +289,7 @@ When you are confident in your SQL or TRANSACT-SQL script, you will need to crea
 
 ![Image of Flyway Naming Convention](https://i.stack.imgur.com/sTJeU.png)
 
-To create a new migration file, run the following from your root directory:
+To create a new migration file, run the following in the terminal from the server directory:
 
 ```bash
 ./db/create-migration
@@ -307,7 +307,7 @@ The file uses the following naming convention `VYYYYMMDD.HHMM__*.sql`, e.g. `V20
 
 Because our [node library](https://www.npmjs.com/package/node-flywaydb) is simply [a wrapper](https://github.com/markgardner/node-flywaydb/blob/d80e8356cdb57d5660a99220c457a83fae00188a/bin/flyway.js) around the Flyway CLI, you can utilize some of the Flyway commands that we've set up:
 
-- `npm run flyway:migrate` will run your migration file on your local database. (This is the main one you will use.)
+- Run the following in the terminal from the server directory: `npm run flyway:migrate` will run your migration file on your local database. (This is the main one you will use.)
   - It will migrate the schema to the latest version.
   - Flyway will also create the metadata table automatically if it doesn't exist.
     > TIP: Change your database data beforehand (e.g. with your client tool) to something different in order to check that the new migration file works.
