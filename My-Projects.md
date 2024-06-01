@@ -1,0 +1,21 @@
+### My Projects Form
+- User will find all of there saved projects under My Projects tab.
+- They have an ability to select one project and can export as CSV, print or create a Duplicate of the project to edit it. If you are admin, then user will be able to see all the projects created by you as well as other users but will not have permission to disable the visibility or delete the projects create by others users. If you are security user or user, you will have access to view your projects but not other user projects.
+- Users have ability to search and filter by project type, status, visibility, project name, address, author, alternative number, created on date and modified on date parameters.
+- User can customize projects on single page based on items per page selection at the bottom which has different selections i.e. 10,25,50,100 and All.
+
+### URLS
+- Dev URL: https://tdm-dev.azurewebsites.net/projects
+- Prod URL: https://tdm.ladot.lacity.org/projects
+- GitHub location: 
+- Figma Design: 
+
+### Issue label
+- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+My+Projects+Page%22
+- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=projects
+
+### Screen shots of page
+<img width="956" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/e4f922cd-c9cf-4e97-a495-21ea5b8bb1c0">
+
+### Technical Details
+[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
