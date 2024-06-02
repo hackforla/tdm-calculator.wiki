@@ -29,15 +29,11 @@
 ### Screen shots of page
 <img width="956" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/becdda01-6591-499b-b9e7-f3ad42368fcc">
 
-
 <img width="920" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/597c0256-1e38-478f-b520-840f066acd9b">
-
 
 <img width="767" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/4350f3fd-2061-4f63-b425-b99eab995c5a">
 
-
 <img width="918" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/1678c2ad-0026-4569-a3b5-8f026d6a018d">
-
 
 <img width="902" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/8d781ca6-c206-4012-b10f-6de0bcb82beb">
 
