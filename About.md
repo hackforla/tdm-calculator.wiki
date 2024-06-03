@@ -1,5 +1,6 @@
 ### About Page Form
 - This page helps user to understand the TDM Calculator better.
+- To view this page, user will not require any access. Anyone who accesses website can view this page.
 - Users can also find additional information/resources inside about page such as information on Hack for LA, policies, guidelines etc.
 
 ### URLS
