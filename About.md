@@ -1,0 +1,19 @@
+### About Page Form
+- This page helps user to understand the TDM Calculator better.
+- Users can also find additional information/resources inside about page such as information on Hack for LA, policies, guidelines etc.
+
+### URLS
+- Dev URL: https://tdm-dev.azurewebsites.net/about
+- Prod URL: https://tdm.ladot.lacity.org/about
+- GitHub location: 
+- Figma Design: 
+
+### Issue label
+- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+About+Page%22
+- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+about+page%22
+
+### Screen shots of page
+<img width="957" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/76e8bc25-a8ac-4e1f-ac33-48985abd6641">
+
+### Technical Details
+[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
