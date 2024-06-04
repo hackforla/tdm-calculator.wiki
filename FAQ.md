@@ -1,0 +1,20 @@
+### FAQ Form
+- FAQ page helps user to understand the TDM website better as well as help to get answers to all frequently asked questions and if it is not answered, 
+  user can checkout guidelines page or reach us out at our feedback page.
+- For browsing FAQ page, user do not need access to the website.
+
+### URLS
+- Dev URL: https://tdm-dev.azurewebsites.net/faqs
+- Prod URL: https://tdm.ladot.lacity.org/faqs
+- GitHub location: 
+- Figma Design: 
+
+### Issue label
+- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+FAQ+screen%22
+- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+faq+screen%22
+
+### Screen shots of page
+<img width="960" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/92b5a8be-68e6-4ab4-b8f6-f32b0c096189">
+
+### Technical Details
+[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
