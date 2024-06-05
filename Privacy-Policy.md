@@ -1,0 +1,19 @@
+### Privacy Policy Page Form
+- Privacy policy page will help user to understand what information TDM calculator website collect and where they will maintain and use their information.
+- User will not need to access to the website to view Privacy Policy page. 
+
+### URLS
+- Dev URL: https://tdm-dev.azurewebsites.net/privacypolicy
+- Prod URL: https://tdm.ladot.lacity.org/privacypolicy
+- GitHub location: 
+- Figma Design: 
+
+### Issue label
+- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Privacy+Policy%22
+- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+privacy+policy%22
+
+### Screen shots of page
+<img width="718" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/cb43fc6a-be61-4135-9b3e-30c661ce80ac">
+
+### Technical Details
+[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
