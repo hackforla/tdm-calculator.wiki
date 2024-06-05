@@ -1,0 +1,18 @@
+### Checklist Dialog box
+- Checklist Dialog box will list all the documents that user may need while working on creating project.
+
+### URLS
+- Dev URL: http://tdm-dev.azurewebsites.net/
+- Prod URL: https://tdm.ladot.lacity.org/
+- GitHub location: 
+- Figma Design: 
+
+### Issue label
+- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Check+List%22
+- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+check+list%22
+
+### Screen shots of page
+<img width="959" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/b1c89e0e-175c-4a82-be69-d24fdcb3e7f1">
+
+### Technical Details
+[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
