@@ -1,6 +1,6 @@
 ### Feedback Form
 - Feedback page will allow user to log any issues/concerns or questions they have and our team will get back to you as soon as possible.
-- To access feedback page, you do not need access to our website.
+- To access feedback page, you do not need access to our website. But if user have admin access, user should be able to select the project that they have concerns with.
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/feedback
