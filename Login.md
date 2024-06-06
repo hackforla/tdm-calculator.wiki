@@ -1,8 +1,8 @@
 ### Login Form
-- This functionality helps new user to Register as well as existing user to Sign in into the TDM calculator website. For more details, please visit: https://github.com/hackforla/tdm-calculator/wiki/Registration-and-Login
-- Allow user to update password if they forgot their password. For more details, please visit: https://github.com/hackforla/tdm-calculator/wiki/Forgot-Password
+- This functionality helps new user to Register as well as existing user to Sign in into the TDM calculator website. For more details, please visit: [Registration and Login](https://github.com/hackforla/tdm-calculator/wiki/Registration-and-Login).
+- Allow user to update password if they forgot their password. For more details, please visit: [Forgot Password](https://github.com/hackforla/tdm-calculator/wiki/Forgot-Password).
 - Once user is logged in it will allow user to work on projects and save projects.
-- It helps user in modify account detail. For more details, please visit: https://github.com/hackforla/tdm-calculator/wiki/Update-Account
+- It helps user in modify account detail. For more details, please visit: [Update Account](https://github.com/hackforla/tdm-calculator/wiki/Update-Account).
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/login
