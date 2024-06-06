@@ -11,8 +11,8 @@ If a user want to edit account details, the Update Account feature will allow th
 - Figma Design: 
 
 ### Issue label
-- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20My%20Account
-- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=labels%2Fp-feature%3A+my+account
+- Issue Label on Issue tab: [p-feature: My Account](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20My%20Account).
+- Issue label on Project Board: [p-feature: My Account](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=labels%2Fp-feature%3A+my+account).
 
 ### Screen shots of page
 <img width="960" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/cdb285d3-3102-4369-9b71-069c7c61316b">
