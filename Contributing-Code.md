@@ -1,3 +1,8 @@
+### Pre-Requisites
+This is a project of the Hack for LA non-profit.
+
+All new developers and DevOps people need to take the self test in this slide deck: [Developer Self Test](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit#slide=id.g114a9db5138_0_0).  If you answer YES to both slides, you are welcome to join the TDM team for any of the roles advertised as being open on the link inside the slides
+
 # Contributing Code to the TDM Calculator Project - Getting Started
 
 If you are not going to do hands-on development, you can simply experiment
