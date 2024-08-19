@@ -1,5 +1,7 @@
 # Resources
 
+# (John Darragh 8/19/24) THIS INFORMATION IS MOSTLY WRONG - NOT SURE WHERE IT CAME FROM!)
+
 ## Development
 
 To develop the site, you'll need to first clone the repository onto your computer. For new Git users, see the [Using Git]() section below.
