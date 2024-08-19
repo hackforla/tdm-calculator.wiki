@@ -7,7 +7,6 @@ and 2035 targets.
 ### [TDM Background](https://github.com/hackforla/tdm-calculator/wiki/TDM-Background)
 ### [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
 ### [Joining the TDM Calculator Team](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
-### [Development Guidelines](https://github.com/hackforla/tdm-calculator/wiki/Development-Guidelines)
 ### [Resources](https://github.com/hackforla/tdm-calculator/wiki/Resources)
 ### [Meeting Agendas](https://github.com/hackforla/tdm-calculator/wiki/Meeting-Agendas)
 ### [Software Architecture and Development](https://github.com/hackforla/tdm-calculator/wiki/Software-Architecture-and-Development)
