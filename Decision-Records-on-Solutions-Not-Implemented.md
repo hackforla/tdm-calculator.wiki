@@ -17,7 +17,7 @@ This page is part of the [Decision Record](https://github.com/hackforla/tdm-calc
 ```
 
 ## Records
-- [DR: Implement Thunderclient Web API test request scripts](https://github.com/hackforla/tdm-calculator/wiki/DR:-Implement-Thunderclient-Web-API-test-request-scripts)
+- [DR Implement Thunderclient Web API test request scripts](https://github.com/hackforla/tdm-calculator/wiki/DR-Implement-Thunderclient-Web-API-test-request-scripts)
 
 
 
