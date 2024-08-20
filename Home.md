@@ -3,6 +3,7 @@ The Transportation Demand Management (TDM) calculator is a web application that 
 ### [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
 ### [Joining the TDM Calculator Team](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
 ### [Meeting Agendas](https://github.com/hackforla/tdm-calculator/wiki/Meeting-Agendas)
+### [UX Research](https://github.com/hackforla/tdm-calculator/wiki/UX-Research)
 ### [Software Architecture and Development](https://github.com/hackforla/tdm-calculator/wiki/Software-Architecture-and-Development)
 ### [Project Terminology](https://github.com/hackforla/tdm-calculator/wiki/Project-Terminology)
 ### [Team Meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meeetings)
