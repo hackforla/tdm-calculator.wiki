@@ -1,36 +1,12 @@
 [[Home]]
 
 ***
-## Technical and Product Documentation
-
-### App Documentation
-* [[User Roles]]
-
-* [[Calculation Engine]]
-
-#### Pages/elements on the website
-* [[Login]]
-  * [[Registration and Login]]
-  * [[Update Account]]
-  * [[Forgot Password]]
-* [[My Projects]]
-* [[Create Projects]]
-* [[About]]
-* [[Security]]
-* [[FAQ]]
-* [[Feedback]]
-* [[Terms and Conditions]]
-* [[Privacy Policy]]
-* [[Checklist]]
-* [[Navigation]]
-
-### Software Architecture and Development
-* [Overview](Software-Architecture-and-Development)
-
-## Team Information
-
-### UX Research
-* [[Research Home Page]] (draft)
-* [[Usability Testing Overview]]
-
+### [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
+### [Joining the TDM Calculator Team](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
+### [Product Documentation](https://github.com/hackforla/tdm-calculator/wiki/Product-Documentation)
+### [UX Research](https://github.com/hackforla/tdm-calculator/wiki/UX-Research)
+### [UX Design](https://github.com/hackforla/tdm-calculator/wiki/UX-Design)
+### [Software Architecture and Development](https://github.com/hackforla/tdm-calculator/wiki/Software-Architecture-and-Development)
+### [Team Meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meeetings)
+### [Meeting Agendas](https://github.com/hackforla/tdm-calculator/wiki/Meeting-Agendas)
 
