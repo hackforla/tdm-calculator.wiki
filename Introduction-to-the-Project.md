@@ -1,3 +1,5 @@
+This page contains links to background information explaining what TDM is, and the Los Angeles City implementation plan.
+
 ## Los Angeles City Links:
 
 ### [City Web Page Description](https://planning.lacity.org/plans-policies/initiatives-policies/mobility) (See the Transportation Demand Management Program Update section)
