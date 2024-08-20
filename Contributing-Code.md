@@ -12,9 +12,7 @@ Check the [Available Position Board](https://github.com/hackforla/engineering/pr
 If you are not going to do hands-on development, you can simply experiment
 with the test version of the application at [https://tdm-dev.azurewebsites.net](https://tdm-dev.azurewebsites.net).
 
-The version that LA DOT personnel use for user acceptance testing is deployed to  [https://tdm-uat.azurewebsites.net](https://tdm-uat.azurewebsites.net).
-
-The production site will be deployed to [https://tdm.ladot.lacity.org](https://tdm.ladot.lacity.org)
+The production site is deployed to [https://tdm.ladot.lacity.org](https://tdm.ladot.lacity.org)
 
 If you wish to study or _contribute to the code base_, follow the **Installation Instructions** below to install a development environment on your machine.
 
