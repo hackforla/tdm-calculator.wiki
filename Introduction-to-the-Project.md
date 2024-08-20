@@ -1,4 +1,4 @@
-We’re building a TDM web calculator for LADOT. It scores proposed real estate developments in real-time and aims to discourage exceeding parking requirements to reduce the occurrence of single-occupancy trips to new developments.
+## Los Angeles City Links:
 
 ### [City Web Page Description](https://planning.lacity.org/plans-policies/initiatives-policies/mobility) (See the Transportation Demand Management Program Update section)
 
@@ -13,3 +13,9 @@ We’re building a TDM web calculator for LADOT. It scores proposed real estate 
 ### [City Planning Commission Agenda 9/22/2022](https://planning.lacity.org/dcpapi/meetings/document/72850)
 
 ### [City Planning Recommendation Report](https://planning.lacity.org/plndoc/Staff_Reports/2022/09-13-2022/CPC_2021_3141.pdf)
+
+## General TDM Information
+
+### [Wikipedia - Transportation Demand Management](https://en.wikipedia.org/wiki/Transportation_demand_management)
+
+### [Association for Commuter Transportation](https://www.actweb.org/)
