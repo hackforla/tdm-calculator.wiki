@@ -1,5 +1,8 @@
 # Release and Hotfix Procedures
 A release consists of packaging and deploying the application from the Development Environment (tdm-dev.azurewebsites.net) (which runs the _deploy_ branch of the client and web api server code against the shared development database) to the User Acceptance Test UAT (tdm-uat.azurewebsites.net) and Production (tdm.ladot.lacity.org) environments.
+- Development Environment https://tdm-dev.azurewebsites.net
+- UAT Environment: https://tdm-uat.azurewebsites.net
+- Production Environment https://tdm.ladot.lacity.org
 
 ## Automated (Well, Mostly Automated) Deployment to the Development Environment
 Changes to the develop code branch in GitHub triggers a GitHub Action that builds a Docker container from the develop branch code and publishes it to Docker Hub (a public Docker Container repository).  We have a Microsoft Azure account (owned and managed by John Darragh) that detects publication of a new version of the application Docker container, then pulls it from Docker Hub and automatically replaces the prior container in an Azure App Service on this Azure account to deploy the new application version to tdm-dev.azurewebsites.net. Progress of the container build can be verified from the Actions Tab in the GitHub repo. The part that is not automated is scripts required to make changes to the structure or content of the database.  These are effected by Database Migration scripts, and need to be run manually by a developer from a command line terminal with the current directory set to the /server folder of the project on his/her local machine. The steps are:
