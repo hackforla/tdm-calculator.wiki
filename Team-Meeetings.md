@@ -6,4 +6,4 @@ Meeting Name | Who Attends | Time | Day of the Week | Frequency
 Team | All Team Members | 7PM Pacific | Wednesday | Weekly
 Stakeholders | LACP/LADOT Stakeholders and PMs (sometimes attended by team leads. Anyone from the team is welcome to observe) | 4PM Pacific | Tuesday | Every Two weeks
 Stakeholders Post meeting | PMs (sometimes attended by team leads. Anyone from the team is welcome to observe) | 5PM Pacific | Tuesday | Every Two weeks following the Stakeholder meeting
-Stakeholders Prep and PM | Bonnie, PMs and sometimes leads | 1PM Pacific | Thursday | Weekly
+Stakeholders Prep and PM/Leads | Bonnie, PMs and ideally leads | 1PM Pacific | Thursday | Weekly
