@@ -29,6 +29,6 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - Details: [RP003 Tooltip Usability Test](RP003-Tooltip-Usability-Test)
 
 ### RP004: Reset Button Usability Test
-- Date: TBD 
+- Date: June 24th - July 3rd, 2024
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP004 Reset Button Usability Test](RP004-Reset-Button-Usability-Test)
