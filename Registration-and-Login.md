@@ -1,5 +1,23 @@
 ## Registration Form
+### This page 
+- This functionality helps new user to Register as well as existing user to Sign in and Sign out into the TDM calculator website. For more details, please visit: [Registration and Login](https://github.com/hackforla/tdm-calculator/wiki/Registration-and-Login).
+- Once user is logged in it will allow user to work on projects and save projects.
+It helps user in modify account detail. For more details, please visit: [Update Account](https://github.com/hackforla/tdm-calculator/wiki/Update-Account).
 
+### URLS
+- Dev URL: https://tdm-dev.azurewebsites.net/register
+- Prod URL: https://tdm.ladot.lacity.org/register
+- GitHub location: 
+- Figma Design: 
+
+### Issue label
+- Issue Label on Issue tab: p-feature: Registration Page
+- Issue label on Project Board: p-feature: Registration Page
+
+### Screen shots of page
+<img width="946" alt="image" src="https://github.com/user-attachments/assets/6877eb9c-077b-460f-aa61-25331a3df601">
+
+### Technical Details
 User enters fields:
 
 - First Name
