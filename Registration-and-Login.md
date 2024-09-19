@@ -11,8 +11,8 @@ It helps user in modify account detail. For more details, please visit: [Update 
 - Figma Design: 
 
 ### Issue label
-- Issue Label on Issue tab: p-feature: Registration Page
-- Issue label on Project Board: p-feature: Registration Page
+- Issue Label on Issue tab: [p-feature: Registration Page](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Registration+Page%22)
+- Issue label on Project Board: [p-feature: Registration Page](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+registration+page%22)
 
 ### Screen shots of page
 <img width="946" alt="image" src="https://github.com/user-attachments/assets/6877eb9c-077b-460f-aa61-25331a3df601">
