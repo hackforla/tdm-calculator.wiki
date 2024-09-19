@@ -5,8 +5,8 @@ If a user want to edit account details, the Update Account feature will allow th
 - User will be able to edit their First Name, Last Name and email address in Update Your Account page.
 
 ### URLS
-- Dev URL: https://tdm-dev.azurewebsites.net/updateaccount/tdm-dev+admin@hackforla.org
-- Prod URL: https://tdm.ladot.lacity.org/[Replace with PAGE URL NAME]
+- Dev URL: https://tdm-dev.azurewebsites.net/updateaccount
+- Prod URL: https://tdm.ladot.lacity.org/updateaccount
 - GitHub location: 
 - Figma Design: 
 
