@@ -1,5 +1,20 @@
 ## Forgot Password Form
+- This functionality helps user to reset the old password.
 
+### URLS
+- Dev URL: https://tdm-dev.azurewebsites.net/forgotpassword
+- Prod URL: https://tdm.ladot.lacity.org/forgotpassword
+- GitHub location: 
+- Figma Design: 
+
+### Issue label
+- Issue Label on Issue tab: p-feature: Registration Page
+- Issue label on Project Board: p-feature: Registration Page
+
+### Screen shots of page
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/c6d80c80-3d5e-43a5-b8b9-51a00ae6974d">
+
+### Technical Details
 If a user forgets their password, the Forgot Password feature allows them to re-set it.
 
 - The client needs to provide a form for the user to enter their login name and validate that the email is in a valid email format.
