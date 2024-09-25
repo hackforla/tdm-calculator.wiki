@@ -66,8 +66,9 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 
 ### ii - Tool Setup
  - Used HfLA Slack channels for recruitment.
- - Used the TDM-UX@&#65279;Hackforla.org email address to send out calendar invites to participants via Google Calendar. 
- - Used HfLA Zoom account to conduct interviews.
+ - Used the TDM-UX@&#65279;Hackforla.org email address to set up a Google Calendar event that allowed participants to select the time slot that worked best for them. 
+ - Used HfLA Zoom account to conduct and record interviews.
+ - Used Zoom's built-in transcription feature to transcribe recordings. 
 
 
 ### iii - UXRs Training 
