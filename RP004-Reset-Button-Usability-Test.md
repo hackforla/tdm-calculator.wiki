@@ -77,7 +77,7 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 
 ## 5 - Results
 ### i - Interview Records
-- Saved [interview records](https://drive.google.com/drive/u/0/folders/1m0X7ONBl0GdKDY8Ebzdi6107VtDg-N6u?ths=true) in the PII drive. Contact research lead for access if needed. 
+- Saved [interview records](https://drive.google.com/drive/u/0/folders/1JyshZRxvvZpaVYA450myrOh_AhQbQVQR?ths=true) in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
 - Utilized FigJam to analyze data:
    - Created a sticky note grid using the questions in the [RP004: Reset Button Testing Script](https://docs.google.com/spreadsheets/d/1BDUu0Bfvi0LeVTwF_Yy2p2ZTtw6y0e27qfILaSRcuk4/edit?gid=613097829#gid=613097829) and organized participant responses to the questions. 
