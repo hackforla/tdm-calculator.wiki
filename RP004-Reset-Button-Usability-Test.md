@@ -91,6 +91,7 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 
 ### ii - Referenced Resources
 - [TDM Calculator Participant Tracker Template](https://docs.google.com/spreadsheets/d/1oA0i5ZisjiDFe4X4OriuYKdGrnHoAnP8VQ5GsNKgN6o/edit#gid=2116877320)
+- [TDM Calculator UXR Presentation Template](https://docs.google.com/presentation/d/1EEZYBFPaPGps9pb5TG9vcx5fzKsI2Zg_uWEvtr73lcI/edit)
 ### iii - Contact Us
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G).
 
