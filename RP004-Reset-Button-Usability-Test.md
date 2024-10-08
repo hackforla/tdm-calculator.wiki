@@ -82,8 +82,8 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 - Saved [interview records](https://drive.google.com/drive/u/0/folders/1JyshZRxvvZpaVYA450myrOh_AhQbQVQR?ths=true) in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
 - Utilized FigJam to analyze data:
-   - Created a sticky note grid using the questions in the [RP004: Reset Button Testing Script](https://docs.google.com/spreadsheets/d/1BDUu0Bfvi0LeVTwF_Yy2p2ZTtw6y0e27qfILaSRcuk4/edit?gid=613097829#gid=613097829) and organized participant responses to the questions. 
-   - Created affinity diagrams to further code interview responses based on trends and themes in the responses.
+   - Created a [sticky note grid](https://drive.google.com/file/d/1q7VEpCzBX9ikYnw2kROFux-NPziy3JFD/view?usp=sharing) using the questions in the [RP004: Reset Button Testing Script](https://docs.google.com/spreadsheets/d/1BDUu0Bfvi0LeVTwF_Yy2p2ZTtw6y0e27qfILaSRcuk4/edit?gid=613097829#gid=613097829) and organized participant responses to the questions. 
+   - Created [affinity diagrams](https://drive.google.com/file/d/1vvaEpR147mbex01qEK3mxY96Ozyspc2n/view?usp=sharing) to further code interview responses based on trends and themes in the responses.
  
 ### iii - Findings
 - Created [Round 4 User Testing Insights Presentation](https://docs.google.com/presentation/d/15T05DYjmiuiztDpU8iGzn2zHb7i2ANn9XjpJCqUKdvo/edit#slide=id.p) to discuss findings and potential solutions with stakeholders. 
