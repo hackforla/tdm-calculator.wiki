@@ -25,7 +25,7 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 
 ## 1 - Prerequisites
 ### i - Test Plan
-   - Created test plan in response to [Need to create DR and insert here]
+   - Created test plan in response to [DR: Users are unsure how to start over projects completely](https://github.com/hackforla/tdm-calculator/wiki/DR:-Users-are-unsure-how-to-start-over-projects-completely)
       - [TDM: RP004 Reset Button Research Plan](https://docs.google.com/document/d/12GB3YQfh6cy9ynXriRNNwWAMQ8PTpkHfc8J4qPBXMO0/edit#heading=h.u44mhsrpa4rw)
          - Referenced prior usability testing [RP003: Tooltip Discoverability Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP003-Tooltip-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM and previous team lead.
