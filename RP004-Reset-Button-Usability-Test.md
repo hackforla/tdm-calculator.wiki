@@ -54,7 +54,7 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 
 ## 3 - Recruitment
 ### i - End Users 
-- Sent out a [Recruitment message](https://docs.google.com/document/d/1yJ02PKWtWhWomYa18JReYf-rY_YFSho_od1ilg6ieO4/edit#heading=h.7c4pf5x9wrqg) via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
+- Sent out a [recruitment message](https://docs.google.com/document/d/1yJ02PKWtWhWomYa18JReYf-rY_YFSho_od1ilg6ieO4/edit#heading=h.7c4pf5x9wrqg) via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
 - Received 10 responses from the HfLA community; the TDM Calculator UXR team interviewed 8 participants. 
 - Contacted participants directly on Slack to schedule and confirm testing session time.
 - Organized scheduling and testing information on a [RP003: TDM Tooltip Discoverability Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1Qz88UJ7JyWlQyJe7m-ZkVHw6xq-T-znHZv64bvSw4WY/edit#gid=1710408819).
