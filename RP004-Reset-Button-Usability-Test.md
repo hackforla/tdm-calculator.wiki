@@ -34,7 +34,6 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 ## 2 - Preparation
 ### i - Website Overview Page
    - Reused the [overview webpage](https://govcalc.org/) [webpage needs update], which presents the TDM Calculator project.
-      - Serves as a current landing page for user interviews in usability testing.
       - Introduces LA TDM Calculator Project with details about:
          - TDM and TDM Calculator
          - TDM Program Update
