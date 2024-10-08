@@ -42,7 +42,7 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 
 ### ii - Target Users
    - Utilized HfLA community to represent users for usability testing.
-      - [Insert Decision Record] 
+      - [DR Determining who to recruit for the reset button usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-reset-button-usability-testing) 
       
 
 ### iii - Sample Project Landing Pages
