@@ -90,6 +90,7 @@ The purpose of this study is to understand user behaviors, expectations, and exp
 ## 6 - Additional Resources
 
 ### ii - Referenced Resources
+- [GitHub Wiki page for all prior TDM Calculator usability testing](https://github.com/hackforla/tdm-calculator/wiki/RP003-Tooltip-Usability-Test)
 - [TDM Calculator Research Plan Template](https://docs.google.com/document/d/1nft7A7frGtNbqCZ3oEUpr9LwTkH6ibAEEh5ZqhNSjP8/edit)
 - [TDM Calculator Participant Tracker Template](https://docs.google.com/spreadsheets/d/1oA0i5ZisjiDFe4X4OriuYKdGrnHoAnP8VQ5GsNKgN6o/edit#gid=2116877320)
 - [TDM Calculator UXR Presentation Template](https://docs.google.com/presentation/d/1EEZYBFPaPGps9pb5TG9vcx5fzKsI2Zg_uWEvtr73lcI/edit)
