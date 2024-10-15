@@ -1,5 +1,5 @@
 ### Intro
-The purpose of this study is to understand user behaviors, expectations, and experiences with the reset button on the project creation pages of the TDM Calculator website. The objective of this study is to understand how users understand and interact with the reset button and develop recommendations for the design team for the location and design of the button on the TDM Calculator website.
+The purpose of this study is to understand user behaviors, expectations, and experiences with the My Projects Page on the project creation pages of the TDM Calculator website. The objective of this study is to understand how users understand and interact with the reset button and develop recommendations for the design team for the location and design of the button on the TDM Calculator website.
 
 # Contents
 1. [Prerequisites](#1---Prerequisites)
