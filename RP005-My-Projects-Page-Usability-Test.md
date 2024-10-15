@@ -26,10 +26,10 @@ The purpose of this study is to understand user behaviors and expectations relat
 ## 1 - Prerequisites
 ### i - Test Plan
    - Created test plan in response to [insert Decision Record]
-      - [RP005: My Projects Page Research Plan](https://docs.google.com/document/d/1kgn9mjatonuqM0Fy4ej5yfI6iE7jQI-Thk6MA9UAi7A/edit?tab=t.0)
+      - [insert research plan]
          - Referenced prior usability testing [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM and previous team lead.
-         - Created [RP004: Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1VPLY0dNDGJ2BIUWNJZ1MfVkS68h3Hb4RGdrdviGz85E/edit#gid=1710408819) from the templates used in previous rounds of testing. 
+         - Created [RP005: Participant Tracker - De-Identified] from the templates used in previous rounds of testing. 
 
 ## 2 - Preparation
 ### i - Website Overview Page
@@ -42,15 +42,11 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ### ii - Target Users
    - Utilized HfLA community to represent users for usability testing.
-      - [DR Determining who to recruit for the reset button usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-reset-button-usability-testing) 
+      - [DR Determining who to recruit for the My Projects page usability testing]
       
 
 ### iii - Sample Project Landing Pages
-   - Reused [dev landing page](https://sites.google.com/govcalc.org/tdm-dogfooding/resources) from RP003: Tooltip Usability Testing.
-   - Created two versions of the landing page to determine if participant feelings about the reset button differed based on the amount of effort needed to input the test case project description. 
-      - [RP004: Landing Page 1](https://sites.google.com/hackforla.org/tdmcalculatorresetbutton1/resources?authuser=2) - contains a simplified test case project description. 
-      - [RP004: Landing Page 2](https://sites.google.com/hackforla.org/tdmcalculatorresetbutton2/resources?authuser=2) - contains a full test case project description. 
-
+   - Reused [dev landing page] from RP004: Reset Button Testing.
 
 ## 3 - Recruitment
 ### i - End Users 
