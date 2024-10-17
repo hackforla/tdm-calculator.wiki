@@ -18,4 +18,4 @@
 ### Technical Details
 This is included in the application by including the script tag
 ```<script src="//navbar.lacity.org/global_nav.js"></script>```
-just below the opening <body> tag on the [index.html page.](https://github.com/hackforla/tdm-calculator/blob/develop/client/public/index.html). Functionally, it just contains three external links to the corresponding web pages.
+just below the opening `<body>` tag on the [index.html page.](https://github.com/hackforla/tdm-calculator/blob/develop/client/public/index.html). Functionally, it just contains three external links to the corresponding web pages. The city is responsible for maintaining the referenced script.
