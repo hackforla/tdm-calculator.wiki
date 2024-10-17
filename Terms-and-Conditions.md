@@ -4,8 +4,8 @@
 - User do not need access to view terms and condition page
 
 ### URLS
-- Dev URL: http://tdm-dev.azurewebsites.net/[Replace with PAGE URL NAME]
-- Prod URL: https://tdm.ladot.lacity.org/[Replace with PAGE URL NAME]
+- Dev URL: [http://tdm-dev.azurewebsites.net/termsandconditions](https://tdm-dev.azurewebsites.net/termsandconditions)
+- Prod URL: [https://tdm.ladot.lacity.org/termsandconditions](https://tdm.ladot.lacity.org/termsandconditions)
 - GitHub location: 
 - Figma Design: 
 
@@ -17,4 +17,8 @@
 <img width="959" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/0cd893b6-08f4-491b-bb15-11c2458d2ec1">
 
 ### Technical Details
-[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
+This is [static JSX content](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/TermsAndConditions/TermsAndConditionsContent.jsx).
+
+When the user accesses the site for the first time, it is presented inside a modal dialog, with "Accept" and "Decline and Exit Site" buttons. If the user accepts the terms, an entry named `termsAndConditions` is written to local storage with the value "Accepted", so on subsequent visits to the site from the same machine and browser, they will not see the dialog again.  If they choose "Decline and Exit Site", their browser will be redirected to https://ladot.lacity.gov/
+
+At any time, the user can also see this information by clicking on the "Terms and Conditions" link in the application footer. This will show them the same content as a page with a blank sidebar and no buttons (since they are already accessing the site, they have already accepted the Terms and Conditions.)
