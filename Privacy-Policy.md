@@ -16,4 +16,4 @@
 <img width="718" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/cb43fc6a-be61-4135-9b3e-30c661ce80ac">
 
 ### Technical Details
-[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
+This is just a static page written in JSX [here](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/PrivacyPolicy.jsx).
