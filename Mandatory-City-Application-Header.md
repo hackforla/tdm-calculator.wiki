@@ -1,4 +1,4 @@
-### Navigation Form
+### Mandatory City Application Header
 - This is a City-mandated header that should appear on all Los Angeles City web applications. It appears as the top-most header of the application with a black background.
 - When user click on LADOT, 311 City Service, LA City Directory and Glossary, they are redirected on the external websites or documents which provide more information.
 
