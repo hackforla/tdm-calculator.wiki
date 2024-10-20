@@ -7,7 +7,7 @@
 - [UX Research Guides and Templates for the TDM Team](https://drive.google.com/drive/folders/19K1UMoy4qZdOF9oexlnmK1Y2fHhblclS)
 - [Research Glossary]
 - Project Board (where you can find issues)
-  - [Project Board filtered by UI/UX research label](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22pbv%3A+research%22)
+  - [Project Board filtered by UI/UX research label](https://github.com/orgs/hackforla/projects/68/views/5)
   - [Project Board filtered by UX research lead label]
 
 
