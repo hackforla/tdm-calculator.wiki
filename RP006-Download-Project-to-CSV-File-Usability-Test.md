@@ -57,7 +57,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 ## 4 - Interview Logistics
 ### i - Interview Materials
    - Referenced prior usability testing [RP002: Usability Testing 2](https://github.com/hackforla/tdm-calculator/wiki/RP002-Usability-Testing-Round-2).
-   - Created [RP005: My Projects Page Testing Script](https://docs.google.com/spreadsheets/d/1zbMT01jJ1N0Gc05cSbznVAlO2fQswySm5L11pZaMgqk/edit?gid=613097829#gid=613097829)
+   - Created [RP006: Download Project to CSV File Testing Script]
       - Interview script for 1:1 interviews includes intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table.
    - Used the TDM [background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session. 
 
@@ -74,7 +74,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ## 5 - Results
 ### i - Interview Records
-- Saved [interview records](https://drive.google.com/drive/folders/1Ex7E7nw0Z5d5hJHO1lXmlEBig3LuAVqg) in the PII drive. Contact research lead for access if needed. 
+- Saved [interview records] in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
 - Utilized FigJam to analyze data:
    - Created a [sticky note grid] using the questions in the [RP005: My Projects Page Testing Script] and organized participant responses to the questions. 
