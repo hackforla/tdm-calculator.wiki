@@ -41,4 +41,4 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 ### RP005: Download Project to CSV File Usability Testing
 - Date: TBD
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
-- Details: [RP006 Download Project to CSV File Usability Testing](RP005-My-Projects-Page-Usability-Test)
+- Details: [RP006 Download Project to CSV File Usability Testing](RP006-Download-Project-to-CSV-File-Usability-Test)
