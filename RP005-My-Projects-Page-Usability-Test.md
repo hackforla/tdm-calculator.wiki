@@ -29,7 +29,7 @@ The purpose of this study is to understand user behaviors and expectations relat
       - [RP005: My Projects Page Research Plan](https://docs.google.com/document/d/1kgn9mjatonuqM0Fy4ej5yfI6iE7jQI-Thk6MA9UAi7A/edit?tab=t.0)
          - Referenced prior usability testing [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM and previous team lead.
-         - Created [RP005: Participant Tracker - De-Identified] from the templates used in previous rounds of testing. 
+         - Created [RP005: Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1a1LO32OgN98HnM3ueluYRGxehPPxxRpxGz_7oxEvykg/edit?gid=2081793183#gid=2081793183) from the templates used in previous rounds of testing. 
 
 ## 2 - Preparation
 ### i - Website Overview Page
