@@ -26,10 +26,10 @@ The purpose of this study is to understand user behaviors and expectations relat
 ## 1 - Prerequisites
 ### i - Test Plan
    - Created test plan in response to [insert Decision Record]
-      - [RP005: My Projects Page Research Plan](https://docs.google.com/document/d/1kgn9mjatonuqM0Fy4ej5yfI6iE7jQI-Thk6MA9UAi7A/edit?tab=t.0)
+      - [RP006: Download to CSV File Research Plan](https://docs.google.com/document/d/1R9w25xmyFhJ0IKO12n4qzRzgmZg11j1qb7ivQCVoTEY/edit?tab=t.0)
          - Referenced prior usability testing [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM and previous team lead.
-         - Created [RP005: Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1a1LO32OgN98HnM3ueluYRGxehPPxxRpxGz_7oxEvykg/edit?gid=2081793183#gid=2081793183) from the templates used in previous rounds of testing. 
+         - Created [RP006: Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1zf_FnTfr4-ayA_cuMJt-kkMbsvMYLYpykmt5ItXRUxM/edit?gid=2081793183#gid=2081793183) from the templates used in previous rounds of testing. 
 
 ## 2 - Preparation
 ### i - Website Overview Page
@@ -51,7 +51,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 ## 3 - Recruitment
 ### i - End Users 
 - Sent out a [recruitment message](https://docs.google.com/document/d/1VbaugMXPAuhRexPSeB-d_iczCC6ZtP4NsmQCRgHFxc4/edit?tab=t.0#heading=h.7c4pf5x9wrqg) via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
-- Recorded participant appointments on the [RP005: TDM Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1a1LO32OgN98HnM3ueluYRGxehPPxxRpxGz_7oxEvykg/edit?gid=2081793183#gid=2081793183)
+- Recorded participant appointments on the [RP006: TDM Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1zf_FnTfr4-ayA_cuMJt-kkMbsvMYLYpykmt5ItXRUxM/edit?gid=2081793183#gid=2081793183)
     - [Full participant tracker in the PII drive]contains information about each participant’s name, interviewer, testing date and time, and landing page assignment. Contact research lead for access if needed.
 
 ## 4 - Interview Logistics
