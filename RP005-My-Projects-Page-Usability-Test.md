@@ -74,7 +74,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ## 5 - Results
 ### i - Interview Records
-- Saved [interview records] in the PII drive. Contact research lead for access if needed. 
+- Saved [interview records](https://drive.google.com/drive/folders/1Ex7E7nw0Z5d5hJHO1lXmlEBig3LuAVqg) in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
 - Utilized FigJam to analyze data:
    - Created a [sticky note grid] using the questions in the [RP005: My Projects Page Testing Script] and organized participant responses to the questions. 
