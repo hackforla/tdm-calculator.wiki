@@ -50,7 +50,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ## 3 - Recruitment
 ### i - End Users 
-- Sent out a [recruitment message] via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
+- Sent out a [recruitment message](https://docs.google.com/document/d/1VbaugMXPAuhRexPSeB-d_iczCC6ZtP4NsmQCRgHFxc4/edit?tab=t.0#heading=h.7c4pf5x9wrqg) via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
 - Recorded participant appointments on the [RP005: TDM Participant Tracker - De-Identified]
     - [Full participant tracker in the PII drive]contains information about each participant’s name, interviewer, testing date and time, and landing page assignment. Contact research lead for access if needed.
 
