@@ -81,7 +81,7 @@ The purpose of this study is to understand user behaviors and expectations relat
    - Created [affinity diagram] to further code interview responses based on trends and themes in the responses.
  
 ### iii - Findings
-- Created [Round 5 User Testing Insights Presentation] to discuss findings and potential solutions with stakeholders. 
+- Created [Round 5 User Testing Insights Presentation](https://docs.google.com/presentation/d/1r8Q8zBrSLRQwOkx0zsKyysLmXuYL4UaemHaqv00A2II/edit) to discuss findings and potential solutions with stakeholders. 
 
 
 ## 6 - Additional Resources
