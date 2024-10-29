@@ -5,7 +5,8 @@ This is a record in the Decision Records on Solutions Adopted.
 
 #### Issue
 Issue [#1663](https://github.com/hackforla/tdm-calculator/issues/1663)
-Problem Statement
+
+#### Problem Statement
 Determining who to recruit for the My Projects page usability testing.
 
 #### Potential Solution
