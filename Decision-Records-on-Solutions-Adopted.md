@@ -22,7 +22,7 @@ This page is part of the [Decision Record](https://github.com/hackforla/tdm-calc
   - [DR: Users are unsure how to start over projects completely](https://github.com/hackforla/tdm-calculator/wiki/DR:-Users-are-unsure-how-to-start-over-projects-completely)
   - [DR Determining who to recruit for the reset button usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-reset-button-usability-testing)
 - [RP005: My Projects Page Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test)
-   - [DR Determining who to recruit for the My Projects Page usability testing]
+   - [DR Determining who to recruit for the My Projects Page usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-My-Projects-page-usability-testing)
 
 --- 
 This page is part of the [Decision Record](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records) section of the wiki
