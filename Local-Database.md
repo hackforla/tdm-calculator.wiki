@@ -55,7 +55,7 @@ This is a _summary_ of the instructions. See other sections below for more detai
    ```bash
      docker run -e 'ACCEPT_EULA=Y' -e 'SA_PASSWORD=Dogfood1!' -e 'MSSQL_PID=Express' \
      -p 1434:1433 --name tdm_sql_server \
-     -d mcr.microsoft.com/mssql/server:2017-latest
+     -d mcr.microsoft.com/mssql/server:2019-latest
    ```
 
    This may take several minutes to run, as it is installing SQL Server on your Docker server.
