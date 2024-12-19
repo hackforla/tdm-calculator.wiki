@@ -21,11 +21,11 @@
    - [p-feature: Strategies Page p4](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Strategies%20Page%20p4)
    - [p-feature: Final Summary Page pg 5](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Final%20Summary%20Page%20pg%205)
 - Issue label on Project Board: 
-   - 
-   - 
-   - 
-   - 
-   - 
+   - [p-feature: Project Page p1](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Project+Page+p1%22)
+   - [p-feature: Project Specifications Page p2](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Project+Specifications+Page+p2%22)
+   - [p-feature: Target Points Page p3](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Target+Points+Page+p3%22)
+   - [p-feature: Strategies Page p4](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Strategies+Page+p4%22)
+   - [p-feature: Final Summary Page pg 5](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Final+Summary+Page+pg+5%22)
 
 ### Screen shots of page
 <img width="956" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/becdda01-6591-499b-b9e7-f3ad42368fcc">
