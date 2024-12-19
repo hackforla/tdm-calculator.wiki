@@ -14,11 +14,15 @@
 - Figma Design: 
 
 ### Issue label
-- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Page%20p1
-                            https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Specifications%20Page%20p2
-                            https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Target%20Points%20Page%20p3
-                            https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Strategies%20Page%20p4
-                            https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Final%20Summary%20Page%20pg%205
+- Issue Label on Issue tab: 
+   - [label:"p-feature: Project Page p1"](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Page%20p1)
+   - [](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Specifications%20Page%20p2)
+                            
+https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Target%20Points%20Page%20p3
+                            
+https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Strategies%20Page%20p4
+                            
+https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Final%20Summary%20Page%20pg%205
 
 - Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+project+page+p1%22
                     https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p- feature%3A+project+specifications+page+p2%22   
