@@ -15,12 +15,11 @@
 
 ### Issue label
 - Issue Label on Issue tab: 
-   - [label:"p-feature: Project Page p1"](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Page%20p1)
-   - [label:"p-feature: Project Specifications Page p2"](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Specifications%20Page%20p2)
-   - [label:"p-feature: Target Points Page p3"](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Target%20Points%20Page%20p3)
-   - [label:"p-feature: Strategies Page p4"](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Strategies%20Page%20p4)
-                            
-https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Final%20Summary%20Page%20pg%205
+   - [p-feature: Project Page p1](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Page%20p1)
+   - [p-feature: Project Specifications Page p2](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Specifications%20Page%20p2)
+   - [p-feature: Target Points Page p3](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Target%20Points%20Page%20p3)
+   - [p-feature: Strategies Page p4](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Strategies%20Page%20p4)
+   - [p-feature: Final Summary Page pg 5](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Final%20Summary%20Page%20pg%205)
 
 - Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+project+page+p1%22
                     https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p- feature%3A+project+specifications+page+p2%22   
