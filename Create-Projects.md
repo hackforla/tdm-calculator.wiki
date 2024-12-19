@@ -16,7 +16,7 @@
 ### Issue label
 - Issue Label on Issue tab: 
    - [label:"p-feature: Project Page p1"](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Page%20p1)
-   - [x](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Specifications%20Page%20p2)
+   - [label:"p-feature: Project Specifications Page p2"](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Specifications%20Page%20p2)
                             
 https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Target%20Points%20Page%20p3
                             
