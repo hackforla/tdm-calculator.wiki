@@ -20,12 +20,12 @@
    - [p-feature: Target Points Page p3](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Target%20Points%20Page%20p3)
    - [p-feature: Strategies Page p4](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Strategies%20Page%20p4)
    - [p-feature: Final Summary Page pg 5](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Final%20Summary%20Page%20pg%205)
-
-- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+project+page+p1%22
-                    https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p- feature%3A+project+specifications+page+p2%22   
-                    https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+target+points+page+p3%22
-                    https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+strategies+page+p4%22
-                    https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+final+summary+page+pg+5%22 
+- Issue label on Project Board: 
+   - 
+   - 
+   - 
+   - 
+   - 
 
 ### Screen shots of page
 <img width="956" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/becdda01-6591-499b-b9e7-f3ad42368fcc">
