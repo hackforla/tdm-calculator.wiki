@@ -34,7 +34,7 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - Details: [RP004 Reset Button Usability Test](RP004-Reset-Button-Usability-Test)
 
 ### RP005: My Projects Page Usability Test
-- Date: TBD
+- Date: December 8th - December 24th 2024
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP005 My Projects Page Usability Test](RP005-My-Projects-Page-Usability-Test)
 
