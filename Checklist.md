@@ -1,5 +1,6 @@
 ### Checklist Dialog box
 - Checklist Dialog box will list all the documents that user may need while working on creating project.
+- It pops up when you visit the site the first time, and can be accessed from the footer.
 
 ### URLS
 - Dev URL: http://tdm-dev.azurewebsites.net/
