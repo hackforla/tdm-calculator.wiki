@@ -14,7 +14,9 @@
 - Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+faq+screen%22
 
 ### Screen shots of page
-<img width="960" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/92b5a8be-68e6-4ab4-b8f6-f32b0c096189">
+<img width="960" alt="FAQ page" src="https://github.com/hackforla/tdm-calculator/assets/167944477/92b5a8be-68e6-4ab4-b8f6-f32b0c096189">
+<img width="960" alt="FAQ edit page" src="https://github.com/user-attachments/assets/53d00ee8-e279-4f3e-a140-34f13bd47997">
+
 
 ### Technical Details
 [Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
