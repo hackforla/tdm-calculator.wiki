@@ -14,8 +14,10 @@
 - Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+faq+screen%22
 
 ### Screen shots of page
+* Editing is only available to the admin
+* Once you click on the Edit button the screen switches from screenshot 2 to 3:
 <img width=500px alt="FAQ page" src="https://github.com/user-attachments/assets/7cef047d-438b-421f-83d5-800903f74a97">
-Editing is only available to admin, Once you click on the Edit button the screen switches as below:
+
 
 <img width=500px alt="FAQ in admin mode" src="https://github.com/user-attachments/assets/53d00ee8-e279-4f3e-a140-34f13bd47997">
 
