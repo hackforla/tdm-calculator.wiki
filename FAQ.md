@@ -3,7 +3,7 @@
   user can checkout guidelines page or reach us out at our feedback page.
 - For browsing FAQ page, user do not need access to the website.
 - Editing is only available to the admin
-- Once you click on the "Edit FAQ Page" button the screen switches from screenshot 2 to 3:
+- Once you click on the "Edit FAQ Page" button the screen switches from screenshots 2 to (below).
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/faqs
