@@ -2,6 +2,8 @@
 - FAQ page helps user to understand the TDM website better as well as help to get answers to all frequently asked questions and if it is not answered, 
   user can checkout guidelines page or reach us out at our feedback page.
 - For browsing FAQ page, user do not need access to the website.
+- Editing is only available to the admin
+- Once you click on the "Edit FAQ Page" button the screen switches from screenshot 2 to 3:
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/faqs
@@ -14,8 +16,7 @@
 - Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+faq+screen%22
 
 ### Screen shots of page
-* Editing is only available to the admin
-* Once you click on the "Edit FAQ Page" button the screen switches from screenshot 2 to 3:
+
 <img width=500px alt="FAQ page" src="https://github.com/user-attachments/assets/7cef047d-438b-421f-83d5-800903f74a97">
 
 
