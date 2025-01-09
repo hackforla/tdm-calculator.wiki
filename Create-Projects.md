@@ -8,8 +8,18 @@
 - Page 5 will provide the details and results and will allow user to print summary and save project.
 
 ### URLS
-- Dev URL: https://tdm-dev.azurewebsites.net/calculation/1/0
-- Prod URL: https://tdm.ladot.lacity.org/calculation/1/0
+- Page 1 Dev URL: https://tdm-dev.azurewebsites.net/calculation/1/0
+- Page 2 Dev URL: https://tdm-dev.azurewebsites.net/calculation/2/0
+- Page 3 Dev URL: https://tdm-dev.azurewebsites.net/calculation/3/0
+- Page 4 Dev URL: https://tdm-dev.azurewebsites.net/calculation/4/0
+- Page 5 Dev URL: https://tdm-dev.azurewebsites.net/calculation/5/0
+
+- Page1 Prod URL: https://tdm.ladot.lacity.org/calculation/1/0
+- Page2 Prod URL: https://tdm.ladot.lacity.org/calculation/1/0
+- Page3 Prod URL: https://tdm.ladot.lacity.org/calculation/1/0
+- Page4 Prod URL: https://tdm.ladot.lacity.org/calculation/1/0
+- Page5 Prod URL: https://tdm.ladot.lacity.org/calculation/1/0
+
 - GitHub location: 
 - Figma Design: 
 
