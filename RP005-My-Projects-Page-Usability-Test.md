@@ -71,6 +71,8 @@ The purpose of this study is to understand user behaviors and expectations relat
 ### iii - UXRs Training 
    - UXR leads reviewed [RP002: TDM UXR Team Lead Responsibilities for Usability Testing ](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing procedures and the reset button testing.
    - Created [RP005: Researcher Instructions] to ensure all interview procedures follow the same format and to address any issues with the process before conducting live interviews.
+   - Create [RP005: Interview Process Guide](https://docs.google.com/document/d/1C4pJLJxFyeaCjlXzHBLSGeQuKrd7YeV4hmOr150R4DQ/edit?tab=t.0) to provide researchers instructions for accessing the tools and materials needed to conduct interviews. 
+   - Created [RP005: Documenting Observations and Starting the Affinity Diagram](https://docs.google.com/document/d/1BL8rOIerNlvzdhO0gzeSR3MdwabI-S8ywksKjZDsEnI/edit?tab=t.0) to ensure all researchers followed the same process for analyzing transcripts to contributing to the affinity diagram. 
 
 ## 5 - Results
 ### i - Interview Records
@@ -82,7 +84,7 @@ The purpose of this study is to understand user behaviors and expectations relat
    - Created [affinity diagram] to further code interview responses based on trends and themes in the responses.
  
 ### iii - Findings
-- Created [Round 5 User Testing Insights Presentation](https://docs.google.com/presentation/d/1r8Q8zBrSLRQwOkx0zsKyysLmXuYL4UaemHaqv00A2II/edit) to discuss findings and potential solutions with stakeholders. 
+- Created [Round 5 User Testing Insights Presentation](https://docs.google.com/presentation/d/1AQJG4hAiCmxy6XSyolDOvoaKqyodfRBTjHPJcoaj1T4/edit#slide=id.p) to discuss findings and potential solutions with stakeholders. 
 
 
 ## 6 - Additional Resources
