@@ -81,7 +81,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 - Conducted the initial organization of the quantitative data in the [RP005: My Projects Page Analysis](https://docs.google.com/spreadsheets/d/1sOtj3f-VwFwpQeijZNl9x_aDKunzT8uz6QYfaalU2lA/edit?gid=1591150933#gid=1591150933)
 - Utilized FigJam to analyze data:
    - Created a [sticky note grid](https://drive.google.com/file/d/1LcItLBRIiM9zKlWJjndmvJjbyhQdLNFc/view?usp=sharing) using the questions in the [RP005: My Projects Page Testing Script](https://docs.google.com/spreadsheets/d/1zbMT01jJ1N0Gc05cSbznVAlO2fQswySm5L11pZaMgqk/edit?gid=613097829#gid=613097829) and organized participant responses to the questions. 
-   - Created [affinity diagram](https://drive.google.com/drive/folders/1KnNWWztnxxfc_kSoOPQsv_AyO0shynFL) to further code interview responses based on trends and themes in the responses.
+   - Created [affinity diagram](https://drive.google.com/file/d/1tpTbLir5y3PnPXxwiQlDHQqAG1C5jlhw/view?pli=1) to further code interview responses based on trends and themes in the responses.
  
 ### iii - Findings
 - Created [Round 5 User Testing Insights Presentation](https://docs.google.com/presentation/d/1AQJG4hAiCmxy6XSyolDOvoaKqyodfRBTjHPJcoaj1T4/edit#slide=id.p) to discuss findings and potential solutions with stakeholders. 
