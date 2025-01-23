@@ -72,7 +72,7 @@ The purpose of this study is to understand user behaviors and expectations relat
    - UXR leads reviewed [RP002: TDM UXR Team Lead Responsibilities for Usability Testing ](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing procedures and the reset button testing.
    - Created [RP005: Researcher Instructions](https://docs.google.com/document/d/15hxUY-g4KuJ4dpmYDutHTBvtt8u6Ir16cqXlcYiLOOo/edit?tab=t.0) to ensure all interview procedures follow the same format and to address any issues with the process before conducting live interviews.
    - Created [RP005: Interview Process Guide](https://docs.google.com/document/d/1C4pJLJxFyeaCjlXzHBLSGeQuKrd7YeV4hmOr150R4DQ/edit?tab=t.0) to provide researchers instructions for accessing the tools and materials needed to conduct interviews. 
-   - Created [RP005: Documenting Observations and Starting the Affinity Diagram](https://docs.google.com/document/d/1BL8rOIerNlvzdhO0gzeSR3MdwabI-S8ywksKjZDsEnI/edit?tab=t.0) to ensure all researchers followed the same process for analyzing transcripts to contributing to the affinity diagram. 
+   - Created [RP005: Documenting Observations and Starting the Affinity Diagram](https://docs.google.com/document/d/1BL8rOIerNlvzdhO0gzeSR3MdwabI-S8ywksKjZDsEnI/edit?tab=t.0) to ensure all researchers followed the same process for analyzing transcripts and contributing to the affinity diagram. 
 
 ## 5 - Results
 ### i - Interview Records
