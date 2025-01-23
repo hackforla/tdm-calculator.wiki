@@ -46,7 +46,7 @@ The purpose of this study is to understand user behaviors and expectations relat
       
 
 ### iii - Sample Project Landing Pages
-   - Reused the basic landing page structure from RP004: Reset Button Testing to create the [RP005: My Projects Page Landing Page](https://sites.google.com/d/1rCCYhYfF6nKlH8a8d9l8mtjRdfVh03oD/p/1acqSrPZzjtdUG80v_OLQRL1plR9G51UM/edit).
+   - Reused the basic landing page structure from RP004: Reset Button Testing to create the [RP005: My Projects Page Landing Page](https://sites.google.com/hackforla.org/tdmcalculatormyprojectspage/resources).
 
 ## 3 - Recruitment
 ### i - End Users 
