@@ -7,6 +7,7 @@
   * [[Testing]]
   * [[Application Insights]]
   * [[Docker Development Environment]]
+  * [[Coding Conventions]]]
 
 ### Database Management
   * [[Local Database]]
