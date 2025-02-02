@@ -25,3 +25,4 @@ Please provide update.
 * Present ready design issues to the production, development, and research teams.
   * If an issue is not approved, make note of changes that need to be made in a comment in the issue and allow the assignee to continue working on it.
   * If an issue is approved, place any necessary information in the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/edit#slide=id.g1443c52839c_0_2) so that Bonnie can review it on Thursday's Preparation Meeting.
+* Record any action items requested by the production, development, or research teams.
