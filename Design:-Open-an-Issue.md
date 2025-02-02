@@ -36,15 +36,15 @@ And replace the "500px" with whatever image width you want. Then you can make th
 
 ### Labels
 * If possible, include labels for all of the following categories:
-  * feature: Which part of the project the issue pertains to. An issue can pertain to multiple features, such as a:
-    * Page, like Create Project Page 3
-    * Functionality, like the Reset Project button
-    * Deliverable, like the Style Guide
-  * level: How much skill the issue takes to complete. The higher the level, the more senior the team member should be who is assigned to it.
-  * milestone: By what point in the project's timeline the task needs to be completed. This will usually be selected by a member of the production team.
-  * priority: How important it the issue is compared to other issues. This will usually be selected by a member of the production team.
-  * role: Which team will work on the issue.
-  * size: How long the issue will take to complete.
+  * **feature**: Which part of the project the issue pertains to. An issue can pertain to multiple features, such as a:
+    * page, like Create Project Page 3
+    * functionality, like the Reset Project button
+    * deliverable, like the Style Guide
+  * **level**: How much skill the issue takes to complete. The higher the level, the more senior the team member should be who is assigned to it.
+  * **milestone**: By what point in the project's timeline the task needs to be completed. This will usually be selected by a member of the production team.
+  * **priority**: How important it the issue is compared to other issues. This will usually be selected by a member of the production team.
+  * **role**: Which team will work on the issue.
+  * **size**: How long the issue will take to complete.
 * If you don't know the correct label for a category, leave it as "missing".
 * If an issue is still being worked on and isn't ready to be prioritized, add the "draft" label.
 * If you need additional information from a specific team or lead, add the appropriate "ready for [team] lead" label. Add a comment tagging that lead and asking for the needed information, then move the issue to the Questions/Clarifications column.
@@ -53,8 +53,8 @@ And replace the "500px" with whatever image width you want. Then you can make th
 ### Sections
 * Keep the title as short as possible. Titles should not be more than twelve words long.
 * If one or more issues must be closed before the new issue can be worked on, include a Dependencies section at the top with the required issues listed in an unordered list.
-* In the Overview section, explain what the requested task is in one sentence with the format "Please [requested solution] so that [design goal to be met]." For example, "Please design a sort icon so that users will know which column is being sorted."
-  * Sometimes a specific solution will not be requested, in which case the format can be expressed as "Please [meet design goal]." For example: "Please design a way for users to know which column is being sorted."
+* In the Overview section, explain what the requested task is in one sentence with the format "Please [create requested solution] so that [user problem can be solved]." For example, "Please design a sort icon so that users will know which column is being sorted."
+  * Sometimes a specific solution will not be requested, in which case the format can be expressed as "Please [solve user problem]." For example: "Please design a way for users to know which column is being sorted."
 * In the Details section, provide all available context that the designer can use to better understand the problem and possible solutions. This can include:
   * Who requested the issue
   * What problem caused the issue
