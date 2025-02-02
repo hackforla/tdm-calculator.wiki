@@ -1,0 +1,3 @@
+### Wednesdays
+### Thursdays
+### Tuesdays
