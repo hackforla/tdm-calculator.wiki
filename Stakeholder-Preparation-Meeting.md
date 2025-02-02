@@ -6,7 +6,7 @@
   * If it has not yet been created, you can use [this template](https://docs.google.com/presentation/d/1x7F_lQRzupKqsCpdtldayTsYvg-al8pfBK3pKMI1x_M/edit#slide=id.g1443c52839c_0_2) to create it and place it in the [appropriate folder](https://drive.google.com/drive/folders/19NUtvSWaPFk_LPB6IbLWnv8zWRVDr3fz) in the TDM Calculator Google Drive.
 
 ### During the Meeting
-* Answer any questions and take any actions requested by the production team.
+* Answer any questions and follow up on action items requested by the production, development, or research teams.
 
 ### After the Meeting
 * Production will review the slides on the week's Stakeholder Deck. Follow up on any action items that are brought up.
