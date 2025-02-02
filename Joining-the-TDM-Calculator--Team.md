@@ -40,15 +40,15 @@ Stakeholders Prep and PM | Bonnie, PMs and sometimes leads | IPM Pacific | Thurs
 * Our [GitHub project board](https://github.com/hackforla/tdm-calculator/projects/1) uses Kanban automation and methodology
 * Read the [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
 * Follow these guidelines
-* * Items in the prioritized backlog column are not assigned yet
+  * Items in the prioritized backlog column are not assigned yet
 
-* * Items that are assigned should be in the in progress column
+  * Items that are assigned should be in the in progress column
 
-* * Only one person should be assigned to each issue (exception: multiple people can be assigned to an agenda)
+  * Only one person should be assigned to each issue (exception: multiple people can be assigned to an agenda)
 
-* * Only one issue should be assigned to a person (exception: you can be assigned also to agendas)
+  * Only one issue should be assigned to a person (exception: you can be assigned also to agendas)
 
-* * If there are questions needed (i.e., you have a blocker, then you can put the issue in the questions and review column with a note about what you need as the last comment). Please do not assign the person you need help from to the issue. This is how Bonnie got assigned to 100 issues. 
+  * If there are questions needed (i.e., you have a blocker, then you can put the issue in the questions and review column with a note about what you need as the last comment). Please do not assign the person you need help from to the issue. This is how Bonnie got assigned to 100 issues. 
 
 * Provide weekly updates (in comments at the bottom of your issue) using this template
 
