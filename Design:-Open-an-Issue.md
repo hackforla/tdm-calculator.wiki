@@ -1,5 +1,6 @@
 ### General Guidelines
 * Anyone on the design team can [open an issue](https://github.com/hackforla/tdm-calculator/issues/new/choose).
+* New issues—including design issues, development handoff issues, and bugs—must be added to the Staging Deck.
 * Use the "details" element in GitHub when uploading images, such as the one below. The purpose of this is to reduce the amount of vertical space occupied on GitHub issues and thus reduce the time spent scrolling down them. If users want to see an image, they can open the detail element by clicking it.
 <details><summary>Click here!</summary>
 
@@ -44,6 +45,10 @@ And replace the "500px" with whatever image width you want. Then you can make th
   * priority: How important it the issue is compared to other issues. This will usually be selected by a member of the production team.
   * role: Which team will work on the issue.
   * size: How long the issue will take to complete.
+* If you don't know the correct label for a category, leave it as "missing".
+* If an issue is still being worked on and isn't ready to be prioritized, add the "draft" label.
+* If you need additional information from a specific team or lead, add the appropriate "ready for [team] lead" label. Add a comment tagging that lead and asking for the needed information, then move the issue to the Questions/Clarifications column.
+* If an issue is ready to be prioritized at the all-hands meeting, add the "ready for prioritization" label. Once the production team reviews it at the meeting, the issue will be moved from the New Issue Approval column to Prioritized Backlog, unless it has an active dependency, in which case it will be moved to the Ice Box.
 
 ### Sections
 * Keep the title as short as possible. Titles should not be more than twelve words long.
