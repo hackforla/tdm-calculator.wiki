@@ -33,6 +33,18 @@ And replace the "500px" with whatever image width you want. Then you can make th
 <img src="https://github.com/user-attachments/assets/71af3c14-829f-447c-b3cf-4f6e756dc477" width=500px>
 </details>
 
+### Labels
+* If possible, include labels for all of the following categories:
+  * feature: Which part of the project the issue pertains to. An issue can pertain to multiple features, such as a:
+    * Page, like Create Project Page 3
+    * Functionality, like the Reset Project button
+    * Deliverable, like the Style Guide
+  * level: How much skill the issue takes to complete. The higher the level, the more senior the team member should be who is assigned to it.
+  * milestone: By what point in the project's timeline the task needs to be completed. This will usually be selected by a member of the production team.
+  * priority: How important it the issue is compared to other issues. This will usually be selected by a member of the production team.
+  * role: Which team will work on the issue.
+  * size: How long the issue will take to complete.
+
 ### Sections
 * Keep the title as short as possible. Titles should not be more than twelve words long.
 * If one or more issues must be closed before the new issue can be worked on, include a Dependencies section at the top with the required issues listed in an unordered list.
