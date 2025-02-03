@@ -12,7 +12,7 @@ Use can use the code below as a template for the "details" element.
 ```
 <details><summary>Summary of the image</summary>
 
-![Image alt text](URL of uploaded image)
+![Alt text](URL of uploaded image)
 </details>
 ```
 
