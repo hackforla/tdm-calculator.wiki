@@ -43,7 +43,7 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP006 My Projects Page Icon Size AB Testing ](RP006-My-Project-Page-Icon-Size-AB-Testing)
 
-### RP008: Download Project to CSV File Usability Testing
+### RP007: Download Project to CSV File Usability Testing
 - Date: TBD
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
-- Details: [RP008 Download Project to CSV File Usability Testing](RP008-Download-Project-to-CSV-File-Usability-Test)
+- Details: [RP007 Download Project to CSV File Usability Testing](RP007-Download-Project-to-CSV-File-Usability-Test)
