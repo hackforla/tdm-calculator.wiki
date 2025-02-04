@@ -49,6 +49,12 @@ Most of the other fields in each rule are related to how the rule is rendered in
 * The minValue, maxValue and required fields indicate validation rules on inputs or measures that the UI should enforce.
 * For rules with a dataType of "choice", the choices column is a JSON representation of an array of possible choices.
 
+## Performing Calculations and Saving as Projects
+When the user opens a new project, the rules from the database are used to create an array of rules for the calculation engine to operate on.
+The "empty" rules structure is used to construct the Wizard UI as described in the previous section. Initially there are no values in any of the input or measure fields, but then any time the user modifies any of the inputs, the entire calculation is run, and the resulting modified rules array will contain values for the rules used in the calculation. When a project is saved, selected elements of the calculated rules array are saved in the Project table in the database, including a formInputs field that contains a JSON representation of all the input and measure rule values entered by the user.  
+
+When a user later re-opens a project, the empty rules array is again fetched from the database, and the formInputs field  from the project table is used to populate the resulting javascript rules array values for those rules, the calculation is run and the resulting rules array is again displayed in the Calculation Wizard.  The Projects table contains one record for each saved project, and is used to populate the My Projects Page. This table also contains meta-data about a project, such as its visiblity, status, dateCreated, dateLastModified, dateSnapshotted, dateSubmitted, author, etc.
+
 
 
 
