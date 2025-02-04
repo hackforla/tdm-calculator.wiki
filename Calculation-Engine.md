@@ -5,7 +5,7 @@ The application is built around a _calculation engine_ - an algorithm that appli
 There is currently only one set of rules that comprise the official TDM calculation, though we expect in the future to need to keep different versions of the overall calculation as the rules change over time once the application is in production. This will require keeping multiple sets of rules and keeping track of which rules were in effect for which projects.
 
 ## Calculation Implementation
-Calculations and their rules are stored in the database. The database design allows for potentially keeping multiple different calculations, each with its own set of rules. The different calculations could be different versions for the same application, or potentially for entirely different purposes (such as calculating carbon credits or anything else that could use this type of engine). However, at this time there is only a single Calculation, represented by a single record in the Calculation database table (with calculationId = 1). The CalculationRule table contains one record for each rule in the parent calculation (with foreign key 
+Calculations and their rules are stored in the database. The database design allows for potentially keeping multiple different calculations, each with its own set of rules. The different calculations could be different versions for the same application, or potentially for entirely different purposes (such as calculating carbon credits or anything else that could use this type of engine). However, at this time there is only a single Calculation, represented by a single record in the Calculation database table (with calculationId = 1). 
 
 A Calculation is comprised of a set of Rules.  There is one record in the Calculation table for each calculation.
 Each rule in a calculation is stored as a record in the CalculationRule table in the database with a foreign key (calculationId) referring to the parent calculation. The database structure allows for the possibility of having different calculations, each with its own set of rules, but there is currently only one calculation. When a new calculation is started in the client application, the rules for calculation 1 are retrieved from the database and used to initialize a corresponding javascript array as a **rules** data structure for the calculation engine (implemented in javascript code on the client) to manipulate.
@@ -18,10 +18,38 @@ There are many columns in the CalculationRule table (and corresponding propertie
 * DataType (one of number, string, boolean, or choice) - Indicates the data type of the value.
 * FunctionBody (alphanumeric) - For calculation rules, this field contains the body of a javascript function to run to perform the calculation. The calculation body will include rule codes in double angle brackets that get replaced with the value of the corresponding rule to create a javascript function that is then run to perform the calculation for the rule.
 
-You can view the rules in the application by navigating to the semi-hidden (i.e., there is no menu item to get to the page, but it is accessible to anyone) page at https://tdm.ladot.lacity.org/admin. The drop-down menu allows you to see the FunctionBody of any rule - a good one to start with is PTS_DIFFERENCE, which has the function body 
+You can view the rules in the application by navigating to the semi-hidden (i.e., there is no menu item to get to the page, but it is accessible to anyone) admin page at https://tdm.ladot.lacity.org/admin. The drop-down menu allows you to see the FunctionBody of any rule - a good one to start with is PTS_DIFFERENCE, which has the function body 
 `
 return <<PTS_EARNED>> - <<TARGET_POINTS_PARK>>;
 `
 PTS_DIFFERENCE is the end result of the entire calculation - the difference between the Earned Points and Target Points (the page UI displays the placeholders as a badge, though in the database placeholders are in double angle brackets).  When the calculation starts, it starts to evaluate the rule, and finds that it needs the values from two other rules, PTS_EARNED and TARGET_POINTS_PARK. So it determines that it first needs to evaluate these two rules before PTS_DIFFERENCE can be calculated, and then goes to each of these rules, in turn.  The placeholders for calculation rules are shown in green on the admin page, and in yellow for input or measure/strategy rules. The calculation recursively follows dependency rules until it encounter rules that do not depend upon other calculation rules. Placeholders that are input or measure rules are values entered by users and can be replaced by the user-provided value, allowing the calculation rule to be evaluated immediately, and pass its resulting value to any parent calculations that need its value.
+
+## Calculating Applicability of a Rule
+
+In addition to the calculation itself, there are a number of constraints about which rules are applicable under various circumstances. This is represented by the DisplayFunctionBody column in the database, which include a javascript snippet that is based on the values of other rules. This function is written to return true if a particular rule is valid based on other rule values.  For example, the CAR_SHARE_PARKING input rule has a DisplayFunctionBody of
+`
+return (!!<<LAND_USE_RESIDENTIAL>> || 
+	!!<<LAND_USE_HOTEL>> || 
+	!!<<LAND_USE_RETAIL>> || 
+	!!<<LAND_USE_COMMERCIAL>> || 
+	!!<<LAND_USE_WAREHOUSE>> ||
+	!!<<LAND_USE_MEDICAL>> || 
+	!!<<LAND_USE_OTHER>>) && (<<PARK_SPACES>> > 0);
+`
+This is evaluated by the calculation engine after the entire calculation is performed, and returns true if any of the LAND_USE_* rules are true and the PARK_SPACES rule value is > 0. This result tells the UI whether the input or measure rule should be enabled in the UI, preventing the user from applying rules that are not allowed under specific circumstance.  The most common situations for this calculation are situations where two or more rules are mutually exclusive, or where a rule is only applicable to specific land uses.
+
+## Data-Driven User Interface
+
+Most of the other fields in each rule are related to how the rule is rendered in the User Interface.  For example:
+* The description column provides the HTML-formatted contents for a tooltip that applies to a rule.
+* The link column provided a url if there is a related hyperlink providing more information about a rule.
+* The units column is the text that should be shown as the units for a value (e.g. pts, parking spaces, sq ft).
+* The calculationPanelId indicates which UI panel the rule should be rendered on,
+* The displayOrder provides a column to control what order different rules are rendered within a UI panel.
+* The minValue, maxValue and required fields indicate validation rules on inputs or measures that the UI should enforce.
+* For rules with a dataType of "choice", the choices column is a JSON representation of an array of possible choices.
+
+
+
 
 
