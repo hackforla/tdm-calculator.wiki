@@ -55,6 +55,12 @@ The "empty" rules structure is used to construct the Wizard UI as described in t
 
 When a user later re-opens a project, the empty rules array is again fetched from the database, and the formInputs field  from the project table is used to populate the resulting javascript rules array values for those rules, the calculation is run and the resulting rules array is again displayed in the Calculation Wizard.  The Projects table contains one record for each saved project, and is used to populate the My Projects Page. This table also contains meta-data about a project, such as its visiblity, status, dateCreated, dateLastModified, dateSnapshotted, dateSubmitted, author, etc.
 
+## The Calculation Wizard
+The user interface for working with Projects is the **Calculation Wizard**. Though people commonly refer to this as the **Create Project Wizard**, because that is the label on the main menu item to create a new project, it is also used to view or edit existing projects and perform many other operations that depend upon the Calculation Engine.
+
+The Wizard currently consists of as many as five steps (or pages):
+
+
 
 
 
