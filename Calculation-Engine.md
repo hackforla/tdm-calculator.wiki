@@ -59,6 +59,29 @@ When a user later re-opens a project, the empty rules array is again fetched fro
 The user interface for working with Projects is the **Calculation Wizard**. Though people commonly refer to this as the **Create Project Wizard**, because that is the label on the main menu item to create a new project, it is also used to view or edit existing projects and perform many other operations that depend upon the Calculation Engine.
 
 The Wizard currently consists of as many as five steps (or pages):
+* Step 1: Project Information
+* Step 2: Project Specifications
+* Step 3: Target Points
+* Step 4: Strategies
+* Step 5: Project Summary
+
+When the Wizard is opened, it first gets the calculation rules from the database as described above, which populates the Rules array at the client.
+If the wizard is being opened for an existing project, the project information is also loaded from the database, and the project's previously entered input values are used to populate the corresponding rule values in the Rules array, and the calculation engine is run to re-create the entire calculation in the in-memory Rules array. Each page displays appropriate UI elements for viewing or editing specific rules.
+
+When you save an existing project, the project record in the database is updated with the modified values. If you save a new project, a new record is created in the project table. The CRUD operations on the Project table also set the dateCreated and loginId fields when the record is first created and update the dateModified when any changes are made to the calculation.  The formInputs field is updated with any modified user inputs to the calculation, and some of these rule values (i.e., name, address, description, targetPoints, earnedPoints and projectLevel) are redundantly stored as separate columns in the Project table to make them easier to query.
+
+The Wiki pages describing each step briefly describe which rules are associated with each page.
+
+The Project table also contains some other meta-data about the project, that are driven by executing various operations on the project:
+* dateHidden is filled in with the date on which a user hides a project and re-set to null if the project is unhidden
+* dateTrashed is filled in with the date on which a user "deletes" a project and re-set to null if the project is removed from the trash before it is permanantly deleted, 
+* dateSnapshotted is filled in with the date on which a user hides a project and re-set to null if the project is unhidden
+* dateSubmitted is filled in with the date on which a user submits a project
+* archivedAt is filled in with the date on which a security admin archives a project, and re-set to null if the project is un-archived
+* droId contains the DRO id that an admin can set from the My Projects Page
+* adminNotes contains any admin notes that an admin can editfrom the My Projects Page 
+* dateModifiedAdmin is the date on which the adminNotes were last modified
+These operations are mostly performed from the My Projects Page, though many will probably be added to the Project Summary Page of the Wizard at some point.
 
 
 
