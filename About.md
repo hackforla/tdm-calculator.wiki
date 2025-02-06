@@ -17,4 +17,6 @@
 <img width="957" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/76e8bc25-a8ac-4e1f-ac33-48985abd6641">
 
 ### Technical Details
-[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
+This is [static JSX content](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/About.jsx).
+
+The user accesses this page from the main menu item "About".
