@@ -16,4 +16,8 @@
 <img width="959" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/b1c89e0e-175c-4a82-be69-d24fdcb3e7f1">
 
 ### Technical Details
-[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
+This is [static JSX content](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/About.jsx).
+
+The user accesses this content via a modal dialog (CheckListModal.jsx) from the "Checklist" link in the application footer.
+
+The same content can also be accessesd as a stand-alone page from the path `/checklist`, using the CheckListPage.jsx component. This is not currently accessible from any sort of menu in the application, but is used by the FAQ page in the answer to the question "What do I need to prepare to get started?".
