@@ -7,7 +7,8 @@ Please provide update.
 2. Blockers: Difficulties or errors encountered.
 3. Availability: How much time will you have this week to work on this issue?
 4. ETA: When do you expect this issue to be completed?
-5. Pictures or links (if necessary): Add any pictures or links that will help illustrate what you are working on. Remember to add links to the top of the issue if they are going to be needed again.
+5. Pictures or links (if necessary): Add any pictures or links that will help illustrate what you are working on.
+Remember to add links to the top of the issue if they are going to be needed again.
 ```
 
 * Review issues in the Ice Box. If an issue no longer has an active dependency, remove the "Dependency" tag and move it to the Prioritized Backlog.
