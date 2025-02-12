@@ -1,5 +1,6 @@
 ### Before the Meeting
-* If designers don't leave an update on their issues by Wednesday morning, tag their GitHub handles and post the below comment in their issue.
+* If designers have left an update by Wednesday morning, react to their comment with a thumbs up. It's nice to reward people when they've done their part.
+* If designers haven't left an update on their issues by Wednesday morning, tag their GitHub handles and post the below comment in their issue.
 
 ```
 Please provide update.
