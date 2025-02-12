@@ -1,12 +1,14 @@
 ### Before the Meeting
 * If designers don't leave an update on their issues by Wednesday morning, tag their GitHub handles and post the below comment in their issue.
 
+```
 Please provide update.
 1. Progress: What is the current status of your project? What have you completed and what is left to do?
 2. Blockers: Difficulties or errors encountered.
 3. Availability: How much time will you have this week to work on this issue?
 4. ETA: When do you expect this issue to be completed?
 5. Pictures or links (if necessary): Add any pictures or links that will help illustrate what you are working on. Remember to add links to the top of the issue if they are going to be needed again.
+```
 
 * Review issues in the Ice Box. If an issue no longer has an active dependency, remove the "Dependency" tag and move it to the Prioritized Backlog.
 * Review all tasks in the In Progress, Visual Review, and Questions/Clarifications columns. Read the updates, answer questions, and take note of feedback you want to give for the design meeting.
