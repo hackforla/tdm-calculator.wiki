@@ -14,7 +14,7 @@ Remember to add links to the top of the issue if they are going to be needed aga
 ```
 
 * Review issues in the Ice Box. If an issue no longer has an active dependency, remove the "Dependency" tag and move it to the Prioritized Backlog.
-* Review all tasks in the In Progress, Visual Review, and Questions/Clarifications columns. Read the updates, answer questions, and take note of feedback you want to give for the design meeting.
+* Review all tasks in the In Progress, Visual Review, and Questions/Clarifications columns. Read the updates, answer questions, and prepare feedback for the design meeting.
 * Make sure all of the issues in the New Issue Approval column have a slide created for them in the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/edit#slide=id.g1443c52839c_0_2).
 * Update all slides on the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/edit#slide=id.g1443c52839c_0_2).
 
