@@ -11,6 +11,7 @@ Please provide update.
 * Review issues in the Ice Box. If an issue no longer has an active dependency, remove the "Dependency" tag and move it to the Prioritized Backlog.
 * Review all tasks in the In Progress, Visual Review, and Questions/Clarifications columns. Read the updates, answer questions, and take note of feedback you want to give for the design meeting.
 * Update all slides on the Staging Deck.
+* Create or update the agenda for the meeting via [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
 
 ### During the Design Meeting
 * If anyone did not leave an update on their issue, ask them to do so at the beginning of the meeting and tell them you will review their update at the end of the meeting.
@@ -26,3 +27,8 @@ Please provide update.
   * If an issue is not approved, make note of changes that need to be made in a comment in the issue and allow the assignee to continue working on it.
   * If an issue is approved, place any necessary information in the Staging Deck so that Bonnie can review it on Thursday's Preparation Meeting.
 * Record any action items requested by the production, development, or research teams.
+
+### After the Meeting
+* Mark off items from [#2088](https://github.com/hackforla/tdm-calculator/issues/2088) that were covered.
+* Record notes from the meeting to [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
+* Record new action items in [#2117](https://github.com/hackforla/tdm-calculator/issues/2117).
