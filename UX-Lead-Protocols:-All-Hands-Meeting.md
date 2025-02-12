@@ -14,7 +14,8 @@ Remember to add links to the top of the issue if they are going to be needed aga
 
 * Review issues in the Ice Box. If an issue no longer has an active dependency, remove the "Dependency" tag and move it to the Prioritized Backlog.
 * Review all tasks in the In Progress, Visual Review, and Questions/Clarifications columns. Read the updates, answer questions, and take note of feedback you want to give for the design meeting.
-* Update all slides on the Staging Deck.
+* Make sure all of the issues in the New Issue Approval column have a slide created for them in the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/edit#slide=id.g1443c52839c_0_2).
+* Update all slides on the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/edit#slide=id.g1443c52839c_0_2).
 * Create or update the agenda for the meeting via [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
 
 ### During the Design Meeting
@@ -29,7 +30,7 @@ Remember to add links to the top of the issue if they are going to be needed aga
 * Ask any questions to the production, development, or research teams that have accumulated from the week's comment in [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
 * Present ready design issues to the production, development, and research teams.
   * If an issue is not approved, make note of changes that need to be made in a comment in the issue and allow the assignee to continue working on it.
-  * If an issue is approved, place any necessary information in the Staging Deck so that Bonnie can review it on Thursday's Preparation Meeting.
+  * If an issue is approved, place any necessary information in the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/edit#slide=id.g1443c52839c_0_2) so that Bonnie can review it on Thursday's Preparation Meeting.
 * Record any action items requested by the production, development, or research teams.
 
 ### After the Meeting
