@@ -15,7 +15,7 @@
 9. The assignee updates any relevant Google Drive documents that are affected by their issue, such as the Design System Presentation or the list of modal design updates.
 10. In the GitHub issue, the assignee leaves a comment that includes images of the approved mockups along with any information about how it is intended to behave in the system, such as minimum and maximum widths and heights, hover states, what happens upon clicking an icon, etc.
 11. The assignee adds anyone who had previously worked on the issue as an assignee.
-12. The assignee closes the issue.
+12. The assignee moves the issue's associated Figma page from the DRAFTS section to the MERGED TO DEV section.
 13. The assignee creates a new development handoff issue that includes:
     * an Overview section that has the sentence "Please implement [brief summary of design] as detailed in [link to final design comment] via [design issue number]."
     * a Description section that has the same information that was listed in the final comment of the design issue
@@ -27,4 +27,5 @@
       * link to the Figma page of the related design issue
       * link to any related Figma design system page
       * link to any related Google Drive documents
-13. The assignee creates a slide on the Staging Deck for the development handoff issue.
+14. The assignee creates a slide on the Staging Deck for the development handoff issue.
+15. The assignee closes the design issue.
