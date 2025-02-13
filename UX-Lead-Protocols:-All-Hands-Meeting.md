@@ -37,3 +37,4 @@ Remember to add links to the top of the issue if they are going to be needed aga
 * Mark off items from [#2088](https://github.com/hackforla/tdm-calculator/issues/2088) that were covered.
 * Record notes from the meeting to [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
 * Record new action items in [#2117](https://github.com/hackforla/tdm-calculator/issues/2117).
+* Once all action items from the meeting have been checked off, hide the meeting comment as Resolved.
