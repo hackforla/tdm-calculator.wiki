@@ -80,7 +80,7 @@ Good to go!
 
 ## Role
 * [Research](https://github.com/hackforla/tdm-calculator/wiki/Research)
-* [Design](https://github.com/hackforla/tdm-calculator/wiki/Design)
+* [Design](https://github.com/hackforla/tdm-calculator/wiki/UX-Design)
 * [Product](https://github.com/hackforla/tdm-calculator/wiki/Product)
 * [Developer](https://github.com/hackforla/tdm-calculator/wiki/developer)
 
