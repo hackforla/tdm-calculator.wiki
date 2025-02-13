@@ -18,4 +18,4 @@
     * Move the issue back to the In Progress column.
   * If an issue has been approved:
     * Leave a comment in the issue. Tag the assignee and have them follow the protocols for closing an approved design issue.
-* Convert any other follow-up notes written by the product managers on the slides—along with any personal notes—into action items to be followed up on in the week's action items written in [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
+* Convert any other follow-up notes written by the product managers on the slides—along with any personal notes—into action items to be followed up on in [#2117](https://github.com/hackforla/tdm-calculator/issues/2117).
