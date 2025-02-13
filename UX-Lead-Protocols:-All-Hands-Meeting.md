@@ -35,6 +35,7 @@ Remember to add links to the top of the issue if they are going to be needed aga
 
 ### After the Meeting
 * Mark off items from [#2088](https://github.com/hackforla/tdm-calculator/issues/2088) that were covered.
+* Record specific design issue feedback from the design and all-hands meetings in the comments of the issues themselves and tag the assignee.
 * Record notes from the meeting to [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
 * Record new action items in [#2117](https://github.com/hackforla/tdm-calculator/issues/2117).
-* Once all action items from the meeting have been checked off, hide the meeting comment as Resolved.
+* Once all action items from this meeting have been checked off, hide this comment as Resolved.
