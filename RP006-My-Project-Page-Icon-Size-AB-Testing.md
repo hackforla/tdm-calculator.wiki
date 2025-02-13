@@ -5,7 +5,7 @@ The purpose of this testing is to gather user feedback on different potential ic
 1. [Prerequisites](#1---Prerequisites)
    1. [Test Plan](#i---Test-Plan)
 2. [Preparation](#2---Preparation)
-   2. [Target Users](#ii---Target-Users)
+   1. [Target Users](#ii---Target-Users)
 3. [Recruitment](#3---Recruitment)
    1. [End Users](#i---End-Users)
 4. [Testing Logistics](#4---Testing-Logistics)
@@ -17,8 +17,8 @@ The purpose of this testing is to gather user feedback on different potential ic
    2. [Data Analysis](#ii---Data-Analysis)
    3. [Findings](#iii---Findings)
 6. [Additional Resources](#6---Additional-Resources)
-   2. [Referenced Resources](#ii---Referenced-Resources)
-   3. [Contact Us](#iii---Contact-Us)
+   1. [Referenced Resources](#ii---Referenced-Resources)
+   2. [Contact Us](#iii---Contact-Us)
 
 ## 1 - Prerequisites
 ### i - Test Plan
@@ -34,18 +34,13 @@ The purpose of this testing is to gather user feedback on different potential ic
 
 ## 3 - Recruitment
 ### i - End Users 
-- Sent out a [recruitment message](https://docs.google.com/document/d/1VbaugMXPAuhRexPSeB-d_iczCC6ZtP4NsmQCRgHFxc4/edit?tab=t.0#heading=h.7c4pf5x9wrqg) via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
-- Recorded participant appointments on the [RP005: TDM Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1a1LO32OgN98HnM3ueluYRGxehPPxxRpxGz_7oxEvykg/edit?gid=2081793183#gid=2081793183)
-    - [Full participant tracker in the PII drive](https://drive.google.com/drive/folders/15F4koVxjQeRZonmwAX6vd0JxjsZuDvOT) contains information about each participant’s name, interviewer, testing date and time, and landing page assignment. Contact research lead for access if needed.
 
 ## 4 - Testing Logistics
 ### i - Survey Materials
   
-
 ### ii - Tool Setup
  - Used HfLA Slack channels for recruitment.
  - Used Lyssna to create preference test survey. 
-
 
 ### iii - UXRs Training 
 
@@ -53,10 +48,8 @@ The purpose of this testing is to gather user feedback on different potential ic
 ### i - Survey Results
 ### ii - Data Analysis
 
- 
 ### iii - Findings
 - Created [Round 6 User Testing Insights Presentation]to discuss findings and potential solutions with stakeholders. 
-
 
 ## 6 - Additional Resources
 
