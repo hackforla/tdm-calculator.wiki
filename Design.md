@@ -2,7 +2,7 @@
 1. Read the [General Introduction](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
 
 ### Design Lead Protocols
-- [UX Lead Meeting Protocols](https://github.com/hackforla/tdm-calculator/wiki/UX-Lead-Meeting-Protocols)
+- [Design Lead Meeting Protocols](https://github.com/hackforla/tdm-calculator/wiki/Design-Lead-Meeting-Protocols)
 
 ### Designer Protocols
 - [Design: Open an Issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue)
