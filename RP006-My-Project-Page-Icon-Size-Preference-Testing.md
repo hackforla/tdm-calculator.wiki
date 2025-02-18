@@ -14,8 +14,7 @@ The purpose of this testing is to gather user feedback on different potential ic
    3. [UXR Training](#iii---UXR-Training)
 5. [Results](#5---Results)
    1. [Survey Results](#i---Survey-Results)
-   2. [Data Analysis](#ii---Data-Analysis)
-   3. [Findings](#iii---Findings)
+   2. [Findings](#iii---Findings)
 6. [Additional Resources](#6---Additional-Resources)
    1. [Referenced Resources](#ii---Referenced-Resources)
    2. [Contact Us](#iii---Contact-Us)
@@ -45,11 +44,10 @@ The purpose of this testing is to gather user feedback on different potential ic
 ### iii - UXRs Training 
 
 ## 5 - Results
-### i - Survey Results
-### ii - Data Analysis
+### i - [Survey Results](https://app.lyssna.com/tests/43fa89ef5b44/results/afbf8a15cf90) were analyzed by Lyssna's built-in data reporting feature.
 
 ### iii - Findings
-- Created [Round 6 User Testing Insights Presentation]to discuss findings and potential solutions with stakeholders. 
+- Created slide for the 18-02-2025 stakeholder deck to discuss the results and gather feedback from the stakeholders. 
 
 ## 6 - Additional Resources
 
