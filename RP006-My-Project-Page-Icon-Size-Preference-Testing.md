@@ -44,7 +44,8 @@ The purpose of this testing is to gather user feedback on different potential ic
 ### iii - UXRs Training 
 
 ## 5 - Results
-### i - [Survey Results](https://app.lyssna.com/tests/43fa89ef5b44/results/afbf8a15cf90) were analyzed by Lyssna's built-in data reporting feature.
+### i - Survey Results
+- [Survey Results](https://app.lyssna.com/tests/43fa89ef5b44/results/afbf8a15cf90) were analyzed by Lyssna's built-in data reporting feature.
 
 ### iii - Findings
 - Created slide for the 18-02-2025 stakeholder deck to discuss the results and gather feedback from the stakeholders. 
