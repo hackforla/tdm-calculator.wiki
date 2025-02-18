@@ -1,4 +1,4 @@
-This is the template used in [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
+This is the Wednesday template used in [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
 
 ```
 ## [Date] Meeting Agenda
