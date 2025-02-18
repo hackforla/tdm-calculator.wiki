@@ -1,5 +1,5 @@
 ### Before the Meeting
-* If slides on the Staging Deck were not updated the night before, do so now.
+* If slides on the Staging Deck were not updated the day before, update them.
 * If production has left any comments on any slides, take any relevant action to resolve them.
 * Move any slides that are ready to be presented to stakeholders to that week's Stakeholder Deck.
   * If it has already been created, it can likely be found listed in [#888](https://github.com/hackforla/tdm-calculator/issues/888).
