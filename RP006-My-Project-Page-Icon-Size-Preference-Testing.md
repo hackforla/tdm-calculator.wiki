@@ -44,7 +44,7 @@ The purpose of this testing is to gather user feedback on different potential ic
  - Used Lyssna to create [preference test survey](https://app.lyssna.com/preview/43fa89ef5b44). 
 
 ### iii - UXRs Training 
- - Formal UXR training was not needed, but the UXR team gathered resources on [web Accessibility](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2638817883), [preference testing versus A/B testing](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2637310177), and [attitudinal versus behavioral research](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2638817463) in order to guide study design. 
+ - Formal UXR training was not needed, but the UXR team gathered resources on [web accessibility](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2638817883), [preference testing versus A/B testing](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2637310177), and [attitudinal versus behavioral research](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2638817463) in order to guide study design. 
  - UXR team leads provided informal tutorials on using Lyssna. 
 
 ## 5 - Results
