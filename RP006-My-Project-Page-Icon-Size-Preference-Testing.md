@@ -40,7 +40,7 @@ The purpose of this testing is to gather user feedback on different potential ic
  - Design team created [mock-ups](https://github.com/hackforla/tdm-calculator/issues/2076) of new font and icon sizes (located in comments of GitHub issue), and the UXR team annotated them to include the information users needed to determine their preference. 
   
 ### ii - Tool Setup
- - Used HfLA Slack channels for recruitment.
+ - Used HfLA #general Slack channel for recruitment.
  - Used Lyssna to create [preference test survey](https://app.lyssna.com/preview/43fa89ef5b44). 
 
 ### iii - UXRs Training 
