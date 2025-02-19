@@ -23,8 +23,8 @@ The purpose of this testing is to gather user feedback on different potential ic
 ### i - Test Plan
    - Created test plan for the My Projects page icon size preference test.
       - [RP006: My Projects Page Icon Size Preference Testing Research Plan](https://docs.google.com/document/d/1D0nwGzNyIUv9v_pciE42dljR3PTXyTYOyso4Jv2CRh0/edit?tab=t.0)
-         - Referenced prior usability testing [RP005: My Projects Page Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test) to reuse and update relevant testing materials and tools.
-         - Discussed recruitment with PM. 
+         - Referenced prior usability testing [RP005: My Projects Page Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test) to provide background information and context related to the need for this testing.
+         - Discussed recruitment and survey design with PM and design teams. 
 
 ## 2 - Preparation
 ### ii - Target Users
