@@ -44,6 +44,8 @@ The purpose of this testing is to gather user feedback on different potential ic
  - Used Lyssna to create [preference test survey](https://app.lyssna.com/preview/43fa89ef5b44). 
 
 ### iii - UXRs Training 
+ - Formal UXR training was not needed, but the UXR team gathered resources on [web Accessibility](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2638817883), [preference testing versus A/B testing](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2637310177), and [attitudinal versus behavioral research](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2638817463) in order to guide study design. 
+ - UXR team leads provided informal tutorials on using Lyssna. 
 
 ## 5 - Results
 ### i - Survey Results
@@ -58,8 +60,12 @@ The purpose of this testing is to gather user feedback on different potential ic
 - [GitHub Wiki page for all prior TDM Calculator usability testing](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview)
 - [TDM Calculator Research Plan Template](https://docs.google.com/document/d/1nft7A7frGtNbqCZ3oEUpr9LwTkH6ibAEEh5ZqhNSjP8/edit)
 - [TDM Calculator UXR Presentation Template](https://docs.google.com/presentation/d/1EEZYBFPaPGps9pb5TG9vcx5fzKsI2Zg_uWEvtr73lcI/edit)
+- [Resources: Web Accessibility](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2638817883)
+- [Resources: Preference Testing versus A/B Testing](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2637310177)
+- [Resources: Attitudinal versus Behavioral Research](https://github.com/hackforla/tdm-calculator/issues/2075#issuecomment-2638817463)
 ### iii - Contact Us
 - [Our Slack channel: #tdm-ux](https://hackforla.slack.com/archives/C01S4B9QC2G).
+
 
 **Return to [Contents](#contents)**
 <br><br>
