@@ -1,5 +1,4 @@
 This is the Wednesday template used in [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
-
 ```
 ## [Date] Meeting Agenda
 
@@ -18,15 +17,15 @@ This is the Wednesday template used in [#2088](https://github.com/hackforla/tdm-
 ### Recurring Items for Design Meeting
 - [ ] For those who did not leave an update on their issue, ask them to do so at the beginning of the meeting and tell them you will review their update at the end of the meeting.
 - [ ] For all issues that are ready for review, solicit feedback from the team and provide prepared feedback from the leads.
-- [ ] Reach a conclusion about whether or not any reviewed issue is ready to be presented to the production, development, and research teams for feedback and approval.
-  - [ ] If it is not ready, make note of changes that need to be made in a comment in the issue and allow the assignee to continue working on it.
-  - [ ] If it is ready, prepare to present it at the 7:00 PM meeting.
+- [ ] Reach a conclusion about whether reviewed issues are ready to be presented to the production, development, and research teams for feedback and approval.
+  - If an issue is not ready, have the assignee make note of changes that need to be made in a comment in the issue and allow them to continue working on it.
+  - If an issue is ready, prepare to present it at the 7:00 PM meeting.
 
 ### Recurring Items for All-Hands Meeting
 - [ ] Ask any questions to the production, development, or research teams that have accumulated from the design meeting, #2117, or #1938.
 - [ ] Present ready design issues to the production, development, and research teams.
-  - [ ] If an issue is not approved, make note of changes that need to be made in a comment in the issue and allow the assignee to continue working on it.
-  - [ ] If an issue is approved, place any necessary information in the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/edit#slide=id.g1443c52839c_0_2) so that Bonnie can review it on Thursday's Preparation Meeting.
+  - If an issue is not approved, make note of changes that need to be made in a comment in the issue and allow the assignee to continue working on it.
+  - If an issue is approved, place any necessary information in the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/edit#slide=id.g1443c52839c_0_2) so that Bonnie can review it on Thursday's Preparation Meeting.
 - [ ] Record any action items requested by the production, development, or research teams.
 
 ### After the Meeting
