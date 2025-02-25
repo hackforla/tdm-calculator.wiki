@@ -6,8 +6,8 @@ This is the Thursday template used in [#2088](https://github.com/hackforla/tdm-c
 - [ ] If slides on the Staging Deck were not updated the day before, update them.
 - [ ] If production has left any comments on any slides, take any relevant action to resolve them.
 - [ ] Move any slides that are ready to be presented to stakeholders to that week's Stakeholder Deck.
-  * If the week's Stakeholder Deck has already been created, it can likely be found listed in #888.
-  * If the week's Stakeholder Deck has not yet been created, you can create one, place it in the appropriate folder in the TDM Calculator Google Drive, and list it in #888.
+  - If the week's Stakeholder Deck has already been created, it can likely be found listed in #888.
+  - If the week's Stakeholder Deck has not yet been created, you can create one, place it in the appropriate folder in the TDM Calculator Google Drive, and list it in #888.
 
 ### During the Meeting
 - [ ] Answer any questions and make note of action items requested by the production, development, or research teams.
