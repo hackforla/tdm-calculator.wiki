@@ -11,17 +11,17 @@ This is the Tuesday template used in [#2088](https://github.com/hackforla/tdm-ca
 
 ### After the Meeting
 - [ ] For each issue that has received feedback from stakeholders, perform the following.
-  * Remove the "Waiting for Stakeholder" tag.
-  * If the issue was not approved:
-    * Leave a comment on the issue explaining why it was not approved.
-    * Mark it as "Not Planned".
-    * Mark it as "Priority: Won't Have This Time".
-    * Close it.
-  * If the issue needs updates before it can be approved:
-    * Move the slide from the Stakeholder Deck back to the Staging Deck.
-    * Leave a comment on the issue tagging the assignee. Explain what needs to be changed and why.
-    ** Move the issue back to the In Progress column.
-  * If the issue has been approved:
-    * Leave a comment in the issue. Tag the assignee and have them follow the protocols for closing an approved design issue.
+  - Remove the "Waiting for Stakeholder" tag.
+  - If the issue was not approved:
+    - Leave a comment on the issue explaining why it was not approved.
+    - Mark it as "Not Planned".
+    - Mark it as "Priority: Won't Have This Time".
+    - Close it.
+  - If the issue needs updates before it can be approved:
+    - Move the slide from the Stakeholder Deck back to the Staging Deck.
+    - Leave a comment on the issue tagging the assignee. Explain what needs to be changed and why.
+    - Move the issue back to the In Progress column.
+  - If the issue has been approved:
+    - Leave a comment in the issue. Tag the assignee and have them follow the protocols for closing an approved design issue.
 - [ ] Convert any other follow-up notes written by the product managers on the slides—along with any personal notes—into action items to be followed up on in [#2117](https://github.com/hackforla/tdm-calculator/issues/2117).
 ```
