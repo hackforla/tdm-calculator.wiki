@@ -15,4 +15,5 @@ This is the Thursday template used in [#2088](https://github.com/hackforla/tdm-c
 ### After the Meeting
 - [ ] Follow up on any action items that were brought up by production.
 - [ ] For all issues that are approved for the Stakeholder meeting and moved to the Stakeholder Deck, go to GitHub and move them to the Questions/Clarifications column on the project board and add the "Waiting for Stakeholders" tag.
+- [ ] In issue #2117, copy the unchecked tasks from the current week over to a new comment for the next week, then resolve the comment for the current week.
 ```
