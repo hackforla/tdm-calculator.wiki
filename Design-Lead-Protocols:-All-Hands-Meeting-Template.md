@@ -3,7 +3,7 @@ This is the Wednesday template used in [#2088](https://github.com/hackforla/tdm-
 ## [Date] Meeting Agenda
 
 ### Preparation for Meeting
-- [ ] Create or update the agenda for the meeting via [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
+- [ ] Create or update the agenda for the meeting via #2088.
 - [ ] Leave a thumbs up for designers who have left an update on their issue.
 - [ ] If designers haven't left an update on their issues by Wednesday morning, tag their GitHub handles ask them to give an update.
 - [ ] Review issues in the Ice Box. If an issue no longer has an active dependency, remove the "Dependency" tag and move it to the Prioritized Backlog.
@@ -12,7 +12,7 @@ This is the Wednesday template used in [#2088](https://github.com/hackforla/tdm-
 - [ ] Update all slides on the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/edit#slide=id.g1443c52839c_0_2).
 
 ### New Items
-- [ ] Make announcements, ask questions, and assign tasks as necessary from [#2117](https://github.com/hackforla/tdm-calculator/issues/2117).
+- [ ] Make announcements, ask questions, and assign tasks as necessary from #2117.
 
 ### Recurring Items for Design Meeting
 - [ ] For those who did not leave an update on their issue, ask them to do so at the beginning of the meeting and tell them you will review their update at the end of the meeting.
@@ -29,9 +29,9 @@ This is the Wednesday template used in [#2088](https://github.com/hackforla/tdm-
 - [ ] Record any action items requested by the production, development, or research teams.
 
 ### After the Meeting
-- [ ] Mark off items from [#2088](https://github.com/hackforla/tdm-calculator/issues/2088) that were covered.
-- [ ] Record notes from the meeting to [#2088](https://github.com/hackforla/tdm-calculator/issues/2088).
-- [ ] Record new action items in [#2117](https://github.com/hackforla/tdm-calculator/issues/2117).
+- [ ] Mark off items from #2088 that were covered.
+- [ ] Record notes from the meeting to #2088.
+- [ ] Record new action items in #2117.
 - [ ] Once all action items from this meeting have been checked off, hide this comment as Resolved.
 
 ### Notes
