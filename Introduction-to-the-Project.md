@@ -1,5 +1,11 @@
 This page contains links to background information explaining what TDM is, and the Los Angeles City implementation plan.
 
+[INSERT DETAILS ABOUT THE PROJECT]
+
+## Application links
+* Development Site: [https://tdm-dev.azurewebsites.net](https://tdm-dev.azurewebsites.net)
+* User Acceptance Test (Uat) Site: [tdmuat.azurewebsites.net](https://tdmuat.azurewebsites.net)
+* Production Site: [tdm.ladot.lacity.org](https://tdm.ladot.lacity.org)]
 ## Los Angeles City Links:
 
 #### [City Web Page Description](https://planning.lacity.org/plans-policies/initiatives-policies/mobility) (See the Transportation Demand Management Program Update section)
