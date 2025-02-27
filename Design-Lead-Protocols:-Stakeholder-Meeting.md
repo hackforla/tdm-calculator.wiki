@@ -3,6 +3,7 @@ This is the Tuesday template used in [#2088](https://github.com/hackforla/tdm-ca
 ## [Date] Meeting Agenda
 
 ### Before the Meeting
+- [ ] Update all slides on the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/edit#slide=id.g1443c52839c_0_2).
 - [ ] Review slides in the Follow Up, Discussion Topics, and Design Review sections of the week's Stakeholder Deck.
 
 ### During the Meeting
