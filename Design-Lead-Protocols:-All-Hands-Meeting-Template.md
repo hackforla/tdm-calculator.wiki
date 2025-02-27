@@ -29,7 +29,6 @@ This is the Wednesday template used in [#2088](https://github.com/hackforla/tdm-
 
 ### After the Meeting
 - [ ] Mark off items from #2088 that were covered.
-- [ ] Record notes from the meeting to #2088.
 - [ ] Record new action items in #2117.
 - [ ] Once all action items from this meeting have been checked off, hide this comment as Resolved.
 
