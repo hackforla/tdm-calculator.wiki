@@ -15,6 +15,13 @@ This is the Wednesday template used in [#2088](https://github.com/hackforla/tdm-
 
 ### Recurring Items for Design Meeting
 - [ ] For those who did not leave an update on their issue, ask them to do so at the beginning of the meeting and tell them you will review their update at the end of the meeting.
+  - [ ] [Angela Newman](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aangelanewman)
+  - [ ] [Grace Roh](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agreenishviolet)
+  - [ ] [Hansel Noriega](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ahnoriega27)
+  - [ ] [Marlena Mellody](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amarlenamellody)
+  - [ ] [Nami Goeku](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Anamigoeku)
+  - [ ] [Nilakshi Sahai](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ANilakshiS)
+  - [ ] [Tristan Camacho](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Athetanmancan)
 - [ ] For all issues that are ready for review, solicit feedback from the team and provide prepared feedback from the leads.
 - [ ] Reach a conclusion about whether reviewed issues are ready to be presented to the product, development, and research teams for feedback and approval.
   - If an issue is not ready, have the assignee make note of changes that need to be made in a comment in the issue and allow them to continue working on it.
