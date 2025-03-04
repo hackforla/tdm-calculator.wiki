@@ -24,5 +24,6 @@ This is the Tuesday template used in [#2088](https://github.com/hackforla/tdm-ca
     - Move the issue back to the In Progress column.
   - If the issue has been approved:
     - Leave a comment in the issue. Tag the assignee and have them follow the protocols for closing an approved design issue.
-- [ ] Convert any other follow-up notes written by the product managers on the slides—along with any personal notes—into action items to be followed up on in [#2117](https://github.com/hackforla/tdm-calculator/issues/2117).
+- [ ] Convert any other follow-up notes written by the product managers on the slides—along with any personal notes—into action items to be followed up on in #2117.
+- [ ] Once all action items from this meeting have been checked off, hide this comment as Resolved.
 ```
