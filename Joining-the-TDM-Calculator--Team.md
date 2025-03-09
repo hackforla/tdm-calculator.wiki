@@ -23,7 +23,7 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
    * Adding you to our shared [TDM Calculator Google Drive](https://drive.google.com/drive/u/0/folders/152cNXqHH9pxXYPDBY0DrLuwtqca7y5E5)
        * Once you have access to the TDM Calculator Google Drive, add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=sharing)
    * Adding you to our TDM GitHub teams (read and write)
-   * Adding you to TDM Figma
+   * Adding you to [TDM Figma](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
    * Adding you to TDM 1Password vault (if needed)
 *  Review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that you know how to read issues
 
