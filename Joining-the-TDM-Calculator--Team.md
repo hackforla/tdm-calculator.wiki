@@ -20,7 +20,7 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 * Post on Slack introducing yourself and identifying that you read this part of the Wiki, why you like this project, how you'd like to contribute, and what relevant skills you have to offer; request a short onboarding meeting. Don't worry if you're green, we will find the right way for you to contribute while learning
 * send us your Gmail address 
 * We will set up an onboarding session for you which will include:
-   * Adding you to our Shared Google Drive 
+   * Adding you to our shared [TDM Calculator Google Drive](https://drive.google.com/drive/u/0/folders/152cNXqHH9pxXYPDBY0DrLuwtqca7y5E5)
        * Once you have access to the TDM Calculator Google Drive, add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=sharing)
    * Adding you to our TDM GitHub teams (read and write)
    * Adding you to TDM Figma
