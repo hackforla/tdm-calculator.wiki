@@ -5,7 +5,7 @@
 ### URLS
 - Dev URL: http://tdm-dev.azurewebsites.net/
 - Prod URL: https://tdm.ladot.lacity.org/
-- GitHub locations: 
+- GitHub locations: [Code Search Results for repo:hackforla/tdm-calculator checklist ](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+checklist&type=code)
   - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.jsx
   - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistContent.jsx
   - https://github.com/hackforla/tdm-calculator/blob/main/client/src/images/checklist.svg?plain=1
