@@ -5,11 +5,7 @@
 ### URLS
 - Dev URL: http://tdm-dev.azurewebsites.net/
 - Prod URL: https://tdm.ladot.lacity.org/
-- GitHub locations: [Code Search Results for repo:hackforla/tdm-calculator checklist ](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+checklist&type=code)
-  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.jsx
-  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistContent.jsx
-  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/images/checklist.svg?plain=1
-  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.css
+- GitHub location: [Code Search Results for repo:hackforla/tdm-calculator checklist ](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+checklist&type=code) - see Technical Details below for more information
 - Figma Design: 
 
 ### Issue label
@@ -25,3 +21,10 @@ This is [static JSX content](https://github.com/hackforla/tdm-calculator/blob/de
 The user accesses this content via a [modal dialog](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Checklist/ChecklistModal.jsx) from the "Checklist" link in the application footer.
 
 The same content can also be accessed as a stand-alone page from the path `/checklist`, using the [ChecklistPage component](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Checklist/ChecklistPage.jsx). This is not currently accessible from any sort of menu in the application, but is used by the FAQ page in the answer to the question "What do I need to prepare to get started?".
+
+#### Files and how they interact
+- https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.jsx
+- https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistContent.jsx
+- https://github.com/hackforla/tdm-calculator/blob/main/client/src/images/checklist.svg?plain=1
+- https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.css
+- https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/client/src/App.js#L21
