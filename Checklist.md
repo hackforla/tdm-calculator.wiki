@@ -28,3 +28,7 @@ The same content can also be accessed as a stand-alone page from the path `/chec
 - https://github.com/hackforla/tdm-calculator/blob/main/client/src/images/checklist.svg?plain=1
 - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.css
 - [https://github.com/hackforla/tdm-calculator/blob/main/client/src/App.js](https://github.com/hackforla/tdm-calculator/blob/74f2f4bc75b1dee77d4d52f4ae68121c4eb23911/client/src/App.js#L21)
+- [https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Layout/ClientAreaLayout.jsx](https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/client/src/components/Layout/ClientAreaLayout.jsx#L31)
+- [https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/LandingPage/LandingPageSectionIntroducing.jsx](https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/client/src/components/LandingPage/LandingPageSectionIntroducing.jsx#L4)
+- [https://github.com/hackforla/tdm-calculator/blob/main/server/db/migration/V20240204.2230__repopulate_faqcategory_table_1280.sql](https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/server/db/migration/V20240204.2230__repopulate_faqcategory_table_1280.sql#L8)
+- 
