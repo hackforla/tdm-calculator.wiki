@@ -5,7 +5,11 @@
 ### URLS
 - Dev URL: http://tdm-dev.azurewebsites.net/
 - Prod URL: https://tdm.ladot.lacity.org/
-- GitHub location: 
+- GitHub locations: 
+  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.jsx
+  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistContent.jsx
+  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/images/checklist.svg?plain=1
+  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.css
 - Figma Design: 
 
 ### Issue label
