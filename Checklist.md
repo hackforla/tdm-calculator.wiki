@@ -27,7 +27,7 @@ The same content can also be accessed as a stand-alone page from the path `/chec
 - Checklist Modal Controls
   - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.jsx
 - Checklist Modal Content
- - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistContent.jsx
+  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistContent.jsx
 - Checklist Modal Styling
    - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.css
 - Checklist Icon (not sure where this is used)
