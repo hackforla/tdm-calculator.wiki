@@ -30,8 +30,6 @@ The same content can also be accessed as a stand-alone page from the path `/chec
   - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistContent.jsx
 - Checklist Modal Styling
    - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.css
-- Checklist Icon (not sure where this is used)
-  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/images/checklist.svg?plain=1
 - When the user arrives at the site, and the view is assembled (based on prior actions, like previously viewing the checklist, it makes sure the Checklist is included or not included
   - [https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Layout/ClientAreaLayout.jsx](https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/client/src/components/Layout/ClientAreaLayout.jsx#L31)
 - The overall Application, controls routing
@@ -41,6 +39,8 @@ The same content can also be accessed as a stand-alone page from the path `/chec
 - Landing pages (no longer in use, saving in case we need to bring back)
    - [https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/LandingPage/LandingPageSectionIntroducing.jsx](https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/client/src/components/LandingPage/LandingPageSectionIntroducing.jsx#L4)
    - [https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/LandingPage/LandingPageSectionMockUp.jsx](https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/client/src/components/LandingPage/LandingPageSectionMockUp.jsx#L5)
+  - Checklist Icon (only referenced in the Landing page files above)
+     - https://github.com/hackforla/tdm-calculator/blob/main/client/src/images/checklist.svg?plain=1
 
 - Populating FAQ (these files are not needed once the migration happens and can be deleted)
    - [https://github.com/hackforla/tdm-calculator/blob/main/server/db/migration/V20221127.2030__populate_initial_faqs_1280.sql](https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/server/db/migration/V20221127.2030__populate_initial_faqs_1280.sql#L40)
