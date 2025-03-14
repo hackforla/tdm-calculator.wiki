@@ -31,7 +31,7 @@ The same content can also be accessed as a stand-alone page from the path `/chec
 - Checklist Modal Styling
    - https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Checklist/ChecklistModal.css
 - Checklist Icon (not sure where this is used)
- - https://github.com/hackforla/tdm-calculator/blob/main/client/src/images/checklist.svg?plain=1
+  - https://github.com/hackforla/tdm-calculator/blob/main/client/src/images/checklist.svg?plain=1
 - What does this do?
    - [https://github.com/hackforla/tdm-calculator/blob/main/client/src/App.js](https://github.com/hackforla/tdm-calculator/blob/74f2f4bc75b1dee77d4d52f4ae68121c4eb23911/client/src/App.js#L21)
 - The Layout that the Checklist is a part of
