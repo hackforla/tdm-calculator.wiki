@@ -9,8 +9,8 @@
 - Figma Design: 
 
 ### Issue label
-- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Check+List%22
-- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+check+list%22
+- [label:"p-feature: Check List" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Check+List%22) 
+- [label:"p-feature: Check List" on Project Board](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+check+list%22)
 
 ### Screen shots of page
 <img width="959" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/b1c89e0e-175c-4a82-be69-d24fdcb3e7f1">
