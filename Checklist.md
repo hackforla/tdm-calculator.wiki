@@ -37,7 +37,7 @@ The same content can also be accessed as a stand-alone page from the path `/chec
 - The Layout that the Checklist is a part of
   - [https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/Layout/ClientAreaLayout.jsx](https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/client/src/components/Layout/ClientAreaLayout.jsx#L31)
 
-### Other files
+#### Other files
 - Landing pages (no longer in use, saving in case we need to bring back)
    - [https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/LandingPage/LandingPageSectionIntroducing.jsx](https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/client/src/components/LandingPage/LandingPageSectionIntroducing.jsx#L4)
    - [https://github.com/hackforla/tdm-calculator/blob/main/client/src/components/LandingPage/LandingPageSectionMockUp.jsx](https://github.com/hackforla/tdm-calculator/blob/9a99cfedd30779dce83987dce9eb8603b28d3598/client/src/components/LandingPage/LandingPageSectionMockUp.jsx#L5)
