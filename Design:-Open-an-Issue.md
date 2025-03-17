@@ -7,12 +7,12 @@
 ![Alt text](https://github.com/user-attachments/assets/71af3c14-829f-447c-b3cf-4f6e756dc477)
 </details>
 
-Use can use the code below as a template for the "details" element.
+You can use the code below as a template for the "details" element.
 
 ```
 <details><summary>Summary of the image</summary>
 
-![Alt text](URL of uploaded image)
+
 </details>
 ```
 
