@@ -1,5 +1,5 @@
 ### Intro
-The purpose of this study is to understand user behaviors and expectations related to the Helpfile Guidelines/Instructions of the TDM Calculator. 
+The purpose of this study is to understand user behaviors and expectations related to the Helpfile Guidelines/Instructions of the TDM Calculator. The helpfile guidelines/instructions are an admin FAQ for the site, created by the HfLA development team, that will be given to LADOT at the conclusion of HfLAs work on this project.
 
 # Contents
 1. [Prerequisites](#1---Prerequisites)
