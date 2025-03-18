@@ -1,5 +1,5 @@
 ### Intro
-The purpose of this study is to understand user behaviors and expectations related to the FAQ page of the TDM Calculator. The FAQ page provides an organized list of questions and answers that are commonly asked while navigating the many aspects of the TDM Calculator. 
+The purpose of this study is to understand user behaviors and expectations related to the Helpfile Guidelines/Instructions of the TDM Calculator. 
 
 # Contents
 1. [Prerequisites](#1---Prerequisites)
