@@ -47,3 +47,13 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - Date: TBD
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP007 Download Project to CSV File Usability Testing](RP007-Download-Project-to-CSV-File-Usability-Test)
+
+### RP008:FAQ Page Usability Testing (users: dogfooding) 
+- Date: TBD
+- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- Details: [RP008 FAQ Page Usability Testing](RP007-FAQ-Page-Usability-Testing)
+
+### RP009:FAQ Instructions and Features Usability Testing Stage 1 (users: dogfooding) 
+- Date: TBD
+- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- Details: [RP009 FAQ Instructions and Features Usability Testing Stage 1](RP009-FAQ-Instructions-and-Features-Usability-Testing-Stage-1)
