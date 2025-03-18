@@ -67,3 +67,8 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - Date: TBD
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP011 Printing and Downloading PDFs Usability Testing](RP011-Printing-and-Downloading-PDFs-Usability-Testing)
+
+### RP012: Test the Functionality of the Sidebar 
+- Date: TBD
+- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- Details: [RP012 Test the Functionality of the Sidebar](RP012-Test-the-Functionality-of-the-Sidebar)
