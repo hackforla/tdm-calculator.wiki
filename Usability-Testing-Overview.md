@@ -57,3 +57,13 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - Date: TBD
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP009 FAQ Instructions and Features Usability Testing Stage 1](RP009-FAQ-Instructions-and-Features-Usability-Testing-Stage-1)
+
+### RP010: Helpfile Guidelines/Instructions Usability Testing (for the FAQ and About Pages) 
+- Date: TBD
+- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- Details: [RP010 Helpfile Guidelines and Instructions Usability Testing](RP010-Helpfile-Guidelines-and-Instructions-Usability-Testing)
+
+### RP011: Printing/Downloading PDFs Usability Testing 
+- Date: TBD
+- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- Details: [RP011 Printing and Downloading PDFs Usability Testing](RP011-Printing-and-Downloading-PDFs-Usability-Testing)
