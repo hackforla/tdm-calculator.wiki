@@ -39,7 +39,7 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - Details: [RP005 My Projects Page Usability Test](RP005-My-Projects-Page-Usability-Test)
 
 ### RP006: My Projects Page Icon Size Preference Testing 
-- Date: TBD
+- Date: February 13th - 18th, 2025
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP006 My Projects Page Icon Size Preference Testing ](RP006-My-Project-Page-Icon-Size-Preference-Testing)
 
