@@ -11,7 +11,7 @@
 ### Research Issues 
 - [Project Board](https://github.com/orgs/hackforla/projects/68/views/1) (where you can find issues)
   - [Project Board filtered by UI/UX research label](https://github.com/orgs/hackforla/projects/68/views/5)
-  - [Project Board filtered by UX research lead label]
+  - [Project Board filtered by UX research lead label](https://github.com/orgs/hackforla/projects/68/views/5?filterQuery=label%3A%22role%3A+ui%2Fux+research%22%2C%22ready+for+research+lead%22%2C%22pbv%3A+research%22%22research+lead%22)
 
 
 
