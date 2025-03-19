@@ -3,7 +3,7 @@
   - Research Plan by Process: Current Research
   - Research Plan by Process: Future Research
   - [Research by Plan Number](https://drive.google.com/drive/u/1/folders/1st19M-g1J7FKkIZ7l-F66lYy5-6SY7tq)
-- [Google Drive, Research Folder](https://drive.google.com/drive/folders/1ZqUC61tWT3OHX0elCcBpe9f6x1e4ayQV)
+- [Google Drive Research Folder](https://drive.google.com/drive/folders/1ZqUC61tWT3OHX0elCcBpe9f6x1e4ayQV)
 - [UX Research Guides and Templates for the TDM Team](https://drive.google.com/drive/u/1/folders/1dbI6K_LvKbyX-ai6qDEZywugRj-M7ZyN)
 - [Research Glossary]
 - [Project Board](https://github.com/orgs/hackforla/projects/68/views/1) (where you can find issues)
