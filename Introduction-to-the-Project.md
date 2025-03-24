@@ -2,7 +2,7 @@ This page contains links to background information explaining what TDM is and th
 
 The LA TDM Calculator is a web app, created in conjunction with the L.A. Department of Transportation (LADOT) and Los Angeles City Planning, to help real estate developers design better projects for Los Angeles. The Calculator is being implemented alongside a new ordinance reducing over-parking and improving the infrastructure to incentivize public transportation and discourage single occupancy vehicle trips.
 
-[Timeline / Milestones](https://docs.google.com/spreadsheets/d/1yzpJqBpOs3Uvq4VYidlMldsYGADAz17ei3WsiMEa_Yk/edit#gid=0)
+[Timeline / Milestones](https://docs.google.com/spreadsheets/d/1yzpJqBpOs3Uvq4VYidlMldsYGADAz17ei3WsiMEa_Yk/edit?gid=181887949#gid=181887949)
 
 ## Application links
 * Development Site: [https://tdm-dev.azurewebsites.net](https://tdm-dev.azurewebsites.net)
