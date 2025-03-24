@@ -4,8 +4,7 @@
 - [Project Board, filter by Research issue](https://github.com/orgs/hackforla/projects/68/views/5)
 
 ### Research Output
-- [Usability Testing Overview](Usability-Testing-Overview) - interviews with end users
-- [Internal Feature Testing Overview](Internal-Feature-Testing-Overview) Dog fooding
+- [Usability Testing Overview](Usability-Testing-Overview) - interviews with end users and internal Dog Fooding
 
 ### Tools
 - [Google Drive, Research Folder]
