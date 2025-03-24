@@ -41,8 +41,8 @@ Stakeholders Post meeting | PMs. Sometimes attended by team leads. Anyone from t
 Stakeholders Prep and PM | Bonnie, PMs and sometimes leads | 1PM Pacific | Thursday | Weekly
 
 ## How we work
-* Our [GitHub project board](https://github.com/hackforla/tdm-calculator/projects/1) uses Kanban automation and methodology
-* Read the [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
+* Our [GitHub project board](https://github.com/orgs/hackforla/projects/68) uses Kanban automation and methodology
+* Read the [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit) (NOT FOUND)
 * Follow these guidelines
   * Items in the prioritized backlog column are not assigned yet
 
