@@ -1,3 +1,10 @@
+Welcome Developer!
+
+### General Information
+In case you came directly to this page and missed it
+- [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
+- [Joining the TDM Calculator Team](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
+
 ### Starting point for setting up your Environment 
 You have to have Google Drive access to get the .env file
 - https://github.com/hackforla/tdm-calculator/wiki/Contributing-Code
