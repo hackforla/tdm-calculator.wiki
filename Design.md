@@ -1,5 +1,9 @@
-### Getting Started
-1. Read the [General Introduction](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
+Welcome Designer!
+
+### General Information
+In case you came directly to this page and missed it
+- [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
+- [Joining the TDM Calculator Team](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
 
 ### Resources
 - [Style Guide](https://github.com/hackforla/tdm-calculator/wiki/Style-Guide)
