@@ -21,7 +21,7 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
 ### Prep for Meetings
 
 ### Prework to prep for meeting
-- [ ] Weekly label check https://github.com/hackforla/tdm-calculator/issues/890
+- [ ] Weekly label check [#890](https://github.com/hackforla/tdm-calculator/issues/)
 - [ ] Leave a thumbs up for PMs who have left an update on their issue.
 - [ ] If PMs haven't left an update on their issues by [Name of Day] morning, tag their GitHub handles ask them to give an update.
 - [ ] Create or update the agenda for the following meetings:
