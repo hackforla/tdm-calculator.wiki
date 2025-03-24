@@ -8,7 +8,7 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
 ### Recurring Issues
 -  Weekly Label Check: 
 
-### Prep for Meetings
+
 
 ### Meeting Agendas
 - TDM: PM meeting agenda (Wednesday) [#2086](https://github.com/hackforla/tdm-calculator/issues/2086)
@@ -20,6 +20,50 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
 - https://github.com/hackforla/tdm-calculator/issues/2117
 - https://github.com/hackforla/tdm-calculator/issues/1311
 - https://github.com/hackforla/tdm-calculator/issues/975
+
+
+----
+
+### Prep for Meetings
+
+### Prework to prep for meeting
+- [ ] #890 
+- [ ] offboard team members that need it. See [TDM-Calculator Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM) for members that have changed status
+   - [ ] https://github.com/hackforla/tdm-calculator/issues/1618
+   - [ ] https://github.com/hackforla/tdm-calculator/issues/1617
+   - [ ] https://github.com/hackforla/tdm-calculator/issues/1048
+- [ ] make sure there is a slide deck for stakeholder meeting #888 and there is a link to it in the agenda below
+- [ ] Make sure that all items in the [New Issue Approval column either have someone assigned and its a draft, or a `ready for...` label](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=-label%3A%22ready+for+prioritization%22%2C%22ready+for+dev+lead%22%2C%22ready+for+product%22%2C%22ready+for+research+lead%22%2C%22ready+for+design+lead%22%2C%22Waiting+on+Stakeholder%22+status%3A%22New+Issue+Approval%22+no%3Aassignee). If this link has any issues, then they need to be labeled with the appropriate "ready for..." label
+- [ ] Make sure that all items in the [Questions column have a `ready for...` label](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=-label%3A%22ready+for+prioritization%22%2C%22ready+for+dev+lead%22%2C%22ready+for+product%22%2C%22ready+for+research+lead%22%2C%22Waiting+on+Stakeholder%22+status%3A%22Questions%2FClarifications%22+-label%3A%22ready+for+design+lead%22). If this link has any issues, the issues will need to be labeled with the appropriate "ready for..." label
+- Review the issues with the following labels on the project board and address issues, or add to this agenda to discuss.
+   - [ ] [P: TDM: project board, label: `Ready for Product`](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+product%22)
+   - [ ] [P: TDM: project board, label: `Ready for Prioitization`](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+prioritization%22)
+   - [ ] Check to see if there are any new questions on https://github.com/hackforla/tdm-calculator/issues/1938. If there are any new questions, add the link to the comment to the New Items in the agenda below
+- [ ] finish adding labels to the issue that are still missing them (see audit links above)
+- [ ] review issues with [epic label](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3Aepic) and define how to break down further
+
+### Recurring items: 
+- [ ] Review assignments for each PM
+   - [ ] [Bonnie](https://github.com/hackforla/tdm-calculator/issues/assigned/ExperimentsInHonesty)
+   - [ ] [Parisa](https://github.com/hackforla/tdm-calculator/issues/assigned/parisajf)
+   - [ ] [Angela](https://github.com/hackforla/tdm-calculator/issues/assigned/angelaliao1231)
+   - [ ] [Sena](https://github.com/hackforla/tdm-calculator/issues/assigned/senakim18)
+   - [ ] [Vihar](https://github.com/hackforla/tdm-calculator/issues/assigned/Vihardesai20)
+   - [ ] [Jasika](https://github.com/hackforla/tdm-calculator/issues/assigned/JasikaKalra)
+   - [ ] [NAME OF PMS]
+
+
+
+### New Items
+- [ ]
+- [ ] Carry over Items to next meeting that don't get addressed
+
+### FYIs
+-
+
+### Notes from Meeting
+
+### Task Items
 
 
 
