@@ -48,6 +48,6 @@
 1. I am a ________, what onboarding steps are specific to me?
 
    * Dev: https://github.com/hackforla/tdm-calculator/wiki/developer
-   * Research:
-   * Design:
-   * PM:
+   * Research: https://github.com/hackforla/tdm-calculator/wiki/Research
+   * Design: https://github.com/hackforla/tdm-calculator/wiki/Design
+   * PM: https://github.com/hackforla/tdm-calculator/wiki/Product
