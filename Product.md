@@ -29,9 +29,9 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
 ### Prework to prep for meeting
 - [ ] Weekly label check https://github.com/hackforla/tdm-calculator/issues/890 
 - [ ] offboard team members that need it. See [TDM-Calculator Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM) for members that have changed status
-   - [ ] https://github.com/hackforla/tdm-calculator/issues/1618
-   - [ ] https://github.com/hackforla/tdm-calculator/issues/1617
-   - [ ] https://github.com/hackforla/tdm-calculator/issues/1048
+   - [ ] Onboard & Offboard: UI/UX [#1618](https://github.com/hackforla/tdm-calculator/issues/1618)
+   - [ ] Onboard & Offboard: Dev [#1617](https://github.com/hackforla/tdm-calculator/issues/1617)
+   - [ ] Onboard & Offboard: Product [#1048](https://github.com/hackforla/tdm-calculator/issues/1048)
 - [ ] make sure there is a slide deck for stakeholder meeting #888 and there is a link to it in the agenda below
 - [ ] Make sure that all items in the [New Issue Approval column either have someone assigned and its a draft, or a `ready for...` label](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=-label%3A%22ready+for+prioritization%22%2C%22ready+for+dev+lead%22%2C%22ready+for+product%22%2C%22ready+for+research+lead%22%2C%22ready+for+design+lead%22%2C%22Waiting+on+Stakeholder%22+status%3A%22New+Issue+Approval%22+no%3Aassignee). If this link has any issues, then they need to be labeled with the appropriate "ready for..." label
 - [ ] Make sure that all items in the [Questions column have a `ready for...` label](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=-label%3A%22ready+for+prioritization%22%2C%22ready+for+dev+lead%22%2C%22ready+for+product%22%2C%22ready+for+research+lead%22%2C%22Waiting+on+Stakeholder%22+status%3A%22Questions%2FClarifications%22+-label%3A%22ready+for+design+lead%22). If this link has any issues, the issues will need to be labeled with the appropriate "ready for..." label
