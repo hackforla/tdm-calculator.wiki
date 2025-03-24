@@ -6,7 +6,7 @@ The LA TDM Calculator is a web app, created in conjunction with the L.A. Departm
 
 ## Application links
 * Development Site: [https://tdm-dev.azurewebsites.net](https://tdm-dev.azurewebsites.net)
-* User Acceptance Test (Uat) Site: [tdmuat.azurewebsites.net](https://tdmuat.azurewebsites.net)
+* User Acceptance Test (UAT) Site: [https://tdm-uat.azurewebsites.net](https://tdm-uat.azurewebsites.net)
 * Production Site: [tdm.ladot.lacity.org](https://tdm.ladot.lacity.org)
 
 ## Los Angeles City Links:
