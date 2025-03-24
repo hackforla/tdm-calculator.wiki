@@ -11,5 +11,4 @@ You have to have Google Drive access to get the .env file
 * https://github.com/hackforla/tdm-calculator/wiki/Testing
 
 ### Decision Records
-Currently, no decision records created (as of 2025-03-24)
 https://github.com/hackforla/tdm-calculator/wiki/Decision-Records
