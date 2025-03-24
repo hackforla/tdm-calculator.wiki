@@ -12,7 +12,7 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 * Review the [Product One Sheet](https://docs.google.com/document/d/1r7nEv7YIFd7yEuFIKb1HJEjDoV7SNhtwtORaG_bfOyk/edit?usp=sharing) to get a sense of the business cases and functionality
 
 ### Developer
-* Review the [Back End](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22role%3A+back-end%22) and [front end](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22role%3A+front-end) issues in Prioritized Backlog, In-Progress, on Dev- not yet pushed to production and Released lists to get a sense of current/recent tickets. Don't worry if you don't see anything at the correct difficulty level for you
+* Review the [dev issues](https://github.com/orgs/hackforla/projects/68/views/2)  in Prioritized Backlog, In-Progress, on Dev- not yet pushed to production and Released lists to get a sense of current/recent tickets. Don't worry if you don't see anything at the correct difficulty level for you
 
 ### If you like what you see:
 
