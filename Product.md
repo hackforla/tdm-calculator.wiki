@@ -53,17 +53,3 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
    - [ ] [NAME OF PMS]
 
 
-
-### New Items
-- [ ]
-- [ ] Carry over Items to next meeting that don't get addressed
-
-### FYIs
--
-
-### Notes from Meeting
-
-### Task Items
-
-
-
