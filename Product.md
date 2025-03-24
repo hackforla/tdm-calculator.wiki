@@ -21,7 +21,12 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
 ### Prep for Meetings
 
 ### Prework to prep for meeting
-- [ ] Weekly label check https://github.com/hackforla/tdm-calculator/issues/890 
+- [ ] Weekly label check https://github.com/hackforla/tdm-calculator/issues/890
+- [ ] Leave a thumbs up for PMs who have left an update on their issue.
+- [ ] If PMs haven't left an update on their issues by [Name of Day] morning, tag their GitHub handles ask them to give an update.
+- [ ] Create or update the agenda for the following meetings:
+   - TDM: All Team
+   - TDM: Leads prep for Stakeholder
 - [ ] offboard team members that need it. See [TDM-Calculator Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM) for members that have changed status
    - [ ] Onboard & Offboard: UI/UX [#1618](https://github.com/hackforla/tdm-calculator/issues/1618)
    - [ ] Onboard & Offboard: Dev [#1617](https://github.com/hackforla/tdm-calculator/issues/1617)
@@ -45,5 +50,6 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
    - [ ] [Vihar](https://github.com/hackforla/tdm-calculator/issues/assigned/Vihardesai20)
    - [ ] [Jasika](https://github.com/hackforla/tdm-calculator/issues/assigned/JasikaKalra)
    - [ ] [NAME OF PMS]
+
 
 
