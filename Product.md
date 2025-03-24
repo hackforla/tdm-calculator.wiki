@@ -27,7 +27,7 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
 ### Prep for Meetings
 
 ### Prework to prep for meeting
-- [ ] #890 
+- [ ] https://github.com/hackforla/tdm-calculator/issues/890 
 - [ ] offboard team members that need it. See [TDM-Calculator Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM) for members that have changed status
    - [ ] https://github.com/hackforla/tdm-calculator/issues/1618
    - [ ] https://github.com/hackforla/tdm-calculator/issues/1617
