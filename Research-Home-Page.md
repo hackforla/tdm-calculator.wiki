@@ -7,7 +7,7 @@
 ### Research Assets
 - [Google Drive Research Folder](https://drive.google.com/drive/folders/1ZqUC61tWT3OHX0elCcBpe9f6x1e4ayQV)
 - [UX Research Guides](https://drive.google.com/drive/u/1/folders/1dbI6K_LvKbyX-ai6qDEZywugRj-M7ZyN) and [Templates](https://drive.google.com/drive/u/0/folders/1OUCOSOD0gxaUYjQPljvljLQwkRoo1mAP) for the TDM UXR team
-- [Research Glossary]
+- [Research Glossary](https://docs.google.com/spreadsheets/d/10omnFb1L8lM4n4Rz610UzI1E51ZMRG6tuVnphrYnay0/edit?usp=sharing) - this is temp pointing at internship project, will update with a version for this project after Internship is done and the HfLA generic one is made
 ### Research Issues 
 - [Project Board](https://github.com/orgs/hackforla/projects/68/views/1) (where you can find issues)
   - [Project Board filtered by UI/UX research label](https://github.com/orgs/hackforla/projects/68/views/5)
