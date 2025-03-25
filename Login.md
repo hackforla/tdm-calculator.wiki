@@ -12,7 +12,7 @@
 
 ### Issue label
 - Issue Label on Issue tab: [p-feature: Registration Page](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Registration+Page%22)
-- Issue label on Project Board: [p-feature: Registration Page](https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+registration+page%22)
+- Issue label on Project Board: [p-feature: Registration Page](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Registration+Page%22)
 
 ### Screen shots of page
 <img width="957" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/58ecdd43-8c6a-4f89-a1ba-57a6f766d2b5">
