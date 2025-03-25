@@ -11,8 +11,8 @@
 - Figma Design: 
 
 ### Issue label
-- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+My+Projects+Page%22
-- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=projects
+- Issue Label on Issue tab: [p-feature: My Projects Page](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+My+Projects+Page%22)
+- Issue label on Project Board: [p-feature: My Projects Page](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+My+Projects+Page%22+)
 
 ### Screen shots of page
 <img width="956" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/e4f922cd-c9cf-4e97-a495-21ea5b8bb1c0">
