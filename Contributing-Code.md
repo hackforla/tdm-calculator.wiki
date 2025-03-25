@@ -20,7 +20,7 @@ If you intend to make _changes to the database_ structure or reference data, you
 
 If you are involved in the _release process_ and need to run an environment that exactly mirrors the deployment environments, you can develop and test in a docker development environment. See [[Deployment]].
 
-For a list of _other development topics, see [[Development]].
+For a list of _other development topics, see [Development](https://github.com/hackforla/tdm-calculator/wiki/developer).
 
 ## Installation Instructions
 
