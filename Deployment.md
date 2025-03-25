@@ -64,7 +64,7 @@ docker run -it -p 5001:5000 --name tdmtest \
 tdmcalc/tdmapp
 ```
 
-If postgres is installed in a separate docker container as described in the [Local Database](local-database.md) instructions, use:
+If postgres is installed in a separate docker container as described in the [Local Database](https://github.com/hackforla/tdm-calculator/wiki/Local-Database) instructions, use:
 
 ```
 docker run -d -p 5001:5000 --name tdmtest \
