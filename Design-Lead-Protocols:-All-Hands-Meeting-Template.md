@@ -15,6 +15,7 @@ This is the Wednesday template used in [#2088](https://github.com/hackforla/tdm-
 
 ### Recurring Items for Design Meeting
 - [ ] For those who did not leave an update on their issue, ask them to do so at the beginning of the meeting and tell them you will review their update at the end of the meeting.
+  - [ ] [Ancy Joy](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aancyjoy7)
   - [ ] [Angela Newman](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aangelanewman)
   - [ ] [Grace Roh](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agreenishviolet)
   - [ ] [Hansel Noriega](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ahnoriega27)
