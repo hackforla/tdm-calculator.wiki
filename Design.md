@@ -9,7 +9,7 @@ Welcome Designer!
 - [Team Schedule: Design Reviews](https://github.com/hackforla/tdm-calculator/wiki/Team-Schedule:-Design-Reviews)
 
 ### Resources
-- [Style Guide](https://github.com/hackforla/tdm-calculator/wiki/Style-Guide)
+- [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) - this includes our Style Guide
 
 ### General Design Protocols
 - [Design: Open an Issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue)
