@@ -14,6 +14,12 @@ This page will house all the research done by the TDM UX Research team. It's cur
 - Current Research 
 - Future Research
 
+## Research by Plan Number
+- [Research Plans, sorted by number]
+
+## Issue Links
+- [All research issues epics](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aclosed%20label%3Aepic%20label%3A%22pbv%3A%20research%22%20label%3A%22role%3A%20ui%2Fux%20research%22)
+
 ## Related Wiki Pages
 - [Research Home page](https://github.com/hackforla/tdm-calculator/wiki/Research-Home-Page)
 - [Research Wiki Template](https://github.com/hackforla/internship/wiki/research-wiki-template) - this is temp pointing at internship project, will update with a version for this project after Internship is done and the HfLA generic one is made. 
