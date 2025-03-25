@@ -368,7 +368,7 @@ Because our [node library](https://www.npmjs.com/package/node-flywaydb) is simpl
 - To show hidden Docker containers (that may have been stopped, but not yet removed), run `docker ls -a`
 - To remove a container, run `docker remove tdm_sql_server`
   > NOTE: The container must be stopped before it can be removed
-- See more Docker examples and basic commands in the [Deployment](./deployment.md) docs
+- See more Docker examples and basic commands in the [Deployment](https://github.com/hackforla/tdm-calculator/wiki/developer) docs
 
 ### DBeaver
 
