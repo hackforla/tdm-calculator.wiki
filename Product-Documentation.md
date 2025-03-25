@@ -16,4 +16,4 @@
 * [[Terms and Conditions]]
 * [[Privacy Policy]]
 * [[Checklist]]
-* [[Navigation]]
+* [Navigation]
