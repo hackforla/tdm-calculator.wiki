@@ -9,8 +9,8 @@
 - Figma Design: 
 
 ### Issue label
-- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Privacy+Policy%22
-- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+privacy+policy%22
+- Issue Label on Issue tab: [p-feature: Privacy Policy](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Privacy+Policy%22)
+- Issue label on Project Board: [p-feature: Privacy Policy](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Privacy+Policy%22+)
 
 ### Screen shots of page
 <img width="718" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/cb43fc6a-be61-4135-9b3e-30c661ce80ac">
