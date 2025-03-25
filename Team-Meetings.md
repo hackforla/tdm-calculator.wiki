@@ -5,7 +5,11 @@ Meeting Name | Who Attends | Time | Day of the Week | Frequency
 -- | -- | -- | -- | --
 PM | PMs | 6PM Pacific | Wednesday | Weekly
 Design | Designers | 6PM Pacific | Wednesday | Weekly
-Developer | Developers | 6PM Pacific | Wednesday | Weekly
+Dev Leads Colab | Dev Leads from each Team | 6PM Pacific | Wednesday | Weekly
+Developer | All Developers | 6:30PM Pacific | Wednesday | Weekly
+Research Leads | Research Leads | 3PM Pacific | Tuesdays | Weekly
+Research Leads Colab | Research Leads from all teams | ?? | ?? | Weekly 
+Research | ALL Researchers | 8PM Pacific | Wednesday | Weekly
 Team | All Team Members | 7PM Pacific | Wednesday | Weekly
 Stakeholders | LACP/LADOT Stakeholders and PMs. Sometimes attended by team leads. Anyone from the team is welcome to observe. | 4PM Pacific | Tuesday | Every Two weeks
 Stakeholders Post meeting | PMs. Sometimes attended by team leads. Anyone from the team is welcome to observe. | 5PM Pacific | Tuesday | Every Two weeks following the Stakeholder meeting
