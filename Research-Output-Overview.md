@@ -10,6 +10,12 @@ This page will house all the research done by the TDM UX Research team. It's cur
 5. [Hack for LA Volunteers (HfLAV)](https://drive.google.com/drive/folders/1aCyEn55rA06ai9zMTstq2OKnkUtcDQWo) 
 6. [Other](https://drive.google.com/drive/folders/1v7aGA8KtyUL173D7ERx6hTU5XE_lSwGx)
 
-## Other Relevant Wiki Pages
+## Research Plan By Status
+- Current Research 
+- Future Research
+
+## Related Wiki Pages
+- [Research Home page](https://github.com/hackforla/tdm-calculator/wiki/Research-Home-Page)
+- [Research Wiki Template](https://github.com/hackforla/internship/wiki/research-wiki-template) - this is temp pointing at internship project, will update with a version for this project after Internship is done and the HfLA generic one is made. 
 - [User Roles](https://github.com/hackforla/tdm-calculator/wiki/User-Roles)
 
