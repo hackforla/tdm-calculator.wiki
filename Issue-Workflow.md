@@ -20,11 +20,25 @@ Designer
 - Once the issue is ready for review, move the issue in GitHub from the In Progress column to the Visual Review column.
 
 Design Lead
-- 
+- Review the issue before the Design Meeting.
+- Give feedback at the Design Meeting along with the rest of the design team. If the designer is not present, leave feedback in the form of a comment in the issue.
 
 Designer
-- Review with the design team. Update if needed based on feedback.
-- Review with the product, development, and research teams. Update if needed based on feedback.
+- At the Design Meeting, take notes on the feedback from the design lead and other designers.
+- If the issue is not approved:
+  - Move the issue from Visual Review back to In Progress on the GitHub board.
+  - Implement the feedback given during the Design Meeting during the following week(s).
+- If the issue is approved, present it to the product, development, and research teams at the Team Meeting.
+- If the issue is not approved:
+  - Move the issue from Visual Review back to In Progress on the GitHub board.
+  - Implement the feedback given during the Team Meeting during the following week(s).
+- If the issue is approved:
+  - Update the associated slide on the Staging Deck with design mockups.
+  - Move the slide to that week's Stakeholder Deck.
+
+Design Lead
+
+
 - Get Stakeholder sign-off via the stakeholder meeting slide deck.
 - Update the Figma design system.
 - Update the [Style Guide Presentation](https://docs.google.com/presentation/d/1I4q35NL2WW2RpksIyawhHCd8qJnrjme1ZDNIBxu24hQ/edit#slide=id.g2a6d1bfeb46_0_103).
