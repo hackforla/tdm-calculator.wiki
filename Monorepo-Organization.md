@@ -48,7 +48,7 @@ You can build a full-stack docker container with the command
 docker build -t tdmcalc/tdmapp .
 ```
 
-For further information on docker operations see [Deployment](/docs/deployment.md).
+For further information on docker operations see [Deployment](https://github.com/hackforla/tdm-calculator/wiki/Deployment).
 
 You can run all the existing package-level test scripts by running the command:
 
