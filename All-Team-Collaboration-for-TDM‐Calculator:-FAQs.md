@@ -13,7 +13,7 @@
    * VRMS
    * Civic Tech Jobs
    * 311-data
-   * Food Oasis
+   * ~Food Oasis~ not joining
    * Home Unite Us
    * Lucky Parking (If they have a dev lead that can join and has the skills necessary)
    * Internship (by department, if the leads can join - Research, PM and Design)
