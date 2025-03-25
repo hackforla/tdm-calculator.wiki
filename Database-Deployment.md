@@ -6,11 +6,11 @@ The TDM project deployment environment consists of:
 Assuming that an environment is already set up, deployment consists of
 
 1. Applying database migrations to the database as described in this document, and
-1. Building the docker image of the web server, publishing the image to Docker Hub, and loading this image into the hosted docker daemon as described in [Application Deployment to a Docker Environment](/docs/deployment.md).
+1. Building the docker image of the web server, publishing the image to Docker Hub, and loading this image into the hosted docker daemon as described in [Application Deployment to a Docker Environment](https://github.com/hackforla/tdm-calculator/wiki/Docker-Development-Environment).
 
 ## Deploying Database Changes to an Existing Database
 
-The document [Setting Up a Local Development Database](/docs/local-database.md) describes in
+The document [Setting Up a Local Development Database](https://github.com/hackforla/tdm-calculator/wiki/Local-Database) describes in
 detail how to work with flyway database migrations.
 For deployment purposes, all we need to do is apply migrations to an existing database, and flyway will
 hopefully apply the migration scripts without problems. Of course, you will need to have the
@@ -33,5 +33,5 @@ Hopefully, you will see console output that either indicates there were no migra
 number of migrations were applied.
 
 If this is not the case, you will need to refer to
-[Application Deployment to a Docker Environment](/docs/deployment.md) to figure out what happened and
+[Application Deployment to a Docker Environment](https://github.com/hackforla/tdm-calculator/wiki/Docker-Development-Environment) to figure out what happened and
 resolve any issues.
