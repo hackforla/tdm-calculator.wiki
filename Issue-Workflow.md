@@ -37,9 +37,9 @@ Designer
   - Move the slide to that week's Stakeholder Deck.
 
 Design Lead
-
-
 - Get Stakeholder sign-off via the stakeholder meeting slide deck.
+
+Designer
 - Update the Figma design system.
 - Update the [Style Guide Presentation](https://docs.google.com/presentation/d/1I4q35NL2WW2RpksIyawhHCd8qJnrjme1ZDNIBxu24hQ/edit#slide=id.g2a6d1bfeb46_0_103).
 - Create a development handoff issue.
