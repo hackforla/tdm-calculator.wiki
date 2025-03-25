@@ -208,6 +208,6 @@ up deployment.
 
 The current environments are deployed to:
 
-- DEV: [tdm-dev.azurewebsites.net](https://tdmdev.azurewebsites.net)
-- UAT: [tdm-uat.azurewebsites.net](https://tdmuat.azurewebsites.net)
+- DEV: [https://tdm-dev.azurewebsites.net](https://tdm-dev.azurewebsites.net)
+- UAT: [https://tdm-uat.azurewebsites.net](https://tdm-uat.azurewebsites.net)
 - PROD: [tdm.ladot.lacity.org](https://tdm.ladot.lacity.org)
