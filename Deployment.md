@@ -7,7 +7,7 @@ The TDM project deployment environment consists of:
 
 Assuming that an environment is already set up, deployment consists of
 
-1. Applying database migrations to the database as described in [Database Deployment](/docs/deployment-database.md), and
+1. Applying database migrations to the database as described in [Database Deployment](https://github.com/hackforla/tdm-calculator/wiki/Database-Deployment), and
 1. Building the docker image of the web server, publishing the image to Docker Hub, and loading this image into the hosted docker daemon as described in this document.
 
 ## Building and Running a Full-Stack Container on Your Local Machine
