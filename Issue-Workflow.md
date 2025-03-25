@@ -1,16 +1,28 @@
 Wiki in progress.
 
 Someone
-- Creates a new issue
-- Prioritizes the issue
+- Create a new issue.
+
+PM
+- Prioritize the issue.
+- Create a slide for the issue on the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg).
+- Remove the “deck: add to staging” label.
+- Add the “deck: staging” or “deck: not for stakeholders” label as appropriate.
+
 Designer
 - Select an issue based on priority.
 - Move the issue from the Prioritized Backlog column to In Progress column.
-- Create a slide for this issue on the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg).
-- Remove the “deck: add to staging” label.
-- Add the “deck: staging” or “deck: not for stakeholders” label as appropriate.
-- Add a new page to the Design section of the Figma file and include this issue's number, title, and assignee in the title.
-- Use the Figma page to design mockups of potential solutions for this issue.
+- In Figma, move a blank page to the Design section.
+- Change the Figma page's title to be "#Issue Number | Title | Assignee Name".
+- Copy contents from the Template page to the template.
+- Use the template format to organize potential design solutions to the GitHub issue.
+- Every week, add a comment to the GitHub issue with updates in the prescribed format.
+- Once the issue is ready for review, move the issue in GitHub from the In Progress column to the Visual Review column.
+
+Design Lead
+- 
+
+Designer
 - Review with the design team. Update if needed based on feedback.
 - Review with the product, development, and research teams. Update if needed based on feedback.
 - Get Stakeholder sign-off via the stakeholder meeting slide deck.
