@@ -10,8 +10,8 @@
 - Figma Design: 
 
 ### Issue label
-- Issue Label on Issue tab: https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Terms+and+Conditions%22
-- Issue label on Project Board: https://github.com/hackforla/tdm-calculator/projects/1?card_filter_query=label%3A%22p-feature%3A+terms+and+conditions%22
+- Issue Label on Issue tab: [p-feature: Terms and Conditions](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Terms+and+Conditions%22)
+- Issue label on Project Board: [p-feature: Terms and Conditions](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Terms+and+Conditions%22+)
 
 ### Screen shots of page
 <img width="959" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/0cd893b6-08f4-491b-bb15-11c2458d2ec1">
