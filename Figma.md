@@ -1,4 +1,8 @@
-### Figma
+### Figma files
+- [Main TDM Calculator Team Figma](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator)
+- [TDM Calculator Handoff Figma](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff) - this will be delivered to Stakeholders when project is turned over.
+
+### Style Guide
 - [General Style Guide](https://www.figma.com/file/qNgPc5lttpf0SWSwkbbWyT/TDM-Calculator?type=design&node-id=103-0&mode=design&t=gZlGvfoBb6GFF94k-0)
   - Typography
   - Color Palette
