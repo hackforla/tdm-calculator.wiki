@@ -3,6 +3,7 @@ Welcome Designer!
 ### Start Here
 - [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
 - [Joining the TDM Calculator Team](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
+- [Where to Direct Questions and Answers](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
 
 ### Schedules
 - [Team Meeting Times](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
