@@ -14,18 +14,7 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
    * Team should update it, by making a copy of this [OLD Product One Sheet 2021-02-25](https://docs.google.com/document/d/1r7nEv7YIFd7yEuFIKb1HJEjDoV7SNhtwtORaG_bfOyk)
 
 
-### If you like what you see:
 
-* Join the [#tdm-calculator](https://hackforla.slack.com/archives/CKY65G266) Slack channel
-* Post on Slack introducing yourself and identifying that you read this part of the Wiki, why you like this project, how you'd like to contribute, and what relevant skills you have to offer; request a short onboarding meeting. Don't worry if you're green, we will find the right way for you to contribute while learning
-* send us your Gmail address 
-* We will set up an onboarding session for you which will include:
-   * Adding you to our shared [TDM Calculator Google Drive](https://drive.google.com/drive/u/0/folders/152cNXqHH9pxXYPDBY0DrLuwtqca7y5E5)
-       * Once you have access to the TDM Calculator Google Drive, add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=sharing)
-   * Adding you to our TDM GitHub teams (read and write)
-   * Adding you to [TDM Figma](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
-   * Adding you to TDM 1Password vault (if needed)
-*  Review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that you know how to read issues
 
 ## How we work
 * Our [GitHub project board](https://github.com/orgs/hackforla/projects/68) uses Kanban automation and methodology
@@ -81,4 +70,14 @@ Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.h
 
 Leads need to keep their team accountable to make sure documentation is being written after every update
 
-
+### If you like what you see:
+* Join the [#tdm-calculator](https://hackforla.slack.com/archives/CKY65G266) Slack channel
+* Post on Slack introducing yourself and identifying that you read this part of the Wiki, why you like this project, how you'd like to contribute, and what relevant skills you have to offer; request a short onboarding meeting. Don't worry if you're green, we will find the right way for you to contribute while learning
+* send us your Gmail address 
+* We will set up an onboarding session for you which will include:
+   * Adding you to our shared [TDM Calculator Google Drive](https://drive.google.com/drive/u/0/folders/152cNXqHH9pxXYPDBY0DrLuwtqca7y5E5)
+       * Once you have access to the TDM Calculator Google Drive, add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=sharing)
+   * Adding you to our TDM GitHub teams (read and write)
+   * Adding you to [TDM Figma](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
+   * Adding you to TDM 1Password vault (if needed)
+*  Review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that you know how to read issues
