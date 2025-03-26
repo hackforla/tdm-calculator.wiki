@@ -23,7 +23,7 @@
 
 ## Leads
 - Please make a Saved Reply in your GitHub https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies/creating-a-saved-reply using the following template
-- Please send the reply to people who don't update their issues, before the Wednesday meeting or another team meeting they are attending.
+- Please send the reply to people who don't update their issues, before the Wednesday meeting or another team meeting they are attending where the status of their issue is relevant
 
 ### Template for Leads for a Saved Reply
 Title
