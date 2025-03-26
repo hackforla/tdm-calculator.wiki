@@ -2,6 +2,10 @@
 - Please provide weekly updates (in comments at the bottom of your issue)
 - If you do not provide an update, we will ask you for one.
 
+## Issue Assignees
+- Please make a Saved Reply in your GitHub https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies/creating-a-saved-reply using the following template
+- Please provide an update on your issue by Tuesday morning, so that your lead has time to read it, and remind you if you didn't sent it (pro tip, please don't make them remind you).
+
 ### Template for people doing updates
 
 ```
