@@ -8,13 +8,6 @@
 2. Move the issue to the Questions/Clarifications column on the GitHub project board.
 3. Add the appropriate "Ready for [department lead-project]" label for the department that your question is directed toward. See [Wiki: Ready for Labels
 ](https://github.com/hackforla/tdm-calculator/wiki/Ready-for-Labels) for label list and instructions on usage
- 
-### Temp
-Link to the comment in an upcoming Wednesday agenda's New Items section.
-    - If the question is directed to Product, use [#2086](https://github.com/hackforla/tdm-calculator/issues/2086).
-    - If the question is directed to Design, use [#2088](https://github.com/hackforla/tdm-calculator/issues/2088)
-    - If the question is directed to Development or Research, use [#1311](https://github.com/hackforla/tdm-calculator/issues/1311)
-    - **Format**: - [ ] [Your name] to [Department]: [Link to comment]
 
 #### To give an answer:
 1. Reply to the question in a separate comment within the same issue. Tag the question asker's GitHub handle in the comment.
