@@ -1,2 +1,2 @@
-* [[Research Home Page]] (draft)
+* [[Research Home Page]]
 * [[Usability Testing Overview]]
