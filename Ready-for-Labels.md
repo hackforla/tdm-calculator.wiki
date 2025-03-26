@@ -21,7 +21,8 @@ Each of these labels is related to getting the attention of the Practice Area Le
 - [ready for PM-311](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+PM-311%22)
 - [ready for PM-CTJ](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+PM-CTJ%22)
 - [ready for PM-HUU](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+PM-HUU%22)
-- [ready for PM-Internship](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+PM-Internship%22)- ready for PM-LP
+- [ready for PM-Internship](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+PM-Internship%22)
+- [ready for PM-LP](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+PM-LP%22)
 - [ready for PM-PD](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+PM-PD%22)
 - [ready for PM-VRMS](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+PM-VRMS%22)
 - [ready for DEV Lead-311](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+DEV+Lead-311%22)
@@ -29,7 +30,7 @@ Each of these labels is related to getting the attention of the Practice Area Le
 - [ready for DEV Lead-HUU](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+DEV+Lead-HUU%22)
 - [ready for DEV Lead-Internship](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+DEV+Lead-Internship%22)
 - [ready for DEV Lead-LP](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+DEV+Lead-LP%22)
-- [ready for DEV Lead-LP](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+DEV+Lead-LP%22)
+- [ready for DEV Lead-PD](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+DEV+Lead-PD%22)
 - [ready for DEV Lead-VRMS](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+DEV+Lead-VRMS%22)
 - [ready for UXR lead-311](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+UXR+lead-311%22)
 - [ready for UXR lead-CTJ](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+UXR+lead-CTJ%22)
