@@ -3,6 +3,7 @@
 * [TDM: Design Lead meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2278) (Tuesday)
 * [TDM Weekly Team Meeting](https://github.com/hackforla/tdm-calculator/issues/1311) (Wednesday)
 * [TDM: Design Lead meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2088) (Wednesday)
+* [TDM: PM meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2086) (Wednesday)
 * [TDM: Design Lead meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2277) (Thursday)
 * [Stakeholder Prep/ PM Meeting ](https://github.com/hackforla/tdm-calculator/issues/975) (Thursday)
 * Stakeholder Meeting (Every other Tuesday)
