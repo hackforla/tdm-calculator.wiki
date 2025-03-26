@@ -65,6 +65,11 @@ How to fill out the template
 * [Product](https://github.com/hackforla/tdm-calculator/wiki/Product)
 * [Developer](https://github.com/hackforla/tdm-calculator/wiki/developer)
 
+### Team info
+[Team Meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
+[Meeting Agendas](https://github.com/hackforla/tdm-calculator/wiki/Meeting-Agendas)
+
+
 ## Accessibility standards
 
 Title III of the Americans with Disabilities Act (ADA) requires that all websites be accessible to people with disabilities. The World Wide Web (W3C) Consortium's Web Content Accessibility Guidelines (WCAG) 2.0 Level AA function as the current legal standard for website accessibility.
