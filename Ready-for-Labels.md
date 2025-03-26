@@ -16,13 +16,12 @@ We Use `Ready for...` labels on this project
 - ready for PM-LP
 - ready for PM-PD
 - ready for PM-VRMS
-- Ready for DEV-311
-- Ready for DEV
-- Ready for DEV
-- Ready for DEV
-- Ready for DEV
-- Ready for DEV
-- Ready for DEV
-- ready for research lead
-- ready for dev lead
-- ready for design lead
+- Ready for DEV Lead-311
+- Ready for DEV Lead
+- Ready for DEV Lead
+- Ready for DEV Lead
+- Ready for DEV Lead
+- Ready for DEV Lead
+- Ready for DEV Lead
+- ready for UXR lead
+- ready for Design lead
