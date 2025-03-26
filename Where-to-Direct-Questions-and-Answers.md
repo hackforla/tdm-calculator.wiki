@@ -22,7 +22,8 @@
 1. Remove the "Ready for [department]" tag that was associated with your department.
 2. On the GitHub project board, move the issue:
     - to whichever column is appropriate to its current status if the question wasn't posted in [#1938](https://github.com/hackforla/tdm-calculator/issues/1938).
-    - to the Reoccurring column if the issue is [Get your Team Questions Answered here #1938
+    - to the Reoccurring column if the issue is [Get your Team Questions Answered here Get your Team Questions Answered here #1938
+
 ](https://github.com/hackforla/tdm-calculator/issues/1938).
 3. If the issue isn't [Get your Team Questions Answered here #1938
 ](https://github.com/hackforla/tdm-calculator/issues/1938) and the posted answer adds or updates information pertinent to the issue, update the issue's description with that information.
