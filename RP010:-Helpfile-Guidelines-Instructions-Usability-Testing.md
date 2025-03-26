@@ -1,4 +1,4 @@
-# [Helpfile Guidelines/Instructions Usability Testing]
+# Helpfile Guidelines/Instructions Usability Testing
 
 ## Proposed Research Agenda:
 - Research Year/Date: 2025 
