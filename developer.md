@@ -12,4 +12,10 @@ In case you came directly to this page and missed it
 You have to have Google Drive access to get the .env file
 - https://github.com/hackforla/tdm-calculator/wiki/Contributing-Code
 
-Next -> [Check out the Software Architecture and Development](https://github.com/hackforla/tdm-calculator/wiki/Software-Architecture-and-Development)
+### Additional Developer Resources
+- [Software Architecture and Development Guides](https://github.com/hackforla/tdm-calculator/wiki/Software-Architecture-and-Development)
+  - Development
+  - Database Management
+  - Deployment
+  - Deliverables
+  - Decision Records
