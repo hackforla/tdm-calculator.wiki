@@ -23,7 +23,7 @@ If you can’t answer a question because you don't have enough information from 
 
 If you don't have the answer and you need a TDM lead to answer it:
 1. Remove the "Ready for [department lead-project]" label.
-2. Add a label associated wit the TDM lead:
+2. Add a label associated with the TDM lead:
     - ready for product
     - ready for research lead
     - ready for dev lead
