@@ -1,4 +1,4 @@
-Questions and answers should be posted in their own individual comments so that they can be specifically referenced and hidden by other users.
+**Note**: Questions and answers should be posted in their own individual comments so that they can be specifically referenced and hidden by other users.
 
 #### To ask a question:
 1. Ask the question in a comment in the relevant issue.
