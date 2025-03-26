@@ -10,7 +10,7 @@ Civic Tech Jobs & 311 Data
 - Lead reviews Wednesday
 - Director reviews Thursday
 
-Food Oasis
+Expunge Assist
 - Designer updates Wednesday
 - Lead reviews Thursday
 - Director reviews Friday
