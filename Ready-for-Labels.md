@@ -8,7 +8,7 @@ When you add one of these labels, it will get the attention of the appropriate p
 - ready for product
   - Tells Product team that there is an open question on the issue, or if it has a draft label that it needs to be assigned to a PM to finish drafting it
 - Ready for development
-   - Tells Dev Lead, that the design issue is ready to us, for Dev to make a Dev issue from the design
+   - Tells Dev Lead, that the designs are ready to use, for Dev to make a Dev issue from the design
 - ready for research lead
    - Tells Research Lead that there is an open question on the issue, or if it has a draft label that it needs to be assigned to a Research Lead to finish drafting it
 - ready for dev lead
