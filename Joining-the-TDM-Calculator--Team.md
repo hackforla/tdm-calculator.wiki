@@ -29,22 +29,8 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 
   * If there are questions, see [where to ask them](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers). Please do not assign the person you need help from to the issue. This is how Bonnie got assigned to 100 issues. 
 
-* Provide weekly updates (in comments at the bottom of your issue) using this template
+* Provide weekly updates.  See the []() page for details https://github.com/hackforla/tdm-calculator/wiki/Weekly-Update-on-Issues
 
-```
-Please provide update
-1. Progress: 
-2. Blockers: 
-3. Availability:
-4. ETA: 
-5. Pictures (if necessary): 
-```
-How to fill out the template
->Please provide an update 
->- Progress: "What is the current status of your project? What have you completed and what is left to do?" 
->- Blockers: "Difficulties or errors encountered." 
->- Availability: "How much time will you have this week to work on this issue?" 
->- ETA: "When do you expect this issue to be completed?" Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
 
 ***
 
