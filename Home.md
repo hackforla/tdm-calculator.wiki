@@ -14,8 +14,3 @@ Has guides and info on
 - Deployment
 - Deliverables
 - Decision Records
-
-
-### [Team Meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
-
-### [Meeting Agendas](https://github.com/hackforla/tdm-calculator/wiki/Meeting-Agendas)
