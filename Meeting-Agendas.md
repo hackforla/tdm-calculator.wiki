@@ -1,8 +1,12 @@
-### Meeting Agendas
-
+### Meeting Agendas and where to add issues you need attention on
+ 
 * [TDM: Research Leads] (Tuesday)
+   - TDM Research Leads (can edit anything)
+   - Collab Research Leads (from other teams), can add new items or FYIs to this agenda
 * [TDM: Design Lead meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2278) (Tuesday)
 * [TDM: ALL Researchers] (Wednesday)
+   - TDM Research Leads (can edit anything)
+   - Collab Research Leads (from other teams), can add new items or FYIs to this agenda if instructed by TDM Research Leads 
 * [TDM Weekly Team Meeting](https://github.com/hackforla/tdm-calculator/issues/1311) (Wednesday)
 * [TDM: Design Lead meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2088) (Wednesday)
 * [TDM: PM meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2086) (Wednesday)
