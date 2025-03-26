@@ -6,7 +6,7 @@
 ### Setup
 - [RP008: FAQ Page Usability Testing]
 - [RP009: FAQ Instructions and Features Usability Testing Stage 1]
-- [RP010: Helpfile Guidelines/Instructions Usability Testing]
+- [RP010: Helpfile Guidelines/Instructions Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP010:-Helpfile-Guidelines-Instructions-Usability-Testing)
 - [RP011: Printing/Downloading PDFs Usability Testing]
 - [RP012: Sidebar Usability Testing]
 ### Interview Prep
