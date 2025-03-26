@@ -29,7 +29,10 @@ If you can’t answer a question because you don't have enough information from 
 3. Place the issue in the In Progress column.
 
 If you don't have the answer and you need a TDM lead to answer it:
-- Change the label to "Ready for [department]".
+- ready for product
+- ready for research lead
+- ready for dev lead
+- ready for design lead
 
 #### Once your question has been answered:
 1. Remove the "Ready for [department]" tag that was associated with your department.
