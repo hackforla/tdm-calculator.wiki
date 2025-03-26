@@ -9,10 +9,15 @@
 - Usability Test Type: Interviews
 
 ## Summary of Research 
-- 
 
 ### Question
-- 
+- UXR team needs to conduct usability testing on the helpfile guidelines/instructions (an admin FAQ for the site) created by dev team that will be given to LADOT at the conclusion of HfLAs work on this project. The testing should include reviewing the Helpfile guides for:
+   - Security
+   - About
+   - FAQ
+   - Submit snapshot for review form
+   - My Projects - Admin view
+   - Feedback
 
 ### Purpose
 
