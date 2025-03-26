@@ -30,10 +30,10 @@ We Use `Ready for...` labels on this project
 - ready for UXR lead-LP
 - ready for UXR lead-PD
 - ready for UXR lead-VRMS
-- ready for Design lead
-- ready for Design lead
-- ready for Design lead
-- ready for Design lead
-- ready for Design lead
-- ready for Design lead
-- ready for Design lead
+- ready for Design lead-311
+- ready for Design lead-CTJ
+- ready for Design lead-HUU
+- ready for Design lead-Internship
+- ready for Design lead-LP
+- ready for Design lead-PD
+- ready for Design lead-VRMS
