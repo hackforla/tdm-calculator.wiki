@@ -10,14 +10,15 @@
    A: The Teams that will be joining, are mostly teams that use React, meet in the evenings, Dev lead is available on Wednesday 6pm-8pm PST.  All other teams will continue as currently scheduled.
 
    List of teams that are being invited (still to be determined if it's a good fit for them): 
-   * VRMS
+   * 311-data - joining
    * Civic Tech Jobs
-   * 311-data
+   * Expunge Assist
    * ~Food Oasis~ not joining
-   * Home Unite Us
+   * Home Unite Us - joining
+   * ~Internship (by department, if the leads can join - Research, PM and Design)
    * Lucky Parking (If they have a dev lead that can join and has the skills necessary)
-   * Internship (by department, if the leads can join - Research, PM and Design)
    * People Depot (If the current Dev Lead, Fang can join at the time required)
+   * VRMS - joining
 
 1. Do we have to stop working on our current projects?
 
