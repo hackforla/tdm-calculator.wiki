@@ -9,8 +9,6 @@ After you have read the info for all joining team members, read the pages for yo
 - [Product](https://github.com/hackforla/tdm-calculator/wiki/Product)
 - [Developer](https://github.com/hackforla/tdm-calculator/wiki/developer)
 ### [Product Documentation](https://github.com/hackforla/tdm-calculator/wiki/Product-Documentation)
-### [UX Research](https://github.com/hackforla/tdm-calculator/wiki/UX-Research)
-### [Design](https://github.com/hackforla/tdm-calculator/wiki/Design)
 ### [Software Architecture and Development](https://github.com/hackforla/tdm-calculator/wiki/Software-Architecture-and-Development)
 ### [Team Meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meeetings)
 ### [Meeting Agendas](https://github.com/hackforla/tdm-calculator/wiki/Meeting-Agendas)
