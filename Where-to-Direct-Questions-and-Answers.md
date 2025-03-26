@@ -30,9 +30,5 @@ If you don't have the answer and you need a TDM lead to answer it:
     - ready for design lead
 
 #### Once your question has been answered:
-1. Remove the "Ready for [department]" tag that was associated with your department.
-2. On the GitHub project board, move the issue:
-    - to the Reoccurring column if the issue is [Get your Team Questions Answered here #1938](https://github.com/hackforla/tdm-calculator/issues/1938).
-    - otherwise, move it to whichever column is appropriate to its current status.
-3. If the issue isn't [Get your Team Questions Answered here #1938](https://github.com/hackforla/tdm-calculator/issues/1938) and the posted answer adds or updates information pertinent to the issue, update the issue's description with that information.
-4. If the posted answer would be useful to future volunteers, beyond its utility in this issue, add its information to where it would be relevant in the wiki.
+1. If the issue isn't [Get your Team Questions Answered here #1938](https://github.com/hackforla/tdm-calculator/issues/1938) and the posted answer adds or updates information pertinent to the issue, update the issue's description with that information.
+2. If the posted answer would be useful to future volunteers, beyond its utility in this issue, add its information to where it would be relevant in the wiki.
