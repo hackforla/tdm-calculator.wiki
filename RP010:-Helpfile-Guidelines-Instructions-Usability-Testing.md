@@ -11,6 +11,8 @@
 ## Summary of Research 
 
 ### Question
+
+### Purpose
 - UXR team needs to conduct usability testing on the helpfile guidelines/instructions (an admin FAQ for the site) created by dev team that will be given to LADOT at the conclusion of HfLAs work on this project. The testing should include reviewing the Helpfile guides for:
    - Security
    - About
@@ -18,8 +20,6 @@
    - Submit snapshot for review form
    - My Projects - Admin view
    - Feedback
-
-### Purpose
 
 ### Participant Type
 - Security Admins
