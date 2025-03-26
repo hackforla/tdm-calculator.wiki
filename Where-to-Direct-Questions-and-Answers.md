@@ -1,12 +1,9 @@
-If your question is specific to an open issue, post it in the issue.
-
-If your question is not specific to an open issue, post it within the comments of [#1938](https://github.com/hackforla/tdm-calculator/issues/1938).
-
-Questions and answers should be posted in their own comments so that they can be individually referenced and hidden.
-
+Questions and answers should be posted in their own individual comments so that they can be specifically referenced and hidden by other users.
 
 #### To ask a question:
-1. Ask the question in a comment in the issue.
+1. Ask the question in a comment in the relevant issue.
+    - If your question is specific to an open issue, post it in that issue.
+    - Otherwise, post it in [#1938](https://github.com/hackforla/tdm-calculator/issues/1938).
 2. Move the issue to the Questions/Clarifications column on the GitHub project board.
 3. Add the "Ready for [department]" label for the department that your question is directed toward.
 4. Link to the comment in an upcoming Wednesday agenda's New Items section.
@@ -15,12 +12,10 @@ Questions and answers should be posted in their own comments so that they can be
     - If the question is directed to Development or Research, use [#1311](https://github.com/hackforla/tdm-calculator/issues/1311)
     - **Format**: - [ ] [Your name] to [Department]: [Link to comment]
 
-
 #### To give an answer:
 1. Reply to the question in a separate comment within the same issue. Tag the question asker's GitHub handle in the comment.
 2. Remove the "Ready for [department]" tag that was associated with your department.
 3. Add the "Ready for [department]" tag for the department that the asker is associated with.
-
 
 #### Once your question has been answered:
 1. Remove the "Ready for [department]" tag that was associated with your department.
