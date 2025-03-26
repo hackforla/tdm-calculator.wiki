@@ -30,7 +30,7 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 
 ***
 
-## Role
+## Specific info for Roles
 * [Research](https://github.com/hackforla/tdm-calculator/wiki/Research)
 * [Design](https://github.com/hackforla/tdm-calculator/wiki/Design)
 * [Product](https://github.com/hackforla/tdm-calculator/wiki/Product)
