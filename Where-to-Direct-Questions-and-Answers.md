@@ -28,7 +28,7 @@ If you can’t answer a question because you don't have enough information from 
 2. Remove the "Ready for [department lead-project]" label.
 3. Place the issue in the In Progress column.
 
-If you can’t answer a question because you don't have the answer:
+If you don't have the answer and you need a TDM lead to answer it:
 - Change the label to "Ready for [department]".
 
 #### Once your question has been answered:
