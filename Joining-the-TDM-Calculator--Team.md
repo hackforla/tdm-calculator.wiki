@@ -45,7 +45,7 @@ WIKI page with list of meetings including **Colab** (updated 2025-03-25): https:
 
   * Only one issue should be assigned to a person (exception: you can be assigned also to agendas)
 
-  * If there are questions needed (i.e., you have a blocker, then you can put the issue in the questions and review column with a note about what you need as the last comment). Please do not assign the person you need help from to the issue. This is how Bonnie got assigned to 100 issues. 
+  * If there are questions, see [where to ask them](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers). Please do not assign the person you need help from to the issue. This is how Bonnie got assigned to 100 issues. 
 
 * Provide weekly updates (in comments at the bottom of your issue) using this template
 
