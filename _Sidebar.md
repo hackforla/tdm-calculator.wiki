@@ -3,6 +3,7 @@
 ***
 ### [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
 ### [Joining the TDM Calculator Team](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
+After you have read the info for all joining team members, read the pages for your practice area
 - [Research](https://github.com/hackforla/tdm-calculator/wiki/Research)
 - [Design](https://github.com/hackforla/tdm-calculator/wiki/Design)
 - [Product](https://github.com/hackforla/tdm-calculator/wiki/Product)
