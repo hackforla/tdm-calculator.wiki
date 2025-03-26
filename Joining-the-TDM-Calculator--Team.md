@@ -30,7 +30,7 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 ## Meeting Times
 See all Meeting Times for TDM in your timezone here: https://www.hackforla.org/projects/tdm-calculator
 
-WIKI page with list of meetings including **Colab** (updated : https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings
+WIKI page with list of meetings including **Colab** (updated 2025-03-25): https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings
 
 ## How we work
 * Our [GitHub project board](https://github.com/orgs/hackforla/projects/68) uses Kanban automation and methodology
