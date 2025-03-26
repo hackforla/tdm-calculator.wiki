@@ -17,6 +17,7 @@ When you add one of these labels, it will get the attention of the appropriate p
    - Tells Design Lead that there is an open question on the issue, or if it has a draft label that it needs to be assigned to a Design Lead to finish drafting it
 
 ### Collab labels
+Each of these labels is related to getting the attention of the Practice Area Lead for that team
 - ready for PM-311
 - ready for PM-CTJ
 - ready for PM-HUU
