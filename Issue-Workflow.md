@@ -66,4 +66,28 @@ Designer
 - Close the issue.
 
 GitHub
-- Automatically moves the design issue from the 
+- Automatically moves the design issue to the On Dev column on the project board.
+
+PM
+- Move the design issue from On Dev to Done on the GitHub project board.
+- Move the development issue from the New Issue Approval column to the Prioritized Backlog column on the GitHub project board.
+
+Developer
+- Moves the development issue from the Prioritized Backlog column to the In Progress column on the GitHub project board.
+- Uses the associated Figma page's Final Design section as a visual reference.
+- If a PR (Peer Review task) is created for the development issue, move the issue to On Dev.
+- If the development issue instead gets closed manually and does not have a PR, move the issue to "Done-no PR required".
+
+Slack
+- A GitHub bot notifies the Design team that the issue has been implemented on the TDM Dev site.
+
+Designer
+- Tests the TDM Dev site to ensure that their design has been correctly implemented.
+- Enters any bugs they uncover.
+- Lets the development lead know that they have finished their review.
+
+Development Lead
+- Once a build with the associated development issue gets released to the production site, move the issue to the Released column.
+
+Developer
+- Moves their Figma page from the Development section to the Completed section.
