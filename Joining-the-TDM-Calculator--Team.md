@@ -37,8 +37,8 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 * [Developer](https://github.com/hackforla/tdm-calculator/wiki/developer)
 
 ### Team info
-[Team Meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
-[Meeting Agendas](https://github.com/hackforla/tdm-calculator/wiki/Meeting-Agendas)
+- [Team Meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
+- [Meeting Agendas](https://github.com/hackforla/tdm-calculator/wiki/Meeting-Agendas)
 
 
 
