@@ -3,6 +3,10 @@
 ***
 ### [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
 ### [Joining the TDM Calculator Team](https://github.com/hackforla/tdm-calculator/wiki/Joining-the-TDM-Calculator--Team)
+- [Research](https://github.com/hackforla/tdm-calculator/wiki/Research)
+- [Design](https://github.com/hackforla/tdm-calculator/wiki/Design)
+- [Product](https://github.com/hackforla/tdm-calculator/wiki/Product)
+- [Developer](https://github.com/hackforla/tdm-calculator/wiki/developer)
 ### [Product Documentation](https://github.com/hackforla/tdm-calculator/wiki/Product-Documentation)
 ### [UX Research](https://github.com/hackforla/tdm-calculator/wiki/UX-Research)
 ### [Design](https://github.com/hackforla/tdm-calculator/wiki/Design)
