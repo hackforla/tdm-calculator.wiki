@@ -20,16 +20,12 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 * Our [GitHub project board](https://github.com/orgs/hackforla/projects/68) uses Kanban automation and methodology
 * Follow these guidelines
   * Items in the prioritized backlog column are not assigned yet
-
   * Items that are assigned should be in the in progress column
-
   * Only one person should be assigned to each issue (exception: multiple people can be assigned to an agenda)
-
   * Only one issue should be assigned to a person (exception: you can be assigned also to agendas)
-
   * If there are questions, see [where to ask them](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers). Please do not assign the person you need help from to the issue. This is how Bonnie got assigned to 100 issues. 
+  * Provide weekly updates.  See the []() page for details https://github.com/hackforla/tdm-calculator/wiki/Weekly-Update-on-Issues
 
-* Provide weekly updates.  See the []() page for details https://github.com/hackforla/tdm-calculator/wiki/Weekly-Update-on-Issues
 
 
 ***
