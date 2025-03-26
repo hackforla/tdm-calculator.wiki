@@ -9,3 +9,14 @@ We Use `Ready for...` labels on this project
 - ready for design lead
 
 ### Collab labels
+- ready for PM-HUU
+- ready for PM-VRMS
+- ready for PM-311
+- ready for PM-CTJ
+- ready for PM-LP
+- ready for PM-Intership
+- ready for PM-PD
+- Ready for development
+- ready for research lead
+- ready for dev lead
+- ready for design lead
