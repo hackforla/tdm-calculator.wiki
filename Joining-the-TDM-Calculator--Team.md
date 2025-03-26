@@ -43,9 +43,7 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 
 
 ***
-**Offboarding**
 
-Leads need to keep their team accountable to make sure documentation is being written after every update
 
 ### If you like what you see:
 * Join the [#tdm-calculator](https://hackforla.slack.com/archives/CKY65G266) Slack channel
