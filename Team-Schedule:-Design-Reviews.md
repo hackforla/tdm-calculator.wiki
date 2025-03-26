@@ -25,12 +25,12 @@ Lucky Parking
 - Lead reviews Saturday
 - Director reviews Sunday
 
-Internship
+People Depot
 - Designer updates Saturday
 - Lead reviews Sunday
 - Director reviews Monday
 
-People Depot
+Internship
 - Designer updates Sunday
 - Lead reviews Monday
 - Director reviews Tuesday
