@@ -24,4 +24,4 @@
     - to the Reoccurring column if the issue is [Get your Team Questions Answered here #1938](https://github.com/hackforla/tdm-calculator/issues/1938).
     - otherwise, move it to whichever column is appropriate to its current status.
 3. If the issue isn't [Get your Team Questions Answered here #1938](https://github.com/hackforla/tdm-calculator/issues/1938) and the posted answer adds or updates information pertinent to the issue, update the issue's description with that information.
-4. If the posted answer would be useful to future volunteers, add its information to where it would be relevant in the wiki.
+4. If the posted answer would be useful to future volunteers, beyond its utility in this issue, add its information to where it would be relevant in the wiki.
