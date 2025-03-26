@@ -8,6 +8,12 @@ Additional Resources
 A List of all pages on the site with screenshots, Figma links, Code links, details about What the Page or Function does, etc.
 
 ### [Software Architecture and Development](https://github.com/hackforla/tdm-calculator/wiki/Software-Architecture-and-Development)
+Has guides and info on
+- Development
+- Database Management
+- Deployment
+- Deliverables
+- Decision Records
 
 
 ### [Team Meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
