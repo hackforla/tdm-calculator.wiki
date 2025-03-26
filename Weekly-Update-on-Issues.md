@@ -1,4 +1,6 @@
-Please provide weekly updates (in comments at the bottom of your issue)
+# Weekly updates 
+- Please provide weekly updates (in comments at the bottom of your issue)
+- If you do not provide an update, we will ask you for one.
 
 ### Template for people doing updates
 
@@ -19,7 +21,11 @@ Please provide weekly updates (in comments at the bottom of your issue)
 5. Pictures (if necessary): 
 ```
 
-#### Template for Leads who want to set up a Saved Reply
+## Leads
+- Please make a Saved Reply in your GitHub https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies/creating-a-saved-reply using the following template
+- Please send the reply to people who don't update their issues, before the Wednesday meeting or another team meeting they are attending.
+
+### Template for Leads for a Saved Reply
 Title
 ```
 Please provide Update
