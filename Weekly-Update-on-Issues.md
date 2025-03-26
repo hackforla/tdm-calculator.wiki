@@ -4,7 +4,9 @@
 
 ## Issue Assignees
 - Please make a Saved Reply in your GitHub https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies/creating-a-saved-reply using the following template
-- Please provide an update on your issue by Tuesday morning, so that your lead has time to read it, and remind you if you didn't sent it (pro tip, please don't make them remind you).
+- Please provide an update on your issue by Tuesday morning, so that your lead has time to read it, and remind you if you didn't send it (pro tip, please don't make them remind you).
+<img src="https://github.com/user-attachments/assets/6cb6eec0-ccb3-4032-97c6-cdad050b5936" width=500px>
+
 
 ### Template for people doing updates
 
