@@ -9,7 +9,8 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 * Read the [TDM Background](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
 
 ### UI/UX Designer, Product Manager, or Business Analyst
-* Review the [Product One Sheet](https://www.hackforla.org/assets/pdfs/TDM-Calculator-Product-One-Sheet.pdf) to get a sense of the business cases and functionality.  It has not been updated since 2021-02-25
+* Review the [Product One Sheet](https://www.hackforla.org/assets/pdfs/TDM-Calculator-Product-One-Sheet.pdf) to get a sense of the business cases and functionality.  It has not been updated since 2021-02-25.  
+   * Team should update it, by making a copy of this [OLD Product One Sheet 2021-02-25](https://docs.google.com/document/d/1r7nEv7YIFd7yEuFIKb1HJEjDoV7SNhtwtORaG_bfOyk)
 
 ### Developer
 * Review the [dev issues](https://github.com/orgs/hackforla/projects/68/views/2)  in Prioritized Backlog, In-Progress, on Dev- not yet pushed to production and Released lists to get a sense of current/recent tickets. Don't worry if you don't see anything at the correct difficulty level for you
