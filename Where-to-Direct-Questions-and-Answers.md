@@ -12,9 +12,9 @@
 #### To give an answer:
 1. Reply to the question in a separate comment within the same issue. Tag the question asker's GitHub handle in the comment.
 2. Remove the "Ready for [department lead-project]" tag that was associated with your department.
-3. Add the "Ready for [department]" tag for the department that the asker is associated with.
+3. Move the issue back to the appropriate column on the GitHub board.
 
-If you want to discuss the answer with your team, add it to your [Team Meeting Agenda](https://github.com/hackforla/tdm-calculator/wiki/Meeting-Agendas) in the New Items section.
+If you are a lead and want to discuss the answer with your team, add it to your [Team Meeting Agenda](https://github.com/hackforla/tdm-calculator/wiki/Meeting-Agendas) in the New Items section.
 
 If you can’t answer a question because you don't have enough information from the person:
 1. Write back to them in the issue.
