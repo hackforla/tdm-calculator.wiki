@@ -9,6 +9,9 @@
 - Prod URL: https://tdm.ladot.lacity.org/projects
 - GitHub location: 
 - Figma Design: 
+  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
+  - Figma [TDM Calculator Handoff, User-Facing Screens]
 
 ### Issue label
 - Issue Label on Issue tab: [p-feature: My Projects Page](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+My+Projects+Page%22)
