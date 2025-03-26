@@ -16,11 +16,11 @@
 We need to conduct a general usability testing on the "FAQ" page for end users and identify any pain points with the current designs and functions of this page. This page has not been through any testing thus far and therefore requires a general user test.
 
 ### Participant Type
-
+- Hack for LA Volunteers
 ### Methods
-
+- Usability Testing - Interviews
 ## Current Status
-
+- Team is completing the setup
 ## All Issues
 - Label: [Research: RP008](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Research%3A%20RP008%22%20)
 
