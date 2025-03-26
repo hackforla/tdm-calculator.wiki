@@ -50,8 +50,12 @@ Please provide update
 4. ETA: 
 5. Pictures (if necessary): 
 ```
-> How to fill out the template
-Please provide an update Progress: "What is the current status of your project? What have you completed and what is left to do?" Blockers: "Difficulties or errors encountered." Availability: "How much time will you have this week to work on this issue?" ETA: "When do you expect this issue to be completed?" Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
+How to fill out the template
+>Please provide an update 
+>- Progress: "What is the current status of your project? What have you completed and what is left to do?" 
+>- Blockers: "Difficulties or errors encountered." 
+>- Availability: "How much time will you have this week to work on this issue?" 
+>- ETA: "When do you expect this issue to be completed?" Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
 
 ***
 
