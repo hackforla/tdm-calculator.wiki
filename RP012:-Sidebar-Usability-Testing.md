@@ -18,7 +18,7 @@
 ### Participant Type
 - Hack for LA Volunteers
 ### Methods
-Usability Testing - Interviews
+- Usability Testing - Interviews
 ## Current Status
 - Team is working to complete the setup
 
