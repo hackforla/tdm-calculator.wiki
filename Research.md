@@ -1,4 +1,5 @@
 # Research Team member dashboard
+Welcome Researchers!
 
 ### Project board
 - [Project Board, filter by Research issue](https://github.com/orgs/hackforla/projects/68/views/5)
