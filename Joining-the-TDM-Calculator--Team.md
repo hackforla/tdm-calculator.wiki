@@ -5,7 +5,6 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 # Let's get you started!
 ### General
 * Make sure that you can make the [meeting times](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings).
-* Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started)
 * Read the [TDM Background](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
 
 ### UI/UX Designer, Product Manager, or Business Analyst
