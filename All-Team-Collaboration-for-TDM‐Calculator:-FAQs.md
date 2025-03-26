@@ -15,7 +15,7 @@
    * Expunge Assist
    * ~Food Oasis~ not joining
    * Home Unite Us - joining
-   * ~Internship (by department, if the leads can join - Research, PM and Design)
+   * ~Internship~ - not joining
    * Lucky Parking (If they have a dev lead that can join and has the skills necessary)
    * People Depot (If the current Dev Lead, Fang can join at the time required)
    * VRMS - joining
