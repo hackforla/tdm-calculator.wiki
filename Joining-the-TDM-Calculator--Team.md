@@ -29,7 +29,6 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 
 ## How we work
 * Our [GitHub project board](https://github.com/orgs/hackforla/projects/68) uses Kanban automation and methodology
-* Read the [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit) (NOT FOUND)
 * Follow these guidelines
   * Items in the prioritized backlog column are not assigned yet
 
