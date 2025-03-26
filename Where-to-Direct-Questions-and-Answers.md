@@ -21,12 +21,14 @@ Link to the comment in an upcoming Wednesday agenda's New Items section.
 2. Remove the "Ready for [department lead-project]" tag that was associated with your department.
 3. Add the "Ready for [department]" tag for the department that the asker is associated with.
 
+If you want to discuss the answer with your team, 
+
 If you can’t answer a question because you don't have enough information from the person:
 1. Write back to them in the issue.
 2. Remove the "Ready for [department lead-project]" label.
 3. Place the issue in the In Progress column.
 
-If you can’t answer a question because you don't have enough information from the person:
+If you can’t answer a question because you don't have the answer:
 - Change the label to "Ready for [department]".
 
 #### Once your question has been answered:
