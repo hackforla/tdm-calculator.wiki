@@ -1,6 +1,8 @@
 ### Meeting Agendas
 
+* [TDM: Research Leads] (Tuesday)
 * [TDM: Design Lead meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2278) (Tuesday)
+* [TDM: ALL Researchers] (Wednesday)
 * [TDM Weekly Team Meeting](https://github.com/hackforla/tdm-calculator/issues/1311) (Wednesday)
 * [TDM: Design Lead meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2088) (Wednesday)
 * [TDM: PM meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2086) (Wednesday)
