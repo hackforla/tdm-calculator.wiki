@@ -10,7 +10,7 @@
 
 ## Summary of Research 
 
-### Question
+### Research Questions
 
 ### Purpose
 - Research on conducting a sidebar usability testing for design feature success. Will need to include the design about points accumulated to ensure users understand the process as it currently is designed.
