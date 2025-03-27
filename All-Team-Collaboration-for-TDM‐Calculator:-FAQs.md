@@ -16,7 +16,7 @@
    * ~Food Oasis~ not joining
    * Home Unite Us - joining
    * ~Internship~ - not joining
-   * Lucky Parking - not joining
+   * ~Lucky Parking~ - not joining
    * People Depot - joining
    * VRMS - joining
 
