@@ -15,7 +15,7 @@ Welcome Designer!
 ### Resources
 - [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma): This includes our Style Guide
 - [Task Pool](https://github.com/hackforla/tdm-calculator/issues/2117): Where leads find tasks and write them up as issues.
-- [Ezgif](https://ezgif.com/video-to-gif): Site for converting videos into GIFs
+- [Video-to-GIF Converters](https://github.com/hackforla/tdm-calculator/wiki/Video%E2%80%90to%E2%80%90GIF-Converters): Tools for converting videos into GIFs
 
 ### General Design Protocols
 - [Design: Responsibilities](https://github.com/hackforla/tdm-calculator/wiki/Design:-Responsibilities)
