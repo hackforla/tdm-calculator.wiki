@@ -21,7 +21,6 @@
 - Answer [designer questions](https://github.com/orgs/hackforla/projects/68/views/4)
   - Look in the Questions/Clarifications column.
   - Find the "ready for design lead-" label specific to your project.
-- Write [bugs](https://github.com/hackforla/tdm-calculator/issues/new?template=bug-report.md)
 
 ### Designers
 - Attend [meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
