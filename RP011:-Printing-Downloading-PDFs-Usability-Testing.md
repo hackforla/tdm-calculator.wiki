@@ -10,15 +10,15 @@
 
 ## Summary of Research 
 
-### Question
+### Research Questions
 
 ### Purpose
 - UXR team needs to conduct a usability testing for printing/downloading PDFs on page 5 and the "my projects" page.
 
 ### Participant Type
-
+- Hack for LA Volunteers
 ### Methods
-
+- Usability Testing - Interviews
 ## Current Status
 - Team is working to complete the setup
 
