@@ -16,6 +16,7 @@ Welcome Designer!
 - [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) - this includes our Style Guide
 
 ### General Design Protocols
+- [Design: Responsibilities](https://github.com/hackforla/tdm-calculator/wiki/Design:-Responsibilities)
 - [Issue Workflow](https://github.com/hackforla/tdm-calculator/wiki/Issue-Workflow)
 - [Design: Open an Issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue)
 - [Design: Close an Issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Close-an-Issue)
