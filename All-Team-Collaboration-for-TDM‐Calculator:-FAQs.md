@@ -16,7 +16,7 @@
    * ~Food Oasis~ not joining
    * Home Unite Us - joining
    * ~Internship~ - not joining
-   * Lucky Parking (If they have a dev lead that can join and has the skills necessary)
+   * Lucky Parking - not joining
    * People Depot - joining
    * VRMS - joining
 
