@@ -11,13 +11,13 @@
 
    List of teams that are being invited (still to be determined if it's a good fit for them): 
    * 311-data - joining
-   * Civic Tech Jobs
-   * Expunge Assist
+   * Civic Tech Jobs - joining
+   * Expunge Assist - they got the invite late - no response yet
    * ~Food Oasis~ not joining
    * Home Unite Us - joining
    * ~Internship~ - not joining
    * Lucky Parking (If they have a dev lead that can join and has the skills necessary)
-   * People Depot (If the current Dev Lead, Fang can join at the time required)
+   * People Depot - joining
    * VRMS - joining
 
 1. Do we have to stop working on our current projects?
