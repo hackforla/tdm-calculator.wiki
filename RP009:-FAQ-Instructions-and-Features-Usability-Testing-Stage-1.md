@@ -16,9 +16,9 @@
 - We need to test the instructions for how to use the FAQ editing so that we can release the instructions to dev.
 
 ### Participant Type
-
+- Hack for LA Volunteers
 ### Methods
-
+- Usability Testing - Interviews
 ## Current Status
 - Team is working to complete the setup 
 ## All Issues
