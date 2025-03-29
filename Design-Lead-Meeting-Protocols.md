@@ -1,3 +1,0 @@
-### Wednesdays: [All Hands Meeting Template](https://github.com/hackforla/tdm-calculator/wiki/Design-Lead-Protocols:-All-Hands-Meeting-Template)
-### Thursdays: [Stakeholder Preparation Meeting](https://github.com/hackforla/tdm-calculator/wiki/Design-Lead-Protocols:-Stakeholder-Preparation-Meeting)
-### Tuesdays: [Stakeholder Meeting](https://github.com/hackforla/tdm-calculator/wiki/Design-Lead-Protocols:-Stakeholder-Meeting)
