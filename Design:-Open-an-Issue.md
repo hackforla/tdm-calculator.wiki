@@ -1,7 +1,9 @@
 ### General Guidelines
-* Anyone on the design team can [open an issue](https://github.com/hackforla/tdm-calculator/issues/new/choose).
-* New issues—including design issues, development handoff issues, and bugs—must be added to the Staging Deck.
-* Use the "details" element in GitHub when uploading images, such as the one below. The purpose of this is to reduce the amount of vertical space occupied on GitHub issues and thus reduce the time spent scrolling down them. If users want to see an image, they can open the detail element by clicking it.
+Anyone on the design team can [open an issue](https://github.com/hackforla/tdm-calculator/issues/new/choose).
+
+New issues—including design issues, development handoff issues, and bugs—must be added to the Staging Deck.
+
+Use the "details" element in GitHub when uploading images, such as the one below. The purpose of this is to reduce the amount of vertical space occupied on GitHub issues and thus reduce the time spent scrolling down them. If users want to see an image, they can open the detail element by clicking it.
 <details><summary>Click here!</summary>
 
 ![Alt text](https://github.com/user-attachments/assets/71af3c14-829f-447c-b3cf-4f6e756dc477)
@@ -33,6 +35,8 @@ And replace the "500px" with whatever image width you want. Then you can make th
 
 <img src="https://github.com/user-attachments/assets/71af3c14-829f-447c-b3cf-4f6e756dc477" width=500px>
 </details>
+
+If you want to upload a video, please [convert it to a GIF](https://github.com/hackforla/tdm-calculator/wiki/Video%E2%80%90to%E2%80%90GIF-Converters). The only exception to this rule is if the video requires audio narration.
 
 ### Labels
 * If possible, include labels for all of the following categories:
