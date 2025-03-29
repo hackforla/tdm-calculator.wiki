@@ -47,36 +47,42 @@
   - Click on their email address when it appears
   - Click 'Save'
   - Select the 'This and recurring meetings' option in the dialog box that follows
-  - Repeat for any other meetings which are relevant to their role, including the All team meeting
+  - Repeat for any other meetings which are relevant to their role, including the TDM: All team meeting
 #### GitHub
-Add them to the TDM GitHub repo:
-    - Find the person's GitHub handle on the [Hack 4 LA > People GitHub page ](https://github.com/orgs/hackforla/people) on GitHub. If you can't find them, they may be using another handle, so you'll need to ask them for their GitHub handle via Slack before proceeding...
-    - Go to the [Hack 4 LA > Teams GitHub page](https://github.com/orgs/hackforla/teams) and type 'peopledepot' into the 'Find a team' box
-    - Four teams will appear, just TWO of which you'll need to add them to: [peopledepot](https://github.com/orgs/hackforla/teams/peopledepot) and [peopledepot-write](https://github.com/orgs/hackforla/teams/peopledepot-write)
-    - Click the link for one of the above two teams, and click the 'Add a member' button
-    - Type in the person's GitHub handle
-    - Select their account when it appears
-    - Click 'Invite'
-    - Click 'Add [the person's GitHub handle] to [peopledepot or peopledepot-write]'
-    - Select the person's account in the list of team members (checkbox beside their name)
-    - Click on the dropdown within the '1 member selected' button at the top of the list
-    - Click 'Change role' > 'Member' > 'Change role'
-    - Do the same for the other team (either peopledepot or peopledepot-write)
-8. Add them to the PeopleDepot Google Drive:
-    - In Google Drive, go to Shared drives > [PeopleDepot](https://drive.google.com/drive/folders/0AMVDRCjyzDgtUk9PVA) folder
-    - At the top level (i.e., without opening the PeopleDepot folder), click on 'Manage members' at the top of the page
-    - Type the person's email address into the 'Add people...' box
-    - Deselect 'Notify people'
-    - Change role from 'Content manager' to 'Contributor'
-    - Click 'Share'
-9. Add them to the PeopleDepot Figma folder:
-    - Go to the [PeopleDepot Figma folder](https://www.figma.com/files/team/1233067680023284399/PeopleDepot?fuid=775836858007206739)
-    - In the left-hand panel (NOT the main panel), click on 'All projects' under 'PeopleDepot'
-    - Double-click on the 'Team project' tile
-    - Click on the 'Share' button at top right
-    - Type the person's email address into the 'Invite others...' box
-    - Change 'Can view' beside their name to 'Can edit'
-    - Click 'Send Invite'
+- Add them to the TDM GitHub repo:
+  - Find their GitHub handle on the [Hack 4 LA > People GitHub page ](https://github.com/orgs/hackforla/people) on GitHub. If you can't find them, they may be using another handle, so you'll need to ask them for their GitHub handle via Slack before proceeding...
+  - Once you've got their handle, go to the [Hack 4 LA > Teams GitHub page](https://github.com/orgs/hackforla/teams) and type 'tdm' into the 'Find a team' box
+  - Five teams will appear - you only need to add them to these two: 
+    - [TDM GitHub read team](https://github.com/orgs/hackforla/teams/tdm-calculator)
+    - [TDM GitHub write team](https://github.com/orgs/hackforla/teams/tdm-calculator-write)
+  - Click the link for one of the above two teams, and click the 'Add a member' button
+  - Type in the person's GitHub handle
+  - Select their account when it appears
+  - Click 'Invite'
+  - Click the 'Add [the person's GitHub handle] to [team]' button
+  - Now select the person's account in the list of team members (by clicking on the checkbox beside their name)
+  - Click on the dropdown within the '1 member selected' button at the top of the list
+  - If they are a PM, click 'Change role' > 'Maintainer' > 'Change role'
+  - If they are not a PM, click 'Change role' > 'Member' > 'Change role'
+  - Repeat for the other team (either tdm-calculator or tdm-calculator-write)
+#### Google Drive
+- Add them to the TDM Google Drive:
+  - In Google Drive, go to Shared drives > [TDM Calculator](https://drive.google.com/drive/u/0/folders/0ALja8o12Hd1QUk9PVA) folder
+  - At the top level (i.e., without opening any of the folders contained there), click on 'Manage members' at the top of the page
+  - Type the person's email address into the 'Add people...' box
+  - Deselect 'Notify people'
+  - If they are a PM, click the dropdown by their name to change their role from 'Content manager' to 'Manager'
+  - If they are not a PM, click the dropdown by their name to change their role from 'Content manager' to 'Contributor'
+  - Click 'Share'
+#### Figma
+- Add them to the TDM Figma folder:
+  - Go to the [TDM Figma](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
+  - In the left-hand panel (NOT the main panel), click on 'All projects' under 'PeopleDepot'
+  - Double-click on the 'Team project' tile
+  - Click on the 'Share' button at top right
+  - Type the person's email address into the 'Invite others...' box
+  - Change 'Can view' beside their name to 'Can edit'
+  - Click 'Send Invite'
 10. Add them to the PeopleDepot Team Roster:
     - In Google Drive, go to Shared drives > [PeopleDepot](https://drive.google.com/drive/folders/0AMVDRCjyzDgtUk9PVA) folder, and open the [PeopleDepot Team Roster sheet](https://docs.google.com/spreadsheets/d/1tap2rEEvZFUQbjYY2XonhVPJ0q9B3bYZAp5BPm5CnDc/edit?gid=0#gid=0). In a new row at the bottom, start filling in the new team member's details including:
     - Status (change to 'Active')
@@ -110,22 +116,10 @@ The fix is under their profile in GitHub > Settings > Notifications. Switch 'Aut
 
 * Add them to the [TDM Google Drive](https://drive.google.com/drive/u/0/folders/152cNXqHH9pxXYPDBY0DrLuwtqca7y5E5)
 * Ask them to add themselves to the [TDM Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=sharing)
-* Add them to the TDM GitHub teams (read and write)
 * Add them to the [TDM Figma](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
-* Send them the link to the [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
-* Ask them to review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that they know how to read issues
 
 ### Resources
-- [#tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266)
-- [# hfla-site Slack channel](https://hackforla.slack.com/archives/C4UM52W93)
-- [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0)
-- [TDM Introduction to the Project page](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
-- [TDM Wiki Developer page](https://github.com/hackforla/tdm-calculator/wiki/Developer)
-- [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting)
-- [TDM GitHub base team (i.e., read)](https://github.com/orgs/hackforla/teams/tdm-calculator)
-- [TDM GitHub write team](https://github.com/orgs/hackforla/teams/tdm-calculator-write)
-- [Hack 4 LA People GitHub page](https://github.com/orgs/hackforla/people)
-- [Hack 4 LA Teams GitHub page](https://github.com/orgs/hackforla/teams) 
+
 - [Hack 4 LA Volunteer Reference Confirmation Request form](https://docs.google.com/forms/d/e/1FAIpQLSd5luR-W6pvq9WlQRPpuH3LVDfa_PrYixe8bfIbLcyS6CFxog/viewform?pli=1)
 - [TDM Google Drive](https://drive.google.com/drive/u/0/folders/152cNXqHH9pxXYPDBY0DrLuwtqca7y5E5)
 - [TDM Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=sharing)
