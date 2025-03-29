@@ -1,43 +1,55 @@
-**Currently being drafted**
+# Currently being drafted
 
 ## How to onboard new team members
-#### Step 1
-After receiving a request to join the team via the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266):
-- [ ] Are they a developer?
-  - If so, ask them if they said 'Yes' to everything on the [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0)
+### Step 1
+- Someone asks to join the team via the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266)
+- Thank them in the same channel (so that other people on the project team can see you've responded)
+- Then direct message them as follows:
+#### Are they offering to take on a Developer role?
+- If so, ask them if they said 'Yes' to everything on the [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0)
   - If their answer is 'No', let them know they need to start on the Hack 4 LA Website team which they can do by posting a request to join on the [# hfla-site Slack channel](https://hackforla.slack.com/archives/C4UM52W93)
-  - If their answer is 'Yes', proceed to the next step
-- [ ] Make sure that they can make the relevant meetings for their role, which are listed here: https://www.hackforla.org/projects/tdm-calculator (2025-03-29, most up-to-date list is https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
-
-#### Step 2
-- [ ] Ask them to send you their email address by direct message on Slack, and tell them you'll be sending them a bunch of email invites to 1Password, Google Drive, team meetings, Figma, and the team's GitHub, so they should keep an eye on their email inbox
-- [ ] If they're taking on a Developer role, also ask them to start reading the following pages: 
+#### Can they make the meetings?
+- Send them the following link and ask them to confirm that they can make the relevant meetings for their role: https://www.hackforla.org/projects/tdm-calculator (2025-03-29, most up-to-date list is https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings) 
+### Step 2
+#### Email address
+- **By direct message**, ask them to send you their email address, and tell them you'll be sending them a bunch of email invites to 1Password, Google Drive, team meetings, Figma, and the team's GitHub, so they should keep an eye on their email inbox
+#### Preparatory reading
+- If they're taking on a Developer role, ask them to start reading the following pages: 
   - [TDM Introduction to the Project page](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
   - [TDM Wiki Developer page](https://github.com/hackforla/tdm-calculator/wiki/Developer)
   - [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting)
-- [ ] If they're taking on a non-Developer role, also ask them to start reading the following pages: 
+- If they're taking on a non-Developer role, ask them to start reading the following pages: 
   - [TDM Introduction to the Project page](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
   - [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting)
-
-
-3. Copy the 'Onboard' template above (by clicking on the icon at top right of the template) and paste into a new Comment below, adding the person's name and today's date - see the Action Items at the top of this Issue
-    - Start ticking the boxes as you do each of the following steps...
-4. Add them to the PeopleDepot 1Password vault:
-    - Post a message on the # admin channel, asking for the person to be added to PeopleDepot's 1Password vault and giving both their Slack handle and their email address - the admin team will email them an invite
-5. Check that they've joined the PeopleDepot Slack channel
-    - In # people-depot, click on the top right-hand people button (tooltip ='View all members of this channel')
-    - Click on the 'Members' tab
-    - Enter the person's Slack handle in the 'Find members' box
-6. Add them to the Google Calendar invite for the PeopleDepot team meeting:
-    - Sign into your own Google account
-    - Open Google Calendar (icon beneath your profile pic, or in the Google apps bento box icon beside your profile pic)
-    - Double-click on the next 'PD: All' meeting
-    - Click on the Edit icon (pencil)
-    - Under 'Guests', enter the person's email address in the 'Add guests' box
-    - Click on their email address when it appears
-    - Click 'Save'
-    - Select the 'This and recurring meetings' option in the dialog box that follows
-7. Add them to the PeopleDepot GitHub:
+### Step 3
+#### Start onboarding
+- Go to the relevant onboarding issue for their role, assign it to yourself, move it into the In Progress column, and follow its Action Items (instructions below). The onboarding issues are:
+  - [#1617 Onboard & Offboard: Dev](https://github.com/hackforla/tdm-calculator/issues/1617)
+  - [#1048 Onboard & Offboard: Product](https://github.com/hackforla/tdm-calculator/issues/1048)
+  - [#1618 Onboard & Offboard: UI/UX](https://github.com/hackforla/tdm-calculator/issues/1618)
+#### 1Password
+- Add them to the TDM 1Password vault by posting a message on the [# admin Slack channel](https://hackforla.slack.com/archives/C01Q24YF56J), asking for your new team member to be added to TDM's 1Password vault and giving both their Slack handle and their email address - the admin team will email them an invite
+#### Slack
+- Check that they've joined the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266): 
+  - Click on the top right-hand people button (tooltip ='View all members of this channel')
+  - Click on the 'Members' tab
+  - Enter the person's Slack handle in the 'Find members' box
+#### Google Calendar
+- Add them to the Google Calendar invite for the relevant TDM meetings for their role:
+  - Sign into [1Password.com](https://1password.com/)
+  - Open the TDM Calculator General vault and click on the Mail icon to open [credentials for the project email account](https://start.1password.com/open/i?a=CJJOKF5RWFFBTOBN7MFTR7BHCQ&v=hqpv3ohml3tbsua4et3jlhfjpq&i=kbybw2nrtscixuoupjsihw7yki&h=my.1password.com)
+  - **Keeping that browser window open**, open another browser window and go to [Google](https://www.google.com/)
+  - Sign into the tdm@hackforla.org account using the credentials from the 1Password vault
+  - Open Google Calendar (icon beneath profile pic, or in the Google apps bento box icon beside profile pic)
+  - Double-click on the next meeting that's relevant to their role
+  - Click on the Edit icon (pencil)
+  - Under 'Guests', enter the person's email address in the 'Add guests' box
+  - Click on their email address when it appears
+  - Click 'Save'
+  - Select the 'This and recurring meetings' option in the dialog box that follows
+  - Repeat for any other meetings which are relevant to their role, including the All team meeting
+#### GitHub
+Add them to the TDM GitHub repo:
     - Find the person's GitHub handle on the [Hack 4 LA > People GitHub page ](https://github.com/orgs/hackforla/people) on GitHub. If you can't find them, they may be using another handle, so you'll need to ask them for their GitHub handle via Slack before proceeding...
     - Go to the [Hack 4 LA > Teams GitHub page](https://github.com/orgs/hackforla/teams) and type 'peopledepot' into the 'Find a team' box
     - Four teams will appear, just TWO of which you'll need to add them to: [peopledepot](https://github.com/orgs/hackforla/teams/peopledepot) and [peopledepot-write](https://github.com/orgs/hackforla/teams/peopledepot-write)
@@ -104,7 +116,6 @@ The fix is under their profile in GitHub > Settings > Notifications. Switch 'Aut
 * Ask them to review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that they know how to read issues
 
 ### Resources
-- [Example of an onboarding issue on the project board](https://github.com/hackforla/tdm-calculator/issues/1618) for an example of an onboarding issue on the project board
 - [#tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266)
 - [# hfla-site Slack channel](https://hackforla.slack.com/archives/C4UM52W93)
 - [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0)
