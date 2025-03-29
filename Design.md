@@ -17,17 +17,11 @@ Welcome Designer!
 - [Task Pool](https://github.com/hackforla/tdm-calculator/issues/2117): Where leads find tasks and write them up as issues.
 - [Video-to-GIF Converters](https://github.com/hackforla/tdm-calculator/wiki/Video%E2%80%90to%E2%80%90GIF-Converters): Tools for converting videos into GIFs
 
-### General Design Protocols
+### Protocols
 - [Design: Responsibilities](https://github.com/hackforla/tdm-calculator/wiki/Design:-Responsibilities)
 - [Issue Workflow](https://github.com/hackforla/tdm-calculator/wiki/Issue-Workflow)
 - [Design: Open an Issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue)
 - [Design: Close an Issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Close-an-Issue)
-
-### Lead-specific Protocols
-- [Design Lead Meeting Protocols](https://github.com/hackforla/tdm-calculator/wiki/Design-Lead-Meeting-Protocols)
-
-### Designer-specific Protocols
-??
 
 ### Accessibility standards
 
