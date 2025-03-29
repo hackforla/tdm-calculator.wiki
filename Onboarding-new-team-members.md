@@ -76,54 +76,42 @@
   - Click 'Share'
 #### Figma
 - Add them to the TDM Figma folder:
-  - Go to the [TDM Figma](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
-  - In the left-hand panel (NOT the main panel), click on 'All projects' under 'PeopleDepot'
+  - Go to the [TDM Figma folder](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
+  - In the left-hand panel (NOT the main panel), click on 'All projects' under 'TDM'
   - Double-click on the 'Team project' tile
   - Click on the 'Share' button at top right
   - Type the person's email address into the 'Invite others...' box
   - Change 'Can view' beside their name to 'Can edit'
   - Click 'Send Invite'
-10. Add them to the PeopleDepot Team Roster:
-    - In Google Drive, go to Shared drives > [PeopleDepot](https://drive.google.com/drive/folders/0AMVDRCjyzDgtUk9PVA) folder, and open the [PeopleDepot Team Roster sheet](https://docs.google.com/spreadsheets/d/1tap2rEEvZFUQbjYY2XonhVPJ0q9B3bYZAp5BPm5CnDc/edit?gid=0#gid=0). In a new row at the bottom, start filling in the new team member's details including:
-    - Status (change to 'Active')
-    - Role
-    - Dashboard (type 'M' for member)
-    - Email address
-    - Slack name
-    - Slack ID
-        - In Slack, click on the person's profile pic or the 'View Profile button > click on the More Options button (3 vertical dots) > click 'Copy member ID' and paste into the Team Roster
-    - GitHub handle
-    - HFLA GitHub member?
-        - Check that they ARE actually a member of Hack 4 LA (see 'Organizations' to the bottom left-hand section of their GitHub profile page)
-    - Added to Project team on GitHub? (see above)
-    - 2FA/Public?
-        - On the [Hack 4 LA 'People' page ](https://github.com/orgs/hackforla/people)on GitHub, check that their GitHub profile is marked 'Public'
-    - GitHub Permission Level (type 'Member')
-    - Added to Google Project Drive (type 'Contributor')
-    - Agenda md tag
-        - Copy and paste any completed cell from this column - it will autocomplete with the person's details
-11. On Slack, send the person the link to the [PeopleDepot Team Roster](https://docs.google.com/spreadsheets/d/1tap2rEEvZFUQbjYY2XonhVPJ0q9B3bYZAp5BPm5CnDc/edit?gid=0#gid=0) and ask them to complete remaining empty columns, especially their phone number, texting, and availability (you can also tell them to ignore the grayed-out columns - and remind them to check their email inbox for invites to all of the above!)
-13. On Slack, send the person a link to the [Forward emails to team members](https://github.com/hackforla/product-management/wiki/Forward-emails-to-team-members) page from the Product Management CoP GitHub Wiki and ask them to set themselves up to receive emails from the team account
-14. Keep an eye on the Team Roster for completion
-15. On Slack, send the person the following message: 
+#### Team Roster
+- Start adding them to the TDM Team Roster:
+  - In Google Drive, go to Shared drives > TDM Calculator > TDM Calculator > [Product Management](https://drive.google.com/drive/folders/14U5zuSMNy0JZCVCZwkcK_u9T3-Hezkk-?usp=drive_link), and open the [TDM-Calculator Team Roster sheet](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=drive_link). In a new row at the bottom, start filling in the new team member's details including:
+  - Status (change to 'Active')
+  - Role
+  - Dashboard (if they're a PM or other Lead, type 'L' for lead; otherwise type 'M' for member)
+  - Email address
+  - Slack name
+  - Slack ID (in Slack, click on the person's profile pic or the 'View Profile button > click on the More Options button (3 vertical dots) > click 'Copy member ID' and paste into the Team Roster)
+  - GitHub handle
+  - HFLA GitHub member? (check that they ARE actually a member of Hack 4 LA: see 'Organizations' to the bottom left-hand section of their GitHub profile page)
+  - On the [Hack 4 LA 'People' page ](https://github.com/orgs/hackforla/people)on GitHub, check that their GitHub profile is marked 'Public'
+  - Added to GitHub TDM teams?
+  - Issues Assigned (copy and paste any completed cell from this column - it will autocomplete with the person's details)
+  - GitHub Permission Level (type 'Member')
+  - Added to Google Project Drive (type 'Contributor')
+  - Agenda md tag (copy and paste any completed cell from this column - it will autocomplete with the person's details)
+- On Slack, send them the link to the [TDM-Calculator Team Roster sheet](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=drive_link) and ask them to complete remaining empty columns, especially their phone number, texting, and availability (tell them to ignore the grayed-out columns - and remind them to check their email inbox for invites to all of the above!)
+### Final steps
+- Keep an eye on the Team Roster for completion
+- (Re: current GitHub version, 2025-03-29) send them the following message via Slack: 
 ```
 Let me know if you find that you're getting GitHub notifications about other teams in your email inbox. Some people in the organization have been impacted by a bug in the current version of GitHub which sends too many notifications. I can help you fix that if it happens to you, so just let me know.
 ```
 The fix is under their profile in GitHub > Settings > Notifications. Switch 'Automatically watch repositories' to Off. Click the link 'View Watched Repositories' and unwatch other teams' repos by selecting 'Participating and @mentions' or 'Ignore'
-16. Keep an eye on Slack for any other questions from your new team member!
-17. Remind them to join their [Community of Practice](https://www.hackforla.org/communities-of-practice), if they haven't already
+- If they're a PM, send them a link to the [Forward emails to team members](https://github.com/hackforla/product-management/wiki/Forward-emails-to-team-members) page from the Product Management CoP GitHub Wiki and ask them to set themselves up to receive emails from the team account
+- Keep an eye on Slack for any other questions from your new team member!
+- Remind them to join their [Community of Practice](https://www.hackforla.org/communities-of-practice), if they haven't already
 
-
-* Add them to the [TDM Google Drive](https://drive.google.com/drive/u/0/folders/152cNXqHH9pxXYPDBY0DrLuwtqca7y5E5)
-* Ask them to add themselves to the [TDM Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=sharing)
-* Add them to the [TDM Figma](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
-
-### Resources
+### Other Resources
 
 - [Hack 4 LA Volunteer Reference Confirmation Request form](https://docs.google.com/forms/d/e/1FAIpQLSd5luR-W6pvq9WlQRPpuH3LVDfa_PrYixe8bfIbLcyS6CFxog/viewform?pli=1)
-- [TDM Google Drive](https://drive.google.com/drive/u/0/folders/152cNXqHH9pxXYPDBY0DrLuwtqca7y5E5)
-- [TDM Team Roster](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=sharing)
-- [TDM Figma](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
-- Instructions on how to set up [forwarding project emails to your own email account](https://github.com/hackforla/product-management/wiki/Forward-emails-to-team-members)
-- [Hack 4 LA Communities of Practice](https://www.hackforla.org/communities-of-practice)
-- Extra: shortcut for adding a profile to your desktop = chrome://settings/manageProfile
