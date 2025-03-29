@@ -1,5 +1,3 @@
-# Currently being drafted
-
 ## How to onboard new team members
 ### Step 1
 - Someone asks to join the team via the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266)
