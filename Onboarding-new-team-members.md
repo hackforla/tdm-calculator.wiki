@@ -3,9 +3,9 @@
 - Someone asks to join the team via the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266)
 - Thank them in the same channel (so that other people on the project team can see you've responded)
 - Then direct message them as follows:
-#### Are they offering to take on a Developer role?
-- If so, ask them if they said 'Yes' to everything on the [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0)
-  - If their answer is 'No', let them know they need to start on the Hack 4 LA Website team which they can do by posting a request to join on the [# hfla-site Slack channel](https://hackforla.slack.com/archives/C4UM52W93)
+#### Developer role?
+- If they're offering to take on a Developer role, ask them if they said 'Yes' to everything on the [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0)
+- If their answer is 'No', let them know they need to start on the Hack 4 LA Website team which they can do by posting a request to join on the [# hfla-site Slack channel](https://hackforla.slack.com/archives/C4UM52W93)
 #### Can they make the meetings?
 - Send them the following link and ask them to confirm that they can make the relevant meetings for their role: https://www.hackforla.org/projects/tdm-calculator (2025-03-29, most up-to-date list is https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings) 
 ### Step 2
@@ -29,7 +29,7 @@
 - Add them to the TDM 1Password vault by posting a message on the [# admin Slack channel](https://hackforla.slack.com/archives/C01Q24YF56J), asking for your new team member to be added to TDM's 1Password vault and giving both their Slack handle and their email address - the admin team will email them an invite, and let you both know in the channel that they've done so
 #### Slack
 - Check that they've joined the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266): 
-  - Click on the top right-hand people button (tooltip ='View all members of this channel')
+  - Click on the top right-hand button containing profile pics (the tooltip shows 'View all members of this channel')
   - Click on the 'Members' tab
   - Enter the person's Slack handle in the 'Find members' box
 #### Google Calendar
@@ -38,7 +38,7 @@
   - Open the TDM Calculator General vault and click on the Mail icon to open [credentials for the project email account](https://start.1password.com/open/i?a=CJJOKF5RWFFBTOBN7MFTR7BHCQ&v=hqpv3ohml3tbsua4et3jlhfjpq&i=kbybw2nrtscixuoupjsihw7yki&h=my.1password.com)
   - **Keeping that browser window open**, open another browser window and go to [Google](https://www.google.com/)
   - Sign into the tdm@hackforla.org account using the credentials from the 1Password vault
-  - Open Google Calendar (icon beneath profile pic, or in the Google apps bento box icon beside profile pic)
+  - Open Google Calendar (in the 'Google apps' bento box icon beside profile pic)
   - Double-click on the next meeting that's relevant to their role
   - Click on the Edit icon (pencil)
   - Under 'Guests', enter the person's email address in the 'Add guests' box
@@ -60,8 +60,8 @@
   - Click the 'Add [the person's GitHub handle] to [team]' button
   - Now select the person's account in the list of team members (by clicking on the checkbox beside their name)
   - Click on the dropdown within the '1 member selected' button at the top of the list
-  - If they are a PM, click 'Change role' > 'Maintainer' > 'Change role'
-  - If they are not a PM, click 'Change role' > 'Member' > 'Change role'
+  - If they're joining as a PM, click 'Change role' > 'Maintainer' > 'Change role'
+  - If they're not joining as a PM, click 'Change role' > 'Member' > 'Change role'
   - Repeat for the other team (either tdm-calculator or tdm-calculator-write)
 #### Google Drive
 - Add them to the TDM Google Drive:
@@ -69,8 +69,8 @@
   - At the top level (i.e., without opening any of the folders contained there), click on 'Manage members' at the top of the page
   - Type the person's email address into the 'Add people...' box
   - Deselect 'Notify people'
-  - If they are a PM, click the dropdown by their name to change their role from 'Content manager' to 'Manager'
-  - If they are not a PM, click the dropdown by their name to change their role from 'Content manager' to 'Contributor'
+  - If they're joining as a PM, click the dropdown by their name to change their role from 'Content manager' to 'Manager'
+  - If they're not joining as a PM, click the dropdown by their name to change their role from 'Content manager' to 'Contributor'
   - Click 'Share'
 #### Figma
 - Add them to the TDM Figma folder:
@@ -84,20 +84,17 @@
 #### Team Roster
 - Start adding them to the TDM Team Roster:
   - In Google Drive, go to Shared drives > TDM Calculator > TDM Calculator > [Product Management](https://drive.google.com/drive/folders/14U5zuSMNy0JZCVCZwkcK_u9T3-Hezkk-?usp=drive_link), and open the [TDM-Calculator Team Roster sheet](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=drive_link). In a new row at the bottom, start filling in the new team member's details including:
-  - Status (change to 'Active')
-  - Role
-  - Dashboard (if they're a PM or other Lead, type 'L' for lead; otherwise type 'M' for member)
-  - Email address
-  - Slack name
-  - Slack ID (in Slack, click on the person's profile pic or the 'View Profile button > click on the More Options button (3 vertical dots) > click 'Copy member ID' and paste into the Team Roster)
-  - GitHub handle
-  - HFLA GitHub member? (check that they ARE actually a member of Hack 4 LA: see 'Organizations' to the bottom left-hand section of their GitHub profile page)
-  - On the [Hack 4 LA 'People' page ](https://github.com/orgs/hackforla/people)on GitHub, check that their GitHub profile is marked 'Public'
-  - Added to GitHub TDM teams?
-  - Issues Assigned (copy and paste any completed cell from this column - it will autocomplete with the person's details)
-  - GitHub Permission Level (type 'Member')
-  - Added to Google Project Drive (type 'Contributor')
-  - Agenda md tag (copy and paste any completed cell from this column - it will autocomplete with the person's details)
+    - Status (change to 'Active')
+    - Dashboard (if they're a PM or other Lead, type 'L' for lead; otherwise type 'M' for member)
+    - Slack ID (in Slack, click on the person's profile pic or the 'View Profile button > click on the More Options button (3 vertical dots) > click 'Copy member ID' and paste into the Team Roster)
+    - GitHub handle
+    - HFLA GitHub member?
+      - Check that they ARE actually a member of Hack 4 LA: see 'Organizations' to the bottom left-hand section of their GitHub profile page)
+      - On the [Hack 4 LA 'People' page ](https://github.com/orgs/hackforla/people)on GitHub, check that their GitHub profile is marked 'Public'
+    - GitHub read and write teams (copy and paste any completed cell from this column - it will autocomplete with the person's deta
+    - Issues Assigned (copy and paste any completed cell from this column - it will autocomplete with the person's deta
+    - Permissions on Google Project Drive (complete with their Google Drive role, see above)
+    - Agenda md tag (copy and paste any completed cell from this column - it will autocomplete with the person's details)
 - On Slack, send them the link to the [TDM-Calculator Team Roster sheet](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=drive_link) and ask them to complete remaining empty columns, especially their phone number, texting, and availability (tell them to ignore the grayed-out columns - and remind them to check their email inbox for invites to all of the above!)
 ### Final steps
 - Keep an eye on the Team Roster for completion
@@ -107,8 +104,8 @@ Let me know if you find that you're getting GitHub notifications about other tea
 ```
 The fix is under their profile in GitHub > Settings > Notifications. Switch 'Automatically watch repositories' to Off. Click the link 'View Watched Repositories' and unwatch other teams' repos by selecting 'Participating and @mentions' or 'Ignore'
 - If they're a PM, send them a link to the [Forward emails to team members](https://github.com/hackforla/product-management/wiki/Forward-emails-to-team-members) page from the Product Management CoP GitHub Wiki and ask them to set themselves up to receive emails from the team account
-- Keep an eye on Slack for any other questions from your new team member!
 - Remind them to join their [Community of Practice](https://www.hackforla.org/communities-of-practice), if they haven't already
+- Keep an eye on Slack for any other questions from your new team member!
 
 ### Other Resources
 
