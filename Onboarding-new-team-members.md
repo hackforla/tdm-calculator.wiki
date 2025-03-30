@@ -94,7 +94,7 @@
       - On the [Hack 4 LA 'People' page ](https://github.com/orgs/hackforla/people)on GitHub, check that their GitHub profile is marked 'Public'
     - GitHub read and write teams (copy and paste any completed cell from this column - it will autocomplete)
     - Issues Assigned (copy and paste any completed cell from this column - it will autocomplete)
-    - Permissions on Google Project Drive, including their Google Drive role (see above)
+    - Permissions on Google Project Drive, including their Google Drive role (see section on Google Drive above)
     - Agenda md tag (copy and paste any completed cell from this column - it will autocomplete)
 - On Slack, send them the link to the [TDM-Calculator Team Roster sheet](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=drive_link) and ask them to complete remaining empty columns, especially their phone number, texting, and availability (tell them to ignore the grayed-out columns - and remind them to check their email inbox for invites to all of the above!)
 ### Step 4: Finally...
