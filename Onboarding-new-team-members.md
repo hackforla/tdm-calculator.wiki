@@ -36,7 +36,7 @@
 - Add them to the Google Calendar invite for the relevant TDM meetings for their role:
   - Sign into [1Password.com](https://1password.com/)
   - Open the TDM Calculator General vault and click on the Mail icon to open [credentials for the project email account](https://start.1password.com/open/i?a=CJJOKF5RWFFBTOBN7MFTR7BHCQ&v=hqpv3ohml3tbsua4et3jlhfjpq&i=kbybw2nrtscixuoupjsihw7yki&h=my.1password.com)
-  - **Keeping that browser window open**, open another browser window and go to [Google](https://www.google.com/)
+  - **Keeping that browser window open**, open a new browser window and go to [Google](https://www.google.com/)
   - Sign into the tdm@hackforla.org account using the credentials from the 1Password vault
   - Open Google Calendar (in the 'Google apps' bento box icon beside profile pic)
   - Double-click on the next meeting that's relevant to their role
@@ -46,6 +46,7 @@
   - Click 'Save'
   - Select the 'This and recurring meetings' option in the dialog box that follows
   - Repeat for any other meetings which are relevant to their role, including the TDM: All team meeting
+  - Close the calendar and sign out of the tdm@hackforla.org account
 #### GitHub
 - Add them to the TDM GitHub repo:
   - Find their GitHub handle on the [Hack 4 LA > People GitHub page ](https://github.com/orgs/hackforla/people) on GitHub. If you can't find them, they may be using another handle, so you'll need to ask them for their GitHub handle via Slack before proceeding...
@@ -105,6 +106,7 @@ Let me know if you find that you're getting GitHub notifications about other tea
 The fix is under their profile in GitHub > Settings > Notifications. Switch 'Automatically watch repositories' to Off. Click the link 'View Watched Repositories' and unwatch other teams' repos by selecting 'Participating and @mentions' or 'Ignore'
 - If they're a PM, send them a link to the [Forward emails to team members](https://github.com/hackforla/product-management/wiki/Forward-emails-to-team-members) page from the Product Management CoP GitHub Wiki and ask them to set themselves up to receive emails from the team account
 - Remind them to join their [Community of Practice](https://www.hackforla.org/communities-of-practice), if they haven't already
+- Once you've completed all Action items in the onboarding issue, unassign yourself and put it back into the column in which it lives
 - Keep an eye on Slack for any other questions from your new team member!
 
 ### Other Resources
