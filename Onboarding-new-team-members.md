@@ -90,12 +90,12 @@
     - Slack ID (in Slack, click on the person's profile pic or the 'View Profile' button, then click on the More Options button (3 vertical dots), then click 'Copy member ID' and paste into the Team Roster)
     - GitHub handle
     - HFLA GitHub member?
-      - Check that they ARE actually a member of Hack 4 LA: see 'Organizations' to the bottom left-hand section of their GitHub profile page)
+      - Check that they ARE actually a member of Hack 4 LA: see 'Organizations' to the bottom left-hand section of their GitHub profile page
       - On the [Hack 4 LA 'People' page ](https://github.com/orgs/hackforla/people)on GitHub, check that their GitHub profile is marked 'Public'
-    - GitHub read and write teams (copy and paste any completed cell from this column - it will autocomplete with the person's deta
-    - Issues Assigned (copy and paste any completed cell from this column - it will autocomplete with the person's deta
-    - Permissions on Google Project Drive (complete with their Google Drive role, see above)
-    - Agenda md tag (copy and paste any completed cell from this column - it will autocomplete with the person's details)
+    - GitHub read and write teams (copy and paste any completed cell from this column - it will autocomplete)
+    - Issues Assigned (copy and paste any completed cell from this column - it will autocomplete)
+    - Permissions on Google Project Drive, including their Google Drive role (see above)
+    - Agenda md tag (copy and paste any completed cell from this column - it will autocomplete)
 - On Slack, send them the link to the [TDM-Calculator Team Roster sheet](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=drive_link) and ask them to complete remaining empty columns, especially their phone number, texting, and availability (tell them to ignore the grayed-out columns - and remind them to check their email inbox for invites to all of the above!)
 ### Step 4: Finally...
 - Keep an eye on the Team Roster for completion
