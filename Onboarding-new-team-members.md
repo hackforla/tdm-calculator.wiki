@@ -97,7 +97,7 @@
     - Permissions on Google Project Drive (complete with their Google Drive role, see above)
     - Agenda md tag (copy and paste any completed cell from this column - it will autocomplete with the person's details)
 - On Slack, send them the link to the [TDM-Calculator Team Roster sheet](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=drive_link) and ask them to complete remaining empty columns, especially their phone number, texting, and availability (tell them to ignore the grayed-out columns - and remind them to check their email inbox for invites to all of the above!)
-### Final steps
+### Step 4: Finally...
 - Keep an eye on the Team Roster for completion
 - (Re: current GitHub version, 2025-03-29) send them the following message via Slack: 
 ```
