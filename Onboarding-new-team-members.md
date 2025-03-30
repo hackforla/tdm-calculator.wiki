@@ -86,7 +86,7 @@
   - In Google Drive, go to Shared drives > TDM Calculator > TDM Calculator > [Product Management](https://drive.google.com/drive/folders/14U5zuSMNy0JZCVCZwkcK_u9T3-Hezkk-?usp=drive_link), and open the [TDM-Calculator Team Roster sheet](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=drive_link). In a new row at the bottom, start filling in the new team member's details including:
     - Status (change to 'Active')
     - Dashboard (if they're a PM or other Lead, type 'L' for lead; otherwise type 'M' for member)
-    - Slack ID (in Slack, click on the person's profile pic or the 'View Profile button > click on the More Options button (3 vertical dots) > click 'Copy member ID' and paste into the Team Roster)
+    - Slack ID (in Slack, click on the person's profile pic or the 'View Profile' button, then click on the More Options button (3 vertical dots), then click 'Copy member ID' and paste into the Team Roster)
     - GitHub handle
     - HFLA GitHub member?
       - Check that they ARE actually a member of Hack 4 LA: see 'Organizations' to the bottom left-hand section of their GitHub profile page)
