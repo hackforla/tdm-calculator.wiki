@@ -103,7 +103,7 @@
 ```
 Let me know if you find that you're getting GitHub notifications about other teams in your email inbox. Some people in the organization have been impacted by a bug in the current version of GitHub which sends too many notifications. I can help you fix that if it happens to you, so just let me know.
 ```
-The fix is under their profile in GitHub > Settings > Notifications. Switch 'Automatically watch repositories' to Off. Click the link 'View Watched Repositories' and unwatch other teams' repos by selecting 'Participating and @mentions' or 'Ignore'
+  - The fix to this bug is under their profile in GitHub > Settings > Notifications. Switch 'Automatically watch repositories' to Off, then click the link 'View Watched Repositories' and unwatch other teams' repos by selecting 'Participating and @mentions' or 'Ignore'
 - If they're a PM, send them a link to the [Forward emails to team members](https://github.com/hackforla/product-management/wiki/Forward-emails-to-team-members) page from the Product Management CoP GitHub Wiki and ask them to set themselves up to receive emails from the team account
 - Remind them to join their [Community of Practice](https://www.hackforla.org/communities-of-practice), if they haven't already
 - Once you've completed all Action items in the onboarding issue, unassign yourself and put it back into the column in which it lives
