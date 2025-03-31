@@ -3,7 +3,7 @@ Wiki in progress.
 [Figma: Designer and Developer Workflows](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18525-25) (In Progress)
 
 Design Lead
-- Creates a new issue.
+- [Creates a new issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue).
 
 PM
 - Prioritizes the issue.
