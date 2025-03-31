@@ -74,9 +74,3 @@ If you want to upload a video, please [convert it to a GIF](https://github.com/h
   * Figma pages
   * Helpful research or design information
   * Other applications that have potential solutions
-
-### Example Issue
-```
-### Dependencies
-- #2013
-```
