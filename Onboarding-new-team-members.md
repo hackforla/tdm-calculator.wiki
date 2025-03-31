@@ -25,7 +25,7 @@
   - [#1617 Onboard & Offboard: Dev](https://github.com/hackforla/tdm-calculator/issues/1617)
   - [#1048 Onboard & Offboard: Product](https://github.com/hackforla/tdm-calculator/issues/1048)
   - [#1618 Onboard & Offboard: UI/UX](https://github.com/hackforla/tdm-calculator/issues/1618)
-- If the role being taken up relates to an Open Role issue on the [HfLA: Open Roles board](https://github.com/orgs/hackforla/projects/67), see #1744 as well for instructions about handling that issue once you're sure the role has been filled 
+- If the role being taken up relates to an Open Role issue on the [HfLA: Open Roles board](https://github.com/orgs/hackforla/projects/67), see [#1744 Recruit volunteers for team open roles](https://github.com/hackforla/tdm-calculator/issues/1744) as well for instructions about handling that issue once you're sure the role has been filled 
 #### 1Password
 - Add them to the TDM 1Password vault by posting a message on the [# admin Slack channel](https://hackforla.slack.com/archives/C01Q24YF56J), asking for your new team member to be added to TDM's 1Password vault and giving both their Slack handle and their email address - the admin team will email them an invite, and let you both know in the channel that they've done so
 #### Slack
