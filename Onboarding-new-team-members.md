@@ -38,7 +38,7 @@
   - Sign into [1Password.com](https://1password.com/)
   - Open the TDM Calculator General vault and click on the Mail icon to open [credentials for the project email account](https://start.1password.com/open/i?a=CJJOKF5RWFFBTOBN7MFTR7BHCQ&v=hqpv3ohml3tbsua4et3jlhfjpq&i=kbybw2nrtscixuoupjsihw7yki&h=my.1password.com)
   - **Keeping that browser window open**, open a new browser window and go to [Google](https://www.google.com/)
-  - Sign into the tdm@hackforla.org account using the credentials from the 1Password vault
+  - Sign into the `tdm@hackforla.org` account using the credentials from the 1Password vault
   - Open Google Calendar (in the 'Google apps' bento box icon beside profile pic)
   - Double-click on the next meeting that's relevant to their role
   - Click on the Edit icon (pencil)
