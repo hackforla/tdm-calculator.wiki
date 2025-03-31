@@ -1,10 +1,10 @@
 ## How to onboard new team members
 ### Step 1
-- Someone asks to join the team via the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266)
-- Thank them in the same channel, so that other people on the project team can see you've responded
+- Volunteers ask to join the team via the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266)
+- Thank the volunteer in the same channel, so that other people on the project team can see you've responded
 - Then direct message them as follows:
 #### Developer role?
-- If they're offering to take on a Developer role, ask them if they said 'Yes' to everything on the [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0)
+- If they're volunteering as a Developer, ask them if they said 'Yes' to everything on the [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0)
 - If their answer is 'No', let them know they need to start on the Hack 4 LA Website team which they can do by posting a request to join on the [# hfla-site Slack channel](https://hackforla.slack.com/archives/C4UM52W93)
 #### Can they make the meetings?
 - Send them the following link and ask them to confirm that they can make the relevant meetings for their role: https://www.hackforla.org/projects/tdm-calculator (2025-03-29, most up-to-date list is https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings) 
@@ -12,7 +12,7 @@
 #### Email address
 - **By direct message**, ask them to send you their email address, and tell them you'll be sending them a bunch of email invites to 1Password, Google Drive, team meetings, Figma, and the team's GitHub, so they should keep an eye on their email inbox
 #### Preparatory reading
-- If they're taking on a Developer role, ask them to start reading the following pages: 
+- If they're going to be a TDM Developer, ask them to start reading the following pages: 
   - [TDM Introduction to the Project page](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
   - [TDM Wiki Developer page](https://github.com/hackforla/tdm-calculator/wiki/Developer)
   - [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting)
@@ -21,20 +21,20 @@
   - [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting)
 ### Step 3
 #### Start onboarding
-- Go to the relevant onboarding issue for their role, assign it to yourself, move it into the In Progress column, and follow its Action Items (instructions below). The onboarding issues are:
+- Go to the relevant onboarding issue for the role, assign it to yourself, move it into the In Progress column, and follow its Action Items (instructions below). The onboarding issues are currently:
   - [#1617 Onboard & Offboard: Dev](https://github.com/hackforla/tdm-calculator/issues/1617)
   - [#1048 Onboard & Offboard: Product](https://github.com/hackforla/tdm-calculator/issues/1048)
   - [#1618 Onboard & Offboard: UI/UX](https://github.com/hackforla/tdm-calculator/issues/1618)
 - If the role being taken up relates to an issue on the [HfLA: Open Roles board](https://github.com/orgs/hackforla/projects/67), see [#1744 Recruit volunteers for team open roles](https://github.com/hackforla/tdm-calculator/issues/1744) as well for instructions about handling that issue once you're sure the role has been filled 
 #### 1Password
-- Add them to the TDM 1Password vault by posting a message on the [# admin Slack channel](https://hackforla.slack.com/archives/C01Q24YF56J), asking for your new team member to be added to TDM's 1Password vault and giving both their Slack handle and their email address - the admin team will email them an invite, and let you both know in the channel that they've done so
+- Add the volunteer to the TDM 1Password vault by posting a message on the [# admin Slack channel](https://hackforla.slack.com/archives/C01Q24YF56J), asking for them to be added to TDM's 1Password vault, and giving both their Slack handle and their email address - the admin team will email them an invite, and let you both know in the channel that they've done so
 #### Slack
-- Check that they've joined the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266): 
+- Check that the volunteer has joined the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266): 
   - Click on the top right-hand button containing profile pics (the tooltip shows 'View all members of this channel')
   - Click on the 'Members' tab
-  - Enter the person's Slack handle in the 'Find members' box
+  - Enter their Slack handle in the 'Find members' box
 #### Google Calendar
-- Add them to the Google Calendar invite for the relevant TDM meetings for their role:
+- Add the volunteer to the Google Calendar invite for the relevant TDM meetings for their role:
   - Sign into [1Password.com](https://1password.com/)
   - Open the TDM Calculator General vault and click on the Mail icon to open [credentials for the project email account](https://start.1password.com/open/i?a=CJJOKF5RWFFBTOBN7MFTR7BHCQ&v=hqpv3ohml3tbsua4et3jlhfjpq&i=kbybw2nrtscixuoupjsihw7yki&h=my.1password.com)
   - **Keeping that browser window open**, open a new browser window and go to [Google](https://www.google.com/)
@@ -49,42 +49,42 @@
   - Repeat for any other meetings which are relevant to their role, including the TDM: All team meeting
   - Close the calendar and sign out of the tdm@hackforla.org account
 #### GitHub
-- Add them to the TDM GitHub repo:
+- Add the volunteer to the TDM GitHub repo:
   - Find their GitHub handle on the [Hack 4 LA > People GitHub page ](https://github.com/orgs/hackforla/people) on GitHub. If you can't find them, they may be using another handle, so you'll need to ask them for their GitHub handle via Slack before proceeding...
   - Once you've got their handle, go to the [Hack 4 LA > Teams GitHub page](https://github.com/orgs/hackforla/teams) and type 'tdm' into the 'Find a team' box
   - Five teams will appear - you only need to add them to these two: 
     - [TDM GitHub read team](https://github.com/orgs/hackforla/teams/tdm-calculator)
     - [TDM GitHub write team](https://github.com/orgs/hackforla/teams/tdm-calculator-write)
   - Click the link for one of the above two teams, and click the 'Add a member' button
-  - Type in the person's GitHub handle
+  - Type in the volunteer's GitHub handle
   - Select their account when it appears
   - Click 'Invite'
   - Click the 'Add [the person's GitHub handle] to [team]' button
-  - Now select the person's account in the list of team members (by clicking on the checkbox beside their name)
+  - Now select the volunteer's account in the list of team members (by clicking on the checkbox beside their name)
   - Click on the dropdown within the '1 member selected' button at the top of the list
   - If they're joining as a PM, click 'Change role' > 'Maintainer' > 'Change role'
   - If they're not joining as a PM, click 'Change role' > 'Member' > 'Change role'
   - Repeat for the other team (either tdm-calculator or tdm-calculator-write)
 #### Google Drive
-- Add them to the TDM Google Drive:
+- Add the volunteer to the TDM Google Drive:
   - In Google Drive, go to Shared drives > [TDM Calculator](https://drive.google.com/drive/u/0/folders/0ALja8o12Hd1QUk9PVA) folder
   - At the top level (i.e., without opening any of the folders contained there), click on 'Manage members' at the top of the page
-  - Type the person's email address into the 'Add people...' box
+  - Type the volunteer's email address into the 'Add people...' box
   - Deselect 'Notify people'
   - If they're joining as a PM, click the dropdown by their name to change their role from 'Content manager' to 'Manager'
   - If they're not joining as a PM, click the dropdown by their name to change their role from 'Content manager' to 'Contributor'
   - Click 'Share'
 #### Figma
-- Add them to the TDM Figma folder:
+- Add the volunteer to the TDM Figma folder:
   - Go to the [TDM Figma folder](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
   - In the left-hand panel (NOT the main panel), click on 'All projects' under 'TDM'
   - Double-click on the 'Team project' tile
   - Click on the 'Share' button at top right
-  - Type the person's email address into the 'Invite others...' box
+  - Type the volunteer's email address into the 'Invite others...' box
   - Change 'Can view' beside their name to 'Can edit'
   - Click 'Send Invite'
 #### Team Roster
-- Start adding them to the TDM Team Roster:
+- Start adding the volunteer to the TDM Team Roster:
   - In Google Drive, go to Shared drives > TDM Calculator > TDM Calculator > [Product Management](https://drive.google.com/drive/folders/14U5zuSMNy0JZCVCZwkcK_u9T3-Hezkk-?usp=drive_link), and open the [TDM-Calculator Team Roster sheet](https://docs.google.com/spreadsheets/d/13joo1xyUJfMeQ3hGD9sVM_ChE9iMy85UTXPmEkOiMaM/edit?usp=drive_link). In a new row at the bottom, start filling in the new team member's details including:
     - Status (change to 'Active')
     - Dashboard (if they're a PM or other Lead, type 'L' for lead; otherwise type 'M' for member)
