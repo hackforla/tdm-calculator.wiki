@@ -4,8 +4,7 @@
 - Thank the volunteer in the same channel, so that other people on the project team can see you've responded
 - Then direct message them as follows:
 #### Developer role?
-- If they're volunteering to be a TDM Developer, ask them if they said 'Yes' to everything on the [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0)
-- If their answer is 'No', let them know they need to start on the Hack 4 LA Website team which they can do by posting a request to join on the [# hfla-site Slack channel](https://hackforla.slack.com/archives/C4UM52W93)
+- If they're volunteering to be a TDM Developer, ask them if they said 'Yes' to everything on the [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0). If they didn't say 'Yes' to everything on that test, let them know they need to start on the Hack 4 LA Website team which they can do by posting a request to join on the [# hfla-site Slack channel](https://hackforla.slack.com/archives/C4UM52W93)
 #### Can they make the meetings?
 - Send them the following link and ask them to confirm that they can make the relevant meetings for their role: https://www.hackforla.org/projects/tdm-calculator (2025-03-29, most up-to-date list is https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings) 
 ### Step 2
