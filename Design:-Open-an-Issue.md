@@ -3,16 +3,20 @@ Anyone on the design team can [open an issue](https://github.com/hackforla/tdm-c
 
 New issues—including design issues, development handoff issues, and bugs—must be added to the Staging Deck.
 
-Use the "details" element in GitHub when uploading images, such as the one below. The purpose of this is to reduce the amount of vertical space occupied on GitHub issues and thus reduce the time spent scrolling down them. If users want to see an image, they can open the detail element by clicking it.
+#### Details Element
+
+Use the Details element in GitHub when uploading images, GIFs, or videos. An example of a Details element is shown below. 
 <details><summary>Click here!</summary>
 
 ![Alt text](https://github.com/user-attachments/assets/71af3c14-829f-447c-b3cf-4f6e756dc477)
 </details>
 
+The Details element is used to reduce the amount of vertical space in GitHub issues and thus reduce the time spent scrolling down them. If users want to see media, they can open the detail element by clicking it.
+
 You can use the code below as a template for the "details" element.
 
 ```
-<details><summary>Summary of the image</summary>
+<details><summary>Summary of the media</summary>
 
 
 </details>
@@ -52,8 +56,8 @@ If you want to upload a video, please [convert it to a GIF](https://github.com/h
   * **size**: How long the issue will take to complete.
 * If you don't know the correct label for a category, leave it as "missing".
 * If an issue is still being worked on and isn't ready to be prioritized, add the "draft" label.
-* If you need additional information from a specific team or lead, add the appropriate "ready for [team] lead" label. Add a comment tagging that lead and asking for the needed information, then move the issue to the Questions/Clarifications column.
-* If an issue is ready to be prioritized at the all-hands meeting, add the "ready for prioritization" label. Once the production team reviews it at the meeting, the issue will be moved from the New Issue Approval column to Prioritized Backlog, unless it has an active dependency, in which case it will be moved to the Ice Box.
+* If you need additional information from a specific team or lead, add the appropriate [Ready for Lead](https://github.com/hackforla/tdm-calculator/wiki/Ready-for-Labels) label. [Direct your question](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers) to the appropriate team lead.
+* If an issue is ready to be prioritized, add the "ready for prioritization" label.
 
 ### Sections
 * Keep the title as short as possible. Titles should not be more than twelve words long.
