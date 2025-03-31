@@ -56,15 +56,16 @@ Design Lead
   - Asks the designer to implement the feedback given during the following week(s) and then present their updated design at the next Design Meeting.
 - If the issue is approved:
   - Removes the "Waiting on Stakeholder" label from the GitHub issue.
-  - Asks the designer to complete their action items before closing the issue.
+  - Asks the designer to complete their issue's action items.
 
 Designer
-- Updates the Figma design system with changes resulting from the issue's design, if applicable.
+- Creates a Ready for Dev section around the final design.
+- Updates the Figma design system with changes resulting from the issue's final design, if applicable.
 - Updates the [Style Guide Presentation](https://docs.google.com/presentation/d/1I4q35NL2WW2RpksIyawhHCd8qJnrjme1ZDNIBxu24hQ/edit#slide=id.g2a6d1bfeb46_0_103), if applicable.
 - Creates a development handoff issue in GitHub.
 - Moves the issue's Figma page to the Development section.
 - Adds the development issue's number in parentheses at the beginning of the title of the Figma page.
-- Includes the development issue number at the bottom of the design issue's description.
+- Includes the development issue number in the Resources section of the design issue.
 - Reassigns any previous assignees to the GitHub issue.
 - Closes the issue.
 
