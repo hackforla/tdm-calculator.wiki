@@ -17,10 +17,13 @@ Designer
 - Moves the issue from the Prioritized Backlog column to In Progress column.
 - In Figma, moves a blank page to the Design section.
 - Changes the Figma page's title to be "#Issue Number | Title | Assignee Name".
-- Copies contents from the Template page to the template.
-- Uses the template format to organize potential design solutions for the GitHub issue.
-- Every week, adds a comment to the GitHub issue with updates in the prescribed format.
-- Once the issue is ready for review, moves the issue in GitHub from the In Progress column to the Visual Review column.
+- Copies contents from the Template page to the Figma page.
+- Uses the Figma page to design solutions for the GitHub issue.
+- Every week, [updates the GitHub issue with a comment](https://github.com/hackforla/tdm-calculator/wiki/Weekly-Update-on-Issues).
+- Once the issue is ready for review:
+  - Tags their design lead in a comment, letting them know that the issue is ready for review and what design choices to be aware of.
+  - Adds their team's [ready for design lead label](https://github.com/hackforla/tdm-calculator/wiki/Ready-for-Labels).
+  - Moves the issue in GitHub from the In Progress column to the Visual Review column.
 
 Design Lead
 - Reviews the issue before the Design Meeting.
@@ -32,14 +35,11 @@ Designer
     - Posts the feedback as a comment in the GitHub issue.
   - If the issue is not approved:
     - Moves the issue from Visual Review back to In Progress on the GitHub board.
-    - Implements the feedback given during the Design Meeting during the following week(s).
+    - Implements given feedback during the following week(s).
     - Presents the updated design at the next Design Meeting.
   - If the issue is approved, presents it to the product, development, and research teams at the Team Meeting.
 - At the Team Meeting:
-  - If the issue is not approved:
-    - Moves the issue from Visual Review back to In Progress on the GitHub board.
-    - Implements the feedback given during the Team Meeting during the following week(s).
-    - Presents the updated design at the next Design Meeting.
+  - If the issue is not approved, follows the same steps as when the issue is not approved at the Design Meeting.
   - If the issue is approved:
     - Adds the "Waiting on Stakeholder" label to the GitHub issue.
     - Updates the associated slide on the Staging Deck with design mockup(s).
@@ -50,15 +50,21 @@ Design Lead
 - If stakeholders need time to generate input, feedback, or make a decision:
   - Makes a note of what is needed from stakeholders on the slide.
   - Ensures that the slide is copied over to the next Stakeholder Deck.
+  - Moves the issue to the Questions/Clarifications column on the GitHub board.
 - If the issue is not approved:
   - Removes the "Waiting on Stakeholder" label from the GitHub issue.
   - Moves the issue from Visual Review back to In Progress on the GitHub board.
   - Asks the designer to implement the feedback given during the following week(s) and then present their updated design at the next Design Meeting.
 - If the issue is approved:
   - Removes the "Waiting on Stakeholder" label from the GitHub issue.
-  - Asks the designer to complete their issue's action items.
+  - Leaves a comment.
+    - Tags the designer/assignee.
+    - Alerts the designer that the issue's design has been approved. 
+    - Adds stakeholder feedback, if any.
+    - Asks the designer to complete their action items before closing the issue.
 
 Designer
+- Implements stakeholder feedback, if applicable.
 - Creates a Ready for Dev section around the final design.
 - Updates the Figma design system with changes resulting from the issue's final design, if applicable.
 - Updates the [Style Guide Presentation](https://docs.google.com/presentation/d/1I4q35NL2WW2RpksIyawhHCd8qJnrjme1ZDNIBxu24hQ/edit#slide=id.g2a6d1bfeb46_0_103), if applicable.
