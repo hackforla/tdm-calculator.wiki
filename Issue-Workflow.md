@@ -65,7 +65,7 @@ Design Lead
 
 Designer
 - Implements stakeholder feedback, if applicable.
-- Creates a Ready for Dev section around the final design.
+- Creates a Ready for Dev section around the final design in Figma.
 - Updates the Figma design system with changes resulting from the issue's final design, if applicable.
 - Updates the [Style Guide Presentation](https://docs.google.com/presentation/d/1I4q35NL2WW2RpksIyawhHCd8qJnrjme1ZDNIBxu24hQ/edit#slide=id.g2a6d1bfeb46_0_103), if applicable.
 - Creates a development handoff issue in GitHub.
