@@ -2,7 +2,7 @@
 - [Design Process Overview]
 
 ### Wiki Templates
-- [Research Wiki Template]
+- [Research Wiki Template](https://github.com/hackforla/tdm-calculator/wiki/Research-Wiki-Template)
 
 ### UX Research Guides & Templates
 - [WIKI Template for Research Plan]
