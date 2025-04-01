@@ -4,7 +4,7 @@
 - Once user is logged in it will allow user to work on projects and save projects.
 - It helps user in modify account detail. For more details, please visit: [Update Account](https://github.com/hackforla/tdm-calculator/wiki/Update-Account).
 
-### URLS
+### URLs
 - Dev URL: https://tdm-dev.azurewebsites.net/login
 - Prod URL: https://tdm.ladot.lacity.org/login
 - Figma Design: 
