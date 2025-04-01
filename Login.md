@@ -8,9 +8,9 @@
 - Dev URL: https://tdm-dev.azurewebsites.net/login
 - Prod URL: https://tdm.ladot.lacity.org/login
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
-  - Figma [TDM Calculator Handoff, User-Facing Screens]
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma: [Login page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-1781&t=PLKm6nfllWJ0Gn8o-1)
+  - Handoff Figma: [Login page mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=114-2002&t=dl9mbIZeiartKbnd-1)
 
 ### Issue label
 - Issue Label on Issue tab: [p-feature: Registration Page](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Registration+Page%22)
