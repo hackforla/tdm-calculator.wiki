@@ -3,6 +3,7 @@
 This page will house all the research done by the TDM UX Research team. It's currently a work in progress; help us get all the current research onto the wiki.
 
 ## Research Documents by Participant Type
+- [User Roles](https://github.com/hackforla/tdm-calculator/wiki/User-Roles) See application user role permissions.
 1. [Unregistered Users](https://drive.google.com/drive/folders/1CPY3Dtcqcy4OvWzREmIcQ0eblGueD5Yi)
 2. [Regular Users](https://drive.google.com/drive/folders/1c8OF3k80fjLLm_O0J3Hlj1GlRjk8964r)
 3. [Security Admin](https://drive.google.com/drive/folders/1nJPxqFYMCsUbb6wJ8sQ-V_s3r0xIMEIm)
@@ -12,7 +13,6 @@ This page will house all the research done by the TDM UX Research team. It's cur
 
 ## Research Plan By Status
 - [Current Research](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plan:-By-Process:-Current-Research) 
-- Future Research
 
 ## Research by Plan Number
 - [Research Plans, sorted by number](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plans:-by-Number) - DRAFT
@@ -23,5 +23,5 @@ This page will house all the research done by the TDM UX Research team. It's cur
 ## Related Wiki Pages
 - [Research Home page](https://github.com/hackforla/tdm-calculator/wiki/Research-Home-Page)
 - [Research Wiki Template](https://github.com/hackforla/internship/wiki/research-wiki-template) - this is temp pointing at internship project, will update with a version for this project after Internship is done and the HfLA generic one is made. 
-- [User Roles](https://github.com/hackforla/tdm-calculator/wiki/User-Roles)
+
 
