@@ -1,6 +1,6 @@
 ## How to onboard new team members
 ### Step 1
-- Volunteers ask to join the team via the [# tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266)
+- Volunteers ask to join the team via the [# tdm-calculator](https://hackforla.slack.com/archives/CKY65G266) Slack channel
 - Thank the volunteer in the same channel, so that other people on the project team can see you've responded
 - Then direct message them as follows:
 #### Developer role?
