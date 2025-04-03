@@ -14,7 +14,7 @@
 We need to conduct a general usability testing on the "FAQ" page for end users and identify any pain points with the current designs and functions of this page. This page has not been through any testing thus far and therefore requires a general user test.
 
 ### Participant Type
-- Hack for LA Volunteers
+- Unregistered Users
 ### Methods
 - Usability Testing - Interviews
 - Dogfooding - Interviewing Hack for LA Volunteers
