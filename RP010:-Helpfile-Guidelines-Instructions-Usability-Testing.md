@@ -2,10 +2,8 @@
 
 ## Proposed Research Agenda:
 - Research Year/Date: 2025 
-- Participant Type: Security Admin  
-  - Participant Type Abbreviation: SA
-  - Participant type and their abbreviation is listed under `Research Documents by User Type` on [Research Output Overview wiki page](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
-  - For more naming convention info, please see [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744) - NEEDS CREATED FOR TDM CURRENTLY LINKS TO TWE SHEET
+- Participant Type: Admin  
+  - Participant Type Abbreviation: A
 - Usability Test Type: Interviews
 
 ## Summary of Research 
@@ -22,7 +20,7 @@
    - Feedback
 
 ### Participant Type
-- Security Admins
+- Admins
 
 ### Methods
 - Usability Testing - Interviews
