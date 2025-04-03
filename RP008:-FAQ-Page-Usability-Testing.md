@@ -35,7 +35,7 @@ We need to conduct a general usability testing on the "FAQ" page for end users a
 
 ## Assets
 ### Google Drive folders
-- Type folder: [HfLAV](https://drive.google.com/drive/folders/1aCyEn55rA06ai9zMTstq2OKnkUtcDQWo)
+- Type folder: [Unregistered Users](https://drive.google.com/drive/folders/1CPY3Dtcqcy4OvWzREmIcQ0eblGueD5Yi)
 - RP Folder: [RP008](https://drive.google.com/drive/folders/1exmDI8UOBdGnI39kHRdsuEIizO3VL5Il)
 
 ### Research Plan (including Audience Identification documentation)
