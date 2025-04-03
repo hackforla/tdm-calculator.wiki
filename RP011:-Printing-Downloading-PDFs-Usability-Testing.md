@@ -4,7 +4,7 @@
 - Research Year/Date: 2025
 - Participant Type: Regular Users  
   - Participant Type Abbreviation: RU
-- Usability Type: Interview
+- Usability Test Type: Interview
 
 ## Summary of Research 
 
@@ -36,7 +36,7 @@
 
 ## Assets
 ### Google Drive folders
-- Type folder: [Hack for LA Volunteers](https://drive.google.com/drive/folders/1aCyEn55rA06ai9zMTstq2OKnkUtcDQWo)
+- Type folder: [Regular Users](https://drive.google.com/drive/folders/1c8OF3k80fjLLm_O0J3Hlj1GlRjk8964r)
 - RP Folder: [RP011](https://drive.google.com/drive/folders/1lqMFROYjk3Ae1LPP52RdUTbjoS5yOZO-)
 
 ### Research Plan (including Audience Identification documentation)
