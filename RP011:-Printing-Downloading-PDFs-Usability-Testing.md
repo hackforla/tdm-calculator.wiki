@@ -2,10 +2,8 @@
 
 ## Proposed Research Agenda:
 - Research Year/Date: 2025
-- Participant Type: Hack for LA Volunteers  
-  - Participant Type Abbreviation: HfLAV
-  - Participant type and their abbreviation is listed under `Research Documents by User Type` on [Research Output Overview wiki page](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
-  - For more naming convention info, please see [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744) - NEEDS CREATED FOR TDM CURRENTLY LINKS TO TWE SHEET
+- Participant Type: Regular Users  
+  - Participant Type Abbreviation: RU
 - Usability Type: Interview
 
 ## Summary of Research 
@@ -16,9 +14,10 @@
 - UXR team needs to conduct a usability testing for printing/downloading PDFs on page 5 and the "my projects" page.
 
 ### Participant Type
-- Hack for LA Volunteers
+- Regular Users
 ### Methods
 - Usability Testing - Interviews
+- Dogfooding - interviewing Hack for LA Volunteers
 ## Current Status
 - Team is working to complete the setup
 
