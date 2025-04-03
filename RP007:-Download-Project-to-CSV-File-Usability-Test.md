@@ -34,7 +34,7 @@
 
 ## Assets
 ### Google Drive folders
-- Type folder: [Hack for LA Volunteers](https://drive.google.com/drive/folders/1aCyEn55rA06ai9zMTstq2OKnkUtcDQWo)
+- Type folder: [Regular Users](https://drive.google.com/drive/folders/1c8OF3k80fjLLm_O0J3Hlj1GlRjk8964r)
 - RP Folder: [RP007](https://drive.google.com/drive/folders/1Au0N6NYXOs-1U6cWFmOySGzzyIV72yvm)
 
 ### Research Plan (including Audience Identification documentation)
