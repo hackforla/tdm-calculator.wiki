@@ -24,7 +24,7 @@ We need to conduct a general usability testing on the "FAQ" page for end users a
 - Label: [Research: RP008](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Research%3A%20RP008%22%20)
 
 ## Outstanding task items
-- Research Structure Set-up
+- ~Research Structure Set-up~
 - Research Plan
 - Create Script Questions
 - Conduct User Testing
