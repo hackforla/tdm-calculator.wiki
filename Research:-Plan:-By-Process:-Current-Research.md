@@ -1,7 +1,5 @@
 # Research: Plan: By Process: Current Research
 
-- [Spreadsheet Audit] - DRAFT NEED TO REVIVE 
-
 ### WIKI audit
 ### Setup
 - [RP008: FAQ Page Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP008:-FAQ-Page-Usability-Testing)
