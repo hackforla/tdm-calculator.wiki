@@ -4,7 +4,7 @@
 - Research Year/Date: 2025 
 - Participant Type: Unregistered Users  
   - Participant Type Abbreviation: UU
-- [Research Method] Type: [For examples, Exit Interview, Intake Survey]
+- Usability Testing Type: Interview
 
 ## Summary of Research 
 
