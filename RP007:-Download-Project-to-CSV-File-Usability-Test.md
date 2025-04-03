@@ -2,8 +2,8 @@
 
 ## Proposed Research Agenda:
 - Research Year/Date: 2025  
-- Participant Type: Hack for LA Volunteers  
-  - Participant Type Abbreviation: HfLAV
+- Participant Type: Regular User  
+  - Participant Type Abbreviation: RU
 - Usabilty Test Type: Interviews
 
 ## Summary of Research 
@@ -13,9 +13,10 @@
 ### Purpose
 - Understand user behaviors and expectations related to the Download to CSV button on the My Projects page of the TDM Calculator, which provides the user the ability to download projects they have created. Users can download to CSV all of their projects, a set of filtered projects, or individually checked projects.
 ### Participant Type
-- Hack for LA Volunteers
+- Regular User
 ### Methods
-- Usability Testing - Interviews
+- Usability Testing - Interviews 
+- Dogfooding with Hack for LA Volunteers
 ## Current Status
 - Waiting on Research Plan and Script approval by PMs before team can continue onto interviews
 ## All Issues
