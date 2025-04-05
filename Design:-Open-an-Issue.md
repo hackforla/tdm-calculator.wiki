@@ -45,6 +45,7 @@ If you want to upload a video, please [convert it to a GIF](https://github.com/h
 ### Labels
 * If possible, include labels for all of the following categories:
   * **deck**: Whether the issue has had a slide created for it on the Staging or Stakeholder deck.
+    * Please leave this as "deck: missing" so that the PMs can add a slide to the appropriate deck.
   * **feature**: Which part of the project the issue pertains to. An issue can pertain to multiple features, such as a:
     * page, like Create Project Page 3
     * functionality, like the Reset Project button
