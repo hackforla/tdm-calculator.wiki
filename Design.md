@@ -12,8 +12,10 @@ Welcome Designer!
 - [Project Board, filter by Design issue](https://github.com/orgs/hackforla/projects/68/views/4)
 
 ### Resources
+- [TDM Dev site](https://tdm-dev.azurewebsites.net/)
 - [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma): This includes our Style Guide
 - [Task Pool](https://github.com/hackforla/tdm-calculator/issues/2117): Where leads find tasks and write them up as issues.
+- [Issue Templates](https://github.com/hackforla/tdm-calculator/issues/new/choose): Templates for writing new issues.
 - [Video-to-GIF Converters](https://github.com/hackforla/tdm-calculator/wiki/Video%E2%80%90to%E2%80%90GIF-Converters): Tools for converting videos into GIFs
 
 ### Protocols
