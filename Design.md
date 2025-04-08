@@ -7,7 +7,6 @@ Welcome Designer!
 
 ### Schedules
 - [Team Meeting Times](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
-- [Team Schedule: Design Reviews](https://github.com/hackforla/tdm-calculator/wiki/Team-Schedule:-Design-Reviews)
 
 ### Project Board
 - [Project Board, filter by Design issue](https://github.com/orgs/hackforla/projects/68/views/4)
