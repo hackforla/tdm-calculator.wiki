@@ -26,17 +26,20 @@ Designer
   - Moves the issue in GitHub from the In Progress column to the Visual Review column.
 
 Design Lead
-- Reviews the issue before the Design Meeting.
-- At the Design Meeting, gives feedback along with the rest of the design team. If the designer is not present, leaves feedback in the form of a comment in the issue.
-
-Designer
-- At the Design Meeting:
-  - Takes notes on the feedback from the design lead and other designers.
-    - Posts the feedback as a comment in the GitHub issue.
+- Leaves feedback on the design in the form of a comment in the issue, with the designer tagged.
+- Removes their team's ready for design lead label.
   - If the issue is not approved:
     - Moves the issue from Visual Review back to In Progress on the GitHub board.
-    - Implements given feedback during the following week(s).
-    - Presents the updated design at the next Design Meeting.
+  - If the issue is approved:
+    - Adds the "ready for design lead - Tristan" label.
+
+Design Director
+- At the Design Meeting:
+  - Gives feedback on the issue.
+  - If the issue is not approved:
+    - Removes the "ready for design lead - Tristan" label.
+    - Moves the issue from Visual Review back to In Progress on the GitHub board.
+    - Leaves written feedback on the issue, tagging the designer and design lead of the team.
   - If the issue is approved, presents it to the product, development, and research teams at the Team Meeting.
 - At the Team Meeting:
   - If the issue is not approved, follows the same steps as when the issue is not approved at the Design Meeting.
@@ -44,8 +47,6 @@ Designer
     - Adds the "Waiting on Stakeholder" label to the GitHub issue.
     - Updates the associated slide on the Staging Deck with design mockup(s).
     - Moves the slide to that week's Stakeholder Deck.
-
-Design Lead
 - Presents the issue's design at the next Stakeholder Meeting.
 - If stakeholders need time to generate input, feedback, or make a decision:
   - Makes a note of what is needed from stakeholders on the slide.
