@@ -76,7 +76,7 @@
 #### Figma
 - Add the volunteer to the TDM Figma folder:
   - Go to the [TDM Figma folder](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506)
-  - In the left-hand panel (NOT the main panel), click on 'All projects' under 'TDM'
+  - In the left-hand panel (NOT the main panel), click on 'All projects' under 'TDM Calculator project'
   - Double-click on the 'Team project' tile
   - Click on the 'Share' button at top right
   - Type the volunteer's email address into the 'Invite others...' box
