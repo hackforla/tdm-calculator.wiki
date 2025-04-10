@@ -13,3 +13,8 @@
 
 ![image](https://github.com/user-attachments/assets/391e2aff-0579-4acd-ac26-d0f1dd6ce451)
 
+if you need help ask your respective role
+
+https://discord.gg/M5AE4Vy4XP
+
+https://discord.com/channels/1227731698112925706/1359695515817611304
