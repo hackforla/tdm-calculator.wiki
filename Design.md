@@ -17,6 +17,7 @@ Welcome Designer!
 - [Task Pool](https://github.com/hackforla/tdm-calculator/issues/2117): Where leads find tasks and write them up as issues.
 - [Issue Templates](https://github.com/hackforla/tdm-calculator/issues/new/choose): Templates for writing new issues.
 - [Video-to-GIF Converters](https://github.com/hackforla/tdm-calculator/wiki/Video%E2%80%90to%E2%80%90GIF-Converters): Tools for converting videos into GIFs
+- [Eye dropper Chrome extension](https://chrome.google.com/webstore/detail/eye-dropper/hmdcmlfkchdmnmnmheododdhjedfccka) 
 
 ### Protocols
 - [Design: Responsibilities](https://github.com/hackforla/tdm-calculator/wiki/Design:-Responsibilities)
