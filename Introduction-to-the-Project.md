@@ -30,3 +30,6 @@ The LA TDM Calculator is a web app, created in conjunction with the L.A. Departm
 #### [Wikipedia - Transportation Demand Management](https://en.wikipedia.org/wiki/Transportation_demand_management)
 
 #### [Association for Commuter Transportation](https://www.actweb.org/)
+
+#### [Latest TDM Strategies, Tooltips & Project Specification Inputs](https://docs.google.com/spreadsheets/d/1LBGlYyj3kiRb9p0UNCWRo9DZVRFAFNEeccCjkCT5jek/edit?usp=sharing) 
+*this document was last updated in 2020
