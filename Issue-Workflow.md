@@ -93,8 +93,8 @@ Developer
 - Assigns themselves to the development issue.
 - Moves the development issue from the Prioritized Backlog column to the In Progress column on the GitHub project board.
 - Uses the associated Figma page's Ready for Dev section as a visual reference.
-- If a PR (Peer Review task) is created for the development issue, moves the issue to On Dev.
-- If the development issue instead gets closed manually and does not have a PR, moves the issue to "Done-no PR required".
+- If a PR (Peer Review task) is created for the development issue, moves the issue to the Technical Review column.
+- If the development issue instead gets closed manually and does not have a PR, moves the issue to the On Dev column.
 
 Slack
 - A GitHub bot notifies the Design team that the development issue has been implemented on the TDM Dev site.
