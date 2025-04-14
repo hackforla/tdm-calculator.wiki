@@ -25,13 +25,12 @@ The LA TDM Calculator is a web app, created in conjunction with the L.A. Departm
 
 #### [City Planning Recommendation Report](https://planning.lacity.org/plndoc/Staff_Reports/2022/09-13-2022/CPC_2021_3141.pdf)
 
+## TDM Project Planning
+
+#### [Latest TDM Strategies, Tooltips & Project Specification Inputs](https://docs.google.com/spreadsheets/d/1LBGlYyj3kiRb9p0UNCWRo9DZVRFAFNEeccCjkCT5jek/edit?usp=sharing) *this document was last updated in 2020 
+
 ## General TDM Information
 
 #### [Wikipedia - Transportation Demand Management](https://en.wikipedia.org/wiki/Transportation_demand_management)
 
 #### [Association for Commuter Transportation](https://www.actweb.org/)
-
-#### [Latest TDM Strategies, Tooltips & Project Specification Inputs](https://docs.google.com/spreadsheets/d/1LBGlYyj3kiRb9p0UNCWRo9DZVRFAFNEeccCjkCT5jek/edit?usp=sharing) *this document was last updated in 2020
-
-#### [Previous Site Map in Whimsical](https://whimsical.com/LTy5ipqKSQCSSn71B9A4nE)
- 
