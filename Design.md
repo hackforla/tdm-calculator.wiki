@@ -18,7 +18,7 @@ Welcome Designer!
 - [Issue Templates](https://github.com/hackforla/tdm-calculator/issues/new/choose): Templates for writing new issues.
 - [Video-to-GIF Converters](https://github.com/hackforla/tdm-calculator/wiki/Video%E2%80%90to%E2%80%90GIF-Converters): Tools for converting videos into GIFs
 - [Eye dropper Chrome extension](https://chrome.google.com/webstore/detail/eye-dropper/hmdcmlfkchdmnmnmheododdhjedfccka) 
-- [Full Page Screen capture chrome extension](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl)]
+- [Full Page Screen capture chrome extension](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl)
 
 ### Protocols
 - [Design: Responsibilities](https://github.com/hackforla/tdm-calculator/wiki/Design:-Responsibilities)
