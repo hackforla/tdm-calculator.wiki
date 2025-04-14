@@ -24,6 +24,7 @@ Welcome Designer!
 ### Protocols
 - [Design: Responsibilities](https://github.com/hackforla/tdm-calculator/wiki/Design:-Responsibilities)
 - [Design: Open an Issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue)
+- [Design: Presentations](https://github.com/hackforla/tdm-calculator/wiki/Design:-Presentations)
 - [Issue Workflow](https://github.com/hackforla/tdm-calculator/wiki/Issue-Workflow)
 
 ### Accessibility standards
