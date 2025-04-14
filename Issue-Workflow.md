@@ -16,9 +16,10 @@ Designer
 - Assigns themselves to the issue.
 - Moves the issue from the Prioritized Backlog column to In Progress column.
 - In Figma, moves a blank page to the Design section.
-- Changes the Figma page's title to be "#Issue Number | Title | Assignee Name".
-- Copies contents from the Template page to the Figma page.
-- Uses the Figma page to design solutions for the GitHub issue.
+- Changes the Figma page's title to have the format "#Issue Number | Title | Assignee Name".
+- Copies contents from the Figma Template page to the issue's Figma page.
+- Includes a link to the issue's Figma page in the GitHub issue.
+- Uses the Figma page to design solutions.
 - Every week, [updates the GitHub issue with a comment](https://github.com/hackforla/tdm-calculator/wiki/Weekly-Update-on-Issues).
 - Once the issue is ready for review:
   - Tags their design lead in a comment, letting them know that the issue is ready for review and what design choices to be aware of.
@@ -67,12 +68,12 @@ Design Director
 Designer
 - Implements stakeholder feedback, if applicable.
 - Creates a Ready for Dev section around the final design in Figma.
-- Updates the Figma design system with changes resulting from the issue's final design, if applicable.
+- Updates the [Figma Design System](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=4041-12655&t=54f7L4Eubz7ppygs-1) with changes resulting from the issue's final design, if applicable.
 - Updates the [Style Guide Presentation](https://docs.google.com/presentation/d/1I4q35NL2WW2RpksIyawhHCd8qJnrjme1ZDNIBxu24hQ/edit#slide=id.g2a6d1bfeb46_0_103), if applicable.
-- Creates a development handoff issue in GitHub.
+- Creates a [development handoff issue](https://github.com/hackforla/tdm-calculator/issues/new?template=development-handoff-issue.md).
 - Moves the issue's Figma page to the Development section.
 - Adds the development issue's number in parentheses at the beginning of the title of the Figma page.
-- Includes the development issue number in the Resources section of the design issue.
+- Includes the development issue number in the GitHub section of the design issue.
 - Reassigns any previous assignees to the GitHub issue.
 - Closes the issue.
 
@@ -91,15 +92,19 @@ Developer
 - If the development issue instead gets closed manually and does not have a PR, moves the issue to "Done-no PR required".
 
 Slack
-- A GitHub bot notifies the Design team that the issue has been implemented on the TDM Dev site.
+- A GitHub bot notifies the Design team that the development issue has been implemented on the TDM Dev site.
+
+Design Director
+- Assigns the design assignee as a reviewer of the peer review issue.
 
 Designer
 - Tests the TDM Dev site to ensure that the design has been correctly implemented.
-- Enters any uncovered bugs.
-- Lets the development lead know that the review has been finished.
+- Enters any uncovered bugs as separate issues.
+- Once testing is completed, leaves a comment on the handoff issue and the peer review issue with the following information:
+  - Tags the development lead.
+  - Includes a list of entered bugs.
+  - States that the review has been finished.
+- Moves the associated Figma page from the Development section to the Completed section.
 
 Development Lead
 - Once a build with the associated development issue gets released to the production site, moves the issue to the Released column.
-
-Developer
-- Moves the Figma page from the Development section to the Completed section.
