@@ -26,7 +26,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 ## 1 - Prerequisites
 ### i - Test Plan
    - Created test plan for the Printing/Downloading PDFs.
-      - [RP011: Printing/Downloading PDFs Research Plan]
+      - [RP011: Printing/Downloading PDFs Research Plan](https://docs.google.com/document/d/1vqpFtkMDAc9vRvPyA54DvbBX4mCzDolfkwTzzjCbMEY/edit?pli=1&tab=t.0)
          - Referenced prior usability testing [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM.
          - Created [RP011: Participant Tracker - De-Identified] from the templates used in previous rounds of testing. 
