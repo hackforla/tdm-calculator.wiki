@@ -72,10 +72,12 @@ Design Director
 
 Designer
 - Implements stakeholder feedback, if applicable.
+- Adds any annotations to the Figma design that would help the developer with implementation.
 - Creates a Ready for Dev section around the final design in Figma.
 - Updates the [Figma Design System](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=4041-12655&t=54f7L4Eubz7ppygs-1) with changes resulting from the issue's final design, if applicable.
 - Updates the [Style Guide Presentation](https://docs.google.com/presentation/d/1I4q35NL2WW2RpksIyawhHCd8qJnrjme1ZDNIBxu24hQ/edit#slide=id.g2a6d1bfeb46_0_103), if applicable.
-- Creates a [development handoff issue](https://github.com/hackforla/tdm-calculator/issues/new?template=development-handoff-issue.md).
+- Adds a comment to the issue that references the final design and adds any annotations that would help the developer with implementation.
+- Creates a [development handoff issue](https://github.com/hackforla/tdm-calculator/issues/new?template=development-handoff-issue.md) that makes reference to the final issue comment.
 - Moves the issue's Figma page to the Development section.
 - Adds the development issue's number in parentheses at the beginning of the title of the Figma page.
 - Includes the development issue number in the GitHub section of the design issue.
