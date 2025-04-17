@@ -3,7 +3,8 @@
 - It pops up when you visit the site the first time, and can be accessed from the footer.
 
 ### URLS
-- Dev URL: http://tdm-dev.azurewebsites.net/
+- Dev URL: http://tdm-dev.azurewebsites.net/ (shows up when you first visit the site, but not after you dismiss it)
+- Dev URL: https://tdm-dev.azurewebsites.net/checklist
 - Prod URL: https://tdm.ladot.lacity.org/
 - GitHub location: [Code Search Results for repo:hackforla/tdm-calculator checklist ](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+checklist&type=code) - see Technical Details below for more information
 - Figma Design: 
