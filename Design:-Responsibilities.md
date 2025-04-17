@@ -1,14 +1,15 @@
 ### Director
 - Attend [meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
-  - TDM Design Lead (TBD)
+  - TDM Design Lead (Mondays at 5:30 PM)
   - TDM Stakeholder (Tuesdays at 4:00 PM)
   - TDM Design (Wednesdays at 6:00 PM)
   - TDM All (Wednesdays at 7:00 PM)
   - TDM Prep (Thursdays at 1:00 PM)
 - Translate meeting notes into [tasks](https://github.com/hackforla/tdm-calculator/issues/2117)
-- Write [wikis](https://github.com/hackforla/tdm-calculator/wiki)
-- Answer [design lead questions](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22ready%20for%20design%20lead%22%20)
 - [Review designs](https://github.com/hackforla/tdm-calculator/wiki/Team-Schedule:-Design-Reviews)
+- Assign QA issues
+- Answer [questions](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
+- Write [wikis](https://github.com/hackforla/tdm-calculator/wiki)
 
 ### Leads
 - Attend [meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
