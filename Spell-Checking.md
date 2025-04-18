@@ -1,6 +1,6 @@
 Follow these instructions to perform spell checking on the TDM application.
 
-1. From your development environment, open a terminal on the /client directory
+1. From your development environment, open a terminal on the root directory
 1. Run ```npm run spellcheck```
 1. The output will show one line for each candidate misspelling. Look at each line and study the referenced line of code.
   * If it is an actual misspelling, fix the spelling in the code.
