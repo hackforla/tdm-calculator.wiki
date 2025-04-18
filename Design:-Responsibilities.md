@@ -8,6 +8,7 @@
 - Translate meeting notes into [tasks](https://github.com/hackforla/tdm-calculator/issues/2117)
 - [Review designs](https://github.com/hackforla/tdm-calculator/wiki/Team-Schedule:-Design-Reviews)
 - Assign QA issues
+- Track and request updates on design issues
 - Answer [questions](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
 - Write [wikis](https://github.com/hackforla/tdm-calculator/wiki)
 
