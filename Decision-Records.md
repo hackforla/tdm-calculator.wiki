@@ -17,4 +17,5 @@ It is important for our team to keep track of Decisions we have made and the det
     - ✅ [DR Determining who to recruit for the reset button usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-reset-button-usability-testing)
   - [RP005: My Projects Page Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test)
     - ✅ [DR Determining who to recruit for the My Projects Page usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-My-Projects-page-usability-testing)
+* ✅ [Snapshot Submission Email Format & Details](https://github.com/hackforla/tdm-calculator/wiki/Snapshot-Submission-Email-Format-&-Details)
 
