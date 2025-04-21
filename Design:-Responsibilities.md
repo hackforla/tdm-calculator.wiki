@@ -11,6 +11,7 @@
 - Track and request updates on design issues
 - Answer [questions](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
 - Write [wikis](https://github.com/hackforla/tdm-calculator/wiki)
+- Onboarding and offboarding
 
 ### Leads
 - Attend [meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
