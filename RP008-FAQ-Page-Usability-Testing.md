@@ -26,7 +26,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 ## 1 - Prerequisites
 ### i - Test Plan
    - Created test plan for the FAQ page.
-      - [RP008: FAQ Page Research Plan]
+      - [RP008: FAQ Page Research Plan](https://docs.google.com/document/d/1cVCFmFgS3Wa-_f33WOTq2bGNbFZCIaz2izRufS2m21k/edit?tab=t.0)
          - Referenced prior usability testing [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM.
          - Created [RP008: Participant Tracker - De-Identified] from the templates used in previous rounds of testing. 
