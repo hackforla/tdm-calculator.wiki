@@ -24,7 +24,8 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
   * Only one person should be assigned to each issue (exception: multiple people can be assigned to an agenda)
   * Only one issue should be assigned to a person (exception: you can be assigned also to agendas)
   * If there are [questions, see where to ask them](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers). Please do not assign the person you need help from to the issue. This is how Bonnie got assigned to 100 issues. 
-  * Provide weekly updates.  See the []() page for details https://github.com/hackforla/tdm-calculator/wiki/Weekly-Update-on-Issues
+  * Provide weekly updates.  See the [Weekly Update on-Issues](https://github.com/hackforla/tdm-calculator/wiki/Weekly-Update-on-Issues) page for details 
+* Every two weeks we meet with the Stakeholders, and we use the following issue for our notes [Slide Deck for Stakeholders Meeting #888](https://github.com/hackforla/tdm-calculator/issues/888)
 
 
 
