@@ -13,34 +13,54 @@ Usage: Notes on how this label is used at HackForLA.
 
 At HackForLA, we have many roles, such as administrators, user researchers, and more. When looking for an issue to work on, besides looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role that the issue is for. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
 
-[Return to top][#toc]
-
 * **Name**: `role: missing`
 * **Description**: No role has been assigned
+<p>&nbsp;</p>
+
+* **Name**: `role: Dev Lead`
+* **Description**: Tasks only for dev lead
+<p>&nbsp;</p>
+
+* **Name**: `role: UX/UI research`
+* **Description**: Tasks related to UX/UI Research
 <p>&nbsp;</p>
 
 * **Name**: `role: back end/devOps`
 * **Description**: Tasks for back-end developers
 <p>&nbsp;</p>
 
-* **Name**: `role: design`
+* **Name**: `role: UX/UI design`
 * **Description**: Tasks for designers
+<p>&nbsp;</p>
 
 * **Name**: `role: front end`
 * **Description**: Tasks for front end developers
+<p>&nbsp;</p>
 
 * **Name**: `role: devops`
 * **Description**: Tasks related to devops
+<p>&nbsp;</p>
 
 * **Name**: `role: security`
 * **Description**: Tasks related to security
+<p>&nbsp;</p>
 
-* **Name**: `role: product`
+* **Name**: `role: product management`
 * **Description**: Tasks related to Product Management and Project Managers 
+<p>&nbsp;</p>
 
-* **Name**: `role: user research`
-* **Description**: 
-
+* **Name**: `role: UX/UI Research lead`
+* **Description**: Tasks only for UX/UI Research lead
+<p>&nbsp;</p>
 
 * **Name**: `role: database`
 * **Description**: Tasks related to database deveplopment
+<p>&nbsp;</p>
+
+* **Name**: `role: ux content writing`
+* **Description**: Tasks related to UX content writing
+<p>&nbsp;</p>
+
+* **Name**: `role: Org rep`
+* **Description**: 
+<p>&nbsp;</p>
