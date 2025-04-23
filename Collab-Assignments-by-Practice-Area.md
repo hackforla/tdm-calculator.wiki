@@ -1,6 +1,6 @@
-### Assignments for Each Practice Area
+# Assignments for Each Practice Are
 
-#### Design
+## Design
 [Design - Project Board](https://github.com/orgs/hackforla/projects/68/views/4)
 - [ ] [All Design issues that are assigned to people from the TDM Team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Athetanmancan%20OR%20assignee%3Amarlenamellody%20OR%20assignee%3Aancyjoy7%20OR%20assignee%3Agreenishviolet%20OR%20assignee%3Anamigoeku%20OR%20assignee%3Amalubongestab%20OR%20assignee%3ANilakshiS%20OR%20assignee%3Ahnoriega27%20OR%20assignee%3Aangelanewman%20)
    - [ ] [Tristan-TDM Design Lead](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Athetanmancan) - Design co-lead
@@ -27,7 +27,7 @@
    - [ ] **CTJ**
       - [ ] [Lu Feng](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Afenglugithub) - Design Lead
 
-#### **Research**
+## Research
 [Research Project Board](https://github.com/orgs/hackforla/projects/68/views/5)
 - [ ] [All Research issues that are assigned to people from the TDM Team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aabbyrivard%20OR%20assignee%3Amelissaperry09%20OR%20assignee%3AAparna1Gopal%20OR%20assignee%3Amh-faraji)
    - [ ] [Abby Rivard](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aabbyrivard) - Research Co-Lead
@@ -48,7 +48,7 @@
 - [ ] **Internship**
    - [ ] [Yingjie Ou](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Apandanista) - Research Lead
 
-#### Content
+## Content
 [Content - Project Board](https://github.com/orgs/hackforla/projects/68/views/22)
 
  Review CONTENT assignments for each Co-Lab Leads & Team
@@ -56,7 +56,7 @@
    - [ ] [Giselle Dizon](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agiselledizon) Content Lead
    - [ ] [Yasmin Kleinbart](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aykleinbart)
 
-#### Dev  
+## Dev  
 [Dev - Project Board](https://github.com/orgs/hackforla/projects/68/views/2)
 [Dev Front-End Project Board](https://github.com/orgs/hackforla/projects/68/views/20)
 [Dev - Back-End Project Board](https://github.com/orgs/hackforla/projects/68/views/21)
@@ -100,7 +100,7 @@ Review DEV assignments for each Co-Lab Leads & Team
 - [ ] **DevOps**
    - [ ] [Alex English](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aale210) - Tech Lead
 
-#### Product Management
+## Product Management
 [PM Project Board](https://github.com/orgs/hackforla/projects/68/views/6)
 - [ ] [All PM issues that are assigned to people from the TDM Team](https://github.com/hackforla/tdm-calculator/issues/assigned/ExperimentsInHonesty?q=is%3Aissue%20state%3Aopen%20assignee%3AExperimentsInHonesty%20OR%20assignee%3Ajbethrodriguez%20OR%20assignee%3AParisajf%20OR%20assignee%3Aangelaliao1231%20OR%20assignee%3Asenakim18%20OR%20assignee%3AVihardesai20%20OR%20assignee%3ABenbaillou%20OR%20assignee%3Armcrowell%20)
    - [ ] [Bonnie](https://github.com/hackforla/tdm-calculator/issues/assigned/ExperimentsInHonesty)  Project Executive
