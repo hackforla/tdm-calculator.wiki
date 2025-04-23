@@ -154,7 +154,7 @@
    - [ ] [Eileen Burdekin](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aeburdekin) - from EA on load to PD for TDM
 
 ### PD PM
-      - [ ] [Vanessa Aviles](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Avanessaavviles)  PM Lead
+- [ ] [Vanessa Aviles](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Avanessaavviles)  PM Lead
 
 --- 
 
