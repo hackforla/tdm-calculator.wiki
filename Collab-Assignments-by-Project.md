@@ -36,6 +36,18 @@
    - [ ] [Giovani Aguirre](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aits-gio)
    - [ ] [Heejung Hong](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aheejung-hong) - stays on team because she filters people when they onboard, but is not assigned to any issues unless she wants to be.
 
+### Core Team Product Management
+[PM Project Board](https://github.com/orgs/hackforla/projects/68/views/6)
+- [ ] [All PM issues that are assigned to people from the TDM Team](https://github.com/hackforla/tdm-calculator/issues/assigned/ExperimentsInHonesty?q=is%3Aissue%20state%3Aopen%20assignee%3AExperimentsInHonesty%20OR%20assignee%3Ajbethrodriguez%20OR%20assignee%3AParisajf%20OR%20assignee%3Aangelaliao1231%20OR%20assignee%3Asenakim18%20OR%20assignee%3AVihardesai20%20OR%20assignee%3ABenbaillou%20OR%20assignee%3Armcrowell%20)
+   - [ ] [Bonnie](https://github.com/hackforla/tdm-calculator/issues/assigned/ExperimentsInHonesty)  Project Executive
+   - [ ] [Jamie Rodriguez](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ajbethrodriguez) PM Lead
+   - [ ] [Parisa Jannatifard](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AParisajf)
+   - [ ] [Angela Liao](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aangelaliao1231)
+   - [ ] [Sena Kim](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Asenakim18)
+   - [ ] [Vihar Desai](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AVihardesai20)
+   - [ ] [Benjamin baillou](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ABenbaillou)
+   - [ ] [Rose Crowell](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Armcrowell)
+
 ---
 
 ## 311
@@ -59,6 +71,8 @@
    - [ ] [Joe (Yosep) Kim](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aykimdeveloper)
    - [ ] [Kelly Downes](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akdow)
 
+### 311 PM
+      - [ ] [Christopher Cotton](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Acottonchristopher)  PM Lead
 ---
 
 ## HUU
@@ -69,6 +83,20 @@
       - [ ] [Nihan Durmaz](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Anihandurmaz)
       - [ ] [Krista Acas](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akristaacas)
       - [ ] [Jaime Cucalon](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJaimeCucalon)
+
+### HUU Dev
+- [ ] **HUU** [All Dev Issues that are assigned to people from the HUU team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Atylerthome%20OR%20assignee%3Amugdhchauhan%20OR%20assignee%3Ajackberrypassionfruit%20 )
+   - [ ] [Tyler Thome](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Atylerthome) - Tech Lead
+   - [ ] [Mugdh Chauhan](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amugdhchauhan)
+   - [ ] [Jack Pashayan](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ajackberrypassionfruit)
+
+### HUU PM
+   - [ ] **HUU** [All PM Issues that are assigned to people from the HUU team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Alola3736%20OR%20assignee%3Alondondkim%20OR%20assignee%3Apixellady%20OR%20assignee%3Agabcdominic%20OR%20assignee%3Aamitunikorn)
+      - [ ] [Lola Sarumi](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Alola3736)  PM Lead
+      - [ ] [London Doyoung Kim](https://github.com/hackforla/tdm-calculator/issues/created_by/londondkim?q=is%3Aissue%20state%3Aopen%20assignee%3Alondondkim%20)
+      - [ ] [Suyen Stevenson](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Apixellady)
+      - [ ] [Gabriella Dominic](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agabcdominic)
+      - [ ] [Amit Kumar](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aamitunikorn)
 
 ---
 
@@ -87,6 +115,10 @@
    - [ ] [Benny Van](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Abennyv8)
    - [ ] [Ryan Sakuma](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ARSkuma)  Dev Ops
 
+## CTJ PM
+   - [ ] **CTJ** [All PM Issues that are assigned to people from the CTJ team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akcoronel%20OR%20assignee%3AJanis-Mollineau)
+      - [ ] [Karen Coronel](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akcoronel)  PM Lead
+      - [ ] [Janis Mollineau](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJanis-Mollineau)
 ---
 
 ## EA
@@ -109,13 +141,9 @@
    - [ ] [Yingjie Ou](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Apandanista) - Research Lead
 
 
+--- 
 
-
-### HUU Dev
-- [ ] **HUU** [All Dev Issues that are assigned to people from the HUU team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Atylerthome%20OR%20assignee%3Amugdhchauhan%20OR%20assignee%3Ajackberrypassionfruit%20 )
-   - [ ] [Tyler Thome](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Atylerthome) - Tech Lead
-   - [ ] [Mugdh Chauhan](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amugdhchauhan)
-   - [ ] [Jack Pashayan](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ajackberrypassionfruit)
+## People Depot
 
 ### PD Dev
 - [ ] **PD** [All Dev Issues that are assigned to people from the PD team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Afyliu%20OR%20assignee%3Adel9ra%20OR%20assignee%3Admartin4820%20OR%20assignee%3Adrakeredwind01%20OR%20assignee%3Agmgonzal%20OR%20assignee%3Aeburdekin%20)
@@ -125,6 +153,9 @@
    - [ ] [drakeredwind01](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Adrakeredwind01)  Dev Ops
    - [ ] [Gerardo "Max" Gonzalez](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agmgonzal)  Dev Ops
    - [ ] [Eileen Burdekin](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aeburdekin) - from EA on load to PD for TDM
+
+### PD PM
+      - [ ] [Vanessa Aviles](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Avanessaavviles)  PM Lead
 
 --- 
 
@@ -139,35 +170,13 @@
 - [ ] **DevOps**
    - [ ] [Alex English](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aale210) - Tech Lead
 
----
+### VRMS PM
+- [ ] [Jack Haeger](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJackHaeg)  PM Lead
 
-## Product Management
-[PM Project Board](https://github.com/orgs/hackforla/projects/68/views/6)
-- [ ] [All PM issues that are assigned to people from the TDM Team](https://github.com/hackforla/tdm-calculator/issues/assigned/ExperimentsInHonesty?q=is%3Aissue%20state%3Aopen%20assignee%3AExperimentsInHonesty%20OR%20assignee%3Ajbethrodriguez%20OR%20assignee%3AParisajf%20OR%20assignee%3Aangelaliao1231%20OR%20assignee%3Asenakim18%20OR%20assignee%3AVihardesai20%20OR%20assignee%3ABenbaillou%20OR%20assignee%3Armcrowell%20)
-   - [ ] [Bonnie](https://github.com/hackforla/tdm-calculator/issues/assigned/ExperimentsInHonesty)  Project Executive
-   - [ ] [Jamie Rodriguez](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ajbethrodriguez) PM Lead
-   - [ ] [Parisa Jannatifard](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AParisajf)
-   - [ ] [Angela Liao](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aangelaliao1231)
-   - [ ] [Sena Kim](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Asenakim18)
-   - [ ] [Vihar Desai](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AVihardesai20)
-   - [ ] [Benjamin baillou](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ABenbaillou)
-   - [ ] [Rose Crowell](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Armcrowell)
 
- Review PRODUCT MANAGEMENT assignments for each Co-Lab Leads & Team
-   - [ ] **311**
-      - [ ] [Christopher Cotton](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Acottonchristopher)  PM Lead
-   - [ ] **HUU** [All PM Issues that are assigned to people from the HUU team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Alola3736%20OR%20assignee%3Alondondkim%20OR%20assignee%3Apixellady%20OR%20assignee%3Agabcdominic%20OR%20assignee%3Aamitunikorn)
-      - [ ] [Lola Sarumi](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Alola3736)  PM Lead
-      - [ ] [London Doyoung Kim](https://github.com/hackforla/tdm-calculator/issues/created_by/londondkim?q=is%3Aissue%20state%3Aopen%20assignee%3Alondondkim%20)
-      - [ ] [Suyen Stevenson](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Apixellady)
-      - [ ] [Gabriella Dominic](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agabcdominic)
-      - [ ] [Amit Kumar](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aamitunikorn)
-   - [ ] **PD**
-      - [ ] [Vanessa Aviles](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Avanessaavviles)  PM Lead
-   - [ ] **CTJ** [All PM Issues that are assigned to people from the CTJ team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akcoronel%20OR%20assignee%3AJanis-Mollineau)
-      - [ ] [Karen Coronel](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akcoronel)  PM Lead
-      - [ ] [Janis Mollineau](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJanis-Mollineau)
-   - [ ] **VRMS**
-      - [ ] [Jack Haeger](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJackHaeg)  PM Lead
+
+
+
+
   
 
