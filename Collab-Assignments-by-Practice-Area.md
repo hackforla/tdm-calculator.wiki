@@ -102,7 +102,8 @@ Review DEV assignments for each Co-Lab Leads & Team
    - [ ] [Alex English](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aale210) - Tech Lead
 
 ## Product Management
-[PM Project Board](https://github.com/orgs/hackforla/projects/68/views/6)
+- [PM Project Board](https://github.com/orgs/hackforla/projects/68/views/6)
+- [PM - Project Board - Issues with `To Update!`](https://github.com/orgs/hackforla/projects/68/views/6?filterQuery=label%3A%22To+Update+%21%22+label%3A%22role%3A+Product+Management%22%2C%22ready+for+product%22%2C%22role%3A+org+rep%22%2C%22ready+for+prioritization%22)
 - [ ] [All PM issues that are assigned to people from the TDM Team](https://github.com/hackforla/tdm-calculator/issues/assigned/ExperimentsInHonesty?q=is%3Aissue%20state%3Aopen%20assignee%3AExperimentsInHonesty%20OR%20assignee%3Ajbethrodriguez%20OR%20assignee%3AParisajf%20OR%20assignee%3Aangelaliao1231%20OR%20assignee%3Asenakim18%20OR%20assignee%3AVihardesai20%20OR%20assignee%3ABenbaillou%20OR%20assignee%3Armcrowell%20)
    - [ ] [Bonnie](https://github.com/hackforla/tdm-calculator/issues/assigned/ExperimentsInHonesty)  Project Executive
    - [ ] [Jamie Rodriguez](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ajbethrodriguez) PM Lead
