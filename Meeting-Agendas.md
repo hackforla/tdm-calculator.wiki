@@ -1,5 +1,14 @@
 ### Meeting Agendas and where to add issues you need attention on
  
+* Monday
+* Tuesday
+* Wednesday
+* Thursday
+* Friday
+* Saturday
+* Sunday
+
+
 * [TDM: Research Leads] (Tuesday)
    - TDM Research Leads (can edit anything)
    - Collab Research Leads (from other teams), can add new items or FYIs to this agenda
