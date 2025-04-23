@@ -5,14 +5,12 @@
 * [TDM: Research Leads] (Tuesday)
    - TDM Research Leads (can edit anything)
    - Collab Research Leads (from other teams), can add new items or FYIs to this agenda
-* [TDM: Stakeholder Meeting Agenda (Tuesday)](https://github.com/hackforla/tdm-calculator/issues/2278)
-   - TDM Design Leads (can edit anything)
-   - Collab Design Leads (from other teams), can add new items or FYIs to this agenda
-* Stakeholder Meeting (Every other Tuesday)
+* [TDM: Stakeholder Meeting Agenda (Every other Tuesday)](https://github.com/hackforla/tdm-calculator/issues/2278)
   - Stakeholder meeting Agenda is run via a presentation deck
     * GitHub Issue: [Slide Deck for Stakeholders #888](https://github.com/hackforla/tdm-calculator/issues/888)
     * Google Slides Template: [Stakeholder Meeting Agenda/Presentation Deck](https://docs.google.com/presentation/d/1x7F_lQRzupKqsCpdtldayTsYvg-al8pfBK3pKMI1x_M/template/preview)
     * Google Drive Folder: [Release Updates - Shared with Stakeholders](https://drive.google.com/drive/folders/19NUtvSWaPFk_LPB6IbLWnv8zWRVDr3fz) -  Current and Prior Slides
+
 #### Wednesday
 * [TDM: ALL Researchers] (Wednesday)
    - TDM Research Leads (can edit anything)
