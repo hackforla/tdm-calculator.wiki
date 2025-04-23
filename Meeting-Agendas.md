@@ -1,6 +1,8 @@
 ### Meeting Agendas and where to add issues you need attention on
  
 #### Monday
+* [TDM: Designs Leads agenda](https://github.com/hackforla/tdm-calculator/issues/2336) (Monday)
+* [TDM: PM agenda](https://github.com/hackforla/tdm-calculator/issues/2086) (Monday & Wednesday)
 #### Tuesday
 * [TDM: Research Leads] (Tuesday)
    - TDM Research Leads (can edit anything)
@@ -16,15 +18,16 @@
    - TDM Research Leads (can edit anything)
    - Collab Research Leads (from other teams), can add new items or FYIs to this agenda if instructed by TDM Research Leads 
 * [TDM: All agenda](https://github.com/hackforla/tdm-calculator/issues/1311) (Wednesday) - All Team Members
-* [TDM: All Designers meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2088) (Wednesday)
+* [TDM: Design agenda](https://github.com/hackforla/tdm-calculator/issues/2088) (Wednesday)
    - TDM Design Leads (can edit anything)
    - Collab Design Leads (from other teams), can add new items or FYIs to this agenda if instructed by TDM Design Leads 
-* [TDM: PM meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2086) (Wednesday)
+* [TDM: PM agenda](https://github.com/hackforla/tdm-calculator/issues/2086) (Monday & Wednesday)
+* [TDM: Dev Leads agenda] (Wednesday)
 #### Thursday
 * [TDM: Design Lead Meeting Duties (before, after and during) for Stakeholder Prep Meeting](https://github.com/hackforla/tdm-calculator/issues/2277) (Thursday)
    - TDM Design Leads (can edit anything)
    - Collab Design Leads (from other teams), can add new items or FYIs to this agenda
-* [Stakeholder Prep/ PM Meeting ](https://github.com/hackforla/tdm-calculator/issues/975) (Thursday)
+* [Stakeholder Prep/ PM](https://github.com/hackforla/tdm-calculator/issues/975) (Thursday)
 #### Friday
 #### Saturday
 #### Sunday
