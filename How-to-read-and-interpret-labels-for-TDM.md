@@ -64,3 +64,26 @@ At HackForLA, we have many roles, such as administrators, user researchers, and 
 * **Name**: `role: Org rep`
 * **Description**: 
 <p>&nbsp;</p>
+
+## The Level Series
+The Level series represents the overall difficulty of an issue.
+This label mainly addressed by leads only as they know the difficulty of an issue 
+
+* **Name**: `Level: missiing`
+* **Description**: No level has been assigned to the task/issue
+<p>&nbsp;</p>
+
+* **Name**: `level: easy`
+* **Description**: Tasks can be easily done
+<p>&nbsp;</p>
+
+* **Name**: `level: medium`
+* **Description**: Tasks is overall rated medium for difficulty
+<p>&nbsp;</p>
+
+* **Name**: `level: Hard`
+* **Description**: Tasks is overall rated difficult due to its complexity and time commitment 
+<p>&nbsp;</p>
+
+
+
