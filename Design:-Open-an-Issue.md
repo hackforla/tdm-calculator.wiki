@@ -1,8 +1,6 @@
 ### General Guidelines
 Anyone on the design team can [open an issue](https://github.com/hackforla/tdm-calculator/issues/new/choose).
 
-New issues—including design issues, development handoff issues, and bugs—must be added to the Staging Deck.
-
 #### Details Element
 
 Use the Details element in GitHub when uploading images, GIFs, or videos. An example of a Details element is shown below. 
@@ -62,6 +60,7 @@ If you want to upload a video, please [convert it to a GIF](https://github.com/h
 
 ### Sections
 * Keep the title as short as possible. Titles should not be more than twelve words long.
+* All design issues must begin with "Design:". This is to make it easier to see which team is working on the issue at a glance.
 * If one or more issues must be closed before the new issue can be worked on, include a Dependencies section at the top with the required issues listed in an unordered list.
 * In the Overview section, explain what the requested task is in one sentence with the format "Please [create requested solution] so that [user problem can be solved]." For example, "Please design a sort icon so that users will know which column is being sorted."
   * Sometimes a specific solution will not be requested, in which case the format can be expressed as "Please [solve user problem]." For example: "Please design a way for users to know which column is being sorted."
