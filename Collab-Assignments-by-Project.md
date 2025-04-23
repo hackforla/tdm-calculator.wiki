@@ -25,10 +25,10 @@
    - [ ] [Mehdi Faraji](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amh-faraji)
 
 ### Core Team Dev
-[Dev - Project Board](https://github.com/orgs/hackforla/projects/68/views/2)
-[Dev Front-End Project Board](https://github.com/orgs/hackforla/projects/68/views/20)
-[Dev - Back-End Project Board](https://github.com/orgs/hackforla/projects/68/views/21)
-[DevOps Project Board](https://github.com/orgs/hackforla/projects/68/views/19)
+- [Dev - Project Board](https://github.com/orgs/hackforla/projects/68/views/2)
+- [Dev Front-End Project Board](https://github.com/orgs/hackforla/projects/68/views/20)
+- [Dev - Back-End Project Board](https://github.com/orgs/hackforla/projects/68/views/21)
+- [DevOps Project Board](https://github.com/orgs/hackforla/projects/68/views/19)
 - [ ] [All DEV that are assigned to people from TDM Team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aentrotech%20OR%20assignee%3ATony-Villa%20OR%20assignee%3Abilalbg%20OR%20assignee%3Aheejung-hong%20OR%20assignee%3Anpang4%20OR%20assignee%3Aits-gio)
    - [ ] [John](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aentrotech) - Sr. Tech Lead
    - [ ] [Tony Villa](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ATony-Villa) - Front End lead
@@ -77,7 +77,7 @@
    - [ ] **CTJ**
       - [ ] [Lu Feng](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Afenglugithub) - Design Lead
 
-### CTJ Rearch
+### CTJ Research
 - [ ] **CTJ**
    - [ ] [Vivian Xiaotian Li](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Axxl228) - Research Lead
 
@@ -95,6 +95,8 @@
    - [ ] [Rachel Ichniowski](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Araeraeicky) - Acting Research Lead
    - [ ] [Prakriti Dumaru](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3APra-kriti)
    - [ ] [Nikita Adhikari](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ANikitaAdhikari113)
+
+### EA Content
 - [ ] **EA** [All Content Issues that are assigned to people from the EA team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agiselledizon%20OR%20assignee%3Aykleinbart%20)
    - [ ] [Giselle Dizon](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agiselledizon) Content Lead
    - [ ] [Yasmin Kleinbart](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aykleinbart)
