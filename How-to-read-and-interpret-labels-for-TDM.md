@@ -8,3 +8,37 @@ Name: the name of a label
 Description: The official description of the label
 Default: Whether or not the label is pre-made by GitHub
 Usage: Notes on how this label is used at HackForLA.
+
+## The `Role` Series
+
+At HackForLA, we have many roles, such as administrators, user researchers, and more. When looking for an issue to work on, besides looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role that the issue is for. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
+
+[Return to top][#toc]
+
+* **Name**: `role: missing`
+* **Description**: No role has been assigned
+
+* **Name**: `role: back end/devOps`
+* **Description**: Tasks for back-end developers
+
+* **Name**: `role: design`
+* **Description**: Tasks for designers
+
+* **Name**: `role: front end`
+* **Description**: Tasks for front end developers
+
+* **Name**: `role: devops`
+* **Description**: Tasks related to devops
+
+* **Name**: `role: security`
+* **Description**: Tasks related to security
+
+* **Name**: `role: product`
+* **Description**: Tasks related to Product Management and Project Managers 
+
+* **Name**: `role: user research`
+* **Description**: 
+
+
+* **Name**: `role: database`
+* **Description**: Tasks related to database deveplopment
