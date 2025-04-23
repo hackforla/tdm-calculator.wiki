@@ -15,7 +15,7 @@
 * [TDM: ALL Researchers] (Wednesday)
    - TDM Research Leads (can edit anything)
    - Collab Research Leads (from other teams), can add new items or FYIs to this agenda if instructed by TDM Research Leads 
-* [TDM Weekly Team Meeting](https://github.com/hackforla/tdm-calculator/issues/1311) (Wednesday)
+* [TDM: All agenda](https://github.com/hackforla/tdm-calculator/issues/1311) (Wednesday) - All Team Members
 * [TDM: All Designers meeting agenda](https://github.com/hackforla/tdm-calculator/issues/2088) (Wednesday)
    - TDM Design Leads (can edit anything)
    - Collab Design Leads (from other teams), can add new items or FYIs to this agenda if instructed by TDM Design Leads 
