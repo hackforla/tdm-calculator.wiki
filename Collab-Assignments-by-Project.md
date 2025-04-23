@@ -72,7 +72,7 @@
    - [ ] [Kelly Downes](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akdow)
 
 ### 311 PM
-      - [ ] [Christopher Cotton](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Acottonchristopher)  PM Lead
+- [ ] [Christopher Cotton](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Acottonchristopher)  PM Lead
 ---
 
 ## HUU
