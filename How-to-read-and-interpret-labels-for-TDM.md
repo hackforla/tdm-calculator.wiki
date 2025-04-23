@@ -17,9 +17,11 @@ At HackForLA, we have many roles, such as administrators, user researchers, and 
 
 * **Name**: `role: missing`
 * **Description**: No role has been assigned
+<p>&nbsp;</p>
 
 * **Name**: `role: back end/devOps`
 * **Description**: Tasks for back-end developers
+<p>&nbsp;</p>
 
 * **Name**: `role: design`
 * **Description**: Tasks for designers
