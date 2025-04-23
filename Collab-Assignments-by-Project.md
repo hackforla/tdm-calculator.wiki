@@ -1,4 +1,4 @@
-# Assignments for Each Practice Area
+# Assignments for Each Project
 
 ## Core Team
 ### Core team Design
