@@ -40,7 +40,6 @@
 - [ ] **CTJ**
    - [ ] [Vivian Xiaotian Li](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Axxl228) - Research Lead
 - [ ] **311** [All TDM Research Issues that are assigned to people from the 311 team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aaudreenbean%20OR%20assignee%3Ajberzowska%20)
-   - [ ] [Justyna Berzowska](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ajberzowska) - Research Lead
    - [ ] [Audreen Fune](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aaudreenbean)
 - [ ] **EA** [All Research Issues that are assigned to people from the EA team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Araeraeicky%20OR%20assignee%3APra-kriti%20OR%20assignee%3ANikitaAdhikari113%20)
    - [ ] [Rachel Ichniowski](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Araeraeicky) - Acting Research Lead
@@ -74,7 +73,6 @@ Review DEV assignments for each Co-Lab Leads & Team
    - [ ] [Ryan Chase](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aryanfchase) - Tech Lead
    - [ ] [Danielle Andrews](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ADrAcula27)
    - [ ] [Dorian Deptuch](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ADorianDeptuch)
-   - [ ] [Efren Marin](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aefrenmarin45)
    - [ ] [Joe (Yosep) Kim](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aykimdeveloper)
    - [ ] [Kelly Downes](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akdow)
 - [ ] **HUU** [All Dev Issues that are assigned to people from the HUU team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Atylerthome%20OR%20assignee%3Amugdhchauhan%20OR%20assignee%3Ajackberrypassionfruit%20 )
