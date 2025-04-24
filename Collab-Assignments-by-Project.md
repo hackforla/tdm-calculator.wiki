@@ -59,7 +59,6 @@
 
 ### 311 Research
 - [ ] **311** [All TDM Research Issues that are assigned to people from the 311 team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aaudreenbean%20OR%20assignee%3Ajberzowska%20)
-   - [ ] [Justyna Berzowska](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ajberzowska) - Research Lead
    - [ ] [Audreen Fune](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aaudreenbean)
 
 ### 311 Dev
@@ -67,7 +66,6 @@
    - [ ] [Ryan Chase](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aryanfchase) - Tech Lead
    - [ ] [Danielle Andrews](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ADrAcula27)
    - [ ] [Dorian Deptuch](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ADorianDeptuch)
-   - [ ] [Efren Marin](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aefrenmarin45)
    - [ ] [Joe (Yosep) Kim](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aykimdeveloper)
    - [ ] [Kelly Downes](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akdow)
 
