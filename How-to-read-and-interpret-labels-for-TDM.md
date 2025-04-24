@@ -69,10 +69,6 @@ At HackForLA, we have many roles, such as administrators, user researchers, and 
 The Level series represents the overall difficulty of an issue.
 This label mainly addressed by leads only as they know the difficulty of an issue
 
-<details>
-<summary>Click to open</summary>
-<br> 
-
 * **Name**: `Level: missiing`
 * **Description**: No level has been assigned to the task/issue
 <p>&nbsp;</p>
@@ -165,11 +161,25 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), go han
 * **Description**: Related to Marking and communication Materials
 <p>&nbsp;</p>
 
-* **Name**: `Feature: Security testing`
-* **Description**: stuff related to security testing
+* **Name**: `Feature: Team Instructions`
+* **Description**: Issue which involves any team instructions
 <p>&nbsp;</p>
 
 <br>
 </details>
 
+## `P-Feature` Series
 
+The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, each label of the `P-Feature` series involves either a page on our website, or a reusable component.
+
+## Dependency
+
+A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is CSS work (the dependency) that needs to resolve before work can start. For more about dependencies, take a look at [our wiki on issues and issue creation][#howtocreateissues].
+
+[Return to top][#toc]
+
+* **Name**: `Dependency`
+* **Description**: An issue is blocking the completion or starting of another issue
+* **Default**: no
+* **Usage**: A label that is placed on any issue with a dependency, meaning another issue needs to be resolved before work can begin.
+<p>&nbsp;</p>
