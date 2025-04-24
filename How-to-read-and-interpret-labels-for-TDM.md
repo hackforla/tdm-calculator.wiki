@@ -13,6 +13,9 @@ Usage: Notes on how this label is used at HackForLA.
 
 At HackForLA, we have many roles, such as administrators, user researchers, and more. When looking for an issue to work on, besides looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role that the issue is for. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
 
+<summary>Click to open</summary>
+<br>
+
 * **Name**: `role: missing`
 * **Description**: No role has been assigned
 <p>&nbsp;</p>
