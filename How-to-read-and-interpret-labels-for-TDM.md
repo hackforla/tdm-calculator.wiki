@@ -176,10 +176,17 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 
 A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is CSS work (the dependency) that needs to resolve before work can start. For more about dependencies, take a look at [our wiki on issues and issue creation][#howtocreateissues].
 
-[Return to top][#toc]
-
 * **Name**: `Dependency`
-* **Description**: An issue is blocking the completion or starting of another issue
+* **Description**: An issue is blocking the completion or starting of another issue, meaning another issue needs to be resolved before work can begin.
+
+## `Ready for Prioritization`
+
+The `Ready for Prioritization` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from [our wiki on issue creation][#howtocreateissues]. This gist of this label is that it is added to issues on the ["New Issue Approval" column][#issueapprovalcolumn] to signal to the product team that the issue has been created and edited by the other teams. Only team leads should ever put on this label as they are responsible for editing issues.
+
+* **Name**: `Ready for Prioritization`
+* **Description**: 
 * **Default**: no
-* **Usage**: A label that is placed on any issue with a dependency, meaning another issue needs to be resolved before work can begin.
+* **Usage**: Only to be used by a lead on issues in the Issue approval column. It is only used to indicate that an issue is fully-formed according to the standards of the team lead.
 <p>&nbsp;</p>
+
+[Return to top][#toc]
