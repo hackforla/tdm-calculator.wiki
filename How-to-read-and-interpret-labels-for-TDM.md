@@ -13,9 +13,6 @@ Usage: Notes on how this label is used at HackForLA.
 
 At HackForLA, we have many roles, such as administrators, user researchers, and more. When looking for an issue to work on, besides looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role that the issue is for. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
 
-<summary>Click to open</summary>
-<br>
-
 * **Name**: `role: missing`
 * **Description**: No role has been assigned
 <p>&nbsp;</p>
@@ -96,76 +93,80 @@ This label mainly addressed by leads only as they know the difficulty of an issu
 
 The `Feature` series and the `P-feature` series (see [below][#pfeature]), go hand in hand with one another. These labels indicates, broadly, what the issue involves. For example, an issue marked with `Feature: Accessibility` means that the issue relates to the accessibility of our website or our repository. The main difference between `Feature` and `P-feature` is that the `P-feature` series are reserved for the pages of our website that the issue concerns, while `Feature` involves activity outside of our website's pages. Normally, a new developer does not need to know about these labels at all. However, continuing members are expected to create issues, and these labels are required when creating a new issue. For more information on issue creation, visit [this page][#howtocreateissues].
 
-[Return to top][#toc]
-
-<details>
-<summary>Click to open</summary>
-<br>
-
-* **Name**: `Feature: Accessibility`
-* **Description**: Issues that would broaden website accessibility
-* **Default**: no
-* **Usage**: This label is used for anything accessibility related, such as performing an audit of alt text throughout the website.
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Administrative`
-* **Description**: Administrative chores etc.
-* **Default**: no
-* **Usage**: A label that goes hand in hand with the `role: administrator` label. This means the issue involves altering something only accessible to admins, such as our repository settings.
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Analytics`
-* **Description**: google analytics
-* **Default**: no
-* **Usage**: For issues that involves Google analytics or something similar. Usually involves something data intensive.
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Board/GitHub Maintenance`
-* **Description**: Project board maintenance that we have to do repeatedly
-* **Default**: no
-* **Usage**: For issues involving organizing our GitHub repository, such as our [project board] [#projectboard]
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Infrastructure`
-* **Description**: For changes on site technical architecture
-* **Default**: no
-* **Usage**: For issues involving changing our site [architecture][#hflasitearchitecture].
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Onboarding/Contributing.md`
-* **Description**: 
-* **Default**: no
-* **Usage**: For issues involving our [CONTRIBUTING.md][#contributingmd]
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Refactor CSS`
-* **Description**: Page is working fine - CSS needs changes to become consistent with other pages
-* **Default**: no
-* **Usage**: For issues involving refactoring our CSS code.
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Refactor GHA`
-* **Description**: Refactoring GitHub actions to fit latest architectural norms
-* **Default**: no
-* **Usage**: For issues involving refactoring our [GitHub actions][#hflagha].
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Refactor HTML`
-* **Description**: 
-* **Default**: no
-* **Usage**: For issues involving refactoring our HTML.
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Refactor JS / Liquid`
-* **Description**: Page is working fine - JS / Liquid needs changes to become consistent with other pages
-* **Default**: no
-* **Usage**: For issues involving refactoring our JS code or liquid syntax.
+* **Name**: `Feature: API`
+* **Description**: Feature related to API
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Wiki`
-* **Description**: 
-* **Default**: no
-* **Usage**: For issues involving our wiki. If you are reading this, you are at our wiki!
+* **Description**: For issues involving our wiki. If you are reading this, you are at our wiki!
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Demo`
+* **Description**: Issue and tasks which are related to Demo.
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Agenda`
+* **Description**: When the feature is related to Agenda or want to include the particular feature in agenda
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Devops`
+* **Description**: Feature related to devops work
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Spelling`
+* **Description**: Issue and tasks related to spelling mistake and changes
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Analytics`
+* **Description**: For issues that involves analytics or something similar. Usually involves something data intensive
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Exemption`
+* **Description**: Issue and tasks which are exemption 
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Recruiting`
+* **Description**: whenever TDM is recruiting for a role
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Style Guide`
+* **Description**: Issue and tasks which are related to style guide
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Transcript`
+* **Description**: For issues involving Transcript
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Code Clean Up`
+* **Description**: For issues involving Code clean up only
+<p>&nbsp;</p>
+
+* **Name**: `Feature: User testing`
+* **Description**: Issue and tasks which are related to User testing
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Accessibility `
+* **Description**: Related to Accessibility of the TDM Project
+<p>&nbsp;</p>
+
+* **Name**: `Feature: issue template`
+* **Description**: Tasks related to issue template only
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Testing Error`
+* **Description**: when we are testing an error of a particular issue
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Security testing`
+* **Description**: stuff related to security testing
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Marcomm Materials`
+* **Description**: Related to Marking and communication Materials
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Security testing`
+* **Description**: stuff related to security testing
 <p>&nbsp;</p>
 
 <br>
