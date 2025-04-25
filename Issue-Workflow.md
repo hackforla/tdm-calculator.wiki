@@ -89,6 +89,8 @@ GitHub
 - Automatically moves the design issue to the On Dev column on the project board.
 
 PM
+- Reviews the issue in the On Dev column, updates the slide if necessary
+- moves the slide to the Release Deck and updates the issue with the new link
 - Moves the design issue from On Dev to Done on the GitHub project board.
 - Moves the development issue from the New Issue Approval column to the Prioritized Backlog column on the GitHub project board.
 
