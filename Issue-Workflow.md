@@ -12,7 +12,7 @@ PM
 - Prioritizes the issue.*
 
 Designer
-- Selects an issue based on priority.
+- Selects an issue based on complexity and then by priority
 - Assigns themselves to the issue.
 - Moves the issue from the Prioritized Backlog column to In Progress column.
 - In Figma, moves a blank page to the Design section.
