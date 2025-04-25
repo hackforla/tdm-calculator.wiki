@@ -59,6 +59,7 @@ Design Director
   - Removes the "deck: stakeholder presentation" label.
   - Adds the "deck: staging" label.
   - Moves the deck slide back to the staging deck.
+  - Updates the link in the issue to the staging deck to new slide link (when you copy it, it gets a new URL)
   - Moves the issue from Visual Review back to In Progress on the GitHub board.
   - Asks the designer to implement the feedback given during the following week(s) and then present their updated design at the next Design Meeting.
 - If the issue is approved:
