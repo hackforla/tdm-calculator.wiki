@@ -8,6 +8,12 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
 ### Recurring Issues
 -  Weekly Label Check: 
 
+### Prioritization Framework
+How to prioritize the backlog:
+1. **Time-Sensitive** first (ordered by milestone)
+2. Remaining issues are prioritized by the **MoSCoW method** (Must, Should, Could), by milestone.
+3. If issues have the same MoSCoW category and milestone, prioritize based on their **assigned priority**.
+
 ### Meeting Agendas
 - TDM: PM meeting agenda (Wednesday) [#2086](https://github.com/hackforla/tdm-calculator/issues/2086)
 - TDM: Design Lead meeting agenda (Wednesday) [#2088](https://github.com/hackforla/tdm-calculator/issues/2088)
