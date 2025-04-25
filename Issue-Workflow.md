@@ -98,7 +98,7 @@ Developer
 - Assigns themselves to the development issue.
 - Moves the development issue from the Prioritized Backlog column to the In Progress column on the GitHub project board.
 - Uses the associated Figma page's Ready for Dev section as a visual reference.
-- If a PR (Peer Review task) is created for the development issue, moves the issue to the Technical Review column.
+- If a PR (Pull Request) is created for the development issue, moves the issue to the Technical Review column.
 - If the development issue instead gets closed manually and does not have a PR, moves the issue to the On Dev column.
 
 Slack
@@ -110,7 +110,7 @@ Design Director
 Designer
 - Tests the TDM Dev site to ensure that the design has been correctly implemented.
 - Enters any uncovered bugs as separate issues.
-- Once testing is completed, leaves a comment on the handoff issue and the peer review issue with the following information:
+- Once testing is completed, leaves a comment on the handoff issue and the PR issue with the following information:
   - Tags the development lead.
   - Includes a list of entered bugs.
   - States that the review has been finished.
