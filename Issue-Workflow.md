@@ -68,6 +68,7 @@ Design Director
     - Tags the designer/assignee.
     - Alerts the designer that the issue's design has been approved. 
     - Adds stakeholder feedback, if any.
+    - moved issue back to in progress column.
     - Asks the designer to complete their action items before closing the issue.
 
 Designer
