@@ -46,12 +46,14 @@ Design Director
   - If the issue is not approved, follows the same steps as when the issue is not approved at the Design Meeting.
   - If the issue is approved:
     - Updates the associated slide on the Staging Deck with design mockup(s).
+    - Add the waiting for stakeholder label if It's not already added
     - Adds a comment on the slide that the issue is ready for PM review and adding to the stakeholder release deck
 - Presents the issue's design at the next Stakeholder Meeting.
 - If stakeholders need time to generate input, feedback, or make a decision:
   - Makes a note of what is needed from stakeholders on the slide.
   - Ensures that the slide is copied over to the next Stakeholder Deck.
   - Moves the issue to the Questions/Clarifications column on the GitHub board.
+  - Add the waiting for stakeholder label if It's not already added
 - If the issue is not approved:
   - Removes the "Waiting on Stakeholder" label from the GitHub issue.
   - Removes the "deck: stakeholder presentation" label.
