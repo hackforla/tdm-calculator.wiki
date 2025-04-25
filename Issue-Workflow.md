@@ -6,10 +6,10 @@ Design Lead
 - [Creates a new issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue).
 
 PM
-- Creates a slide for the issue on the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg) and updates the spreadsheet [TDM: Staging: Issues Check](https://docs.google.com/spreadsheets/d/1R_f0nVDKrX73JrJeKzc_GHJuftNNRU6PHDHnMZXjDdU/edit?gid=487934054#gid=487934054).*
-- Removes the “deck: add to staging” label.*
-- Adds the “deck: staging” or “deck: not for stakeholders” label as appropriate.*
-- Prioritizes the issue.*
+- Creates a slide for the issue on the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg) and updates the spreadsheet [TDM: Staging: Issues Check](https://docs.google.com/spreadsheets/d/1R_f0nVDKrX73JrJeKzc_GHJuftNNRU6PHDHnMZXjDdU/edit?gid=487934054#gid=487934054).
+- Removes the “deck: add to staging” label.
+- Adds the “deck: staging” or “deck: not for stakeholders” label as appropriate.
+- Prioritizes the issue.
 
 Designer
 - Selects an issue based on complexity and then by priority.
