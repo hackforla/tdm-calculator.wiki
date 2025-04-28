@@ -10,6 +10,7 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 * Read the TDM Background [Introduction to the Project](https://github.com/hackforla/tdm-calculator/wiki/Introduction-to-the-Project)
 
 ### Extra reading if you want it
+* Check out our Design assets on our [Figma wiki](https://github.com/hackforla/tdm-calculator/wiki/Figma) page, it's set to anyone can view 
 * Review the [Product One Sheet](https://www.hackforla.org/assets/pdfs/TDM-Calculator-Product-One-Sheet.pdf) to get a sense of the business cases and functionality.  It has not been updated since 2021-02-25.  
    * Team should update it, by making a copy of this [OLD Product One Sheet 2021-02-25](https://docs.google.com/document/d/1r7nEv7YIFd7yEuFIKb1HJEjDoV7SNhtwtORaG_bfOyk)
 
