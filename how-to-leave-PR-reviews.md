@@ -1,4 +1,6 @@
-# how to contribute to TDM Calculator
+# How to leave PR reviews
+ 
+
 1. ## go to [hackforla](https://github.com/hackforla)/[tdm-calculator](https://github.com/hackforla/tdm-calculator)/[Pull requests](https://github.com/hackforla/tdm-calculator/pulls)
 
 ![image](https://github.com/user-attachments/assets/93d855d3-b023-4b3b-9233-582ef7efdc76)
