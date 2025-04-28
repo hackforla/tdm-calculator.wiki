@@ -15,6 +15,7 @@ Designer
 - Selects an issue based on complexity and then by priority.
 - Assigns themselves to the issue.
 - Moves the issue from the Prioritized Backlog column to In Progress column.
+- If you have any questions, read [Where to Direct Questions and Answers](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
 - In Figma, moves a blank page to the Design section.
 - Changes the Figma page's title to have the format "#Issue Number | Title | Assignee Name".
 - Copies contents from the Figma Template page to the issue's Figma page.
