@@ -22,7 +22,7 @@
 - [Admin-facing screens](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=3331-11986&t=SRURnw5UFALwTU4c-1)
 
 ### Google Slides
-- [Presentation](https://docs.google.com/presentation/d/1I4q35NL2WW2RpksIyawhHCd8qJnrjme1ZDNIBxu24hQ/edit)
+- [[Presentation](https://github.com/hackforla/tdm-calculator/wiki/Figma)](https://docs.google.com/presentation/d/1I4q35NL2WW2RpksIyawhHCd8qJnrjme1ZDNIBxu24hQ/edit)
 
 ### Issue Label
 - [label:"feature: style guide" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen%20is%3Aissue%20label%3A%22feature%3A%20style%20guide%22)
