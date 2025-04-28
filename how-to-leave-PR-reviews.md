@@ -40,9 +40,3 @@ I'll do both for this tutorial
 10. ## after we expand them we can also unresolve a conversation.
 
 ![image](https://github.com/user-attachments/assets/788b1066-ad99-4c70-b8da-42e40d0bffd2)
-
-## I hope this helps!
-
-Always thinking,
-
-drakeredwind01
