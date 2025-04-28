@@ -8,10 +8,8 @@
    - [ ] [Marlena-TDM Design Lead](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amarlenamellody) - Design co-lead
    - [ ] [Ancy Joy](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aancyjoy7) 
    - [ ] [Grace Roh](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agreenishviolet)
-   - [ ] [Nami Goeku](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Anamigoeku)
    - [ ] [Malu Bongestab](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amalubongestab)
    - [ ] [Nilakshi Sahai](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ANilakshiS)
-   - [ ] [Hansel Noriega](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ahnoriega27)
    - [ ] [Angela Newman](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aangelanewman)
 ### Core Team Content
 [Content - Project Board](https://github.com/orgs/hackforla/projects/68/views/22)
