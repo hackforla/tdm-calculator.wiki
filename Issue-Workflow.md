@@ -5,13 +5,13 @@ Wiki in progress.
 #### Design Lead - Issue Creation
 - [Creates a new issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue).
 
-PM
+#### PM - Issue Prioritization (and Slide making)
 - Creates a slide for the issue on the [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg) and updates the spreadsheet [TDM: Staging: Issues Check](https://docs.google.com/spreadsheets/d/1R_f0nVDKrX73JrJeKzc_GHJuftNNRU6PHDHnMZXjDdU/edit?gid=487934054#gid=487934054).
 - Removes the “deck: add to staging” label.
 - Adds the “deck: staging” or “deck: not for stakeholders” label as appropriate.
 - Prioritizes the issue.
 
-Designer
+#### Designer - Assignment and Work
 - Selects an issue based on complexity and then by priority.
 - Assigns themselves to the issue.
 - Moves the issue from the Prioritized Backlog column to In Progress column.
@@ -27,7 +27,7 @@ Designer
   - Adds their team's [ready for design lead label](https://github.com/hackforla/tdm-calculator/wiki/Ready-for-Labels).
   - Moves the issue in GitHub from the In Progress column to the Visual Review column.
 
-Design Lead
+#### Design Lead - Review
 - Leaves feedback on the design in the form of a comment in the issue, with the designer tagged.
 - Removes their team's ready for design lead label.
   - If the issue is not approved:
@@ -35,7 +35,7 @@ Design Lead
   - If the issue is approved:
     - Adds the "ready for design lead - Tristan" label.
 
-Design Director
+#### Design Director - Feedback  & Stakeholder Presentation
 - At the Design Meeting:
   - Gives feedback on the issue.
   - If the issue is not approved:
@@ -72,7 +72,7 @@ Design Director
     - moved issue back to in progress column.
     - Asks the designer to complete their action items before closing the issue.
 
-Designer
+#### Designer - Handoff to Dev
 - Implements stakeholder feedback, if applicable.
 - Adds any annotations to the Figma design that would help the developer with implementation.
 - Creates a Ready for Dev section around the final design in Figma that uses a Ready for Dev status label.
@@ -86,10 +86,10 @@ Designer
 - Reassigns any previous assignees to the GitHub issue.
 - Closes the issue.
 
-GitHub
+#### GitHub
 - Automatically moves the design issue to the On Dev column on the project board.
 
-PM
+#### PM - Slide & GitHub Maintenance
 - Reviews the issue in the On Dev column, updates the slide if necessary
 - moves the slide to the Release Deck and updates the issue with the new link
 - Moves the design issue from On Dev to Done on the GitHub project board.
@@ -102,13 +102,13 @@ PM
 - If a PR (Pull Request) is created for the development issue, moves the issue to the Technical Review column.
 - If the development issue instead gets closed manually and does not have a PR, moves the issue to the On Dev column.
 
-Slack
+#### Slack
 - A GitHub bot notifies the Design team that the development issue has been implemented on the TDM Dev site.
 
-Design Director
+#### Design Director - Assigns Post Development Reviewer
 - Assigns the design assignee as a reviewer of the peer review issue.
 
-Designer
+#### Designer - Post Development Review (QA)
 - Tests the TDM Dev site to ensure that the design has been correctly implemented.
 - Enters any uncovered bugs as separate issues.
 - Once testing is completed, leaves a comment on the handoff issue and the PR issue with the following information:
@@ -117,5 +117,5 @@ Designer
   - States that the review has been finished.
 - Moves the associated Figma page from the Development section to the Completed section.
 
-Development Lead
+#### Development Lead - GitHub Maintenance
 - Once a build with the associated development issue gets released to the production site, moves the issue to the Released column.
