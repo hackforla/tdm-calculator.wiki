@@ -2,7 +2,7 @@ Wiki in progress.
 
 [Figma: Designer and Developer Workflows](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18525-25) (In Progress)
 
-Design Lead
+#### Design Lead - Issue Creation
 - [Creates a new issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue).
 
 PM
@@ -95,7 +95,7 @@ PM
 - Moves the design issue from On Dev to Done on the GitHub project board.
 - Moves the development issue from the New Issue Approval column to the Prioritized Backlog column on the GitHub project board.
 
-Developer
+#### Developer
 - Assigns themselves to the development issue.
 - Moves the development issue from the Prioritized Backlog column to the In Progress column on the GitHub project board.
 - Uses the associated Figma page's Ready for Dev section as a visual reference.
