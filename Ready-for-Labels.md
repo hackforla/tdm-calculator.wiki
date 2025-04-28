@@ -30,6 +30,7 @@ Each of these labels is related to getting the attention of the Practice Area Le
 - [ready for DEV Lead-VRMS](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+DEV+Lead-VRMS%22)
 - [ready for UXR lead-311](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+UXR+lead-311%22)
 - [ready for UXR lead-CTJ](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+UXR+lead-CTJ%22)
-- [ready for UXR lead-Internship](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+UXR+lead-Internship%22)- - [ready for Design lead-311](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+Design+lead-311%22)
+- [ready for UXR lead-Internship](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+UXR+lead-Internship%22)
+- [ready for Design lead-311](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+Design+lead-311%22)
 - [ready for Design lead-CTJ](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+Design+lead-CTJ%22)
 - [ready for Design lead-HUU](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+Design+lead-HUU%22)
