@@ -95,7 +95,7 @@ PM
 - Moves the design issue from On Dev to Done on the GitHub project board.
 - Moves the development issue from the New Issue Approval column to the Prioritized Backlog column on the GitHub project board.
 
-#### Developer
+#### Developer - Assignment and Work
 - Assigns themselves to the development issue.
 - Moves the development issue from the Prioritized Backlog column to the In Progress column on the GitHub project board.
 - Uses the associated Figma page's Ready for Dev section as a visual reference.
