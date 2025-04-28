@@ -21,5 +21,8 @@
 * [Navigation]
 * [Credits]
 
+### Functions
+* [Snapshots](https://github.com/hackforla/tdm-calculator/wiki/Snapshots)
+
 ### Style Guide for components on pages
 - [Figma wiki page, Style Guide section](https://github.com/hackforla/tdm-calculator/wiki/Figma#style-guide)
