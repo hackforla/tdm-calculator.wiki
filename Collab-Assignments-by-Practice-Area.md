@@ -122,7 +122,6 @@ Review DEV assignments for each Co-Lab Leads & Team
       - [ ] [Vanessa Aviles](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Avanessaavviles)  PM Lead
    - [ ] **CTJ** [All PM Issues that are assigned to people from the CTJ team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akcoronel%20OR%20assignee%3AJanis-Mollineau)
       - [ ] [Karen Coronel](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akcoronel)  PM Lead
-      - [ ] [Janis Mollineau](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJanis-Mollineau)
    - [ ] **VRMS**
       - [ ] [Jack Haeger](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJackHaeg)  PM Lead
   
