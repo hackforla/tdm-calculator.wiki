@@ -172,12 +172,120 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), go han
 
 The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, each label of the `P-Feature` series involves either a page on our website, or a reusable component.
 
+* **Name**: `P-Feature: header`
+* **Description**: components that make up the top header on all TDM calculator pages 
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: footer`
+* **Description**: components that make up the bottom footer on all TDM calculator pages 
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: Side Bar`
+* **Description**: components that make up the side bar .
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: Meta data`
+* **Description**: includes open graph tags, page titles and other head element
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: about`
+* **Description**: about page for TDM calculator
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: check list `
+* **Description**: check list of TDM calculator
+<p>&nbsp;</p>
+
+* **Name**: `p-eature: FAQ screen`
+* **Description**: FAQ related to TDM Calculator 
+<p>&nbsp;</p>
+
+* **Name**: `P-Feature: DRO lookup`
+* **Description**: components related to DRO lookup 
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: My account`
+* **Description**: Users can edit and manage their own account information
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: Navigation`
+* **Description**: nav elements like buttons, menu items, icons etc
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: Admin Guide`
+* **Description**: Admin guide for TDM Calculator
+<p>&nbsp;</p>
+
+* **Name**: `P-feature: Snapshot`
+* **Description**: snapshot
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: Feedback Page`
+* **Description**: Feedback page for TDM calculator
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: Bonus Packages`
+* **Description**: users are informed about the bonus packages they are eligible for
+<p>&nbsp;</p>
+
+* **Name**: `p-eature: privacy policy`
+* **Description**: All users privacy related issues
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: Strategy Cost`
+* **Description**: if users wants to know what the average costs are
+<p>&nbsp;</p>
+
+* **Name**: `p-eature: My project pages`
+* **Description**: my project page related to TDM calculator
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: Registration page`
+* **Description**:Registration page
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: Manage Submissions`
+* **Description**: Manage Submissions for TSM Calculator
+<p>&nbsp;</p>
+
+<br>
+</details>
+
 ## Dependency
 
 A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is CSS work (the dependency) that needs to resolve before work can start. For more about dependencies, take a look at [our wiki on issues and issue creation][#howtocreateissues].
 
 * **Name**: `Dependency`
 * **Description**: An issue is blocking the completion or starting of another issue, meaning another issue needs to be resolved before work can begin.
+
+## `priority` Series
+
+The `priority` series, these labels indicates, broadly, what are the priorities for these issues. For example, an issue marked with `Feature: Must have` means that the issue is must have priority. 
+
+* **Name**: `priority: Missing`
+* **Description**: priority is missing for this issues. 
+<p>&nbsp;</p>
+
+* **Name**: `priority: Must Have`
+* **Description**: this issue is must have for TDM calculator 
+<p>&nbsp;</p>
+
+* **Name**: `priority: Should Have`
+* **Description**: this issue is should have for TDM calculator
+<p>&nbsp;</p>
+
+* **Name**: `priority: could have`
+* **Description**: this issue is could have for TDM calculator
+<p>&nbsp;</p>
+
+* **Name**: `priority:won't have this time`
+* **Description**: this issue is for won't have this time for TDM calculator
+<p>&nbsp;</p>
+
+* **Name**: `priority: won't fox`
+* **Description**: this will not worked on
+<p>&nbsp;</p>
+
 
 ## `Ready for Prioritization`
 
@@ -189,4 +297,66 @@ The `Ready for Prioritization` label is a label chiefly used to mark that an iss
 * **Usage**: Only to be used by a lead on issues in the Issue approval column. It is only used to indicate that an issue is fully-formed according to the standards of the team lead.
 <p>&nbsp;</p>
 
-[Return to top][#toc]
+## `size` Series
+
+The `size` series, these labels indicates, what are the size for these issues in terms of hours. For example, an issue marked with `size: 1 pt` means that the issue is can be done with in 6-8 hours. 
+
+* **Name**: `size : Missing`
+* **Description**: size is missing for this issues. 
+<p>&nbsp;</p>
+
+* **Name**: `size: 0.25 pt`
+* **Description**: can be done in 1.5 hours or less
+<p>&nbsp;</p>
+
+* **Name**: `size: 0.5 pt`
+* **Description**: can be done in 2-3 hours or less
+<p>&nbsp;</p>
+
+* **Name**: `size: 1 pt`
+* **Description**: can be done in 4-6 hours
+<p>&nbsp;</p>
+
+* **Name**: `size: 2 pt`
+* **Description**: can be done in 7-12 hours
+<p>&nbsp;</p>
+
+* **Name**: `size: 3 pt`
+* **Description**: can be done in 13-18 hours
+<p>&nbsp;</p>
+
+* **Name**: `size: 5 pt`
+* **Description**: can be done in 19-30 hours
+<p>&nbsp;</p>
+
+* **Name**: `size: 8 pt`
+* **Description**: can be done in 31-48 hours
+<p>&nbsp;</p>
+
+* **Name**: `size: 13+pt`
+* **Description**: must be broken down in smaller issues
+<p>&nbsp;</p>
+
+## `deck` Series
+
+The `deck` series, these labels indicates, where/at what stage does these issues belongs to in deck. For example, an issue marked with `deck: staging` means that the issue is added to the staging deck
+
+* **Name**: `deck : Missing`
+* **Description**: deck is missing for this issues. 
+<p>&nbsp;</p>
+
+* **Name**: `deck: staging`
+* **Description**: the issue is added to the staging deck
+<p>&nbsp;</p>
+
+* **Name**: `deck: add to staging`
+* **Description**: this issue needs to be added to the staging
+<p>&nbsp;</p>
+
+* **Name**: `deck: stakeholder presentation `
+* **Description**: stakeholder slide deck
+<p>&nbsp;</p>
+
+* **Name**: `deck: staging not for stakeholders`
+* **Description**: staging not for stakeholders
+<p>&nbsp;</p>
