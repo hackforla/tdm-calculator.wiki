@@ -63,13 +63,8 @@
 - [ ] **311** [All Dev Issues that are assigned to people from the 311 team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aryanfchase%20OR%20assignee%3ADrAcula27%20OR%20assignee%3ADorianDeptuch%20OR%20assignee%3Aefrenmarin45%20OR%20assignee%3Aykimdeveloper%20OR%20assignee%3Akdowl)
    - [ ] [Ryan Chase](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aryanfchase) - Tech Lead
    - [ ] [Danielle Andrews](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ADrAcula27)
-   - [ ] [Dorian Deptuch](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ADorianDeptuch)
-   - [ ] [Joe (Yosep) Kim](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aykimdeveloper)
-   - [ ] [Kelly Downes](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akdow)
-
 ### 311 PM
 - [ ] [Christopher Cotton](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Acottonchristopher)  PM Lead
-
 
 
 ## CTJ
@@ -90,7 +85,7 @@
 ## CTJ PM
    - [ ] **CTJ** [All PM Issues that are assigned to people from the CTJ team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akcoronel%20OR%20assignee%3AJanis-Mollineau)
       - [ ] [Karen Coronel](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akcoronel)  PM Lead
-      - [ ] [Janis Mollineau](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJanis-Mollineau)
+    
 
 
 ## EA
@@ -113,7 +108,6 @@
       - [ ] [Michael Gruen](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amichaelsgruen) Design Lead
       - [ ] [Julia Echevarria](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ajulia-ex)
       - [ ] [Nihan Durmaz](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Anihandurmaz)
-      - [ ] [Krista Acas](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akristaacas)
       - [ ] [Jaime Cucalon](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJaimeCucalon)
 
 ### HUU Dev
