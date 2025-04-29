@@ -4,6 +4,13 @@
 * Make sure the associated Figma page can be understood by a design lead.
 
 - [ ]  Create a description card that includes the issue number (linked), issue name, an overview of the issue, and the date started.
+(To link the issue, highlight the text of the number and then paste the link to the issue.)
+<details open>
+<summary>Linking an Issue</summary>
+
+![ezgif-4e979e2e3fa15b](https://github.com/user-attachments/assets/24d4db14-5276-4d96-a48d-55c7fae976b4)
+
+</details>
 <details open>
 <summary>Description</summary>
 
