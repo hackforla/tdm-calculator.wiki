@@ -1,4 +1,7 @@
 # Snapshots
+Users convert projects to snapshots in order to share them with other calculator users and to submit them to LADOT for review.
+
+When Snapshots are submitted to LADOT there will be a fee for the review.
 
 ### Areas where snapshots are managed by general users
 - My Projects page
