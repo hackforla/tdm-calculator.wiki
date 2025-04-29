@@ -20,6 +20,12 @@ What is the MoSCoW method?
 * **Could-Have:** Nice-to-have features that can be added later without affecting the core functionality. Value-add or experimental features that enrich the product but won’t block launch
 * **Won’t-Have:** Clearly out-of-scope items for this release; parked for future roadmap cycles pending user feedback, policy shifts, or data maturity.
 
+### Icebox Management Process
+1. Define Dependencies: For each icebox issue, record a clear dependency (link to a related issue or criteria for removal).
+2. Weekly Review: Every week, review dependencies—if satisfied (e.g., linked issue closed), remove the issue from the icebox.
+3. Transition to Approval: Move dependency-free items to “New Issue Approval”; ensure drafts are finalized and fully written items remain relevant.
+
+
 ### Meeting Agendas
 - TDM: PM meeting agenda (Wednesday) [#2086](https://github.com/hackforla/tdm-calculator/issues/2086)
 - TDM: Design Lead meeting agenda (Wednesday) [#2088](https://github.com/hackforla/tdm-calculator/issues/2088)
