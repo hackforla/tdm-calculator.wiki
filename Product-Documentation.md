@@ -14,6 +14,9 @@
 * [[Security]]
    * Archive Projects
    * Archive Accounts
+* [Submit Snapshot will be changed to Submissions]
+* [Submissions (will be changed to Manage Submissions)]
+* [Manage Submissions]
 * [[FAQ]]
 * [[Feedback]]
 * [[Terms and Conditions]]
