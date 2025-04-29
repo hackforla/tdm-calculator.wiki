@@ -21,7 +21,6 @@
       - [ ] [Michael Gruen](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amichaelsgruen) Design Lead
       - [ ] [Julia Echevarria](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ajulia-ex)
       - [ ] [Nihan Durmaz](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Anihandurmaz)
-      - [ ] [Krista Acas](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Akristaacas)
       - [ ] [Jaime Cucalon](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJaimeCucalon)
    - [ ] **CTJ**
       - [ ] [Lu Feng](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Afenglugithub) - Design Lead
