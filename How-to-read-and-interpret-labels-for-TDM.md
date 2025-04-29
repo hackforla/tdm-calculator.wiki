@@ -337,6 +337,38 @@ The `size` series, these labels indicates, what are the size for these issues in
 * **Description**: must be broken down in smaller issues
 <p>&nbsp;</p>
 
+## `milestone` Series
+
+The `milestone` series, these labels indicates what is the milestone for this issues. For example, an issue marked with `Milestone: Post Launch` means that this issue can be done after post launch
+
+* **Name**: `milestone : launch`
+* **Description**: issue needs to be done before launch 
+<p>&nbsp;</p>
+
+* **Name**: `milestone: post launch`
+* **Description**: issue can to be done after launch 
+<p>&nbsp;</p>
+
+* **Name**: `milestone: post launch clean up`
+* **Description**: this issue is for post launch clean up
+<p>&nbsp;</p>
+
+* **Name**: `milestone: handover `
+* **Description**: this issue is for handover
+<p>&nbsp;</p>
+
+* **Name**: `milestone: security `
+* **Description**: security related
+<p>&nbsp;</p>
+
+* **Name**: `milestone: compliance `
+* **Description**: compliance related
+<p>&nbsp;</p>
+
+* **Name**: `milestone: project management `
+* **Description**: project management related
+<p>&nbsp;</p>
+
 ## `deck` Series
 
 The `deck` series, these labels indicates, where/at what stage does these issues belongs to in deck. For example, an issue marked with `deck: staging` means that the issue is added to the staging deck
@@ -360,3 +392,4 @@ The `deck` series, these labels indicates, where/at what stage does these issues
 * **Name**: `deck: staging not for stakeholders`
 * **Description**: staging not for stakeholders
 <p>&nbsp;</p>
+
