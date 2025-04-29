@@ -248,13 +248,13 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 
 <br>
 </details>
+
 ## Dependency
 
 A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is CSS work (the dependency) that needs to resolve before work can start. For more about dependencies, take a look at [our wiki on issues and issue creation][#howtocreateissues].
 
 * **Name**: `Dependency`
 * **Description**: An issue is blocking the completion or starting of another issue, meaning another issue needs to be resolved before work can begin.
-
 
 ## `priority` Series
 
