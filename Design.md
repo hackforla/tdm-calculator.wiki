@@ -27,6 +27,7 @@ Welcome Designer!
 - [Design: Open an Issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue)
 - [Design: Presentations](https://github.com/hackforla/tdm-calculator/wiki/Design:-Presentations)
 - [Issue Workflow](https://github.com/hackforla/tdm-calculator/wiki/Issue-Workflow)
+- [Design: Submissions](https://github.com/hackforla/tdm-calculator/wiki/Design:-Submissions)
 
 ### Accessibility standards
 
