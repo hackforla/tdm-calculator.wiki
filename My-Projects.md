@@ -5,11 +5,29 @@
 - User can customize projects on single page based on items per page selection at the bottom which has different selections i.e. 10,25,50,100 and All.
 
 ### Features
-- Printing of projects
+#### Data Exports
+- Printing of projects to PDF
 - Exporting of projects to a .CSV
+
+#### Other
 - Duplication of projects
-- Create Snapshot (to freeze a project)
-- Share Snapshots (
+- Convert to Snapshot (to freeze a project, you convert it to a snapshot)
+- Rename Snapshot
+- Delete projects
+- Restore Projects
+
+#### Collaboration
+- Share Snapshots (share with 3rd parties who will need to become users in order to see)
+- Submit Snapshot (to LADOT)
+
+#### Narrowing your results
+- Hiding Projects
+- Search Projects
+- Sort Projects
+- Filter projects
+  - Reset Filters/Sort
+- Pagination and Items per page
+- View Deleted Projects (in design/dev)
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/projects
