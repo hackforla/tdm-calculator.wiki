@@ -14,10 +14,11 @@ How to prioritize the backlog:
 2. Remaining issues are prioritized by the **MoSCoW method** (Must, Should, Could), by milestone.
 3. If issues have the same MoSCoW category and milestone, prioritize based on their **assigned priority**.
 
-Must-Have: Non-negotiable core functionality and compliance requirements without which the MVP cannot launch.
-Should-Have: Important but not critical for the MVP. These are high-impact enhancements that boost usability or operational efficiency once the core is stable.
-Could-Have: Nice-to-have features that can be added later without affecting the core functionality. Value-add or experimental features that enrich the product but won’t block launch
-Won’t-Have: Clearly out-of-scope items for this release; parked for future roadmap cycles pending user feedback, policy shifts, or data maturity.
+What is the MoSCoW method?
+* **Must-Have:** Non-negotiable core functionality and compliance requirements without which the MVP cannot launch.
+* **Should-Have:** Important but not critical for the MVP. These are high-impact enhancements that boost usability or operational efficiency once the core is stable.
+* **Could-Have:** Nice-to-have features that can be added later without affecting the core functionality. Value-add or experimental features that enrich the product but won’t block launch
+* **Won’t-Have: **Clearly out-of-scope items for this release; parked for future roadmap cycles pending user feedback, policy shifts, or data maturity.
 
 ### Meeting Agendas
 - TDM: PM meeting agenda (Wednesday) [#2086](https://github.com/hackforla/tdm-calculator/issues/2086)
