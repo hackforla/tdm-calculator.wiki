@@ -7,6 +7,7 @@
   * [[Registration and Login]]
   * [[Update Account]]
   * [[Forgot Password]]
+  * [[Create Account]]
 * [[My Projects]]
 * [[Create Projects]]
 * [[About]]
