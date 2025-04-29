@@ -1,8 +1,15 @@
-### My Projects Form
-- User will find all of there saved projects under My Projects tab.
-- They have an ability to select one project and can export as CSV, print or create a Duplicate of the project to edit it. If you are admin, then user will be able to see all the projects created by you as well as other users but will not have permission to disable the visibility or delete the projects create by others users. If you are security user or user, you will have access to view your projects but not other user projects.
-- Users have ability to search and filter by project type, status, visibility, project name, address, author, alternative number, created on date and modified on date parameters.
+### My Projects 
+- User will find all of their saved projects under My Projects tab.
+- They have an ability to select one project and can export as CSV, print or create a Duplicate of the project to edit it. If you are admin, then user will be able to see all the projects created by you as well as other users but will not have permission to disable the visibility or delete the projects create by others users. If you are Security user or user, you will have access to view your projects but not other user projects.
+- Users have the ability to search and filter by project type, status, visibility, project name, address, author, alternative number, created on date and modified on date parameters.
 - User can customize projects on single page based on items per page selection at the bottom which has different selections i.e. 10,25,50,100 and All.
+
+### Features
+- Printing of projects
+- Exporting of projects to a .CSV
+- Duplication of projects
+- Create Snapshot (to freeze a project)
+- Share Snapshots (
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/projects
