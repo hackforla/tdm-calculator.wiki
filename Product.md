@@ -9,7 +9,7 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
 -  Weekly Label Check: 
 
 ### Backlog Prioritization
-Backlog prioritization is a structured process of ranking features, bug fixes, enhancements, and tasks based on strategic alignment, user impact, urgency, and technical complexity. The goal is to ensure teams focus on the highest-impact work. Product Managers lead and own this process. 
+Backlog prioritization is a structured process of ranking features, bug fixes, enhancements, and tasks based on strategic alignment, user impact, urgency, and technical complexity. The goal is to ensure teams focus on the highest-impact work. **Product Managers lead and own this process**. 
 
 How to prioritize the backlog:
 1. **Time-Sensitive** first (ordered by milestone)
