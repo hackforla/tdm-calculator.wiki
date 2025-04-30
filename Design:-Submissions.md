@@ -72,4 +72,5 @@
 **Resources:**
 
 [New Issues Template on Figma](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=21617-765&t=qhCcbz936TwiYye0-1)
+<br>
 [Example on Figma](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=21625-763&t=9ZhPxlIfG7A4D1fP-1)
