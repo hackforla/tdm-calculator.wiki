@@ -1,9 +1,13 @@
-**Instructions:**
+**Details:**
 
 * When submitting a review, leave an update in the issue in accordance with the established format.
 * Make sure the associated Figma page can be understood by a design lead.
 
-- [ ]  Create a description card that includes the issue number (linked), issue name, an overview of the issue, and the date started.
+<br>
+
+**Instructions:**
+
+1. Create a description card that includes the issue number (linked), issue name, an overview of the issue, and the date started.
 (To link the issue, highlight the text of the number and then paste the link to the issue.)
 <details open>
 <summary>Linking an Issue</summary>
@@ -18,12 +22,12 @@
 
 </details>
 
-- [ ] Document design decisions:
-1. Problem
-2. Options considered 
+2. Document design decisions:
+- Problem
+- Options considered 
    - List approaches/solutions
    - Pros/Cons
-3. Why this option? Explain reasoning (e.g. technical constraints, feedback, time, etc) 
+- Why this option? Explain reasoning (e.g. technical constraints, feedback, time, etc) 
 
 <details open>
 <summary>Design Decisions</summary>
@@ -32,8 +36,8 @@
 
 </details>
 
-- [ ] Highlight latest designs in a  container. 
-- [ ] Once issue is APPROVED, add “Ready for dev” label.
+3. Highlight latest designs in a  container. 
+4. Once issue is APPROVED, add “Ready for dev” label.
 
 <Details open>
 <summary>Latest Designs</summary>
@@ -42,7 +46,7 @@
 
 </details>
 
-- [ ] Organize references, research, and components used when working on an issue into separate sections.
+5. Organize references, research, and components used when working on an issue into separate sections.
 
 
 <Details open>
@@ -52,7 +56,7 @@
 
 </details>
 
-- [ ] Organize previous iterations in a section chronologically
+6. Organize previous iterations in a section chronologically
  - Include dates in ISO format ( YYYY/MM/DD )
 <Details open>
 <summary>Previous Iterations</summary>
@@ -61,7 +65,7 @@
 
 </details>
 
-* Move the issue to the appropriate GitHub board column.
+7. Move the issue to the appropriate GitHub board column.
 
 <br>
 
