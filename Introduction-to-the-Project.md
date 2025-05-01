@@ -31,6 +31,8 @@ The LA TDM Calculator is a web app, created in conjunction with the L.A. Departm
 
 #### [Postmortem 2/4/2020 (after Dept of Planning Intro)](https://docs.google.com/document/d/1rulcUvqcRuuVAAenlVgscfJhA3UAzN0YHb15xon9LTU/edit?usp=sharing)
 
+#### Original TDM tool from San Francisco, that the city's request was modeled on [San Francisco’s SF's TDM Tool](http://www.sftdmtool.org/)
+
 ## General TDM Information
 
 #### [Wikipedia - Transportation Demand Management](https://en.wikipedia.org/wiki/Transportation_demand_management)
