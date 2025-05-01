@@ -14,7 +14,7 @@ Backlog prioritization is a structured process of ranking features, bug fixes, e
 How to prioritize the backlog:
 1. **Time-Sensitive** first (ordered by milestone)
 2. Remaining issues are prioritized by the **MoSCoW method** (Must, Should, Could), by milestone.
-3. If issues have the same MoSCoW category and milestone, prioritize based on their **assigned priority**.
+3. If issues have the same MoSCoW category and milestone, prioritize based on their **relative importance**.
 
 What is the MoSCoW method?
 * **Must-Have:** Non-negotiable core functionality and compliance requirements without which the MVP cannot launch.
