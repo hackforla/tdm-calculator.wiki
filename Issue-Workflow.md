@@ -1,6 +1,6 @@
 Wiki in progress.
 
-[Figma: Designer and Developer Workflows](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18525-25) (In Progress)
+[Figma: Designer and Developer Workflows](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=22008-6420&t=dkdkKJIrSQDepUDc-0) (In Progress)
 
 #### Design Lead - Issue Creation
 - [Creates a new issue](https://github.com/hackforla/tdm-calculator/wiki/Design:-Open-an-Issue).
