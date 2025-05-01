@@ -72,3 +72,8 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - Date: TBD
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP012 Test the Functionality of the Sidebar](RP012-Test-the-Functionality-of-the-Sidebar)
+
+### RP013: FAQ Supporting My Projects - General Comprehension Usability Testing 
+- Date: TBD
+- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- Details: [RP013 FAQ Supporting My Projects - General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
