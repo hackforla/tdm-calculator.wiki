@@ -4,6 +4,7 @@ Welcome to the Hack for LA TDM Calculator team! This guide will help get you up 
 
 # Let's get you started!
 ### General
+* People have to [onboard to Hack for LA through the 2x Monthly meetings we have](https://www.meetup.com/hackforla/), prior to joining this project
 * Make sure that you can make the Meeting Times
   * See all Meeting Times for TDM in your time zone (there are some new meetings that are not showing up here 2025-03-25) here: https://www.hackforla.org/projects/tdm-calculator
   * WIKI page with list of meetings including **Collab** (updated 2025-03-25): https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings
