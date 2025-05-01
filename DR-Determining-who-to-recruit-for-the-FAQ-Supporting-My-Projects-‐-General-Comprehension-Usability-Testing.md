@@ -1,7 +1,7 @@
 This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
 
 #### Issue 
-Issue #2444
+Issue [#2444]()https://github.com/hackforla/tdm-calculator/issues/2444
 
 #### Problem Statement
 Determining who to recruit for the FAQ Supporting My Projects - General Comprehension Usability Testing. 
