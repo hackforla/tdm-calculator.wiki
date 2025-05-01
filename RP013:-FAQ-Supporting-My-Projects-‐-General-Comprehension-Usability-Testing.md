@@ -21,7 +21,7 @@
 ## Current Status
 - Team is working to complete the setup 
 ## All Issues
-- Label: [Research: RP009](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Research%3A%20RP009%22)
+- Label: [Research: RP013](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Research%3A%20RP009%22)
 
 ## Outstanding task items
 - ~Research Structure Set-up~
@@ -36,7 +36,7 @@
 ## Assets
 ### Google Drive folders
 - Type folder: [Unregistered Users](https://drive.google.com/drive/folders/1CPY3Dtcqcy4OvWzREmIcQ0eblGueD5Yi)
-- RP Folder: [RP009](https://drive.google.com/drive/folders/1QagwoJZt8sk3Qw6T-oMqTHgQaZRsvQie)
+- RP Folder: [RP013](https://drive.google.com/drive/folders/1QagwoJZt8sk3Qw6T-oMqTHgQaZRsvQie)
 
 ### Research Plan (including Audience Identification documentation)
 
