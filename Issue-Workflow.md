@@ -105,8 +105,13 @@ Wiki in progress.
 #### Slack
 - A GitHub bot notifies the Design team that the development issue has been implemented on the TDM Dev site.
 
-#### Design Director - Assigns Post Development Reviewer
-- Assigns the design assignee as a reviewer of the peer review issue.
+#### Design Lead
+1. Go through the Slack posts, find the issues without a label emoji 🏷️ 
+   - add the label `QA: review needed by: design` to the issue if there is a design issue associated with the dev issue
+   - add the label  `QA: review needed by: product` to the issue if there is no design issue associated
+   - add the emoji 🏷️ to the slack post
+2. The Design agenda will have a link to all the issues that have the label `QA: review needed by: design` and will be assigned at the design meeting, ideally, to the person who did the design.
+3. The Product agenda will have a link to all the issue that have the label `QA: review needed by: product` and will be assigned at the design meeting, ideally, to the person who found the problem.
 
 #### Designer - Post Development Review (QA)
 - Tests the TDM Dev site to ensure that the design has been correctly implemented.
