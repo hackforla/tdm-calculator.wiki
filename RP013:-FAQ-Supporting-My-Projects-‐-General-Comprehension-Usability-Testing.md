@@ -21,7 +21,7 @@
 ## Current Status
 - Team is working to complete the setup 
 ## All Issues
-- Label: [Research: RP013](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Research%3A%20RP009%22)
+- Label: [Research: RP013](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Research%3A%20RP013%22%20)
 
 ## Outstanding task items
 - ~Research Structure Set-up~
