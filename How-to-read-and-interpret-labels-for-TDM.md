@@ -67,8 +67,12 @@ For TDM, we have many roles, such as dev, PM, user researchers, and more. When l
 The Level series represents the overall difficulty of an issue.
 This label mainly addressed by leads only as they know the difficulty of an issue
 
-* **Name**: `Level: missiing`
+* **Name**: `Level: missing`
 * **Description**: No level has been assigned to the task/issue
+<p>&nbsp;</p>
+
+* **Name**: `good first issue`
+* **Description**: Tasks can be done by new volunteers
 <p>&nbsp;</p>
 
 * **Name**: `level: easy`
