@@ -1,1 +1,1 @@
-# How to offboard departing team members
+## How to offboard departing team members
