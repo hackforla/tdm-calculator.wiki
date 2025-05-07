@@ -4,8 +4,6 @@
 - [Design - Project Board](https://github.com/orgs/hackforla/projects/68/views/4)
 - [Design - Project Board - Issues with `To Update!`](https://github.com/orgs/hackforla/projects/68/views/4?filterQuery=label%3A%22To+Update+%21%22+label%3A%22role%3A+ui%2Fux+design%22%2C%22role%3A+ui%2Fux+design+lead%22%2C%22ready+for+design+lead+-+any%22%2C%22role%3A+ux+content+writing%22%2C%22ready+for+design+lead+-+Tristan%22%2C%22ready+for+design+lead+-+Marlena%22)
 - [ ] [All Design issues that are assigned to people from the TDM Team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Athetanmancan%20OR%20assignee%3Amarlenamellody%20OR%20assignee%3Aancyjoy7%20OR%20assignee%3Agreenishviolet%20OR%20assignee%3Anamigoeku%20OR%20assignee%3Amalubongestab%20OR%20assignee%3ANilakshiS%20OR%20assignee%3Ahnoriega27%20OR%20assignee%3Aangelanewman%20)
-   - [ ] [Tristan-TDM Design Lead](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Athetanmancan) - Design co-lead
-   - [ ] [Marlena-TDM Design Lead](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amarlenamellody) - Design co-lead
    - [ ] [Ancy Joy](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aancyjoy7) 
    - [ ] [Grace Roh](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agreenishviolet)
    - [ ] [Malu Bongestab](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amalubongestab)
@@ -14,7 +12,6 @@
 
  Review DESIGN assignments for each Co-Lab Leads & Team
    - [ ] **311** [All Design Issues that are assigned to people from the 311 team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJoy-Truex%20OR%20assignee%3Agillianterzis%20OR%20assignee%3Ajberzowska%20OR%20assignee%3Apogwon%20)
-      - [ ] [Joy Truex](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJoy-Truex) - Design Lead
       - [ ] [Gillian Terzis](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Agillianterzis)
       - [ ] [Peter Gwon](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Apogwon)
    - [ ] **Home Unite Us** [All Design Issues that are assigned to people from the HUU team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amichaelsgruen%20OR%20assignee%3Ajulia-ex%20OR%20assignee%3Anihandurmaz%20OR%20assignee%3Akristaacas%20OR%20assignee%3AJaimeCucalon%20)
