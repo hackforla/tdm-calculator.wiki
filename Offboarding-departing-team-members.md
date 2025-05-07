@@ -6,7 +6,7 @@
   - Their expected final day of involvement.
   - If they are available for any knowledge transfer or documentation wrap-up.
 
-Step 2: Remove Access and Permissions
+### Step 2: Remove Access and Permissions
 1Password
 Post in #admin Slack channel:
 
@@ -59,7 +59,7 @@ Locate their email in the list and click the dropdown next to it
 
 Select “Remove” or “Remove from this file”
 
-Step 3: Update Documentation
+### Step 3: Update Documentation
 Team Roster
 In the TDM-Calculator Team Roster sheet, update their row:
 
@@ -78,7 +78,7 @@ Check for PRs in progress; close or reassign as needed.
 
 Mention their departure in issue comments for context.
 
-Step 4: Knowledge Transfer (Optional but Encouraged)
+### Step 4: Knowledge Transfer (Optional but Encouraged)
 Ask the team member if they can:
 
 Write a short handoff note or checklist for their current responsibilities
@@ -87,7 +87,7 @@ Update documentation in the TDM Wiki or relevant project files
 
 Spend a few minutes in a final meeting or Slack thread to hand off tasks
 
-Step 5: Final Communication
+### Step 5: Final Communication
 Send a direct message:
 
 Thank them again for their time and contributions
