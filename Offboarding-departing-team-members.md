@@ -43,14 +43,14 @@
 - Select “Remove” or “Remove from this file”
 
 ### Step 3: Update Documentation
-Team Roster
+#### Team Roster
 - In the TDM-Calculator Team Roster sheet, update their row:
   - Change Status to Inactive
   - Clear or note the date of departure
   - Remove any Dashboard “L” or “M” status if necessary
   - Update notes if they transitioned knowledge to someone else
 
-Assigned Issues
+#### Assigned Issues
 - Reassign any GitHub issues they were working on.
 - Check for PRs in progress; close or reassign as needed.
 - Mention their departure in issue comments for context.
