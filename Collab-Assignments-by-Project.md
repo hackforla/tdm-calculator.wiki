@@ -140,8 +140,7 @@
 - [ ] **VRMS** [All Dev Issues that are assigned to people from the VRMS team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Atrillium%20OR%20assignee%3Ajng34%20OR%20assignee%3Avorleakyek%20OR%20assignee%3Aangela-lee1%20OR%20assignee%3Abconti123)
    - [ ] [Trillium Smith](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Atrillium) - Tech Lead
    
-### VRMS PM
-- [ ] [Jack Haeger](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3AJackHaeg)  PM Lead
+
 
 
 
