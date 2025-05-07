@@ -62,12 +62,6 @@
 ### 311 PM
    - [ ] [Christopher Cotton](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Acottonchristopher)  PM Lead
 
-
-## CTJ
-### CTJ Design
-   - [ ] **CTJ**
-      - [ ] [Lu Feng](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Afenglugithub) - Design Lead
-
 ### CTJ Research
 - [ ] **CTJ**
    - [ ] [Vivian Xiaotian Li](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Axxl228) - Research Lead
