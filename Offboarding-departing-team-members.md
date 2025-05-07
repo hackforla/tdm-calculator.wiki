@@ -45,10 +45,10 @@
 ### Step 3: Update Documentation
 Team Roster
 - In the TDM-Calculator Team Roster sheet, update their row:
-- Change Status to Inactive
-- Clear or note the date of departure
-- Remove any Dashboard “L” or “M” status if necessary
-- Update notes if they transitioned knowledge to someone else
+  - Change Status to Inactive
+  - Clear or note the date of departure
+  - Remove any Dashboard “L” or “M” status if necessary
+  - Update notes if they transitioned knowledge to someone else
 
 Assigned Issues
 - Reassign any GitHub issues they were working on.
@@ -56,13 +56,13 @@ Assigned Issues
 - Mention their departure in issue comments for context.
 
 ### Step 4: Knowledge Transfer (Optional but Encouraged)
-Ask the team member if they can:
-- Write a short handoff note or checklist for their current responsibilities
-- Update documentation in the TDM Wiki or relevant project files
-- Spend a few minutes in a final meeting or Slack thread to hand off tasks
+- Ask the team member if they can:
+  - Write a short handoff note or checklist for their current responsibilities
+  - Update documentation in the TDM Wiki or relevant project files
+  - Spend a few minutes in a final meeting or Slack thread to hand off tasks
 
 ### Step 5: Final Communication
-Send a direct message:
-- Thank them again for their time and contributions
-- Let them know they're welcome to return anytime or stay in touch via Hack for LA
-- Ask them to let you know if they’d like to remove themselves from future email communications or channels
+- Send a direct message:
+  - Thank them again for their time and contributions
+  - Let them know they're welcome to return anytime or stay in touch via Hack for LA
+  - Ask them to let you know if they’d like to remove themselves from future email communications or channels
