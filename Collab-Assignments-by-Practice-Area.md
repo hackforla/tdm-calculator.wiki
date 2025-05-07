@@ -68,8 +68,7 @@
 Review DEV assignments for each Co-Lab Leads & Team
 - [ ] **311** [All Dev Issues that are assigned to people from the 311 team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aryanfchase%20OR%20assignee%3ADrAcula27%20OR%20assignee%3ADorianDeptuch%20OR%20assignee%3Aefrenmarin45%20OR%20assignee%3Aykimdeveloper%20OR%20assignee%3Akdowl)
    - [ ] [Ryan Chase](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Aryanfchase) - Tech Lead
-   - [ ] [Danielle Andrews](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3ADrAcula27)
-- [ ] **HUU** [All Dev Issues that are assigned to people from the HUU team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Atylerthome%20OR%20assignee%3Amugdhchauhan%20OR%20assignee%3Ajackberrypassionfruit%20 )
+  - [ ] **HUU** [All Dev Issues that are assigned to people from the HUU team](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Atylerthome%20OR%20assignee%3Amugdhchauhan%20OR%20assignee%3Ajackberrypassionfruit%20 )
    - [ ] [Tyler Thome](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Atylerthome) - Tech Lead
    - [ ] [Mugdh Chauhan](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Amugdhchauhan)
    - [ ] [Jack Pashayan](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Ajackberrypassionfruit)
