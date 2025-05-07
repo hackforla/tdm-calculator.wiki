@@ -1,13 +1,13 @@
 ## How to offboard departing team members
 
 ### Step 1: Acknowledge Departure
-#### When a team member notifies you of their departure (via Slack or otherwise), thank them publicly in the #tdm-calculator channel for their contributions, so the rest of the team is informed and can also say goodbye.
+* When a team member notifies you of their departure (via Slack or otherwise), thank them publicly in the #tdm-calculator channel for their contributions, so the rest of the team is informed and can also say goodbye.
 
-Direct message them to confirm:
+* Direct message them to confirm:
 
-Their expected final day of involvement.
+> Their expected final day of involvement.
 
-If they are available for any knowledge transfer or documentation wrap-up.
+> If they are available for any knowledge transfer or documentation wrap-up.
 
 Step 2: Remove Access and Permissions
 1Password
