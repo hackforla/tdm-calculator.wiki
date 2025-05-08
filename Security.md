@@ -20,9 +20,6 @@
 <img width="955" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/655341e5-929f-4284-83d3-9ab887b416e5">
 
 ### Technical Details
-[Add details that any developer would need to know.  e.g., what end points does it use, how does it interact with scripts, etc.]
-# Security Details Concerning Endpoints for this Project
-
 ### Endpoints with Authentication Requirements
 
 * `GET /api/accounts` (requires `isSecurityAdmin` role)
