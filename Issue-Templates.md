@@ -1,11 +1,26 @@
 ## Issue Template Management
-This wiki explains how to introduce new issue templates and propose changes to existing ones in our repository.
+This wiki explains how and why to create an issue template and how to propose changes to existing ones in our repository. 
 
-## Introducing a New Issue Template
-### 1. Open a New Issue
-Begin by opening an issue and selecting the template that corresponds to the department responsible for handling your request. Clearly outline the problem addressed by the selected template, and propose its structure and content.
+## Why
+- Creating a structured issue ensures that all documentation follows a consistent workflow with proper approvals and tracking. This process maintains quality control and keeps stakeholders informed about content changes.
+## How to Create a New Issue Template
+### 1. Title your issue clearly
+- “Subject: [NAME OF ITEM]"
 
-### 2. Submit a Pull Request
+### 2. Create the overview section
+- Create statement that includes “[Replace with NAME OF ITEM]" 
+### 3. Create the details section
+- Create the placeholders in the draft question and answer sections
+- “[Replace with PROPOSED QUESTION]”
+- "[Replace with PROPOSED ANSWER OR OTHER DETAILS THAT WILL HELP WRITE DRAFT]"
+### 4. Include all action items from the template without modification
+- Create checkboxes for all action items
+### 5. Add all relevant resources
+- Ensure GitHub links are correct
+- Verify Google Drive folder paths
+- Update staging and release deck references with correct issue numbers and dates
+
+### 6. Submit a Pull Request
 Submit a pull request (PR) that adds the new template file.
 
 - Reference the associated issue number in your PR description.
