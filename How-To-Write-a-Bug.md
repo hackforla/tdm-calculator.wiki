@@ -16,7 +16,11 @@ This will take you to a preformatted template to fill out.
 ### c. Actual Result
 - Describe what currently happens when the bug occurs.
 - Use screenshots if helpful and include them.
-<img width="740" alt="Screenshot 2025-05-09 at 2 48 12 PM" src="https://github.com/user-attachments/assets/f33e6038-ed8b-48ff-a9ed-bfe4ccf89989" />
+   <details><summary>Example: Screenshot</summary>
+
+   <img width="740" alt="Screenshot 2025-05-09 at 2 48 12 PM" src="https://github.com/user-attachments/assets/f33e6038-ed8b-48ff-a9ed-bfe4ccf89989" />
+   </details> 
+
 
 ### d. Expected Result
 - State what should have happened instead of the bug.
