@@ -115,7 +115,7 @@ Wiki in progress.
 
 #### Designer - Post Development Review (QA)
 - Tests the TDM Dev site to ensure that the design has been correctly implemented.
-- Enters any uncovered bugs as separate issues.
+- Enters any uncovered bugs as separate issues.  See [How to Write a Bug Issue](https://github.com/hackforla/tdm-calculator/wiki/How-To-Write-a-Bug)
 - Once testing is completed, leaves a comment on the handoff issue and the PR issue with the following information:
   - Tags the development lead.
   - Includes a list of entered bugs.
