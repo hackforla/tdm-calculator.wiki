@@ -29,7 +29,7 @@
 
 ### Miscellaneous
 If when you go to Figma it prompts you to change fonts
-- If you are using figma from a browser, install the Font installer from Figma for your Operating System
+- If you are using Figma from a browser, install the Font installer from Figma for your Operating System
    - [macOS installer](https://desktop.figma.com/agent/mac/InstallFigmaAgent.dmg)
 
    - [Windows installer](https://desktop.figma.com/agent/win/InstallFigmaAgent.exe)
