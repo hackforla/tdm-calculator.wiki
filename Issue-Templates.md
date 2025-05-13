@@ -5,8 +5,8 @@ This wiki explains why and how to create an issue template and how to propose ch
 Creating a structured issue ensures that all documentation follows a consistent workflow with proper approvals and tracking. This process maintains quality control and keeps all cross-functional teams informed about content changes
 
 ## Table of Contents
-- How to Create a New Issue Template
-- Proposing Changes to Existing Templates
+- [How to Create a New Issue Template](https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates/_edit#how-to-create-a-new-issue-template)
+- [Proposing Changes to Existing Templates](https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates/_edit#proposing-changes-to-existing-templates)
 ---
 
 ## How to Create a New Issue Template
