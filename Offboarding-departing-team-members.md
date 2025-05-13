@@ -47,10 +47,12 @@
 - Locate and remove the person from the shared drive
 
 #### Figma
+- Sign in to the tdm@hackforla.org account via 1Password.
+- Log into figma from that emai
 - Go to the [TDM Figma](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506) folder
-- Click on "Share" at the top right
+- Click on down arrow next to the name of the team in the main window, and click "view members"
 - Locate their email in the list and click the dropdown next to it
-- Select “Remove” or “Remove from this file”
+- Select “Remove”
 
 ### Step 4: Update Documentation
 #### Team Roster
