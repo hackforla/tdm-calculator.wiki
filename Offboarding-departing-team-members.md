@@ -19,10 +19,14 @@
   - Include their Slack handle and email address.
 
 #### Slack
-- Confirm the member is removed from:
-  - [#tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266)
-  - Any private TDM-related Slack channels (e.g., #tdm-dev, #tdm-product if applicable).
-- Optional: Use the “Deactivate” option in Slack workspace if they were only involved via this project.
+- Confirm the member is removed from the specific Slack channel, but you can leave them in the main TDM channel:
+  - Main Channel [#tdm-calculator Slack channel](https://hackforla.slack.com/archives/CKY65G266) - leave them in there, for general announcements, like when we launch.
+  - practice area specific channels:
+    - #tdm-calculator-dev
+    - #tdm-calculator-pms
+    - #tdm-calculator-research
+    - #tdm-calculator-design
+       - #tdm-calculator-tdm-ui-prs
 
 #### Google Calendar
 - Sign in to the tdm@hackforla.org account via 1Password.
