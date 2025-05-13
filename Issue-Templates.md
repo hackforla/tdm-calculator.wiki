@@ -1,8 +1,8 @@
 ## Issue Template Management
-This wiki explains why and how to create an issue template and how to propose changes to existing ones in our repository. 
+This wiki explains why and how to create an issue template and how to propose changes to existing ones in our repository
 
 ## Why
-Creating a structured issue ensures that all documentation follows a consistent workflow with proper approvals and tracking. This process maintains quality control and keeps all cross-functional teams informed about content changes.
+Creating a structured issue ensures that all documentation follows a consistent workflow with proper approvals and tracking. This process maintains quality control and keeps all cross-functional teams informed about content changes
 
 ## How to Create a New Issue Template
 ### 1. Title your issue clearly
@@ -34,32 +34,32 @@ Creating a structured issue ensures that all documentation follows a consistent 
 
 
 ### 6. Labeling
-- Add appropriate labels that include (but are not limited to) role, feature, bug, dependency, level, deck, and size. 
+- Add appropriate labels that include (but are not limited to) role, feature, bug, dependency, level, deck, and size 
 - Add missing milestone label
 
 ### 7. Submit a Pull Request
-Submit a pull request (PR) that adds the new template file.
+Submit a pull request (PR) that adds the new template file
 
-- Reference the associated issue number in your PR description.
-- Engage in discussion and respond to feedback during the review process.
+- Reference the associated issue number in your PR description
+- Engage in discussion and respond to feedback during the review process
 
 ## Proposing Changes to Existing Templates
 ### 1. Open an Issue for Discussion
-Any proposed change to an existing template must start with an issue.
-- Describe the change, its objective, and any alternatives considered.
-- Copy a draft of the existing template into a comment.
-- Copy that draft again, and then edit it with the new changes.
-- Get signoff by senior PM.
-- This ensures transparency and provides direction for the PR.
+Any proposed change to an existing template must start with an issue
+- Describe the change, its objective, and any alternatives considered
+- Copy a draft of the existing template into a comment
+- Copy that draft again, and then edit it with the new changes
+- Get signoff by senior PM
+- This ensures transparency and provides direction for the PR
 
 ### 2. Edit the Template
-Make the necessary changes to the template file(s).
+Make the necessary changes to the template file(s)
 
 ### 3. Submit a Pull Request
-All edits to existing templates require a PR.
-- Link the PR to the issue you opened.
-- Provide a clear summary of the changes and respond to reviewer feedback.
+All edits to existing templates require a PR
+- Link the PR to the issue you opened
+- Provide a clear summary of the changes and respond to reviewer feedback
 
 ## Key Points
-- All edits to existing templates require a pull request.
-- Every pull request must have an associated issue to provide direction,context and approval.
+- All edits to existing templates require a pull request
+- Every pull request must have an associated issue to provide direction, context and approval
