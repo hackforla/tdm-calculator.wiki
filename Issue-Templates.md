@@ -20,6 +20,8 @@ Creating a structured issue ensures that all documentation follows a consistent 
 - Add the following section at the bottom of the template
    ```
    ### Resources
+   ```
+- Add the following under Resources, if the template is likely to end up in the Stakeholder Release Deck
    #### Staging and Release decks
    - [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/)
       - [Staging slide, ISSUE NUMBER]
