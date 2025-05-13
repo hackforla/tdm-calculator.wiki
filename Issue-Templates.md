@@ -10,9 +10,10 @@ Creating a structured issue ensures that all documentation follows a consistent 
 ### 2. Create the Overview Section
 - Create statement that includes “[Replace with NAME OF ITEM]" 
 ### 3. Create the Details Section
-Create the placeholders in the draft question and answer sections
-- “[Replace with PROPOSED QUESTION]”
-- "[Replace with PROPOSED ANSWER OR OTHER DETAILS THAT WILL HELP WRITE DRAFT]"
+Add the following text
+   ```
+   [Replace with INFORMATION OR OTHER DETAILS THAT WILL HELP WRITE DRAFT]
+   ```
 ### 4. Include all Action Items from the template without modification
 - Create Checkboxes for All Action Items
 ### 5. Add all Relevant Resources
