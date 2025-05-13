@@ -37,10 +37,9 @@
 
 #### GitHub
 - Remove the member from:
-  - [TDM GitHub read team](https://github.com/orgs/hackforla/teams/tdm-calculator)
   - [TDM GitHub write team](https://github.com/orgs/hackforla/teams/tdm-calculator-write)
   - Any other TDM-specific teams
-- Go to the [Hack 4 LA > Teams GitHub page](https://github.com/orgs/hackforla/teams), locate both teams, and click the "..." next to their name to remove.
+- Do not remove them from the [TDM GitHub read team](https://github.com/orgs/hackforla/teams/tdm-calculator)
 
 #### Google Drive
 - Go to Shared drives > [TDM Calculator](https://drive.google.com/drive/u/0/folders/0ALja8o12Hd1QUk9PVA) folder
