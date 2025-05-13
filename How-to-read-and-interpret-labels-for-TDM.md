@@ -74,6 +74,10 @@ For TDM, we have many roles, such as dev, PM, user researchers, and more. When l
 The Level series represents the overall difficulty of an issue.
 This label mainly addressed by leads only as they know the difficulty of an issue
 
+<details>
+<summary>Click to open</summary>
+<br>
+
 * **Name**: `Level: missing`
 * **Description**: No level has been assigned to the task/issue
 <p>&nbsp;</p>
@@ -94,6 +98,8 @@ This label mainly addressed by leads only as they know the difficulty of an issu
 * **Description**: Tasks is overall rated difficult due to its complexity and time commitment 
 <p>&nbsp;</p>
 
+<br>
+</details>
 
 
 ## `Feature` Series
@@ -187,6 +193,10 @@ The `Feature`series and the `P-feature` series (see [below][#pfeature]),go hand 
 
 The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, each label of the `P-Feature` series involves either a page on our website, or a reusable component.
 
+<details>
+<summary>Click to open</summary>
+<br>
+
 * **Name**: `P-Feature: header`
 * **Description**: components that make up the top header on all TDM calculator pages 
 <p>&nbsp;</p>
@@ -273,9 +283,14 @@ A dependency means that an issue requires some other work to be finished before 
 * **Name**: `Dependency`
 * **Description**: An issue is blocking the completion or starting of another issue, meaning another issue needs to be resolved before work can begin.
 
+
 ## `priority` Series
 
 The `priority` series, these labels indicates, broadly, what are the priorities for these issues. For example, an issue marked with `Feature: Must have` means that the issue is must have priority. 
+
+<details>
+<summary>Click to open</summary>
+<br>
 
 * **Name**: `priority: Missing`
 * **Description**: priority is missing for this issues. 
@@ -301,10 +316,13 @@ The `priority` series, these labels indicates, broadly, what are the priorities 
 * **Description**: this will not worked on
 <p>&nbsp;</p>
 
+<br>
+</details>
 
 ## `Ready for Prioritization`
 
 The `Ready for Prioritization` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from [our wiki on issue creation][#howtocreateissues]. This gist of this label is that it is added to issues on the ["New Issue Approval" column][#issueapprovalcolumn] to signal to the product team that the issue has been created and edited by the other teams. Only team leads should ever put on this label as they are responsible for editing issues.
+
 
 * **Name**: `Ready for Prioritization`
 * **Description**: 
@@ -315,6 +333,10 @@ The `Ready for Prioritization` label is a label chiefly used to mark that an iss
 ## `size` Series
 
 The `size` series, these labels indicates, what are the size for these issues in terms of hours. For example, an issue marked with `size: 1 pt` means that the issue is can be done with in 6-8 hours. 
+
+<details>
+<summary>Click to open</summary>
+<br>
 
 * **Name**: `size : Missing`
 * **Description**: size is missing for this issues. 
@@ -352,9 +374,16 @@ The `size` series, these labels indicates, what are the size for these issues in
 * **Description**: must be broken down in smaller issues
 <p>&nbsp;</p>
 
+<br>
+</details>
+
 ## `milestone` Series
 
 The `milestone` series, these labels indicates what is the milestone for this issues. For example, an issue marked with `Milestone: Post Launch` means that this issue can be done after post launch
+
+<details>
+<summary>Click to open</summary>
+<br>
 
 * **Name**: `milestone : launch`
 * **Description**: issue needs to be done before launch 
@@ -384,9 +413,17 @@ The `milestone` series, these labels indicates what is the milestone for this is
 * **Description**: project management related
 <p>&nbsp;</p>
 
+
+<br>
+</details>
+
 ## `deck` Series
 
 The `deck` series, these labels indicates, where/at what stage does these issues belongs to in deck. For example, an issue marked with `deck: staging` means that the issue is added to the staging deck
+
+<details>
+<summary>Click to open</summary>
+<br>
 
 * **Name**: `deck : Missing`
 * **Description**: deck is missing for this issues. 
@@ -407,4 +444,8 @@ The `deck` series, these labels indicates, where/at what stage does these issues
 * **Name**: `deck: staging not for stakeholders`
 * **Description**: staging not for stakeholders
 <p>&nbsp;</p>
+
+
+<br>
+</details>
 
