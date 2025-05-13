@@ -69,5 +69,8 @@ What is the MoSCoW method?
    - [ ] [Jasika](https://github.com/hackforla/tdm-calculator/issues/assigned/JasikaKalra)
    - [ ] [NAME OF PMS]
 
+#### All Completed Issues Should have Assignees
+- Product: Make sure that all issues get properly attributed weekly https://github.com/hackforla/tdm-calculator/issues/2525
+
 
 
