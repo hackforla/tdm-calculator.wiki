@@ -17,10 +17,18 @@ Creating a structured issue ensures that all documentation follows a consistent 
 ### 4. Include all Action Items from the template without modification
 - Create Checkboxes for All Action Items
 ### 5. Add all Relevant Resources
-- Ensure GitHub links are correct
-- Verify Google Drive folder paths
+- Add the following section at the bottom of the template
+   ```
+   ### Resources
+   #### Staging and Release decks
+   - [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/)
+      - [Staging slide, ISSUE NUMBER]
+   - Release Deck
+      - [2025-MM-DD Release deck, slide ISSUE NUMBER]
+   ```
+- Add any Google Drive folder paths that seem necessary
 - Add appropriate Figma file(s)
-- Update staging and release deck references with correct issue numbers and dates
+
 ### 6. Labeling
 - Add appropriate labels that include (but are not limited to) role, feature, bug, dependency, level, deck, and size. 
 - Add milestone and project placement status on the TDM: project board.
