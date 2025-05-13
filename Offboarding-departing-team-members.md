@@ -3,8 +3,8 @@
 ### Step 1: Acknowledge Departure
 - When a team member notifies you of their departure (via Slack or otherwise), thank them publicly in the [#tdm-calculator](https://hackforla.slack.com/archives/CKY65G266) channel for their contributions, so the rest of the team is informed and can also say goodbye.
 - Direct message them to confirm:
-  - Their expected final day of involvement.
-  - If they are available for any knowledge transfer or documentation wrap-up.
+  - Their expected final day of involvement
+  - If they are available for any knowledge transfer or documentation wrap-up
 
 ### Step 2: Start Offboarding
 - Go to the relevant offboarding issue for the role, assign it to yourself, move it into the In Progress column, and follow its Action Items (instructions below). The offboarding issues are currently:
@@ -15,8 +15,8 @@
 ### Step 3: Remove Access and Permissions
 #### 1Password
 - Post in [#admin Slack channel](https://hackforla.slack.com/archives/C01Q24YF56J):
-  - Request that the departing team member be removed from the TDM 1Password vault.
-  - Include their Slack handle and email address.
+  - Request that the departing team member be removed from the TDM 1Password vault
+  - Include their Slack handle and email address
 
 #### Slack
 - Confirm the member is removed from the specific Slack channel, but you can leave them in the main TDM channel:
@@ -48,7 +48,7 @@
 
 #### Figma
 - Sign in to the tdm@hackforla.org account via 1Password.
-- Log into figma from that emai
+- Log into figma from that email
 - Go to the [TDM Figma](https://www.figma.com/files/team/1043961321383537981/project/43266981?fuid=1463325912056504506) folder
 - Click on down arrow next to the name of the team in the main window, and click "view members"
 - Locate their email in the list and click the dropdown next to it
@@ -63,8 +63,8 @@
 
 #### Assigned Issues
 - Reassign any GitHub issues they were working on (see roster for link).
-- Check for PRs in progress; close or reassign as needed.
-- Mention their departure in issue comments for context.
+- Check for PRs in progress; close or reassign as needed
+- Mention their departure in issue comments for context
 
 ### Step 5: Knowledge Transfer (Optional but Encouraged)
 - Ask the team member if they can:
@@ -76,4 +76,5 @@
 - Send a direct message:
   - Thank them again for their time and contributions
   - Let them know they're welcome to return anytime or stay in touch via Hack for LA
+  - Let them know they can unsubscribe from any issues they don't want notifications from by going to the issue and clicking unsubscribe
   - Let them know if they continue to receive emails or other notifications, that they don't want, to reach out in the #admin Slack channel
