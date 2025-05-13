@@ -4,6 +4,11 @@ This wiki explains why and how to create an issue template and how to propose ch
 ## Why
 Creating a structured issue ensures that all documentation follows a consistent workflow with proper approvals and tracking. This process maintains quality control and keeps all cross-functional teams informed about content changes
 
+## Table of Contents
+- How to Create a New Issue Template
+- Proposing Changes to Existing Templates
+---
+
 ## How to Create a New Issue Template
 ### 1. Title your issue clearly
 - “Subject: [NAME OF ITEM]"
