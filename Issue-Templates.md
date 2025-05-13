@@ -21,6 +21,8 @@ Creating a structured issue ensures that all documentation follows a consistent 
    ```
    ### Resources
    ```
+- Add any Google Drive folder paths that seem necessary
+- Add appropriate Figma file(s)
 - Add the following under Resources, if the template is likely to end up in the Stakeholder Release Deck
    #### Staging and Release decks
    - [Staging Deck](https://docs.google.com/presentation/d/1crZ3IxqA4hAu3qzD7ns93Ieuqjwh6wyEtuX_46cP-fg/)
@@ -28,8 +30,7 @@ Creating a structured issue ensures that all documentation follows a consistent 
    - Release Deck
       - [2025-MM-DD Release deck, slide ISSUE NUMBER]
    ```
-- Add any Google Drive folder paths that seem necessary
-- Add appropriate Figma file(s)
+
 
 ### 6. Labeling
 - Add appropriate labels that include (but are not limited to) role, feature, bug, dependency, level, deck, and size. 
