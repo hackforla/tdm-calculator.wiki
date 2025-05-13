@@ -59,11 +59,10 @@
 - In the TDM-Calculator Team Roster sheet, update their row:
   - Change Status to Inactive
   - Clear or note the date of departure
-  - Remove any Dashboard “L” or “M” status if necessary
   - Update notes if they transitioned knowledge to someone else
 
 #### Assigned Issues
-- Reassign any GitHub issues they were working on.
+- Reassign any GitHub issues they were working on (see roster for link).
 - Check for PRs in progress; close or reassign as needed.
 - Mention their departure in issue comments for context.
 
@@ -77,4 +76,4 @@
 - Send a direct message:
   - Thank them again for their time and contributions
   - Let them know they're welcome to return anytime or stay in touch via Hack for LA
-  - Ask them to let you know if they’d like to remove themselves from future email communications or channels
+  - Let them know if they continue to receive emails or other notifications, that they don't want, to reach out in the #admin Slack channel
