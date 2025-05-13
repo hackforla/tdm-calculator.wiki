@@ -47,6 +47,9 @@ Submit a pull request (PR) that adds the new template file.
 ### 1. Open an Issue for Discussion
 Any proposed change to an existing template must start with an issue.
 - Describe the change, its objective, and any alternatives considered.
+- Copy a draft of the existing template into a comment.
+- Copy that draft again, and then edit it with the new changes.
+- Get signoff by senior PM.
 - This ensures transparency and provides direction for the PR.
 
 ### 2. Edit the Template
@@ -59,4 +62,4 @@ All edits to existing templates require a PR.
 
 ## Key Points
 - All edits to existing templates require a pull request.
-- Every pull request must have an associated issue to provide direction and context.
+- Every pull request must have an associated issue to provide direction,context and approval.
