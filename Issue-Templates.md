@@ -35,7 +35,7 @@ Creating a structured issue ensures that all documentation follows a consistent 
 
 ### 6. Labeling
 - Add appropriate labels that include (but are not limited to) role, feature, bug, dependency, level, deck, and size. 
-- Add milestone and project placement status on the TDM: project board.
+- Add missing milestone label
 
 ### 7. Submit a Pull Request
 Submit a pull request (PR) that adds the new template file.
