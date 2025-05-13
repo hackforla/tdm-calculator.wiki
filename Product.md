@@ -5,8 +5,12 @@ This page is a work in progress (we just started it 2025-03-24).  Tell us what y
 - [TDM Calc project Board, ALL](https://github.com/orgs/hackforla/projects/68)
 - [TDM Calc project Board, PM](https://github.com/orgs/hackforla/projects/68/views/6)
 
+
 ### Recurring Issues
 -  Weekly Label Check: 
+
+### Issue templates
+https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates
 
 ### Backlog Prioritization
 Backlog prioritization is a structured process of ranking features, bug fixes, enhancements, and tasks based on strategic alignment, user impact, urgency, and technical complexity. The goal is to ensure teams focus on the highest-impact work. **Product Managers lead and own this process**. 
