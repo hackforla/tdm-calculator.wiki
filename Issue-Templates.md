@@ -10,7 +10,7 @@ Creating a structured issue ensures that all documentation follows a consistent 
 ### 2. Create the Overview Section
 - Create statement that includes “[Replace with NAME OF ITEM]" 
 ### 3. Create the Details Section
-Add the following text
+- Add the following text
    ```
    [Replace with INFORMATION OR OTHER DETAILS THAT WILL HELP WRITE DRAFT]
    ```
