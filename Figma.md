@@ -26,3 +26,11 @@
 
 ### Issue Label
 - [label:"feature: style guide" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen%20is%3Aissue%20label%3A%22feature%3A%20style%20guide%22)
+
+### Miscellaneous
+If when you go to Figma it prompts you to change fonts
+- If you are using figma from a browser, install the Font installer from Figma for your Operating System
+   - [macOS installer](https://desktop.figma.com/agent/mac/InstallFigmaAgent.dmg)
+
+   - [Windows installer](https://desktop.figma.com/agent/win/InstallFigmaAgent.exe)
+- The Figma desktop app includes the font installer
