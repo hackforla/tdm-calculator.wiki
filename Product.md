@@ -70,7 +70,7 @@ What is the MoSCoW method?
    - [ ] [NAME OF PMS]
 
 #### All Completed Issues Should have Assignees
-- Product: Make sure that all issues get properly attributed weekly [#2525](Product: Make sure that all issues get properly attributed weekly)
+- Product: Make sure that all issues get properly attributed weekly [#2525](https://github.com/hackforla/tdm-calculator/issues/2525)
 
 
 
