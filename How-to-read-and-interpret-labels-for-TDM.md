@@ -2,7 +2,7 @@
 
 Labels are the backbone of how we organize our massive project. Each label give a small piece of information that quickly summarizes the content of the issue before it is read. In most cases, it informs us on what to do regarding the issue without reading them, saving us tons of time and headaches.Therefore,learning about and understanding the purpose of each label is the job of everyone on the team. This guide is made to introduce you to labels, how to read them, and how to use them effectively!
 
-The rest of this wiki will divide the labels into broad groups: labels for new members,labels for continuing members,and labels for team leads. We will also provide the following relevant information for each label:
+The rest of this wiki will divide the labels into broad groups:labels for new members,labels for continuing members,and labels for team leads. We will also provide the following relevant information for each label:
 
 Name: the name of a label
 Description: The official description of the label and Notes on how this label is used for TDM Calculator.
@@ -10,6 +10,10 @@ Description: The official description of the label and Notes on how this label i
 ## The `Role` Series
 
 For TDM, we have many roles, such as dev, PM, user researchers, and more. When looking for an issue to work on, besides looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role that the issue is for. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
+
+<details>
+<summary>Click to open</summary>
+<br>
 
 * **Name**: `role: missing`
 * **Description**: No role has been assigned
@@ -63,6 +67,9 @@ For TDM, we have many roles, such as dev, PM, user researchers, and more. When l
 * **Description**: 
 <p>&nbsp;</p>
 
+<br>
+</details>
+
 ## The Level Series
 The Level series represents the overall difficulty of an issue.
 This label mainly addressed by leads only as they know the difficulty of an issue
@@ -87,9 +94,15 @@ This label mainly addressed by leads only as they know the difficulty of an issu
 * **Description**: Tasks is overall rated difficult due to its complexity and time commitment 
 <p>&nbsp;</p>
 
+
+
 ## `Feature` Series
 
 The `Feature`series and the `P-feature` series (see [below][#pfeature]),go hand in hand with one another. These labels indicates, broadly, what the issue involves. For example, an issue marked with `Feature: Accessibility` means that the issue relates to the accessibility of our website or our repository. The main difference between `Feature` and `P-feature` is that the `P-feature` series are reserved for the pages of our website that the issue concerns, while `Feature` involves activity outside of our website's pages. Normally, a new developer does not need to know about these labels at all. However, continuing members are expected to create issues, and these labels are required when creating a new issue. For more information on issue creation, visit [this page][#howtocreateissues].
+
+<details>
+<summary>Click to open</summary>
+<br>
 
 * **Name**: `Feature: API`
 * **Description**: Feature related to API
