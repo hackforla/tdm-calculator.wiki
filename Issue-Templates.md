@@ -74,7 +74,7 @@ All edits to existing templates require a PR
 ## Example Template Issues
 - See all current issue templates here:https://github.com/hackforla/tdm-calculator/issues/new/choose
 
-### Different but related templates
+### Example 1: Different but related templates
 The examples below are for templates that are related but different. They both have steps to work on the FAQ content but the items under the `Details` section are different in both and specific to the desired outcome. 
 #### Example 1a: [Content: FAQ database: Add content](https://github.com/hackforla/tdm-calculator/issues/new?template=content--faq-database--add-content.md)
 - This is a template that is used to create a new issue when content needs to be added to the FAQ
