@@ -12,18 +12,20 @@ Creating a structured issue ensures that all documentation follows a consistent 
 ---
 
 ## How to Create a New Issue Template
-### 1. Title your issue clearly
+### Create a new issue
+ - You will write the draft of your template in a comment on the issue.
+#### 1. Title your issue clearly
 - “Subject: [NAME OF ITEM]"
-### 2. Create the Overview Section
+#### 2. Create the Overview Section
 - Create statement that includes “[Replace with NAME OF ITEM]" 
-### 3. Create the Details Section
+#### 3. Create the Details Section
 - Add the following text
    ```
    [Replace with INFORMATION OR OTHER DETAILS THAT WILL HELP WRITE DRAFT]
    ```
-### 4. Include all Action Items from the template without modification
+#### 4. Include all Action Items from the template without modification
 - Create Checkboxes for All Action Items
-### 5. Add all Relevant Resources
+#### 5. Add all Relevant Resources
 - Add the following section at the bottom of the template
    ```
    ### Resources
@@ -40,11 +42,13 @@ Creating a structured issue ensures that all documentation follows a consistent 
    ```
 
 
-### 6. Labeling
-- Add appropriate labels that include (but are not limited to) role, feature, bug, dependency, level, deck, and size 
-- Add missing milestone label
+#### 6. Labeling
+- Identify appropriate labels that include (but are not limited to) role, feature, bug, dependency, level, deck, and size 
+- Add `missing milestone` label
 
-### 7. Submit a Pull Request
+#### 7. Get approval on your issue template draft
+#### 8. Submit a Pull Request
+Submit a Pull Request
 Submit a pull request (PR) that adds the new template file
 
 - Reference the associated issue number in your PR description
@@ -68,6 +72,7 @@ All edits to existing templates require a PR
 - Provide a clear summary of the changes and respond to reviewer feedback
 
 ## Example Template Issues
+- See all current issue templates here:https://github.com/hackforla/tdm-calculator/issues/new/choose
 
 ## Key Points
 - All edits to existing templates require a pull request
