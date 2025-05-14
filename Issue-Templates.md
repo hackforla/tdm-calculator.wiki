@@ -7,8 +7,8 @@ Creating a structured issue ensures that all documentation follows a consistent 
 ## Table of Contents
 - [How to Create a New Issue Template](https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates/#how-to-create-a-new-issue-template)
 - [Proposing Changes to Existing Templates](https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates/#proposing-changes-to-existing-templates)
-- Key Points
-- Examples of Template Issues
+- [Key Points](https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates#key-points)
+- [Examples of Template Issues](https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates#example-template-issues)
 ---
 
 ## How to Create a New Issue Template
