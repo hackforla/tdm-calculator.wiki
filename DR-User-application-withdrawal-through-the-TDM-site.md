@@ -14,5 +14,7 @@ Feature: a Calculator user would use the Calculator to tell LADOT that they want
 #### Feasibility Determination: 
 LACP and LADOT would prefer if users sent an email to the assigned staff at LADOT to say "I'm not moving forward with this project and want to withdraw my application. Please stop reviewing my TDM Plan. Can I have any of my fees refunded?"
 
+Stakeholders do not want this detailed in the FAQ.  See comments on [stakeholder slide 2025-05-13](https://docs.google.com/presentation/d/1u7-iTsYgBCimvq1JV8oc9MlFkGd9SepB19b4vciP7kg/edit#slide=id.g354293bdce1_0_0)
+
 --- 
 This page is part of the [Decision Record](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records) section of the wiki
