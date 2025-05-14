@@ -109,7 +109,7 @@ The examples below are for templates that are related but different. They both h
    >- [ ] Add the Current category, question, and answer that appears on the FAQ page
    >- [ ] Add the proposed changes 
 
-#### Example 2: [Bug Report](https://github.com/hackforla/tdm-calculator/issues/new?template=bug-report.md)
+### Example 2: [Bug Report](https://github.com/hackforla/tdm-calculator/issues/new?template=bug-report.md)
 - This is a template that is used to create a bug issues 
 - Issue created using this template: https://github.com/hackforla/tdm-calculator/issues/2498
 - The top of this issue does not have an Overview instead it has the following before the action items
