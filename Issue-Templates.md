@@ -74,6 +74,61 @@ All edits to existing templates require a PR
 ## Example Template Issues
 - See all current issue templates here:https://github.com/hackforla/tdm-calculator/issues/new/choose
 
+### Different but related templates
+The examples below are for templates that are related but different. They both have steps to work on the FAQ content but the items under the `Details` section are different in both and specific to the desired outcome. 
+#### Example 1a: [Content: FAQ database: Add content](https://github.com/hackforla/tdm-calculator/issues/new?template=content--faq-database--add-content.md)
+- This is a template that is used to create a new issue when content needs to be added to the FAQ
+- Issue created using this template: https://github.com/hackforla/tdm-calculator/issues/2513
+- The details section is different in that it has items related to writing NEW content for the FAQ
+   > ### Details
+   > The below text provides a general outline for the question and answer. Use it as the basis for writing new content for this FAQ.
+   > 
+   > #### Question (draft)
+   > [Replace with PROPOSED QUESTION]
+   > 
+   > #### Answer (draft)
+   > [Replace with PROPOSED ANSWER OR OTHER DETAILS THAT WILL HELP WRITE DRAFT]
+- The Action Items section is different in that it requires a draft of the category, question and answer for the FAQ
+   > - [ ] Write a draft of the category, question, and answer that would appear on the FAQ page
+#### Example 1b: [Content: FAQ database: Revise content](https://github.com/hackforla/tdm-calculator/issues/new?template=content--faq-database--revise-content.md)
+- This is a template that is used to create a new issue when content in the FAQ needs to be revised
+- Issue created using this template: https://github.com/hackforla/tdm-calculator/issues/2393
+- The Details section is different in that it has items related to revising the current FAQ content, which needs more detail
+   >### Details
+   >The below text provides a general outline for the question and answer. Use it as the basis for writing new content for this FAQ.
+   >
+   >#### Category Current
+   >[Replace with CURRENT CATEGORY]
+   > 
+   >#### Question Current
+   >[Replace with QUESTION TEXT]
+   > 
+   >#### Answer Current
+   >[Replace with ANSWER TEXT]
+- The Action Items section is different in that it requires the current category, question and answer in addition to the proposed revisions
+   >- [ ] Add the Current category, question, and answer that appears on the FAQ page
+   >- [ ] Add the proposed changes 
+
+#### Example 2: [Bug Report](https://github.com/hackforla/tdm-calculator/issues/new?template=bug-report.md)
+- This is a template that is used to create a bug issues 
+- Issue created using this template: https://github.com/hackforla/tdm-calculator/issues/2498
+- The top of this issue does not have an Overview instead it has the following before the action items
+   >#### Describe the bug
+   >#### Steps to Reproduce
+   >#### Actual Result
+   >#### Expected Result
+   >#### Device Configuration
+
+### Example 3: Role specific issues
+#### Example 3a: [Design Issue](https://github.com/hackforla/tdm-calculator/issues/new?template=design-issue.md)
+- This is a template that is used to create new design issues
+- Issue created using this template: https://github.com/hackforla/tdm-calculator/issues/2381
+- This Action Items in this issue are specific to the Design team
+#### Example 3b: [Dev Handoff Issue](https://github.com/hackforla/tdm-calculator/issues/new?template=development-handoff-issue.md)
+- This is a template issue that is used to create issues for dev once a design issue has been finished
+- Issue created using this template: https://github.com/hackforla/tdm-calculator/issues/2527
+- The Action Items are specific for devs, there are links to where to find the screenshots in the design issue and the Figma page.
+
 ## Key Points
 - All edits to existing templates require a pull request
 - Every pull request must have an associated issue to provide direction, context and approval
