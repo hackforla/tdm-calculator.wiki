@@ -180,7 +180,20 @@ We use the "Git Flow" workflow to manage source code. See [Vincent Driessen's se
 1. In "Comparing Changes", switch the "compare" (right button) to your branch name. Make sure the "base" (left button) is on the _develop_ branch. Double check the changes you've made down below, and click "Create pull request". Make sure the description of your changes is reflected in the Pull Request, e.g.
    "Start to incorporate Storybook and LADOT theme (colors, logos and headers)".
 
-1. Click on "Create Pull Request" and wait for someone to review to merge your changes!
+1. Click on "Create Pull Request"
+1. Add the appropriate role label to your PR
+   - role: back-end
+   - role: front-end
+   - role: database
+   - role: DevOps
+   - role: security
+1. In the Slack Channel for devs (#tdm-calculator-dev), ask if anyone is available for a peer review and indicate what role is needed, e.g.,
 
+   ```Hi All, I need a peer review from a [REPLACE WITH ROLE TITLE] on my PR [REPLACE WITH PR URL]```
+
+1. If someone agrees to do a peer review, make sure you add them to the reviewers of the PR (top right of the PR).
+1. Once any changes requested have been made, re-request a review by the reviewer.
+1. Once that reviewer has signed off on it, add the Lead developer as a reviewer.
+1. Once any changes requested by the Lead Developer have been made, re-request a review by them.
 1. Once your PR has been reviewed, accepted and merged to the develop branch, it will automatically be published to [https://tdm-dev.azurewebsites.net](https://tdm-dev.azurewebsites.net). Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
 
