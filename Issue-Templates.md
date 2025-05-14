@@ -7,6 +7,8 @@ Creating a structured issue ensures that all documentation follows a consistent 
 ## Table of Contents
 - [How to Create a New Issue Template](https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates/#how-to-create-a-new-issue-template)
 - [Proposing Changes to Existing Templates](https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates/#proposing-changes-to-existing-templates)
+- Key Points
+- Examples of Template Issues
 ---
 
 ## How to Create a New Issue Template
@@ -65,6 +67,10 @@ All edits to existing templates require a PR
 - Link the PR to the issue you opened
 - Provide a clear summary of the changes and respond to reviewer feedback
 
+## Example Template Issues
+
 ## Key Points
 - All edits to existing templates require a pull request
 - Every pull request must have an associated issue to provide direction, context and approval
+
+
