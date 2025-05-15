@@ -365,6 +365,20 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
     - This is from the wiki instructions, although I've also seen 2017 elsewhere.
     - We might want to move to `SQL Server 2022` in the future, but it depends on what the version the production database server is. It's straightforward to change.
 
+1. Used `redgate/flyway` rather than `node-flywaydb` or `node-flyway`.
+
+    - The good:
+        1. It has a docker image option for ease of use with docker-compose.
+        1. It's the underlying application which the node packages use.
+    - The bad:
+        1. `redgate/flyway` is not callable from node like the other options.
+        1. Our currently used `node-flywaydb`'s repo was archived on 2024-01-20, meaning it's considered outdated.
+        1. `node-flyway` is maintained but doesn't yet have documentation on cli usage.
+    - The bottomline:
+        1. It's the best choice for docker usage.
+            - The other options are either outdated or doesn't support cli.
+            - We really just want to call it from the cli anyway, even though we have a node app.
+
 1. Added `sendgrid` service
 
     - The good:
