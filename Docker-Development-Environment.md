@@ -83,11 +83,12 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
 
 ## `docker-compose.yml` description
 
-1. Contains 5 services to run the software
+1. Contains 6 services to run the software
 
     - client
     - api
     - db-migrate
+    - db-init
     - db
     - sendgrid
 
