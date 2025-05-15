@@ -26,6 +26,11 @@ For external developers, this is the best way to get everything running.
     # remove -d flag to start in foreground mode: docker-compose up
     ```
 
+1. Sendgrid mock service
+
+    - User registration will send an email to the mock sendgrid service, which can be found at http://localhost:7000 by default.
+    - Choose the html view to see the link being sent.
+
 1. Stop the development environment
 
     ```bash
@@ -71,6 +76,11 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
     # add --build flag to rebuild the image: docker-compose up --build
     # remove -d flag to start in foreground mode: docker-compose up
     ```
+
+1. Sendgrid mock service
+
+    - User registration will send an email to the mock sendgrid service, which can be found at http://localhost:7000 by default.
+    - Choose the html view to see the link being sent.
 
 ### Stop the development environment
 
