@@ -33,13 +33,13 @@ Wiki in progress.
   - If the issue is not approved:
     - Moves the issue from Visual Review back to In Progress on the GitHub board.
   - If the issue is approved:
-    - Adds the "ready for design lead - Tristan" label.
+    - Adds the "ready for design lead - George" label.
 
 #### Design Director - Feedback  & Stakeholder Presentation
 - At the Design Meeting:
   - Gives feedback on the issue.
   - If the issue is not approved:
-    - Removes the "ready for design lead - Tristan" label.
+    - Removes the "ready for design lead - George" label.
     - Moves the issue from Visual Review back to In Progress on the GitHub board.
     - Leaves written feedback on the issue, tagging the designer and design lead of the team.
   - If the issue is approved, presents it to the product, development, and research teams at the Team Meeting.
