@@ -29,6 +29,6 @@
 #### Meetings that no longer take place
 
 * [TDM: Designs Leads agenda](https://github.com/hackforla/tdm-calculator/issues/2336)
-  - Was held only during the Collab
+  - was held only during the Collab
 * [TDM: Design Lead Meeting Duties (before, after and during) for Stakeholder Prep Meeting](https://github.com/hackforla/tdm-calculator/issues/2277)        
   - items were folded into [TDM: Leads prep for Stakeholder meeting agenda (Thursday)](https://github.com/hackforla/tdm-calculator/issues/975)
