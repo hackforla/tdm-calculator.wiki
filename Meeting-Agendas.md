@@ -1,7 +1,6 @@
 ### Meeting Agendas and where to add issues you need attention on
  
 #### Monday
-* [TDM: Designs Leads agenda](https://github.com/hackforla/tdm-calculator/issues/2336) 
 * [TDM: PM agenda](https://github.com/hackforla/tdm-calculator/issues/2086) Used on Monday & Wednesday
 #### Tuesday
 * [TDM: Research Leads agenda]
@@ -30,8 +29,8 @@
    - Collab Design Leads (from other teams), can add new items or FYIs to this agenda
 * [Stakeholder Prep/ PM agenda](https://github.com/hackforla/tdm-calculator/issues/975)
 
+#### Meetings that no longer take place
 
-
-
-
+* [TDM: Designs Leads agenda](https://github.com/hackforla/tdm-calculator/issues/2336)
+  - Was held only during the Collab
 
