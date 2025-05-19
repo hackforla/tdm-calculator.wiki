@@ -24,13 +24,11 @@
    - Collab Research Leads (from other teams), can add new items or FYIs to this agenda if instructed by TDM Research Leads
 * [TDM: All agenda](https://github.com/hackforla/tdm-calculator/issues/1311) - All Team Members
 #### Thursday
-* [TDM: Design Lead Meeting Duties (before, after and during) for Stakeholder Prep Meeting](https://github.com/hackforla/tdm-calculator/issues/2277) 
-   - TDM Design Leads (can edit anything)
-   - Collab Design Leads (from other teams), can add new items or FYIs to this agenda
 * [Stakeholder Prep/ PM agenda](https://github.com/hackforla/tdm-calculator/issues/975)
 
 #### Meetings that no longer take place
 
 * [TDM: Designs Leads agenda](https://github.com/hackforla/tdm-calculator/issues/2336)
   - Was held only during the Collab
-
+* [TDM: Design Lead Meeting Duties (before, after and during) for Stakeholder Prep Meeting](https://github.com/hackforla/tdm-calculator/issues/2277)        
+  - items were folded into [TDM: Leads prep for Stakeholder meeting agenda (Thursday)](https://github.com/hackforla/tdm-calculator/issues/975)
