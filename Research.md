@@ -13,6 +13,7 @@ Welcome Researchers!
 - [ArcGIS Survey 123] - only used in the past
 - [Lyssna (formerly usabilityhub)]
 - [Research Glossary](https://docs.google.com/spreadsheets/d/10omnFb1L8lM4n4Rz610UzI1E51ZMRG6tuVnphrYnay0/edit?usp=sharing) - this is temp pointing at internship project, will update with a version for this project after Internship is done and the HfLA generic one is made
+- [Zoom Background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session.
 - Google Sheets
 - Google Docs
 
