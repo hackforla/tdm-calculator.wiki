@@ -16,7 +16,7 @@ We will also provide the following relevant information for each label:
 For TDM, we have many roles, such as dev, PM, user researchers, and more. When looking for an issue to work on, besides looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role that the issue is for. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
 
 <details>
-<summary>Click to open</summary>
+<summary>Click to see Role series label examples</summary>
 <br>
 
 * **Name**: `role: missing`
@@ -79,7 +79,7 @@ The Level series represents the overall difficulty of an issue.
 This label mainly addressed by leads only as they know the difficulty of an issue
 
 <details>
-<summary>Click to open</summary>
+<summary>Click to see Level series label examples</summary>
 <br>
 
 * **Name**: `Level: missing`
@@ -111,7 +111,7 @@ This label mainly addressed by leads only as they know the difficulty of an issu
 The `Feature`series and the `P-feature` series (see [below][#pfeature]),go hand in hand with one another. These labels indicates, broadly, what the issue involves. For example, an issue marked with `Feature: Accessibility` means that the issue relates to the accessibility of our website or our repository. The main difference between `Feature` and `P-feature` is that the `P-feature` series are reserved for the pages of our website that the issue concerns, while `Feature` involves activity outside of our website's pages. Normally, a new developer does not need to know about these labels at all. However, continuing members are expected to create issues, and these labels are required when creating a new issue. For more information on issue creation, visit [this page][#howtocreateissues].
 
 <details>
-<summary>Click to open</summary>
+<summary>Click to see Feature series label examples</summary>
 <br>
 
 * **Name**: `Feature: API`
@@ -198,7 +198,7 @@ The `Feature`series and the `P-feature` series (see [below][#pfeature]),go hand 
 The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, each label of the `P-Feature` series involves either a page on our website, or a reusable component.
 
 <details>
-<summary>Click to open</summary>
+<summary>Click to see p-Feature series label examples</summary>
 <br>
 
 * **Name**: `P-Feature: header`
@@ -293,7 +293,7 @@ A dependency means that an issue requires some other work to be finished before 
 The `priority` series, these labels indicates, broadly, what are the priorities for these issues. For example, an issue marked with `Feature: Must have` means that the issue is must have priority. 
 
 <details>
-<summary>Click to open</summary>
+<summary>Click to see Priority series label examples</summary>
 <br>
 
 * **Name**: `priority: Missing`
@@ -339,7 +339,7 @@ The `Ready for Prioritization` label is a label chiefly used to mark that an iss
 The `size` series, these labels indicates, what are the size for these issues in terms of hours. For example, an issue marked with `size: 1 pt` means that the issue is can be done with in 6-8 hours. 
 
 <details>
-<summary>Click to open</summary>
+<summary>Click to see Size series label examples</summary>
 <br>
 
 * **Name**: `size : Missing`
@@ -426,7 +426,7 @@ The `milestone` series, these labels indicates what is the milestone for this is
 The `deck` series, these labels indicates, where/at what stage does these issues belongs to in deck. For example, an issue marked with `deck: staging` means that the issue is added to the staging deck
 
 <details>
-<summary>Click to open</summary>
+<summary>Click to see Deck series label examples</summary>
 <br>
 
 * **Name**: `deck : Missing`
