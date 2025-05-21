@@ -9,7 +9,7 @@ The rest of this wiki will divide the labels into broad groups:
 
 We will also provide the following relevant information for each label:
 - Name: the name of a label
-- Description: The official description of the label and Notes on how this label is used for TDM Calculator.
+- Description: The official description of the label and Notes on how this label is used for TDM Calculator
 
 ## The `Role` Series
 
