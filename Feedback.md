@@ -19,7 +19,14 @@
 <img width="955" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/a9d40a19-b198-4ebe-90a3-f508c463e1b2">
 
 ### Technical Details
-The Feedback main menu item will only show if the user is not logged in as an admin user.
-If the user is logged in as a non-admin user, the page will execute the Web API GET request to /projects to get all the projects belonging to the user and display their projects in the grid on the page.
 
-If the user fills out the form and presses the 
+The main React component is [here.](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Feedback/FeedbackPage.jsx)
+
+The Feedback main menu item will only show if the user is not logged in as an admin user.
+If the user is logged in as a non-admin user, the page will execute the Web API GET request to /projects to get all the projects belonging to the user and display their projects in the grid on the page.  The user may select one or more of these projects to tie their feedback to specific project(s), if appropriate.
+
+If the user fills out the form and presses the Submit button, a POST request will be sent to the Web API server url /api/feedbacks. This will
+* Insert a record in the Feedback table, 
+* Send an email to the email address specified in the configuration variable `EMAIL_PUBLIC_COMMENT_LA_CITY`,.
+* If the checkbox labeled `Would you like your comment to also be delivered to the website team?` is checked, also send an email to the email address specified in the configuration variable `EMAIL_PUBLIC_COMMENT_WEB_TEAM`.
+
