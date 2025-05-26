@@ -27,6 +27,28 @@ Wiki in progress.
   - Adds their team's [ready for design lead label](https://github.com/hackforla/tdm-calculator/wiki/Ready-for-Labels).
   - Moves the issue in GitHub from the In Progress column to the Visual Review column.
 
+### Action Items
+- [ ] Assign yourself to this issue.
+- [ ] Move the issue from Prioritized Backlog to In Progress.
+- [ ] In Figma, open the page "#1726 | Draft Admin Instructions Page |" and add the assignee's name at the end of the page name.
+- [ ] Look through the designs on the Figma page to understand the design iterations that the previous designer went through when creating the Admin Guide. Use the comments of this issue to supplement that understanding.
+- [ ] Continue designing the Admin Guide while keeping mind the table design restrictions that have been developed as part of #2013 and #2218.
+- [ ] Use [presentation structure](https://github.com/hackforla/tdm-calculator/wiki/Design:-Presentations) to review proposed designs with the rest of the design team. Implement feedback as necessary.
+- [ ] Use [presentation structure](https://github.com/hackforla/tdm-calculator/wiki/Design:-Presentations) to review proposed designs with the product, development, and research teams. Implement feedback as necessary.
+- [ ] Create a new slide (or edit one if it already exists) in staging and add images and appropriate text.
+- [ ] Receive design approval from stakeholders. Implement feedback as necessary.
+- [ ] Add any annotations to the Figma design that would help the developer with implementation.
+- [ ] Create a Ready for Dev section around the final designs on the Figma page.
+- [ ] Update the [Figma Design System](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=4041-12655&t=54f7L4Eubz7ppygs-1) with changes resulting from the issue's final design, if applicable.
+- [ ] Update the [Style Guide Presentation](https://docs.google.com/presentation/d/1I4q35NL2WW2RpksIyawhHCd8qJnrjme1ZDNIBxu24hQ/), if applicable.
+- [ ] Add a comment to the issue that references the final design and adds any annotations that would help the developer with implementation.
+- [ ] Create a [development handoff issue](https://github.com/hackforla/tdm-calculator/issues/new?template=development-handoff-issue.md) that references the comment.
+- [ ] Move the Figma page to the Development section of the Figma file.
+- [ ] Add the development issue's number in parentheses at the beginning of the title of the Figma page.
+- [ ] Include the development handoff issue number in the GitHub section below.
+- [ ] Reassign any previous assignees to this issue.
+- [ ] Close this issue.
+
 #### Design Lead - Review
 - Leaves feedback on the design in the form of a comment in the issue, with the designer tagged.
 - Removes their team's ready for design lead label.
