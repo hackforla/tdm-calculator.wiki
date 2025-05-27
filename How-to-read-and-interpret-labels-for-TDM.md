@@ -67,44 +67,8 @@ For TDM, we have many roles, such as dev, PM, user researchers, and more. When l
 * **Description**: Tasks related to UX content writing
 <p>&nbsp;</p>
 
-* **Name**: `role: Org rep`
-* **Description**: 
-<p>&nbsp;</p>
-
 <br>
 </details>
-
-## The Level Series
-The Level series represents the overall difficulty of an issue.
-This label mainly addressed by leads only as they know the difficulty of an issue
-
-<details>
-<summary>Click to see Level series label examples</summary>
-<br>
-
-* **Name**: `Level: missing`
-* **Description**: No level has been assigned to the task/issue
-<p>&nbsp;</p>
-
-* **Name**: `good first issue`
-* **Description**: Tasks can be done by new volunteers
-<p>&nbsp;</p>
-
-* **Name**: `level: easy`
-* **Description**: Tasks can be easily done
-<p>&nbsp;</p>
-
-* **Name**: `level: medium`
-* **Description**: Tasks is overall rated medium for difficulty
-<p>&nbsp;</p>
-
-* **Name**: `level: Hard`
-* **Description**: Tasks is overall rated difficult due to its complexity and time commitment 
-<p>&nbsp;</p>
-
-<br>
-</details>
-
 
 ## `Feature` Series
 
@@ -358,6 +322,37 @@ The 'Ready for' series, indicates issues that can be ready for apporpiate team t
 
 * **Name**: `Ready for research Lead"
 * **Description**: the issue is ready for research lead to start working and assigning 
+<p>&nbsp;</p>
+
+<br>
+</details>
+
+## The Level Series
+The Level series represents the overall difficulty of an issue.
+This label mainly addressed by leads only as they know the difficulty of an issue
+
+<details>
+<summary>Click to see Level series label examples</summary>
+<br>
+
+* **Name**: `Level: missing`
+* **Description**: No level has been assigned to the task/issue
+<p>&nbsp;</p>
+
+* **Name**: `good first issue`
+* **Description**: Tasks can be done by new volunteers
+<p>&nbsp;</p>
+
+* **Name**: `level: easy`
+* **Description**: Tasks can be easily done
+<p>&nbsp;</p>
+
+* **Name**: `level: medium`
+* **Description**: Tasks is overall rated medium for difficulty
+<p>&nbsp;</p>
+
+* **Name**: `level: Hard`
+* **Description**: Tasks is overall rated difficult due to its complexity and time commitment 
 <p>&nbsp;</p>
 
 <br>
