@@ -47,20 +47,12 @@ For TDM, we have many roles, such as dev, PM, user researchers, and more. When l
 * **Description**: Tasks related to devops
 <p>&nbsp;</p>
 
-* **Name**: `role: security`
-* **Description**: Tasks related to security
-<p>&nbsp;</p>
-
 * **Name**: `role: product management`
 * **Description**: Tasks related to Product Management and Project Managers 
 <p>&nbsp;</p>
 
 * **Name**: `role: UX/UI Research lead`
 * **Description**: Tasks only for UX/UI Research lead
-<p>&nbsp;</p>
-
-* **Name**: `role: database`
-* **Description**: Tasks related to database deveplopment
 <p>&nbsp;</p>
 
 * **Name**: `role: ux content writing`
@@ -78,9 +70,6 @@ The `Feature`series and the `P-feature` series (see [below][#pfeature]),go hand 
 <summary>Click to see Feature series label examples</summary>
 <br>
 
-* **Name**: `Feature: API`
-* **Description**: Feature related to API
-<p>&nbsp;</p>
 
 * **Name**: `Feature: Wiki`
 * **Description**: For issues involving our wiki. If you are reading this, you are at our wiki!
