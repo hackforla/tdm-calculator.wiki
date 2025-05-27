@@ -383,40 +383,15 @@ The `size` series, these labels indicates, what are the size for these issues in
 
 ## `milestone` Series
 
-The `milestone` series, these labels indicates what is the milestone for this issues. For example, an issue marked with `Milestone: Post Launch` means that this issue can be done after post launch
+The `milestone` series, these labels indicates what is the milestone for this issue. Please note that We don't use milestone labels, because we use the build in milestone feature of GitHub, so the only milestone label we need is milestone: missing
 
 <details>
-<summary>Click to open</summary>
+<summary>Click to see Milestone series label example</summary>
 <br>
 
-* **Name**: `milestone : launch`
-* **Description**: issue needs to be done before launch 
+* **Name**: `milestone : Missing`
+* **Description**: Milestone is missing for this issue
 <p>&nbsp;</p>
-
-* **Name**: `milestone: post launch`
-* **Description**: issue can to be done after launch 
-<p>&nbsp;</p>
-
-* **Name**: `milestone: post launch clean up`
-* **Description**: this issue is for post launch clean up
-<p>&nbsp;</p>
-
-* **Name**: `milestone: handover `
-* **Description**: this issue is for handover
-<p>&nbsp;</p>
-
-* **Name**: `milestone: security `
-* **Description**: security related
-<p>&nbsp;</p>
-
-* **Name**: `milestone: compliance `
-* **Description**: compliance related
-<p>&nbsp;</p>
-
-* **Name**: `milestone: project management `
-* **Description**: project management related
-<p>&nbsp;</p>
-
 
 <br>
 </details>
