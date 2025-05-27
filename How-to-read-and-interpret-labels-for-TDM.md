@@ -323,16 +323,45 @@ The `priority` series, these labels indicates, broadly, what are the priorities 
 <br>
 </details>
 
-## `Ready for Prioritization`
+## `Ready for` series
 
-The `Ready for Prioritization` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from [our wiki on issue creation][#howtocreateissues]. This gist of this label is that it is added to issues on the ["New Issue Approval" column][#issueapprovalcolumn] to signal to the product team that the issue has been created and edited by the other teams. Only team leads should ever put on this label as they are responsible for editing issues.
+The 'Ready for' series, indicates issues that can be ready for apporpiate team to take it over. For example The `Ready for Prioritization` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from [our wiki on issue creation][#howtocreateissues]. This gist of this label is that it is added to issues on the ["New Issue Approval" column][#issueapprovalcolumn] to signal to the product team that the issue has been created and edited by the other teams. Only team leads should ever put on this label as they are responsible for editing issues.
+
+<details>
+<summary>Click to see Ready for label examples</summary>
+<br>
 
 
 * **Name**: `Ready for Prioritization`
-* **Description**: 
-* **Default**: no
-* **Usage**: Only to be used by a lead on issues in the Issue approval column. It is only used to indicate that an issue is fully-formed according to the standards of the team lead.
+* **Description**: Only to be used by a lead on issues in the Issue approval column. It is only used to indicate that an issue is fully-formed according to the standards of the team lead.
 <p>&nbsp;</p>
+
+* **Name**: `Ready for Product`
+* **Description**: the issue is ready for product team to take
+<p>&nbsp;</p>
+
+* **Name**: `Ready for Dev Lead`
+* **Description**: the issue is ready for dev lead to start working and assigning 
+<p>&nbsp;</p>
+
+* **Name**: `Ready for Design Lead`
+* **Description**: the issue is ready for design lead to start working and assigning 
+<p>&nbsp;</p>
+
+* **Name**: `Ready for Developer`
+* **Description**: the issue is ready for developer to work
+<p>&nbsp;</p>
+
+* **Name**: `Ready for Content Lead"
+* **Description**: the issue is ready for content lead to work
+<p>&nbsp;</p>
+
+* **Name**: `Ready for research Lead"
+* **Description**: the issue is ready for research lead to start working and assigning 
+<p>&nbsp;</p>
+
+<br>
+</details>
 
 ## `size` Series
 
