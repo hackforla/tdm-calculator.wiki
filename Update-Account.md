@@ -23,9 +23,10 @@ If a user want to edit account details, the Update Account feature will allow th
 
 ### Technical Details
 This form is populated from the Account object of the logged-in user, since that contains the required information.
-When submitted, it makes a Web API PUT request to /api/accounts/updateaccount to initiate the update to the login table.
-This updates the login record with the (possibly changed) First Name, Last Name and Email information, and resets the emailConfirmed flag to 0 (i.e. false) so the user cannot login with this account until the email is confirmed.
-An email is then sent to the new email address with the subject line "Verify Your Account Updates". In this email the user is instructed to send an email to ladot@lacity.org if the recipient did not, in fact, request an update, or to click a provided link to verify the account update.  If the user clicks on the link, then they are taken back to the application's /confirm/<token> page, which will verify the request and make a Web API call to /api/accounts/confirmRegister to confirm the change, which will set the emailConfirmed flag to 1, which enables the user to log in with the new email.
+When submitted, it makes a Web API PUT request to `/api/accounts/updateaccount` to initiate the change process:
+1. The corresponding Login table record is updated with the new First Name, Last Name and Email information, the emailConfirmed flag is reset to 0 (i.e. false) so the user cannot login with this account until the email is confirmed.
+1. An email is then sent to the new email address with the subject line "Verify Your Account Updates". In this email the user is instructed to send an email to ladot@lacity.org if the recipient did not, in fact, request an update, or to click a provided link to verify the account update.  
+1. If the user clicks on the link, then they are taken back to the application's `/confirm/<token>` page, which will verify the request and make a Web API call to `/api/accounts/confirmRegister` to confirm the change, which will set the emailConfirmed flag to 1, enabling the user to log in with the new email.
  
 #### NOTE: (John D) This workflow probably needs to be re-thought, since there are problematic paths. For example: 
 - If the user mis-types the new email address, they will be unable to verify the new email, and will not be able to recover the account with the old email address, since it is already changed in the login table.  
