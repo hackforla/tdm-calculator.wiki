@@ -1,17 +1,17 @@
 ## **Introduction**
 
 **Labels are the backbone of how we organize our project.**  
-Each label provides a concise summary that helps team members understand the content and purpose of an issue at a glance. In most cases, it also indicates what action to take—saving time and reducing confusion.
+Each label gives a quick summary that helps team members understand the purpose of an issue at a glance. It also indicates what action to take—saving time and reducing confusion.
 
-**Understanding each label’s purpose is a shared responsibility.**  
+**All team members should understand each label’s purpose.**  
 This guide introduces our labeling system, explains how to read labels, and describes how to use them effectively.
 
-The rest of this wiki divides labels into the following groups:
+We’ve grouped our labels into three categories based on who uses them most:
 - **Labels for New Members** – Onboarding and beginner-friendly issues  
 - **Labels for Continuing Members** – General development and design work  
-- **Labels for Team Leads** – Strategic or approval-based responsibilities
+- **Labels for Team Leads** – Strategic or approval-based responsibilities  
 
-Each label entry includes:
+Each label entry includes the following details:
 - **Name** – The label's full name  
 - **Description** – An official explanation, including how the label is used in the TDM Calculator project
 
