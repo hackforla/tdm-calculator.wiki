@@ -40,7 +40,7 @@ Each label entry includes:
 
 ## 🎭 The `Role` Series
 
-These labels indicate the team or individual responsible for handling the issue.
+These labels specify which role is responsible for the issue. Useful when assigning, triaging, or searching issues by team.
 
 **Label Format:** `Role: [Team or Responsibility]`
 
@@ -64,7 +64,7 @@ These labels indicate the team or individual responsible for handling the issue.
 
 ## ⚙️ The `Feature` Series
 
-Used for issues related to system-wide functions or global features.
+Used to indicate issues related to cross-functional systems or global project-level features. These labels describe what an issue involves at a high level.
 
 **Label Format:** `Feature: [System or Topic]`
 
@@ -89,7 +89,7 @@ Used for issues related to system-wide functions or global features.
 
 ## 🧩 The `P-Feature` Series
 
-Labels for specific pages or components in the UI.
+These labels refer to specific UI screens or components of the TDM Calculator.
 
 **Label Format:** `P-Feature: [Page or Component]`
 
@@ -113,7 +113,7 @@ Labels for specific pages or components in the UI.
 
 ## 🚦 The `Priority` Series
 
-Assigns urgency and importance to the issue.
+These labels indicates how important or urgent the task is to project goals.
 
 **Label Format:** `Priority: [Level]`
 
@@ -134,7 +134,7 @@ Assigns urgency and importance to the issue.
 
 ## ✅ The `Ready For` Series
 
-Marks issues as ready for a specific team to take over.
+These labels indicate when an issue is ready for a specific team or role to take action. Only team leads should apply these labels, as they signal that the issue has been properly reviewed and meets quality standards.
 
 **Label Format:** `Ready For: [Team or Role]`
 
@@ -156,7 +156,7 @@ Marks issues as ready for a specific team to take over.
 
 ## 🧠 The `Level` Series
 
-Describes the complexity or difficulty of a task.
+These labels represents how difficult a task is. Set by leads or experienced contributors.
 
 **Label Format:** `Level: [Difficulty]`
 
@@ -176,7 +176,7 @@ Describes the complexity or difficulty of a task.
 
 ## ⏳ The `Size` Series
 
-Estimates the time or effort to complete the issue.
+These labels estimates the time or effort to complete the issue.
 
 **Label Format:** `Size: [Points]`
 
@@ -200,7 +200,7 @@ Estimates the time or effort to complete the issue.
 
 ## 🎯 The `Milestone` Series
 
-Flags issues missing milestone assignments.
+Although GitHub has a built-in milestone feature, this label is used to flag issues missing a milestone assignment.
 
 **Label Format:** `Milestone: [Status]`
 
@@ -218,7 +218,7 @@ _Note: GitHub’s built-in milestones are used primarily, this label acts as a f
 
 ## 📚 The `Deck` Series
 
-Indicates presentation or staging location for an issue.
+These labels shows where the issue sits in terms of staging or presentation (e.g., for stakeholder review).
 
 **Label Format:** `Deck: [Stage or Audience]`
 
@@ -235,12 +235,12 @@ Indicates presentation or staging location for an issue.
 
 ---
 
-## 🔗 The `Dependency` Label
+## 🔗 The `Dependency` Series
 
-Marks issues blocked by other tasks.
+This label is used when an issue is blocked until another task is finished.
 
 <details>
-<summary>Click to See Dependency Label</summary>
+<summary>Click to See Dependency Series</summary>
 <br>
 
 - **Dependency** – Cannot start until another issue is completed  
