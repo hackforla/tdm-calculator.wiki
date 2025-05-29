@@ -4,6 +4,15 @@ Labels are the backbone of how we organize our GitHub issues. Each label provide
 
 Understanding and using these labels correctly is the responsibility of every team member. This guide introduces the different label categories, explains their purpose, and shows examples of how they are used in the TDM Calculator project.
 
+The rest of this wiki will divide the labels into broad groups:
+- labels for new members
+- labels for continuing members
+- labels for team leads 
+
+We will also provide the following relevant information for each label:
+- Name: the name of a label
+- Description: The official description of the label and Notes on how this label is used for TDM Calculator
+
 ---
 
 ## 📌 Label Categories
