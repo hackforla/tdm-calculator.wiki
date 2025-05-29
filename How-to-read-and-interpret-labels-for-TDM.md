@@ -1,442 +1,302 @@
-**Introduction**
+# TDM Calculator – Labeling Guide
 
-Labels are the backbone of how we organize our massive project. Each label give a small piece of information that quickly summarizes the content of the issue before it is read. In most cases, it informs us on what to do regarding the issue without reading them, saving us tons of time and headaches.Therefore, learning about and understanding the purpose of each label is the job of everyone on the team. This guide is made to introduce you to labels, how to read them, and how to use them effectively!
+Labels are the backbone of how we organize our GitHub issues. Each label provides a quick summary that helps contributors understand what the issue involves — often without reading the entire content. This saves time, improves collaboration, and keeps our workflow smooth.
 
-The rest of this wiki will divide the labels into broad groups:
-- labels for new members
-- labels for continuing members
-- labels for team leads 
+Understanding and using these labels correctly is the responsibility of every team member. This guide introduces the different label categories, explains their purpose, and shows examples of how they are used in the TDM Calculator project.
 
-We will also provide the following relevant information for each label:
-- Name: the name of a label
-- Description: The official description of the label and Notes on how this label is used for TDM Calculator
+---
 
-## The `Role` Series
+## 📌 Label Categories
 
-For TDM, we have many roles, such as dev, PM, user researchers, and more. When looking for an issue to work on, besides looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role that the issue is for. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
+Labels are grouped into the following categories:
 
-<details>
-<summary>Click to see Role series label examples</summary>
-<br>
+- `Role` Series – Who the issue is for
+- `Feature` Series – Broad system-level functionality
+- `P-Feature` Series – Specific pages or UI components
+- `Priority` Series – Importance of the task
+- `Ready For` Series – Whether an issue is ready for a specific team
+- `Level` Series – Technical difficulty
+- `Size` Series – Estimated effort (in hours)
+- `Milestone` Series – Milestone assignment status
+- `Deck` Series – Presentation or staging location
+- `Dependency` – Whether another issue must be completed first
 
-* **Name**: `role: missing`
-* **Description**: No role has been assigned
-<p>&nbsp;</p>
+---
 
-* **Name**: `role: Dev Lead`
-* **Description**: Tasks only for dev lead
-<p>&nbsp;</p>
+## 🎭 The `Role` Series
 
-* **Name**: `role: UX/UI research`
-* **Description**: Tasks related to UX/UI Research
-<p>&nbsp;</p>
+These labels specify which role is responsible for the issue. Useful when assigning, triaging, or searching issues by team.
 
-* **Name**: `role: back end/devOps`
-* **Description**: Tasks for back-end developers
-<p>&nbsp;</p>
+**Label Format:** `Role: [Team or Responsibility]`
 
-* **Name**: `role: UX/UI design`
-* **Description**: Tasks for designers
-<p>&nbsp;</p>
+### Examples
 
-* **Name**: `role: front end`
-* **Description**: Tasks for front end developers
-<p>&nbsp;</p>
+- **Name**: `Role: Dev Lead`  
+  **Description**: Tasks meant for the development lead only.
 
-* **Name**: `role: devops`
-* **Description**: Tasks related to devops
-<p>&nbsp;</p>
+- **Name**: `Role: UX/UI Research`  
+  **Description**: Tasks related to user research activities.
 
-* **Name**: `role: product management`
-* **Description**: Tasks related to Product Management and Project Managers 
-<p>&nbsp;</p>
+- **Name**: `Role: UX/UI Design`  
+  **Description**: Tasks for interface designers.
 
-* **Name**: `role: UX/UI Research lead`
-* **Description**: Tasks only for UX/UI Research lead
-<p>&nbsp;</p>
+- **Name**: `Role: Backend/DevOps`  
+  **Description**: Tasks for backend engineers or DevOps specialists.
 
-* **Name**: `role: ux content writing`
-* **Description**: Tasks related to UX content writing
-<p>&nbsp;</p>
+- **Name**: `Role: Frontend`  
+  **Description**: Tasks for frontend developers.
 
-<br>
-</details>
+- **Name**: `Role: Product Management`  
+  **Description**: Tasks for product or project managers.
 
-## `Feature` Series
+- **Name**: `Role: UX Content Writing`  
+  **Description**: Tasks related to UX copywriting.
 
-The `Feature`series and the `P-feature` series (see [below][#pfeature]),go hand in hand with one another. These labels indicates, broadly, what the issue involves. For example, an issue marked with `Feature: Accessibility` means that the issue relates to the accessibility of our website or our repository. The main difference between `Feature` and `P-feature` is that the `P-feature` series are reserved for the pages of our website that the issue concerns, while `Feature` involves activity outside of our website's pages. Normally, a new developer does not need to know about these labels at all. However, continuing members are expected to create issues, and these labels are required when creating a new issue. For more information on issue creation, visit [this page][#howtocreateissues].
+- **Name**: `Role: UX/UI Research Lead`  
+  **Description**: Tasks that only the UX research lead should handle.
 
-<details>
-<summary>Click to see Feature series label examples</summary>
-<br>
+- **Name**: `Role: Missing`  
+  **Description**: Role assignment is missing for this issue.
 
+---
 
-* **Name**: `Feature: Wiki`
-* **Description**: For issues involving our wiki. If you are reading this, you are at our wiki!
-<p>&nbsp;</p>
+## ⚙️ The `Feature` Series
 
-* **Name**: `Feature: Demo`
-* **Description**: Issue and tasks which are related to Demo.
-<p>&nbsp;</p>
+Used to indicate issues related to cross-functional systems or global project-level features. These labels describe what an issue involves at a high level.
 
-* **Name**: `Feature: Agenda`
-* **Description**: When the feature is related to Agenda or want to include the particular feature in agenda
-<p>&nbsp;</p>
+**Label Format:** `Feature: [System or Topic]`
 
-* **Name**: `Feature: Devops`
-* **Description**: Feature related to devops work
-<p>&nbsp;</p>
+### Examples
 
-* **Name**: `Feature: Spelling`
-* **Description**: Issue and tasks related to spelling mistake and changes
-<p>&nbsp;</p>
+- **Name**: `Feature: Accessibility`  
+  **Description**: Tasks that improve accessibility across the app.
 
-* **Name**: `Feature: Analytics`
-* **Description**: For issues that involves analytics or something similar. Usually involves something data intensive
-<p>&nbsp;</p>
+- **Name**: `Feature: DevOps`  
+  **Description**: Infrastructure and backend engineering tasks.
 
-* **Name**: `Feature: Exemption`
-* **Description**: Issue and tasks which are exemption 
-<p>&nbsp;</p>
+- **Name**: `Feature: Wiki`  
+  **Description**: Documentation-related updates.
 
-* **Name**: `Feature: Recruiting`
-* **Description**: whenever TDM is recruiting for a role
-<p>&nbsp;</p>
+- **Name**: `Feature: Recruiting`  
+  **Description**: Contributions toward recruiting efforts.
 
-* **Name**: `Feature: Style Guide`
-* **Description**: Issue and tasks which are related to style guide
-<p>&nbsp;</p>
+- **Name**: `Feature: Analytics`  
+  **Description**: Involving metrics, tracking, or dashboards.
 
-* **Name**: `Feature: Transcript`
-* **Description**: For issues involving Transcript
-<p>&nbsp;</p>
+- **Name**: `Feature: Style Guide`  
+  **Description**: Enhancements to the design style guide.
 
-* **Name**: `Feature: Code Clean Up`
-* **Description**: For issues involving Code clean up only
-<p>&nbsp;</p>
+- **Name**: `Feature: Code Clean Up`  
+  **Description**: Refactoring, linting, or formatting tasks.
 
-* **Name**: `Feature: User testing`
-* **Description**: Issue and tasks which are related to User testing
-<p>&nbsp;</p>
+- **Name**: `Feature: Security Testing`  
+  **Description**: Related to vulnerability assessments or pen tests.
 
-* **Name**: `Feature: Accessibility `
-* **Description**: Related to Accessibility of the TDM Project
-<p>&nbsp;</p>
+- **Name**: `Feature: Team Instructions`  
+  **Description**: Updates to team workflow or onboarding instructions.
 
-* **Name**: `Feature: issue template`
-* **Description**: Tasks related to issue template only
-<p>&nbsp;</p>
+- **Name**: `Feature: Spelling`  
+  **Description**: Fixes for typos in code, UI, or docs.
 
-* **Name**: `Feature: Testing Error`
-* **Description**: when we are testing an error of a particular issue
-<p>&nbsp;</p>
+---
 
-* **Name**: `Feature: Security testing`
-* **Description**: stuff related to security testing
-<p>&nbsp;</p>
+## 🧩 The `P-Feature` Series
 
-* **Name**: `Feature: Marcomm Materials`
-* **Description**: Related to Marking and communication Materials
-<p>&nbsp;</p>
+These labels refer to specific UI screens or components of the TDM Calculator.
 
-* **Name**: `Feature: Team Instructions`
-* **Description**: Issue which involves any team instructions
-<p>&nbsp;</p>
+**Label Format:** `P-Feature: [Page or Component]`
 
-<br>
-</details>
+### Examples
 
-## `P-Feature` Series
+- **Name**: `P-Feature: Header`  
+  **Description**: Sitewide header component.
 
-The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, each label of the `P-Feature` series involves either a page on our website, or a reusable component.
+- **Name**: `P-Feature: Footer`  
+  **Description**: Footer section shown across all pages.
 
-<details>
-<summary>Click to see p-Feature series label examples</summary>
-<br>
+- **Name**: `P-Feature: FAQ Screen`  
+  **Description**: Tasks involving the FAQ page.
 
-* **Name**: `P-Feature: header`
-* **Description**: components that make up the top header on all TDM calculator pages 
-<p>&nbsp;</p>
+- **Name**: `P-Feature: My Account`  
+  **Description**: User settings and account details.
 
-* **Name**: `p-feature: footer`
-* **Description**: components that make up the bottom footer on all TDM calculator pages 
-<p>&nbsp;</p>
+- **Name**: `P-Feature: Registration Page`  
+  **Description**: Work on the sign-up process UI.
 
-* **Name**: `p-feature: Side Bar`
-* **Description**: components that make up the side bar .
-<p>&nbsp;</p>
+- **Name**: `P-Feature: Bonus Packages`  
+  **Description**: Pages showing bonus eligibility.
 
-* **Name**: `p-feature: Meta data`
-* **Description**: includes open graph tags, page titles and other head element
-<p>&nbsp;</p>
+- **Name**: `P-Feature: Strategy Cost`  
+  **Description**: UI for users to calculate estimated costs.
 
-* **Name**: `p-feature: about`
-* **Description**: about page for TDM calculator
-<p>&nbsp;</p>
+- **Name**: `P-Feature: DRO Lookup`  
+  **Description**: Data retrieval feature for DROs.
 
-* **Name**: `p-feature: check list `
-* **Description**: check list of TDM calculator
-<p>&nbsp;</p>
+- **Name**: `P-Feature: Admin Guide`  
+  **Description**: Admin-facing documentation pages.
 
-* **Name**: `p-eature: FAQ screen`
-* **Description**: FAQ related to TDM Calculator 
-<p>&nbsp;</p>
+---
 
-* **Name**: `P-Feature: DRO lookup`
-* **Description**: components related to DRO lookup 
-<p>&nbsp;</p>
+## 🚦 The `Priority` Series
 
-* **Name**: `p-feature: My account`
-* **Description**: Users can edit and manage their own account information
-<p>&nbsp;</p>
+Indicates how important or urgent the task is to project goals.
 
-* **Name**: `p-feature: Navigation`
-* **Description**: nav elements like buttons, menu items, icons etc
-<p>&nbsp;</p>
+**Label Format:** `Priority: [Level]`
 
-* **Name**: `p-feature: Admin Guide`
-* **Description**: Admin guide for TDM Calculator
-<p>&nbsp;</p>
+### Examples
 
-* **Name**: `P-feature: Snapshot`
-* **Description**: snapshot
-<p>&nbsp;</p>
+- **Name**: `Priority: Must Have`  
+  **Description**: Crucial for MVP or release readiness.
 
-* **Name**: `p-feature: Feedback Page`
-* **Description**: Feedback page for TDM calculator
-<p>&nbsp;</p>
+- **Name**: `Priority: Should Have`  
+  **Description**: Highly important, but not critical.
 
-* **Name**: `p-feature: Bonus Packages`
-* **Description**: users are informed about the bonus packages they are eligible for
-<p>&nbsp;</p>
+- **Name**: `Priority: Could Have`  
+  **Description**: Nice to include if time allows.
 
-* **Name**: `p-eature: privacy policy`
-* **Description**: All users privacy related issues
-<p>&nbsp;</p>
+- **Name**: `Priority: Won’t Have This Time`  
+  **Description**: Deferred from the current cycle.
 
-* **Name**: `p-feature: Strategy Cost`
-* **Description**: if users wants to know what the average costs are
-<p>&nbsp;</p>
+- **Name**: `Priority: Won’t Fix`  
+  **Description**: Intentionally left unresolved.
 
-* **Name**: `p-eature: My project pages`
-* **Description**: my project page related to TDM calculator
-<p>&nbsp;</p>
+- **Name**: `Priority: Missing`  
+  **Description**: No priority assigned yet.
 
-* **Name**: `p-feature: Registration page`
-* **Description**:Registration page
-<p>&nbsp;</p>
+---
 
-* **Name**: `p-feature: Manage Submissions`
-* **Description**: Manage Submissions for TSM Calculator
-<p>&nbsp;</p>
+## ✅ The `Ready For` Series
 
-<br>
-</details>
+These labels indicate when an issue is ready for a specific team or role to take action. Only team leads should apply these labels, as they signal that the issue has been properly reviewed and meets quality standards.
 
-## `priority` Series
+**Label Format:** `Ready For: [Team or Role]`
 
-The `priority` series, these labels indicates, broadly, what are the priorities for these issues. For example, an issue marked with `Feature: Must have` means that the issue is must have priority. 
+### Examples
 
-<details>
-<summary>Click to see Priority series label examples</summary>
-<br>
+- **Name**: `Ready For: Prioritization`  
+  **Description**: The issue is complete and ready to be added to the backlog.
 
-* **Name**: `priority: Missing`
-* **Description**: priority is missing for this issues. 
-<p>&nbsp;</p>
+- **Name**: `Ready For: Product`  
+  **Description**: The issue is ready for review by the product team.
 
-* **Name**: `priority: Must Have`
-* **Description**: this issue is must have for TDM calculator 
-<p>&nbsp;</p>
+- **Name**: `Ready For: Dev Lead`  
+  **Description**: Ready for the development lead to assign or begin implementation.
 
-* **Name**: `priority: Should Have`
-* **Description**: this issue is should have for TDM calculator
-<p>&nbsp;</p>
+- **Name**: `Ready For: Design Lead`  
+  **Description**: Ready for design lead review or design task assignment.
 
-* **Name**: `priority: could have`
-* **Description**: this issue is could have for TDM calculator
-<p>&nbsp;</p>
+- **Name**: `Ready For: Developer`  
+  **Description**: Ready for a developer to start work.
 
-* **Name**: `priority:won't have this time`
-* **Description**: this issue is for won't have this time for TDM calculator
-<p>&nbsp;</p>
+- **Name**: `Ready For: Content Lead`  
+  **Description**: The content lead can begin working on this issue.
 
-* **Name**: `priority: won't fox`
-* **Description**: this will not worked on
-<p>&nbsp;</p>
+- **Name**: `Ready For: Research Lead`  
+  **Description**: The research lead can begin or assign related research tasks.
 
-<br>
-</details>
+---
 
-## `Ready for` series
+## 🧠 The `Level` Series
 
-The 'Ready for' series, indicates issues that can be ready for apporpiate team to take it over. For example The `Ready for Prioritization` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from [our wiki on issue creation][#howtocreateissues]. This gist of this label is that it is added to issues on the ["New Issue Approval" column][#issueapprovalcolumn] to signal to the product team that the issue has been created and edited by the other teams. Only team leads should ever put on this label as they are responsible for editing issues.
+Represents how difficult a task is. Set by leads or experienced contributors.
 
-<details>
-<summary>Click to see Ready for label examples</summary>
-<br>
+**Label Format:** `Level: [Difficulty]`
 
+### Examples
 
-* **Name**: `Ready for Prioritization`
-* **Description**: Only to be used by a lead on issues in the Issue approval column. It is only used to indicate that an issue is fully-formed according to the standards of the team lead.
-<p>&nbsp;</p>
+- **Name**: `Level: Easy`  
+  **Description**: Suitable for newcomers.
 
-* **Name**: `Ready for Product`
-* **Description**: the issue is ready for product team to take
-<p>&nbsp;</p>
+- **Name**: `Level: Medium`  
+  **Description**: Intermediate knowledge required.
 
-* **Name**: `Ready for Dev Lead`
-* **Description**: the issue is ready for dev lead to start working and assigning 
-<p>&nbsp;</p>
+- **Name**: `Level: Hard`  
+  **Description**: Advanced experience needed.
 
-* **Name**: `Ready for Design Lead`
-* **Description**: the issue is ready for design lead to start working and assigning 
-<p>&nbsp;</p>
+- **Name**: `Level: Good First Issue`  
+  **Description**: Specifically chosen to onboard new contributors.
 
-* **Name**: `Ready for Developer`
-* **Description**: the issue is ready for developer to work
-<p>&nbsp;</p>
+- **Name**: `Level: Missing`  
+  **Description**: No difficulty set yet.
 
-* **Name**: `Ready for Content Lead"
-* **Description**: the issue is ready for content lead to work
-<p>&nbsp;</p>
+---
 
-* **Name**: `Ready for research Lead"
-* **Description**: the issue is ready for research lead to start working and assigning 
-<p>&nbsp;</p>
+## ⏳ The `Size` Series
 
-<br>
-</details>
+Estimates the time required to complete the issue, typically in story points.
 
-## The Level Series
-The Level series represents the overall difficulty of an issue.
-This label mainly addressed by leads only as they know the difficulty of an issue
+**Label Format:** `Size: [Points]`
 
-<details>
-<summary>Click to see Level series label examples</summary>
-<br>
+### Examples
 
-* **Name**: `Level: missing`
-* **Description**: No level has been assigned to the task/issue
-<p>&nbsp;</p>
+- **Name**: `Size: 0.25 pt`  
+  **Description**: ~1.5 hours or less.
 
-* **Name**: `good first issue`
-* **Description**: Tasks can be done by new volunteers
-<p>&nbsp;</p>
+- **Name**: `Size: 0.5 pt`  
+  **Description**: 2–3 hours.
 
-* **Name**: `level: easy`
-* **Description**: Tasks can be easily done
-<p>&nbsp;</p>
+- **Name**: `Size: 1 pt`  
+  **Description**: 4–6 hours.
 
-* **Name**: `level: medium`
-* **Description**: Tasks is overall rated medium for difficulty
-<p>&nbsp;</p>
+- **Name**: `Size: 2 pt`  
+  **Description**: 7–12 hours.
 
-* **Name**: `level: Hard`
-* **Description**: Tasks is overall rated difficult due to its complexity and time commitment 
-<p>&nbsp;</p>
+- **Name**: `Size: 3 pt`  
+  **Description**: 13–18 hours.
 
-<br>
-</details>
+- **Name**: `Size: 5 pt`  
+  **Description**: 19–30 hours.
 
-## `size` Series
+- **Name**: `Size: 8 pt`  
+  **Description**: 31–48 hours.
 
-The `size` series, these labels indicates, what are the size for these issues in terms of hours. For example, an issue marked with `size: 1 pt` means that the issue is can be done with in 6-8 hours. 
+- **Name**: `Size: 13+ pt`  
+  **Description**: Too large. Must be broken down.
 
-<details>
-<summary>Click to see Size series label examples</summary>
-<br>
+- **Name**: `Size: Missing`  
+  **Description**: No size assigned.
 
-* **Name**: `size : Missing`
-* **Description**: size is missing for this issues. 
-<p>&nbsp;</p>
+---
 
-* **Name**: `size: 0.25 pt`
-* **Description**: can be done in 1.5 hours or less
-<p>&nbsp;</p>
+## 🎯 The `Milestone` Series
 
-* **Name**: `size: 0.5 pt`
-* **Description**: can be done in 2-3 hours or less
-<p>&nbsp;</p>
+Although GitHub has a built-in milestone feature, this label is used to flag issues missing a milestone assignment.
 
-* **Name**: `size: 1 pt`
-* **Description**: can be done in 4-6 hours
-<p>&nbsp;</p>
+**Label Format:** `Milestone: [Status]`
 
-* **Name**: `size: 2 pt`
-* **Description**: can be done in 7-12 hours
-<p>&nbsp;</p>
+### Example
 
-* **Name**: `size: 3 pt`
-* **Description**: can be done in 13-18 hours
-<p>&nbsp;</p>
+- **Name**: `Milestone: Missing`  
+  **Description**: Milestone not yet assigned.
 
-* **Name**: `size: 5 pt`
-* **Description**: can be done in 19-30 hours
-<p>&nbsp;</p>
+---
 
-* **Name**: `size: 8 pt`
-* **Description**: can be done in 31-48 hours
-<p>&nbsp;</p>
+## 📚 The `Deck` Series
 
-* **Name**: `size: 13+pt`
-* **Description**: must be broken down in smaller issues
-<p>&nbsp;</p>
+Shows where the issue sits in terms of staging or presentation (e.g., for stakeholder review).
 
-<br>
-</details>
+**Label Format:** `Deck: [Stage or Audience]`
 
-## `milestone` Series
+### Examples
 
-The `milestone` series, these labels indicates what is the milestone for this issue. Please note that We don't use milestone labels, because we use the build in milestone feature of GitHub, so the only milestone label we need is milestone: missing
+- **Name**: `Deck: Staging`  
+  **Description**: Ready to be included in the staging deck.
 
-<details>
-<summary>Click to see Milestone series label example</summary>
-<br>
+- **Name**: `Deck: Stakeholder Presentation`  
+  **Description**: Intended for stakeholder visibility.
 
-* **Name**: `milestone : Missing`
-* **Description**: Milestone is missing for this issue
-<p>&nbsp;</p>
+- **Name**: `Deck: Staging Not for Stakeholders`  
+  **Description**: Not part of stakeholder review, internal only.
 
-<br>
-</details>
+- **Name**: `Deck: Missing`  
+  **Description**: No deck assigned yet.
 
-## `deck` Series
+---
 
-The `deck` series, these labels indicates, where/at what stage does these issues belongs to in deck. For example, an issue marked with `deck: staging` means that the issue is added to the staging deck
+## 🔗 The `Dependency` Label
 
-<details>
-<summary>Click to see Deck series label examples</summary>
-<br>
+Used when an issue is blocked until another task is finished.
 
-* **Name**: `deck : Missing`
-* **Description**: deck is missing for this issues. 
-<p>&nbsp;</p>
-
-* **Name**: `deck: staging`
-* **Description**: the issue is added to the staging deck
-<p>&nbsp;</p>
-
-* **Name**: `deck: add to staging`
-* **Description**: this issue needs to be added to the staging
-<p>&nbsp;</p>
-
-* **Name**: `deck: stakeholder presentation `
-* **Description**: stakeholder slide deck
-<p>&nbsp;</p>
-
-* **Name**: `deck: staging not for stakeholders`
-* **Description**: staging not for stakeholders
-<p>&nbsp;</p>
-
-
-<br>
-</details>
-
-## Dependency
-
-A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is CSS work (the dependency) that needs to resolve before work can start. For more about dependencies, take a look at [our wiki on issues and issue creation][#howtocreateissues].
-
-* **Name**: `Dependency`
-* **Description**: An issue is blocking the completion or starting of another issue, meaning another issue needs to be resolved before work can begin.
+- **Name**: `Dependency`  
+  **Description**: This issue cannot be started until another issue is resolved.
 
