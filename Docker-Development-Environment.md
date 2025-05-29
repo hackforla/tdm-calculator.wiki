@@ -1,16 +1,51 @@
 # Docker Development Environment
 
+1. [Overview](#overview)
+1. [Setting up the development environment](#setting-up-the-development-environment)
+   1. [for external developers](#for-external-developers)
+      1. [Building a dev version of the web api server](#building-a-dev-version-of-the-web-api-server)
+   1. [for TDM team developers](#for-tdm-team-developers)
+      1. [Development `.env` file](#development-env-file)
+      1. [Configure Docker settings](#configure-docker-settings)
+      1. [Run the development environment](#run-the-development-environment)
+      1. [Stop the development environment](#stop-the-development-environment)
+1. [`docker-compose.yml` description](#docker-composeyml-description)
+   1. [Services](#services)
+      1. [Client service](#client-service)
+      1. [API service (server)](#api-service-server)
+      1. [Database migration service](#database-migration-service)
+      1. [Database initialization service](#database-initialization-service)
+      1. [Database service](#database-service)
+      1. [Sendgrid mock service](#sendgrid-mock-service)
+1. [Configuration file](#configuration-file)
+   1. [Client settings](#client-settings)
+   1. [Docker settings header](#docker-settings-header)
+   1. [Docker-compose database settings](#docker-compose-database-settings)
+   1. [Client settings overrides](#client-settings-overrides)
+   1. [External URLs overrides](#external-urls-overrides)
+   1. [Server settings overrides](#server-settings-overrides)
+   1. [Database settings overrides](#database-settings-overrides)
+   1. [Mock sendgrid settings overrides](#mock-sendgrid-settings-overrides)
+   1. [Host app settings overrides](#host-app-settings-overrides)
+1. [Helpful tools/commands](#helpful-toolscommands)
+1. [Resources](#resources)
+1. [Decisions made](#decisions-made)
+
+## Overview
+
 For development purposes, you may want to run the web api server as a docker container with `NODE_ENV="development"`. This allows you to modify `node`/`express` code and have the container watch for changes to files and automatically restart the express server using `nodemon`. This gives you a development experience similar to what you would have if you just ran express on your native machine.
 
 The main advantage of doing development with docker hosting the express server is that the environment will exactly replicate the production environment as far as node and npm versions and versions of all the npm packages.
 
 This uses the `docker-compose.yml` docker compose script, which, in turn, uses the `Dockerfile.dev` build instructions to build an image that is suitable for running during development. A production build uses a slimmed-down image defined in `Dockerfile` and explained in the [Deployment](Deployment) section.
 
-## Setting up the development environment for external developers
+## Setting up the development environment
+
+### for external developers
 
 For external developers, this is the best way to get everything running.
 
-### Building a dev version of the web api server
+#### Building a dev version of the web api server
 
 1. Copy the `.env.example` file
 
@@ -30,8 +65,8 @@ For external developers, this is the best way to get everything running.
 
 1. Sendgrid mock service
 
-    - User registration will send an email to the mock sendgrid service, which can be found at http://localhost:7000 by default.
-    - Choose the html view to see the link being sent.
+    - User registration will send an email to the mock sendgrid service, which can be found at http://localhost:7001 by default.
+    - Choose the html view option to see the link being sent.
 
 1. Stop the development environment
 
@@ -40,14 +75,15 @@ For external developers, this is the best way to get everything running.
     # add -v flag to remove the volumes: docker-compose down -v
     ```
 
-## Setting up the development environment for TDM developers
+### for TDM team developers
 
 There are two ways to set up the Docker development environment for TDM developers:
 
-1. Use docker to run the web client and api server against the shared development database on Azure.
-1. Use Docker to run the entire stack locally.
+1. Use docker to run the **web client and api server** against the shared development database on Azure.
+1. Use Docker to run the **entire stack** locally.
+1. Use Docker to run the **database and sendgrid mock service** locally. The web client and api server on the host can then connect to the database and sendgrid mock service inside the docker containers.
 
-### Development `.env` file
+#### Development `.env` file
 
 For TDM team members, use the `dotenv` file from gDrive in place of `.env.example`
 
@@ -58,18 +94,34 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
     mv dotenv .env
     ```
 
-### Configure Docker settings
+#### Configure Docker settings
 
-#### Using docker for client and api server only
+<details>
+<summary>Using Docker for client and api server only</summary>
 
 1. Open `.env` and uncomment the `Database`, `Client`, and `External URLs` sections under `Docker settings overrides`
     - note that all the containers will still run to satisfy the dependency checks, but they will not be used.
 
-#### Using Docker for the entire stack
+</details>
+
+<details>
+<summary>Using Docker for the entire stack</summary>
 
 1. Open `.env` and uncomment everything under `Docker settings overrides`
 
-### Run the development environment
+</details>
+
+<details>
+<summary>Using Docker for the Database and Sendgrid mock service</summary>
+
+1. Open `.env` and uncomment the `Database`, `Local Development Database`, and `Mock sendgrid` sections under `Docker settings overrides`. Also uncomment the `Host app support Docker DB settings overrides` section.
+
+</details>
+
+#### Run the development environment
+
+<details>
+<summary>Using Docker for client and api server only</summary>
 
 1. Run `docker-compose up`
 
@@ -81,12 +133,62 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
 
     The frontend is exposed at http://localhost:3001
 
+</details>
+
+<details>
+<summary>Using Docker for the entire stack</summary>
+
+1. Run `docker-compose up`
+
+    ```bash
+    docker-compose up -d
+    # add --build flag to rebuild the image: docker-compose up --build
+    # remove -d flag to start in foreground mode: docker-compose up
+    ```
+
+    The frontend is exposed at http://localhost:3001
+    The database is exposed at http://localhost:1434
+
 1. Sendgrid mock service
 
-    - User registration will send an email to the mock sendgrid service, which can be found at http://localhost:7000 by default.
+    - User registration will send an email to the mock sendgrid service, which can be found at http://localhost:7001 by default.
     - Choose the html view to see the link being sent.
 
-### Stop the development environment
+</details>
+
+<details>
+<summary>Using Docker for the Database and Sendgrid mock service</summary>
+
+1. Run `docker-compose up`
+
+    ```bash
+    docker-compose up db-migrate sendgrid -d
+    # add --build flag to rebuild the image: docker-compose up --build
+    # remove -d flag to start in foreground mode: docker-compose up
+    ```
+
+    The database is exposed at http://localhost:1434
+
+1. Sendgrid mock service
+
+    - User registration will send an email to the mock sendgrid service, which can be found at http://localhost:7001 by default.
+    - Choose the html view to see the link being sent.
+
+1. Start the api server and client on the host.
+
+    ```bash
+    cd ./server
+    npm install
+    npm start
+
+    cd ../client
+    npm install --legacy-peer-deps
+    npm start
+    ```
+
+</details>
+
+#### Stop the development environment
 
 1. Run `docker-compose down`
 
@@ -118,181 +220,342 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
     - All variables used in `docker-compose.yml` are defined in `.env`.
     - The `env_file` option in the services specifies the `.env` file for each service.
 
-1. Client service
+### Services
 
-    ```yaml
-    client:
-        build:
-            context: ./client
-            dockerfile: Dockerfile.dev
-        ports:
-            - "$CLIENT_EXPOSED_PORT:$CLIENT_PORT"
-        env_file:
-            - .env
-        volumes:
-            - ./client/:/usr/app
-        depends_on:
-            api:
-                condition: service_healthy
-                restart: true
-        healthcheck:
-            test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://localhost:$CLIENT_PORT || exit 1"]
-            interval: 10s
-            retries: 10
-            start_period: 10s
-            timeout: 3s
-    ```
+#### Client service
 
-    1. Builds `Dockerfile.dev` image from `/client` directory
-    1. Runs on port `CLIENT_EXPOSED_PORT`
-    1. The container uses environment variables from `.env` file
-    1. Mounts `/client` directory to `/usr/app`
-    1. Depends on `api` service to be healthy
-    1. Runs healthcheck every 10 seconds
-        - checks that `http://localhost:$CLIENT_PORT` is reachable
-
-1. API service (server)
-
-    ```yaml
-    api:
-        build:
-        context: ./server
+```yaml
+client:
+    build:
+        context: ./client
         dockerfile: Dockerfile.dev
-        # uncomment to debug on localhost
-        # ports:
-        #   - "5002:$PORT"
-        env_file:
-            - .env
-        volumes:
-            - ./server/:/usr/app
-        depends_on:
-            db-migrate:
-                condition: service_completed_successfully
-            db:
-                condition: service_healthy
-                restart: true
-        sendgrid:
-            condition: service_started
-        healthcheck:
-            test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://localhost:$PORT/api/calculations || exit 1"]
-            interval: 10s
-            retries: 10
-            start_period: 10s
-            timeout: 3s
-    ```
+    ports:
+        - "$CLIENT_EXPOSED_PORT:$CLIENT_PORT"
+    env_file:
+        - .env
+    volumes:
+        - ./client/:/usr/app
+        - /usr/app/node_modules
+    depends_on:
+        api:
+            condition: service_healthy
+            restart: true
+    healthcheck:
+        test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://localhost:$CLIENT_PORT || exit 1"]
+        interval: 10s
+        retries: 10
+        start_period: 10s
+        timeout: 3s
+```
 
-    1. Builds `Dockerfile.dev` image from `/server` directory
-    1. Runs on port 5002 if uncommented.
-        - There doesn't seem to be a good reason to do this.
-    1. The container uses environment variables from `.env` file
-    1. Mounts `/server` directory to `/usr/app`
-    1. Depends on `db` service to be healthy
-    1. Depends on `db-migrate` service to be completed successfully
-    1. Depends on `sendgrid` service to be started
-    1. Runs healthcheck every 10 seconds
-        - checks that `http://localhost:$PORT/api/calculations` is reachable
+1. Builds `Dockerfile.dev` image from `/client` directory
+1. Runs on port `CLIENT_EXPOSED_PORT`
+1. The container uses environment variables from `.env` file
+1. Mounts `/client` directory to `/usr/app`
+1. Adds a volume for node dependencies `/usr/app/node_modules`.
+1. Waits for `api` service to be healthy
+1. Runs healthcheck every 10 seconds
+    - checks that `http://localhost:$CLIENT_PORT` is reachable
 
-1. Database migration service
+#### API service (server)
 
-    ```yaml
-    db-migrate:
-        image: redgate/flyway
-        volumes:
-            - ./server/db/migration:/flyway/sql
-        depends_on:
-        db-init:
+```yaml
+api:
+    build:
+    context: ./server
+    dockerfile: Dockerfile.dev
+    # uncomment to debug on localhost
+    # ports:
+    #   - "5002:$PORT"
+    env_file:
+        - .env
+    volumes:
+        - ./server/:/usr/app
+        - /usr/app/node_modules
+    depends_on:
+        db-migrate:
             condition: service_completed_successfully
         db:
             condition: service_healthy
             restart: true
-        command: [
-            "-user=${SQL_USER_NAME:?error}",
-            "-password=${SQL_PASSWORD:?error}",
-            "-url=jdbc:sqlserver://${SQL_SERVER_NAME:?error}:${SQL_SERVER_PORT:?error};databaseName=${SQL_DATABASE_NAME:?error};trustServerCertificate=true",
-            # uncomment for debug messages
-            # "-X",
-            "migrate",
-        ]
-    ```
+        sendgrid:
+            condition: service_started
+    healthcheck:
+        test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://localhost:$PORT/api/calculations || exit 1"]
+        interval: 10s
+        retries: 10
+        start_period: 10s
+        timeout: 3s
+```
 
-    1. Uses the same image as the `db` service.
-    1. Mounts `/server/db/migration` directory to `/flyway/sql`, where flyway will look for migration scripts
-    1. Depends on `db-init` service to be completed successfully
-    1. Depends on `db` service to be healthy
-    1. Runs flyway migrate command to apply database migrations.
+1. Builds `Dockerfile.dev` image from `/server` directory
+1. Runs on port 5002 if uncommented.
+    - There doesn't seem to be a good reason to do this.
+1. The container uses environment variables from `.env` file
+1. Mounts `/server` directory to `/usr/app`
+1. Adds a volume for node dependencies `/usr/app/node_modules`.
+1. Waits for `db` service to be healthy
+1. Waits for `db-migrate` service to be completed successfully
+1. Waits for `sendgrid` service to be started
+1. Runs healthcheck every 10 seconds
+    - checks that `http://localhost:$PORT/api/calculations` is reachable
 
-1. Database initialization service
+#### Database migration service
 
-    ```yaml
+```yaml
+db-migrate:
+    image: redgate/flyway
+    volumes:
+        - ./server/db/migration:/flyway/sql
+    depends_on:
     db-init:
-        image: "mcr.microsoft.com/mssql/server:2019-latest"
-        volumes:
-            - ./server/db:/db
-        depends_on:
-            db:
-                condition: service_healthy
-                restart: true
-        entrypoint:
-        [
-            "/bin/sh",
-            "-c",
-            '/opt/mssql-tools18/bin/sqlcmd -C -S ${SQL_SERVER_NAME:?error} -U ${SQL_USER_NAME:?error} -P ${SQL_PASSWORD:?error} -Q "IF NOT EXISTS(SELECT * FROM sys.databases WHERE name = ''tdmdev'') CREATE DATABASE tdmdev; ELSE PRINT ''Database \"${SQL_DATABASE_NAME:?error}\" already exists. Operation successful.''" -b',
-        ]
-    ```
-
-    1. Uses the same image as the `db` service.
-    1. Mounts `/server/db` directory to `/db`.
-    1. Depends on `db` service to be healthy
-    1. Runs sqlcmd command to create the database
-
-1. Database
-
-    ```yaml
+        condition: service_completed_successfully
     db:
-        image: "mcr.microsoft.com/mssql/server:2019-latest"
-        volumes:
-            - sqlvolume:/var/opt/mssql
-        ports:
-            # exposed on localhost 1434
-            - "1434:1433"
-        environment:
-            ACCEPT_EULA: Y
-            SA_PASSWORD: Dogfood1!
-            MSSQL_PID: Express
-        healthcheck:
-            test:
-                [
-                "CMD-SHELL",
-                "/opt/mssql-tools18/bin/sqlcmd -C -S ${DOCKER_DB_SERVER_NAME:?error} -U ${DOCKER_DB_USER_NAME:?error} -P ${DOCKER_DB_PASSWORD:?error} -Q 'SELECT 1' -b",
-                ]
-            interval: 10s
-            retries: 10
-            start_period: 10s
-            timeout: 3s
-    ```
+        condition: service_healthy
+        restart: true
+    command: [
+        "-user=${DOCKER_DB_USER_NAME:?error}",
+        "-password=${DOCKER_DB_PASSWORD:?error}",
+        "-url=jdbc:sqlserver://${DOCKER_DB_SERVER_NAME:?error}:${DOCKER_DB_SERVER_PORT:?error};databaseName=${SQL_DATABASE_NAME:?error};trustServerCertificate=true",
+        # uncomment for debug messages
+        # "-X",
+        "migrate",
+    ]
+```
 
-    1. Uses SQL Server 2019 image
-    1. Mounts volume `sqlvolume` to `/var/opt/mssql`
-    1. Exposed on port 1434 for external access from DBeaver.
-    1. Sets environment variables for the container.
-    1. Runs healthcheck
-        - Checks that sqlcmd command can connect to the database
+1. Uses the same image as the `db` service.
+1. Mounts `/server/db/migration` directory to `/flyway/sql`, where flyway will look for migration scripts
+1. Waits for `db-init` service to be completed successfully
+1. Waits for `db` service to be healthy
+1. Runs flyway migrate command to apply database migrations.
 
-1. Sendgrid
+#### Database initialization service
 
-    ```yaml
-    sendgrid:
-        image: ghashange/sendgrid-mock:1.12.0
-        ports:
-            - "${SENDGRID_EXPOSED_PORT:-7000}:3000"
-        environment:
-            API_KEY: ${SENDGRID_API_KEY:?error}
-    ```
+```yaml
+db-init:
+    image: "mcr.microsoft.com/mssql/server:2019-latest"
+    volumes:
+        - ./server/db:/db
+    depends_on:
+        db:
+            condition: service_healthy
+            restart: true
+    entrypoint:
+    [
+        "/bin/sh",
+        "-c",
+        '/opt/mssql-tools18/bin/sqlcmd -C -S ${DOCKER_DB_SERVER_NAME:?error} -U ${DOCKER_DB_USER_NAME:?error} -P ${DOCKER_DB_PASSWORD:?error} -Q "IF NOT EXISTS(SELECT * FROM sys.databases WHERE name = ''tdmdev'') CREATE DATABASE tdmdev; ELSE PRINT ''Database \"${DOCKER_DB_SERVER_NAME:?error}\" already exists. Operation successful.''" -b',
+    ]
+```
 
-    1. Uses `ghashange/sendgrid-mock` image
-    1. Exposed on port 7000 unless SENDGRID_EXPOSED_PORT is set
-    1. Sets API_KEY environment variable
-        - The API_KEY used in the API server needs to match this to authenticate with sendgrid, and it does, because they're using the same environment variable.
+1. Uses the same image as the `db` service.
+1. Mounts `/server/db` directory to `/db`.
+1. Waits for `db` service to be healthy
+1. Runs sqlcmd command to create the database
+
+#### Database service
+
+```yaml
+db:
+    image: "mcr.microsoft.com/mssql/server:2019-latest"
+    volumes:
+        - sqlvolume:/var/opt/mssql
+    ports:
+        # exposed on localhost 1434
+        - "1434:1433"
+    environment:
+        ACCEPT_EULA: Y
+        SA_PASSWORD: Dogfood1!
+        MSSQL_PID: Express
+    healthcheck:
+        test:
+            [
+            "CMD-SHELL",
+            "/opt/mssql-tools18/bin/sqlcmd -C -S ${DOCKER_DB_SERVER_NAME:?error} -U ${DOCKER_DB_USER_NAME:?error} -P ${DOCKER_DB_PASSWORD:?error} -Q 'SELECT 1' -b",
+            ]
+        interval: 10s
+        retries: 10
+        start_period: 10s
+        timeout: 3s
+```
+
+1. Uses SQL Server 2019 image
+1. Mounts volume `sqlvolume` to `/var/opt/mssql`
+1. Exposed on port 1434 for external access from DBeaver.
+1. Sets environment variables for the container.
+1. Runs healthcheck
+    - Checks that sqlcmd command can connect to the database
+
+#### Sendgrid mock service
+
+```yaml
+sendgrid:
+    image: ghashange/sendgrid-mock:1.12.0
+    ports:
+        - "${SENDGRID_EXPOSED_PORT:-7001}:3000"
+    environment:
+        API_KEY: ${SENDGRID_API_KEY:?error}
+```
+
+1. Uses `ghashange/sendgrid-mock` image
+1. Exposed on port 7001 unless SENDGRID_EXPOSED_PORT is set
+1. Sets API_KEY environment variable
+    - The API_KEY used in the API server needs to match this to authenticate with sendgrid, and it does, because they're using the same environment variable.
+
+## Configuration file
+
+There are additions to the `.env` file to support the docker environment. This section tries to explain what they do.
+
+The existing setting are left alone so that the server and client can run ootuside the Docker environment like normal. The docker settings overrides are to support running things in the docker environment.
+
+### Client settings
+
+This is to support the configuration of the client running on the host.
+
+```bash
+####
+# Client settings
+####
+
+CLIENT_PORT=3000
+
+# Use to simulate different environments (DEV, UAT, PROD)
+VITE_ENV=DEV
+
+# Don't open browser if running in CI or Docker
+VITE_OPEN_BROWSER=true
+
+VITE_API_URL=http://localhost:5001
+```
+
+1. `VITE_ENV` doesn't do anything, but it's here for future use.
+1. `VITE_OPEN_BROWSER` opens a web browser once the server is running.
+1. `VITE_API_URL` points to where the API server is running.
+
+### Docker settings header
+
+This contains quick instruction on setting it up for the 3 scenarios.
+
+```bash
+####
+# Docker settings overrides
+#
+# Docker app + shared DB
+# => uncomment Client, External URLs
+#
+# Docker everything (app + DB + sendgrid-mock)
+# => uncomment all in this section
+#
+# Docker DB + sendgrid-mock
+# => uncomment Local Development Database, Mock Sendgrid
+# => run only db and sendgrid services: docker-compose up db-migrate sendgrid -d
+####
+```
+
+### Docker-compose database settings
+
+This is for docker-compose use only. The database will run even in scenarios that don't use it. This is to satisfy the Docker Compose dependency checks.
+
+```bash
+# Database settings for Docker Compose
+DOCKER_DB_SERVER_NAME=db
+DOCKER_DB_SERVER_PORT=1433
+DOCKER_DB_USER_NAME=sa
+DOCKER_DB_PASSWORD=Dogfood1!
+```
+
+### Client settings overrides
+
+The port numbers are internal to the container network.
+
+```bash
+# Client
+CLIENT_PORT=3000
+VITE_OPEN_BROWSER=false
+VITE_API_URL=http://api:$PORT
+```
+
+1. Don't launch a web browser, since it'll return an error and crash.
+1. Set the API server's URL.
+
+### External URLs overrides
+
+```bash
+# External URLs
+CLIENT_EXPOSED_PORT=3001
+CLIENT_URL=http://localhost:$CLIENT_EXPOSED_PORT
+SERVER_URL=http://localhost:$PORT
+```
+
+1. Expose the client on port 3001.
+1. `CLIENT_URL` is used in the user registration email link and directs the user to the website.
+1. `SERVER_URL` is not being used.
+
+### Server settings overrides
+
+The port numbers are internal to the container network.
+
+```bash
+# Server
+PORT=5001
+NODE_OPTIONS=--trace-deprecation
+JWT_SECRET_KEY=TeachAPigToSing
+```
+
+### Database settings overrides
+
+```bash
+# Local Development Database - Docker Compose
+SQL_SERVER_NAME=${DOCKER_DB_SERVER_NAME:?error}
+SQL_SERVER_INSTANCE=
+SQL_SERVER_PORT=${DOCKER_DB_SERVER_PORT:?error}
+SQL_DATABASE_NAME=tdmdev
+SQL_USER_NAME=${DOCKER_DB_USER_NAME:?error}
+SQL_PASSWORD=${DOCKER_DB_PASSWORD:?error}
+SQL_ENCRYPT=true
+SQL_TRUST_SERVER_CERTIFICATE=true
+```
+
+### Mock sendgrid settings overrides
+
+```bash
+# Mock sendgrid settings
+SENDGRID_API_KEY=SG.secretAPIKey
+SENDGRID_EXPOSED_PORT=7001
+```
+
+1. The API_KEY used in the API server needs to match this to authenticate with sendgrid, and it does, because they're using the same environment variable.
+1. `SENDGRID_API_KEY` is used by sendgrid-mock to "athenticate".
+1. Expose sendgrid-mock on port 7001.
+
+### Host app settings overrides
+
+This overrides the host app's settings to use the local Docker database and mock sendgrid service.
+
+```bash
+####
+# Host app support Docker DB settings overrides
+#
+# NOTE: Host app can't interpolate env variables like $PORT, so these need to be
+# literal values
+#
+# Docker DB + sendgrid-mock services
+# => see Docker settings overrides section above
+#
+# Host app settings for Docker DB
+# => uncomment below
+# => start the host server and client normally
+####
+
+VITE_API_URL=http://localhost:5001
+SQL_SERVER_NAME=localhost
+SQL_SERVER_PORT=1434
+SQL_USER_NAME=sa
+SQL_PASSWORD=Dogfood1!
+```
+
+1. The `api` service is exposed on port 5001.
+1. The `db` service is exposed on port 1434.
 
 ## Helpful tools/commands
 
@@ -435,7 +698,7 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
                     - If it ever becomes necessary, I would suggest port 5002 since the local server port is 5001
                 1. `db` is exposed on port **`DB_EXPORTED_PORT` => 1434**
                     - An external client can connect to the database server.
-                1. `sendgrid` is exposed on port **`SENDGRID_EXPORTED_PORT` => 7000**
+                1. `sendgrid` is exposed on port **`SENDGRID_EXPORTED_PORT` => 7001**
                     - This is from the example I used and for no other reason.
     - The bottomline:
         1. It keeps the existing local development environment setup working and allows adding the docker containers running side-by-side.
