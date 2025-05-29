@@ -7,7 +7,7 @@ Each label provides a quick summary that helps team members understand the purpo
 **Understanding each label’s purpose is a shared responsibility.**  
 This guide introduces our labeling system, explains how to read labels, and describes how to use them effectively.
 
-We’ve grouped our labels into three categories based on who uses them most:
+We group our labels our labels into three categories based on who uses them most:
 - **Labels for New Members** – Onboarding and beginner-friendly issues  
 - **Labels for Continuing Members** – General development and design work  
 - **Labels for Team Leads** – Strategic or approval-based responsibilities  
@@ -65,7 +65,7 @@ These labels specify which role is responsible for the issue. Useful when assign
 
 ## ⚙️ The `Feature` Series
 
-These labels indicate issues related to cross-functional systems or global project-level features and describe what the issue involves at a high level.
+These labels identify cross-functional or global project-level issues and describe their high-level purpose
 
 **Label Format:** `Feature: [System or Topic]`
 
@@ -201,7 +201,7 @@ These labels estimate the time or effort needed to complete a task, often measur
 
 ## 🎯 The `Milestone` Series
 
-Although GitHub has a built-in milestone feature, this label flags issues that are missing a milestone assignment.
+While GitHub provides a built-in milestone feature, this label is used when an issue hasn't been assigned one.
 
 **Label Format:** `Milestone: [Status]`
 
