@@ -7,9 +7,9 @@ Each label provides a brief piece of information that quickly summarizes the con
 This guide introduces the labeling system, explains how to read labels, and describes how to use them effectively.
 
 The rest of this wiki divides labels into the following groups:
-- **Labels for New Members**
-- **Labels for Continuing Members**
-- **Labels for Team Leads**
+- Labels for New Members
+- Labels for Continuing Members
+- Labels for Team Leads
 
 Each label entry includes:
 - **Name**: The label's name  
