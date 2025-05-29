@@ -1,17 +1,17 @@
-# TDM Calculator – Labeling Guide
+## **Introduction**
 
-Labels are the backbone of how we organize our GitHub issues. Each label provides a quick summary that helps contributors understand what the issue involves — often without reading the entire content. This saves time, improves collaboration, and keeps our workflow smooth.
+Labels are the backbone of how we organize our massive project. Each label gives a brief piece of information that quickly summarizes the content of an issue before it is even read. In most cases, it informs us about what action to take—saving time and reducing confusion.
 
-Understanding and using these labels correctly is the responsibility of every team member. This guide introduces the different label categories, explains their purpose, and shows examples of how they are used in the TDM Calculator project.
+Therefore, understanding each label’s purpose is everyone’s responsibility. This guide introduces you to the label system, how to read labels, and how to use them effectively.
 
-The rest of this wiki will divide the labels into broad groups:
-- labels for new members
-- labels for continuing members
-- labels for team leads 
+The rest of this wiki will divide labels into the following groups:
+- Labels for New Members
+- Labels for Continuing Members
+- Labels for Team Leads
 
-We will also provide the following relevant information for each label:
-- Name: the name of a label
-- Description: The official description of the label and Notes on how this label is used for TDM Calculator
+Each label entry will include:
+- **Name**: The label name
+- **Description**: An official explanation and notes on how this label is used within the TDM Calculator project
 
 ---
 
