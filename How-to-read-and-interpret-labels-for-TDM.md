@@ -1,23 +1,14 @@
-## **Introduction**
+# TDM Calculator – Labeling Guide
 
-Labels are the backbone of how we organize our massive project. Each label gives a brief piece of information that quickly summarizes the content of an issue before it is even read. In most cases, it informs us about what action to take—saving time and reducing confusion.
+Labels are the backbone of how we organize our GitHub issues. Each label provides a quick summary that helps contributors understand what the issue involves — often without reading the entire content. This saves time, improves collaboration, and keeps our workflow smooth.
 
-Therefore, understanding each label’s purpose is everyone’s responsibility. This guide introduces you to the label system, how to read labels, and how to use them effectively.
-
-The rest of this wiki will divide labels into the following groups:
-- Labels for New Members
-- Labels for Continuing Members
-- Labels for Team Leads
-
-Each label entry will include:
-- **Name**: The label name
-- **Description**: An official explanation and notes on how this label is used within the TDM Calculator project
+Understanding and using these labels correctly is the responsibility of every team member. This guide introduces the different label categories, explains their purpose, and shows examples of how they are used in the TDM Calculator project.
 
 ---
 
 ## 📌 Label Categories
 
-<details> <summary>Click to See All Label Categories</summary> <br>
+Labels are grouped into the following categories:
 
 - `Role` Series – Who the issue is for
 - `Feature` Series – Broad system-level functionality
@@ -30,18 +21,17 @@ Each label entry will include:
 - `Deck` Series – Presentation or staging location
 - `Dependency` – Whether another issue must be completed first
 
-<br>
-</details>
-
 ---
+
+<details>
+<summary>Click to See 🎭 The `Role` Series</summary>
+<br>
 
 ## 🎭 The `Role` Series
 
 These labels specify which role is responsible for the issue. Useful when assigning, triaging, or searching issues by team.
 
 **Label Format:** `Role: [Team or Responsibility]`
-
-<details> <summary>Click to See Role Series Label Examples</summary> <br>
 
 ### Examples
 
@@ -72,18 +62,20 @@ These labels specify which role is responsible for the issue. Useful when assign
 - **Name**: `Role: Missing`  
   **Description**: Role assignment is missing for this issue.
 
-<br>
+---
+
+
 </details>
 
----
+<details>
+<summary>Click to See ⚙️ The `Feature` Series</summary>
+<br>
 
 ## ⚙️ The `Feature` Series
 
 Used to indicate issues related to cross-functional systems or global project-level features. These labels describe what an issue involves at a high level.
 
 **Label Format:** `Feature: [System or Topic]`
-
-<details> <summary>Click to See Feature Series Label Examples</summary> <br>
 
 ### Examples
 
@@ -117,18 +109,20 @@ Used to indicate issues related to cross-functional systems or global project-le
 - **Name**: `Feature: Spelling`  
   **Description**: Fixes for typos in code, UI, or docs.
 
-<br>
+---
+
+
 </details>
 
----
+<details>
+<summary>Click to See 🧩 The `P-Feature` Series</summary>
+<br>
 
 ## 🧩 The `P-Feature` Series
 
 These labels refer to specific UI screens or components of the TDM Calculator.
 
 **Label Format:** `P-Feature: [Page or Component]`
-
-<details> <summary>Click to See P-Feature Series Label Examples</summary> <br>
 
 ### Examples
 
@@ -159,18 +153,20 @@ These labels refer to specific UI screens or components of the TDM Calculator.
 - **Name**: `P-Feature: Admin Guide`  
   **Description**: Admin-facing documentation pages.
 
-<br>
+---
+
+
 </details>
 
----
+<details>
+<summary>Click to See 🚦 The `Priority` Series</summary>
+<br>
 
 ## 🚦 The `Priority` Series
 
 Indicates how important or urgent the task is to project goals.
 
 **Label Format:** `Priority: [Level]`
-
-<details> <summary>Click to See Priority Series Label Examples</summary> <br>
 
 ### Examples
 
@@ -192,18 +188,20 @@ Indicates how important or urgent the task is to project goals.
 - **Name**: `Priority: Missing`  
   **Description**: No priority assigned yet.
 
-<br>
+---
+
+
 </details>
 
----
+<details>
+<summary>Click to See ✅ The `Ready For` Series</summary>
+<br>
 
 ## ✅ The `Ready For` Series
 
 These labels indicate when an issue is ready for a specific team or role to take action. Only team leads should apply these labels, as they signal that the issue has been properly reviewed and meets quality standards.
 
 **Label Format:** `Ready For: [Team or Role]`
-
-<details> <summary>Click to See Ready For Series Label Examples</summary> <br>
 
 ### Examples
 
@@ -228,18 +226,20 @@ These labels indicate when an issue is ready for a specific team or role to take
 - **Name**: `Ready For: Research Lead`  
   **Description**: The research lead can begin or assign related research tasks.
 
-<br>
+---
+
+
 </details>
 
----
+<details>
+<summary>Click to See 🧠 The `Level` Series</summary>
+<br>
 
 ## 🧠 The `Level` Series
 
 Represents how difficult a task is. Set by leads or experienced contributors.
 
 **Label Format:** `Level: [Difficulty]`
-
-<details> <summary>Click to See Level Series Label Examples</summary> <br>
 
 ### Examples
 
@@ -252,24 +252,26 @@ Represents how difficult a task is. Set by leads or experienced contributors.
 - **Name**: `Level: Hard`  
   **Description**: Advanced experience needed.
 
-- **Name**: `Level: Good First Issue`  
+- **Name**: `Good First Issue`  
   **Description**: Specifically chosen to onboard new contributors.
 
 - **Name**: `Level: Missing`  
   **Description**: No difficulty set yet.
 
-<br>
+---
+
+
 </details>
 
----
+<details>
+<summary>Click to See ⏳ The `Size` Series</summary>
+<br>
 
 ## ⏳ The `Size` Series
 
 Estimates the time required to complete the issue, typically in story points.
 
 **Label Format:** `Size: [Points]`
-
-<details> <summary>Click to See Size Series Label Examples</summary> <br>
 
 ### Examples
 
@@ -300,10 +302,14 @@ Estimates the time required to complete the issue, typically in story points.
 - **Name**: `Size: Missing`  
   **Description**: No size assigned.
 
-<br>
+---
+
+
 </details>
 
----
+<details>
+<summary>Click to See 🎯 The `Milestone` Series</summary>
+<br>
 
 ## 🎯 The `Milestone` Series
 
@@ -311,27 +317,25 @@ Although GitHub has a built-in milestone feature, this label is used to flag iss
 
 **Label Format:** `Milestone: [Status]`
 
-<details> <summary>Click to See Milestone Series Label Examples</summary> <br>
-
 ### Example
 
 - **Name**: `Milestone: Missing`  
   **Description**: Milestone not yet assigned.
 
-Note : We don't use milestone labels, because we use the build in milestone feature of GitHub, so the only milestone label is milestone: missing
+---
 
-<br>
+
 </details>
 
----
+<details>
+<summary>Click to See 📚 The `Deck` Series</summary>
+<br>
 
 ## 📚 The `Deck` Series
 
 Shows where the issue sits in terms of staging or presentation (e.g., for stakeholder review).
 
 **Label Format:** `Deck: [Stage or Audience]`
-
-<details> <summary>Click to See Deck Series Label Examples</summary> <br>
 
 ### Examples
 
@@ -347,10 +351,16 @@ Shows where the issue sits in terms of staging or presentation (e.g., for stakeh
 - **Name**: `Deck: Missing`  
   **Description**: No deck assigned yet.
 
-<br>
+---
+
+
 </details>
 
----
+<details>
+<summary>Click to See 🔗 The `Dependency` Label</summary>
+<br>
+
+<details> <summary>Click to See 🔗 The `Dependency` Label</summary> <br>
 
 ## 🔗 The `Dependency` Label
 
@@ -359,3 +369,8 @@ Used when an issue is blocked until another task is finished.
 - **Name**: `Dependency`  
   **Description**: This issue cannot be started until another issue is resolved.
 
+</details>
+
+
+<br>
+</details>
