@@ -185,7 +185,7 @@ These labels estimate the time or effort needed to complete a task, often measur
 <summary>Click to See Size Series Label Examples</summary>
 <br>
 
-- **Size: 0.25 pt** – ~1.5 hours  
+- **Size: 0.25 pt** – 1.5 hours  
 - **Size: 0.5 pt** – 2–3 hours  
 - **Size: 1 pt** – 4–6 hours  
 - **Size: 2 pt** – 7–12 hours  
