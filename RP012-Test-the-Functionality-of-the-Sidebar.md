@@ -26,7 +26,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 ## 1 - Prerequisites
 ### i - Test Plan
    - Created test plan for Testing the Functionality of the Sidebar.
-      - [RP012: Test the Functionality of the Sidebar Research Plan]
+      - [RP012: Test the Functionality of the Sidebar Research Plan](https://docs.google.com/document/d/18jbaIa2pHMmzcqHmO5qik6zJMRoI_WUk29bW3fCKfQQ/edit?tab=t.0)
          - Referenced prior usability testing [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM.
          - Created [RP012: Participant Tracker - De-Identified] from the templates used in previous rounds of testing. 
@@ -51,13 +51,13 @@ The purpose of this study is to understand user behaviors and expectations relat
 ## 3 - Recruitment
 ### i - End Users 
 - Sent out a [recruitment message] via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
-- Recorded participant appointments on the [RP010: TDM Participant Tracker - De-Identified]
+- Recorded participant appointments on the [RP012: TDM Participant Tracker - De-Identified]
     - [Full participant tracker in the PII drive] contains information about each participant’s name, interviewer, testing date and time, and landing page assignment. Contact research lead for access if needed.
 
 ## 4 - Interview Logistics
 ### i - Interview Materials
    - Referenced prior usability testing [RP002: Usability Testing 2](https://github.com/hackforla/tdm-calculator/wiki/RP002-Usability-Testing-Round-2).
-   - Created [RP012: Testing the Functionality of the Sidebar Testing Script]
+   - Created [RP012: Testing the Functionality of the Sidebar Testing Script](https://docs.google.com/spreadsheets/d/143gku2CEXXfGDAemzTcrSTnnReMSUWvbH5IqsbUL8eA/edit?gid=170080311#gid=170080311)
       - Interview script for 1:1 interviews includes intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table.
    - Used the TDM [background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session. 
 
