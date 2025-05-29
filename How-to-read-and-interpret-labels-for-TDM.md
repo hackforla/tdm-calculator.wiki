@@ -23,15 +23,14 @@ Labels are grouped into the following categories:
 
 ---
 
-<details>
-<summary>Click to See 🎭 The `Role` Series</summary>
-<br>
-
 ## 🎭 The `Role` Series
 
 These labels specify which role is responsible for the issue. Useful when assigning, triaging, or searching issues by team.
 
 **Label Format:** `Role: [Team or Responsibility]`
+<details>
+<summary>Click to See 🎭 The `Role` Series</summary>
+<br>
 
 ### Examples
 
