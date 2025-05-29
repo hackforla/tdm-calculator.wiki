@@ -9,24 +9,26 @@
       1. [Configure Docker settings](#configure-docker-settings)
       1. [Run the development environment](#run-the-development-environment)
       1. [Stop the development environment](#stop-the-development-environment)
-1. [`docker-compose.yml` description](#docker-composeyml-description)
-   1. [Services](#services)
-      1. [Client service](#client-service)
-      1. [API service (server)](#api-service-server)
-      1. [Database migration service](#database-migration-service)
-      1. [Database initialization service](#database-initialization-service)
-      1. [Database service](#database-service)
-      1. [Sendgrid mock service](#sendgrid-mock-service)
-1. [Configuration file](#configuration-file)
-   1. [Client settings](#client-settings)
-   1. [Docker settings header](#docker-settings-header)
-   1. [Docker-compose database settings](#docker-compose-database-settings)
-   1. [Client settings overrides](#client-settings-overrides)
-   1. [External URLs overrides](#external-urls-overrides)
-   1. [Server settings overrides](#server-settings-overrides)
-   1. [Database settings overrides](#database-settings-overrides)
-   1. [Mock sendgrid settings overrides](#mock-sendgrid-settings-overrides)
-   1. [Host app settings overrides](#host-app-settings-overrides)
+1. [Explanations](#explanations)
+   1. [`docker-compose.yml` file](#docker-composeyml-file)
+      1. [Services](#services)
+         1. [Client service](#client-service)
+         1. [API service (server)](#api-service-server)
+         1. [Database migration service](#database-migration-service)
+         1. [Database initialization service](#database-initialization-service)
+         1. [Database service](#database-service)
+         1. [Sendgrid mock service](#sendgrid-mock-service)
+   1. [Configuration (`.env`) file additions](#configuration-env-file-additions)
+      1. [Client settings](#client-settings)
+      1. [Docker settings header](#docker-settings-header)
+      1. [Docker-compose database settings](#docker-compose-database-settings)
+      1. [Client settings overrides](#client-settings-overrides)
+      1. [External URLs overrides](#external-urls-overrides)
+      1. [Server settings overrides](#server-settings-overrides)
+      1. [Database settings overrides](#database-settings-overrides)
+      1. [Mock sendgrid settings overrides](#mock-sendgrid-settings-overrides)
+      1. [Host app settings overrides](#host-app-settings-overrides)
+   1. [`package.json` changes](#packagejson-changes)
 1. [Helpful tools/commands](#helpful-toolscommands)
 1. [Resources](#resources)
 1. [Decisions made](#decisions-made)
@@ -99,7 +101,7 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
 <details>
 <summary>Using Docker for client and api server only</summary>
 
-1. Open `.env` and uncomment the `Database`, `Client`, and `External URLs` sections under `Docker settings overrides`
+1. Open `.env` and uncomment the `Client`, and `External URLs` sections under `Docker settings overrides`
     - note that all the containers will still run to satisfy the dependency checks, but they will not be used.
 
 </details>
@@ -114,7 +116,7 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
 <details>
 <summary>Using Docker for the Database and Sendgrid mock service</summary>
 
-1. Open `.env` and uncomment the `Database`, `Local Development Database`, and `Mock sendgrid` sections under `Docker settings overrides`. Also uncomment the `Host app support Docker DB settings overrides` section.
+1. Open `.env` and uncomment the `Local Development Database`, and `Mock sendgrid` sections under `Docker settings overrides`. Also uncomment the `Host app support Docker DB settings overrides` section.
 
 </details>
 
@@ -147,6 +149,7 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
     ```
 
     The frontend is exposed at http://localhost:3001
+
     The database is exposed at http://localhost:1434
 
 1. Sendgrid mock service
@@ -197,9 +200,11 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
     # add -v flag to remove the volumes: docker-compose down -v
     ```
 
-## `docker-compose.yml` description
+## Explanations
 
-1. Contains 6 services to run the software
+### `docker-compose.yml` file
+
+1. Six (6) services to run the software
 
     - client
     - api
@@ -208,21 +213,21 @@ For TDM team members, use the `dotenv` file from gDrive in place of `.env.exampl
     - db
     - sendgrid
 
-1. One volume to persist database data
+1. One (1) volume to persist database data
 
     ```yaml
     volumes:
         sqlvolume:
     ```
 
-1. Reads `.env` file from the same directory
+1. Single `.env` file
 
-    - All variables used in `docker-compose.yml` are defined in `.env`.
-    - The `env_file` option in the services specifies the `.env` file for each service.
+    - All variables used in `docker-compose.yml` are defined in the `.env` file in the same directory as `docker-compose.yml`.
+    - The `env_file` option in the services specifies the `.env` file used for each service's container.
 
-### Services
+#### Services
 
-#### Client service
+##### Client service
 
 ```yaml
 client:
@@ -257,7 +262,7 @@ client:
 1. Runs healthcheck every 10 seconds
     - checks that `http://localhost:$CLIENT_PORT` is reachable
 
-#### API service (server)
+##### API service (server)
 
 ```yaml
 api:
@@ -300,7 +305,7 @@ api:
 1. Runs healthcheck every 10 seconds
     - checks that `http://localhost:$PORT/api/calculations` is reachable
 
-#### Database migration service
+##### Database migration service
 
 ```yaml
 db-migrate:
@@ -329,7 +334,7 @@ db-migrate:
 1. Waits for `db` service to be healthy
 1. Runs flyway migrate command to apply database migrations.
 
-#### Database initialization service
+##### Database initialization service
 
 ```yaml
 db-init:
@@ -353,7 +358,7 @@ db-init:
 1. Waits for `db` service to be healthy
 1. Runs sqlcmd command to create the database
 
-#### Database service
+##### Database service
 
 ```yaml
 db:
@@ -386,7 +391,7 @@ db:
 1. Runs healthcheck
     - Checks that sqlcmd command can connect to the database
 
-#### Sendgrid mock service
+##### Sendgrid mock service
 
 ```yaml
 sendgrid:
@@ -402,13 +407,13 @@ sendgrid:
 1. Sets API_KEY environment variable
     - The API_KEY used in the API server needs to match this to authenticate with sendgrid, and it does, because they're using the same environment variable.
 
-## Configuration file
+### Configuration (`.env`) file additions
 
 There are additions to the `.env` file to support the docker environment. This section tries to explain what they do.
 
 The existing setting are left alone so that the server and client can run ootuside the Docker environment like normal. The docker settings overrides are to support running things in the docker environment.
 
-### Client settings
+#### Client settings
 
 This is to support the configuration of the client running on the host.
 
@@ -432,7 +437,7 @@ VITE_API_URL=http://localhost:5001
 1. `VITE_OPEN_BROWSER` opens a web browser once the server is running.
 1. `VITE_API_URL` points to where the API server is running.
 
-### Docker settings header
+#### Docker settings header
 
 This contains quick instruction on setting it up for the 3 scenarios.
 
@@ -452,7 +457,7 @@ This contains quick instruction on setting it up for the 3 scenarios.
 ####
 ```
 
-### Docker-compose database settings
+#### Docker-compose database settings
 
 This is for docker-compose use only. The database will run even in scenarios that don't use it. This is to satisfy the Docker Compose dependency checks.
 
@@ -464,7 +469,7 @@ DOCKER_DB_USER_NAME=sa
 DOCKER_DB_PASSWORD=Dogfood1!
 ```
 
-### Client settings overrides
+#### Client settings overrides
 
 The port numbers are internal to the container network.
 
@@ -478,7 +483,7 @@ VITE_API_URL=http://api:$PORT
 1. Don't launch a web browser, since it'll return an error and crash.
 1. Set the API server's URL.
 
-### External URLs overrides
+#### External URLs overrides
 
 ```bash
 # External URLs
@@ -491,7 +496,7 @@ SERVER_URL=http://localhost:$PORT
 1. `CLIENT_URL` is used in the user registration email link and directs the user to the website.
 1. `SERVER_URL` is not being used.
 
-### Server settings overrides
+#### Server settings overrides
 
 The port numbers are internal to the container network.
 
@@ -502,7 +507,7 @@ NODE_OPTIONS=--trace-deprecation
 JWT_SECRET_KEY=TeachAPigToSing
 ```
 
-### Database settings overrides
+#### Database settings overrides
 
 ```bash
 # Local Development Database - Docker Compose
@@ -516,7 +521,7 @@ SQL_ENCRYPT=true
 SQL_TRUST_SERVER_CERTIFICATE=true
 ```
 
-### Mock sendgrid settings overrides
+#### Mock sendgrid settings overrides
 
 ```bash
 # Mock sendgrid settings
@@ -528,7 +533,7 @@ SENDGRID_EXPOSED_PORT=7001
 1. `SENDGRID_API_KEY` is used by sendgrid-mock to "athenticate".
 1. Expose sendgrid-mock on port 7001.
 
-### Host app settings overrides
+#### Host app settings overrides
 
 This overrides the host app's settings to use the local Docker database and mock sendgrid service.
 
@@ -556,6 +561,27 @@ SQL_PASSWORD=Dogfood1!
 
 1. The `api` service is exposed on port 5001.
 1. The `db` service is exposed on port 1434.
+
+### `package.json` changes
+
+1. Added `env-cmd` package.
+
+    - This is used to load environment variables from `.env` files.
+    - It reads the `.env` file and dumps the values into the environment so that any command ran after it will have access to them.
+
+1. Modified `scripts` section.
+
+    This applies to both `server` and `client` projects.
+
+    ```json
+    "scripts": {
+        "start": "env-cmd -f ../.env nodemon",
+        "start-in-docker": "nodemon"
+    }
+    ```
+
+    1. The host npm will run the `start` script, which will load the `.env` file from the parent directory, which is the project root.
+    1. The Docker container npm will run the `start-in-docker` script, and have the `.env` file loaded by docker-compose.
 
 ## Helpful tools/commands
 
