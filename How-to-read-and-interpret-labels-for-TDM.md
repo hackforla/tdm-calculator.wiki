@@ -17,7 +17,7 @@ Each label entry will include:
 
 ## 📌 Label Categories
 
-<details> <summary>Click to See Label Categories</summary> <br>
+<details> <summary>Click to See All Label Categories</summary> <br>
 
 - `Role` Series – Who the issue is for
 - `Feature` Series – Broad system-level functionality
