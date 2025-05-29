@@ -64,7 +64,7 @@ These labels specify which role is responsible for the issue. Useful when assign
 
 ## ⚙️ The `Feature` Series
 
-Used to indicate issues related to cross-functional systems or global project-level features. These labels describe what an issue involves at a high level.
+These labels is used to indicate issues related to cross-functional systems or global project-level features. These labels describe what an issue involves at a high level.
 
 **Label Format:** `Feature: [System or Topic]`
 
