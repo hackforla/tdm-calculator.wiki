@@ -17,7 +17,7 @@ We will also provide the following relevant information for each label:
 
 ## 📌 Label Categories
 
-Labels are grouped into the following categories:
+<details> <summary>Click to See Label Categories</summary> <br>
 
 - `Role` Series – Who the issue is for
 - `Feature` Series – Broad system-level functionality
@@ -29,6 +29,9 @@ Labels are grouped into the following categories:
 - `Milestone` Series – Milestone assignment status
 - `Deck` Series – Presentation or staging location
 - `Dependency` – Whether another issue must be completed first
+
+<br>
+</details>
 
 ---
 
