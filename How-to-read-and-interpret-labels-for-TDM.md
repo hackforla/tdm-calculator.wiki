@@ -1,4 +1,3 @@
-
 ## **Introduction**
 
 **Labels are the backbone of how we organize our project.**  
@@ -7,7 +6,7 @@ Each label provides a quick summary that helps team members understand the purpo
 **Understanding each label’s purpose is a shared responsibility.**  
 This guide introduces our labeling system, explains how to read labels, and describes how to use them effectively.
 
-We group our labels our labels into three categories based on who uses them most:
+We group our labels into three categories based on who uses them most:
 - **Labels for New Members** – Onboarding and beginner-friendly issues  
 - **Labels for Continuing Members** – General development and design work  
 - **Labels for Team Leads** – Strategic or approval-based responsibilities  
@@ -15,6 +14,7 @@ We group our labels our labels into three categories based on who uses them most
 Each label entry includes the following details:
 - **Name** – The label's full name  
 - **Description** – An official explanation, including how the label is used in the TDM Calculator project
+
 
 ---
 
