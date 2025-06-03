@@ -7,8 +7,7 @@
 ### UX Research Guides & Templates
 - [WIKI Template for Research Plan]
 - [WIKI template for Research Roadmap]
-- [TWE: Template: Report Template]
-- [TWE: Template: Research Roadmap]
+- [TDM Calculator Branded Document Templates](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates)
 
 ### Template issues
 - [Research: Roadmap] The start of a new roadmap
