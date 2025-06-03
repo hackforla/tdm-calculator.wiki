@@ -15,9 +15,10 @@ Welcome Designer!
 ### Resources
 - [TDM Dev site](https://tdm-dev.azurewebsites.net/)
 - [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma): This includes our Style Guide
-- [Assets for making branded documents
+- [Assets for making branded documents]()
    - [Hack for LA TDM Calculator letterhead template](https://docs.google.com/document/d/1rFtSxqP4iIbdwO9iMOQfjEVqzro4hdlY5iAjx5opG3Y/template/preview)
-   - [Hack for LA TDM Calculator Report template](https://docs.google.com/document/d/1Jd2-AlSlZYB93RblUzMtSAsuIItWdJE24Mh4wjI28C0/template/preview
+   - [Hack for LA TDM Calculator Report template](https://docs.google.com/document/d/1Jd2-AlSlZYB93RblUzMtSAsuIItWdJE24Mh4wjI28C0/template/preview)
+   - [Hack for LA TDM Calculator Spreadsheet template] 
 - [Previous Site Map in Whimsical](https://whimsical.com/LTy5ipqKSQCSSn71B9A4nE)
 - [Task Pool](https://github.com/hackforla/tdm-calculator/issues/2117): Where leads find tasks and write them up as issues.
 - [Issue Templates](https://github.com/hackforla/tdm-calculator/issues/new/choose): Templates for writing new issues.
