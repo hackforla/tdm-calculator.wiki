@@ -29,12 +29,12 @@ Wiki in progress.
 
 ### Action Items
 
-- [ ] Once a design issue is ready to be reviewed, move it to the Visual Review column and add label "ready for design peer review"
-- [ ] Review proposed designs with the design team during the weekly meeting and get peer reviewed. Implement feedback as necessary
-- [ ] Add "ready for product" label to the issue
+- [ ] Once a design issue is ready to be reviewed, move it to the Visual Review column and add the label "ready for design peer review"
+- [ ] Review labelled issues with the design team during the weekly meeting and get peer reviewed. Implement feedback as necessary
+- [ ] Change label to "ready for product" on the issue
 - [ ] Use [presentation structure](https://github.com/hackforla/tdm-calculator/wiki/Design:-Presentations) to review proposed designs with the product, development, and research teams. Implement feedback as necessary
-- [ ] Create a new slide (or edit one if it already exists) in the staging deck and add images and appropriate text
-- [ ] Receive design approval from stakeholders. Implement feedback as necessary
+- [ ] Create a new slide (or edit one if it already exists) in the staging deck, and add images and appropriate text
+- [ ] Receive design approval from stakeholders and implement feedback as necessary
 - [ ] Add any annotations to the Figma design that would help the developer with implementation
 - [ ] Create a Ready for Dev section around the final designs on the Figma page
 - [ ] Update the [Figma Design System](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=4041-12655&t=54f7L4Eubz7ppygs-1) with changes resulting from the issue's final design, if applicable
