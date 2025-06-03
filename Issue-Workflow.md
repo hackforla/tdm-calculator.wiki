@@ -28,7 +28,6 @@ Wiki in progress.
   - Moves the issue in GitHub from the In Progress column to the Visual Review column.
 
 ### Action Items
-
 - [ ] Once a design issue is ready to be reviewed, move it to the Visual Review column and add the label "ready for design peer review"
 - [ ] Review labelled issues with the design team during the weekly meeting and get peer reviewed. Implement feedback as necessary
 - [ ] Change label to "ready for product" on the issue
