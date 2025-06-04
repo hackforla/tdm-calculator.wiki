@@ -122,7 +122,7 @@ Wiki in progress.
 - If the development issue instead gets closed manually and does not have a PR, moves the issue to the On Dev column.
 
 #### Slack
-- A GitHub bot notifies the Design team that the development issue has been implemented on the TDM Dev site.
+- A GitHub bot notifies the Design team that the development issue has been implemented on the TDM Dev site via the [#tdm-ui-prs channel](https://hackforla.slack.com/archives/C08KLL2GNLA)
 
 #### Design Lead
 1. Go through the Slack posts, find the issues without a label emoji 🏷️ 
