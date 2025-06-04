@@ -7,9 +7,9 @@ Each label provides a quick summary that helps team members understand the purpo
 This guide introduces our labeling system, explains how to read labels, and describes how to use them effectively.
 
 We group our labels into three categories based on who uses them most:
-- **Labels for New Members** – Onboarding and beginner-friendly issues  
-- **Labels for Continuing Members** – General development and design work  
-- **Labels for Team Leads** – Strategic or approval-based responsibilities  
+- **Labels for New Members** 
+- **Labels for Continuing Members** 
+- **Labels for Team Leads** 
 
 Each label entry includes the following details:
 - **Name** – The label's full name  
@@ -65,7 +65,7 @@ These labels specify which role is responsible for the issue. Useful when assign
 
 ## ⚙️ The `Feature` Series
 
-These labels identify cross-functional or global project-level issues and describe their high-level purpose
+These labels indicates, broadly, what the issue involves. These labels identify cross-functional or global project-level issues and describe their high-level purpose
 
 **Label Format:** `Feature: [System or Topic]`
 
@@ -90,7 +90,7 @@ These labels identify cross-functional or global project-level issues and descri
 
 ## 🧩 The `P-Feature` Series
 
-These labels refer to specific UI screens or components of the TDM Calculator.
+These labels refer to specific UI screens or components of the TDM Calculator. In general, each label of the P-Feature series involves either a page on our website, or a reusable component.
 
 **Label Format:** `P-Feature: [Page or Component]`
 
