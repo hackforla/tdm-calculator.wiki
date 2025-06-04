@@ -44,8 +44,8 @@ Title
 Please provide Update
 ```
 
-```
-Please Provide an Update on this issue
+````
+Please provide update
 
 <details><summary>Instructions</summary>
 
@@ -56,9 +56,12 @@ Please Provide an Update on this issue
 5. Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
 </details> 
 
+You can use this template
+```
 1. Progress: 
 2. Blockers: 
 3. Availability:
 4. ETA:
 5. Pictures (if necessary): 
 ```
+````
