@@ -8,7 +8,7 @@
   - TDM All (Wednesdays at 7:00 PM)
   - TDM Prep (Thursdays at 1:00 PM)
 - Translate meeting notes into [tasks](https://github.com/hackforla/tdm-calculator/issues/2117)
-- [Review designs](https://github.com/hackforla/tdm-calculator/wiki/Team-Schedule:-Design-Reviews)
+- [Review designs](https://github.com/hackforla/tdm-calculator/wiki/Design%3A-Update-%26-Review-Schedule)
 - Assign QA issues
 - Track and request updates on design issues
 - Answer [questions](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
