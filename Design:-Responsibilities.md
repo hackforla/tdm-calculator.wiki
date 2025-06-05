@@ -15,7 +15,7 @@
 - Assign QA issues
 - [Track and request updates](https://github.com/hackforla/product-management/wiki/Weekly-Update-on-Issues#leads) on design issues
 - Answer [questions](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
-- Write [wikis](https://github.com/hackforla/tdm-calculator/wiki)
+- Write wikis (when needed)
 - [Onboarding](https://github.com/hackforla/tdm-calculator/wiki/Onboarding-new-team-members) and [offboarding](https://github.com/hackforla/tdm-calculator/wiki/Offboarding-departing-team-members)
 
 
