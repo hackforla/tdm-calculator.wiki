@@ -25,4 +25,4 @@
   - TDM All (Wednesdays at 7:00 PM)
 - Complete [design issues](https://github.com/orgs/hackforla/projects/68/views/4)
   - Follow the [Issue Workflow](https://github.com/hackforla/tdm-calculator/wiki/Issue-Workflow)
-- Complete QA tasks
+- [Complete QA tasks](https://github.com/hackforla/tdm-calculator/wiki/Issue-Workflow#slack)
