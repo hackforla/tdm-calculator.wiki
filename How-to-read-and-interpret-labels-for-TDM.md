@@ -1,15 +1,10 @@
 ## **Introduction**
 
-**Labels are the backbone of how we organize our project.**  
-Each label provides a quick summary that helps team members understand the purpose of an issue at a glance. It also indicates what action to take—saving time and reducing confusion.
-
-**Understanding each label’s purpose is a shared responsibility.**  
-This guide introduces our labeling system, explains how to read labels, and describes how to use them effectively.
-
-We group our labels into three categories based on who uses them most:
-- **Labels for New Members** 
-- **Labels for Continuing Members** 
-- **Labels for Team Leads** 
+Labels are the backbone of how we organize our project.
+Each label gives a small piece of information that quickly summarizes the content of an issue before it’s even read.
+In most cases, it helps us determine what action to take—saving time and reducing confusion.
+Understanding the purpose of each label is a responsibility shared by the entire team.
+This guide introduces our labeling system, explains how to read labels, and shows how to use them effectively.
 
 Each label entry includes the following details:
 - **Name** – The label's full name  
