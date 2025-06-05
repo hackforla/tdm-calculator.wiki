@@ -111,4 +111,4 @@ Let me know if you find that you're getting GitHub notifications about other tea
 
 ### Other Resources
 
-- [Hack 4 LA Volunteer Reference Confirmation Request form](https://docs.google.com/forms/d/e/1FAIpQLSd5luR-W6pvq9WlQRPpuH3LVDfa_PrYixe8bfIbLcyS6CFxog/viewform?pli=1)
+- [Hack for LA Volunteer Reference Confirmation Request form](https://docs.google.com/forms/d/e/1FAIpQLSd5luR-W6pvq9WlQRPpuH3LVDfa_PrYixe8bfIbLcyS6CFxog/viewform?pli=1)
