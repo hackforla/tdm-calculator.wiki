@@ -2,7 +2,8 @@
 - Before meetings check everything in the Questions/Clarifications column using the appropriate design Lead label
    - [ready for design lead](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+design+lead%22)
 - Attend [meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
-  - TDM Stakeholder (Tuesdays at 4:00 PM)
+  - TDM Stakeholder (Every other Tuesday at 4:00 PM)
+  - TDM Post Stakeholder Planning (Every other Tuesday at 5:00 PM)
   - TDM Design (Wednesdays at 6:00 PM)
   - TDM All (Wednesdays at 7:00 PM)
   - TDM Prep (Thursdays at 1:00 PM)
