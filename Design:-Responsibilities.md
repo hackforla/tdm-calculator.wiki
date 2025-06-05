@@ -1,10 +1,9 @@
 ### Leads
 - Before meetings check everything in the 
   - Questions/Clarifications column using the appropriate design Lead label
-    - [ready for design lead](https://github.com/orgs/hackforla/projects/68/views/1?
-filterQuery=label%3A%22ready+for+design+lead%22+status%3AQuestions%2FClarifications)
- - New Issue Approval column using the appropriate design Lead label
-    - [ready for design lead](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+design+lead%22+status%3A%22New+Issue+Approval%22)
+    - [ready for design lead](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+design+lead%22+status%3AQuestions%2FClarifications)
+  - New Issue Approval column using the appropriate design Lead label
+     - [ready for design lead](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+design+lead%22+status%3A%22New+Issue+Approval%22)
 - Attend [meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
   - TDM Stakeholder (Every other Tuesday at 4:00 PM)
   - TDM Post Stakeholder Planning (Every other Tuesday at 5:00 PM)
