@@ -3,7 +3,7 @@
 #### Monday
 * [TDM: PM agenda](https://github.com/hackforla/tdm-calculator/issues/2086) Used on Monday & Wednesday
 #### Tuesday
-* [TDM: Research Leads agenda]
+* [TDM: Research Leads agenda](https://github.com/hackforla/tdm-calculator/issues/2514)
    - TDM Research Leads (can edit anything)
    - Collab Research Leads (from other teams), can add new items or FYIs to this agenda
 * [TDM: Stakeholder Meeting Agenda (Every other Tuesday)](https://github.com/hackforla/tdm-calculator/issues/2278)
@@ -19,7 +19,7 @@
 * [TDM: PM agenda](https://github.com/hackforla/tdm-calculator/issues/2086) Used on Monday & Wednesday
 * TDM: Dev Leads uses the All Dev agenda
 * [TDM: All Dev agenda](https://github.com/hackforla/tdm-calculator/issues/2341)
-* [TDM: All Research agenda](https://github.com/hackforla/tdm-calculator/issues/2514)
+* [TDM: All Research agenda](https://github.com/hackforla/tdm-calculator/issues/2510)
    - TDM Research Leads (can edit anything)
    - Collab Research Leads (from other teams), can add new items or FYIs to this agenda if instructed by TDM Research Leads
 * [TDM: All agenda](https://github.com/hackforla/tdm-calculator/issues/1311) - All Team Members
