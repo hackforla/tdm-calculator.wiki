@@ -7,7 +7,6 @@ PM | PMs | 6PM Pacific | Wednesday | Weekly
 Design | Designers | 6PM Pacific | Wednesday | Weekly
 Developer | All Developers | 6:30PM Pacific | Wednesday | Weekly
 Research Leads | Research Leads | 3PM Pacific | Tuesdays | Weekly
-Research Leads Collab | Research Leads from all teams | ?? | ?? | Weekly 
 Research | ALL Researchers | 8PM Pacific | Wednesday | Weekly
 Team | All Team Members | 7PM Pacific | Wednesday | Weekly
 Stakeholders | LACP/LADOT Stakeholders and PMs. Sometimes attended by team leads. Anyone from the team is welcome to observe. | 4PM Pacific | Tuesday | Every Two weeks
