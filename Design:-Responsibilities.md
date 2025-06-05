@@ -12,13 +12,11 @@
 - Turn [tasks](https://github.com/hackforla/tdm-calculator/issues/2117) into [issues](https://github.com/hackforla/tdm-calculator/issues/new?template=blank-issue.md)
 - [Review designs](https://github.com/hackforla/tdm-calculator/wiki/Design%3A-Update-%26-Review-Schedule)
 - Assign QA issues
-- Track and request updates on design issues
+- [Track and request updates](https://github.com/hackforla/product-management/wiki/Weekly-Update-on-Issues#leads) on design issues
 - Answer [questions](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
 - Write [wikis](https://github.com/hackforla/tdm-calculator/wiki)
-- Onboarding and offboarding
-- ~Answer [designer questions](https://github.com/orgs/hackforla/projects/68/views/4)~
-  - ~Look in the Questions/Clarifications column.~
-  - ~Find the "ready for design lead" label~
+- [Onboarding](https://github.com/hackforla/tdm-calculator/wiki/Onboarding-new-team-members) and [offboarding](https://github.com/hackforla/tdm-calculator/wiki/Offboarding-departing-team-members)
+
 
 ### Designers
 - Attend [meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
