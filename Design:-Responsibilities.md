@@ -14,7 +14,7 @@
 - [Review designs](https://github.com/hackforla/tdm-calculator/wiki/Design%3A-Update-%26-Review-Schedule)
 - [Assign QA issues](https://github.com/hackforla/tdm-calculator/wiki/Issue-Workflow#slack)
 - [Track and request updates](https://github.com/hackforla/product-management/wiki/Weekly-Update-on-Issues#leads) on design issues
-- Answer [questions](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
+- Answer design related [questions](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
 - Write wikis (when needed)
 - [Onboarding](https://github.com/hackforla/tdm-calculator/wiki/Onboarding-new-team-members) and [offboarding](https://github.com/hackforla/tdm-calculator/wiki/Offboarding-departing-team-members)
 
