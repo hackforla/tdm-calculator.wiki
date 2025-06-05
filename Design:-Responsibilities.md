@@ -1,4 +1,4 @@
-### Director
+### Leads
 - Before meetings check everything in the Questions/Clarifications column using the appropriate design Lead label
    - [ready for design lead](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22ready+for+design+lead%22)
 - Attend [meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
@@ -14,8 +14,6 @@
 - Answer [questions](https://github.com/hackforla/tdm-calculator/wiki/Where-to-Direct-Questions-and-Answers)
 - Write [wikis](https://github.com/hackforla/tdm-calculator/wiki)
 - Onboarding and offboarding
-
-### Leads
 - Attend [meetings](https://github.com/hackforla/tdm-calculator/wiki/Team-Meetings)
   - TDM Design Lead (TBD)
   - TDM Design (Wednesdays at 6:00 PM)
