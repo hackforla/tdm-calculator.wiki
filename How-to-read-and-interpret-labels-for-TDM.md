@@ -1,15 +1,13 @@
 ## **Introduction**
 
-Labels are the backbone of how we organize our project.
-Each label gives a small piece of information that quickly summarizes the content of an issue before it’s even read.
-In most cases, it helps us determine what action to take—saving time and reducing confusion.
+Each label provides a small piece of information that quickly summarizes the content of an issue before it’s even read.
+In most cases, it helps us determine what action to take—saving time and reducing confusion. Labels give everyone a quick overview of what an issue is about and help streamline our workflow.
 Understanding the purpose of each label is a responsibility shared by the entire team.
 This guide introduces our labeling system, explains how to read labels, and shows how to use them effectively.
 
-Each label entry includes the following details:
+Information about each label can be found below :
 - **Name** – The label's full name  
 - **Description** – An official explanation, including how the label is used in the TDM Calculator project
-
 
 ---
 
@@ -23,11 +21,11 @@ Each label entry includes the following details:
 - **Feature Series** – Broad system-level functionality  
 - **P-Feature Series** – Specific pages or UI components  
 - **Priority Series** – Importance of the task  
-- **Ready For Series** – Whether an issue is ready for a specific team  
 - **Level Series** – Technical difficulty  
-- **Size Series** – Estimated effort (in hours or points)  
-- **Milestone Series** – Milestone assignment status  
+- **Size Series** – Estimated effort (in hours or points)   
 - **Deck Series** – Presentation or staging location  
+- **Missing Series** – All Missing label
+- **Ready For Series** – Whether an issue is ready for a team lead and/or for an action 
 - **Dependency** – Whether another issue must be completed first  
 
 </details>
@@ -120,31 +118,7 @@ These labels indicate the importance or urgency of a task in relation to project
 - **Priority: Must Have** – Essential for MVP or release  
 - **Priority: Should Have** – Highly recommended  
 - **Priority: Could Have** – Optional, time-permitting  
-- **Priority: Won’t Have This Time** – Postponed for this cycle  
-- **Priority: Won’t Fix** – Will not be resolved  
-- **Priority: Missing** – Not yet evaluated  
-
-</details>
-
----
-
-## ✅ The `Ready For` Series
-
-These labels indicate when an issue is ready for a specific team or role to take action. Applied by leads after quality and requirements are verified.
-
-**Label Format:** `Ready For: [Team or Role]`
-
-<details>
-<summary>Click to See Ready For Series Label Examples</summary>
-<br>
-
-- **Ready For: Prioritization** – Ready to be triaged  
-- **Ready For: Product** – Ready for product team  
-- **Ready For: Dev Lead** – Ready for development lead  
-- **Ready For: Design Lead** – Ready for design assignment  
-- **Ready For: Developer** – Ready for coding  
-- **Ready For: Content Lead** – Ready for content updates  
-- **Ready For: Research Lead** – Ready for UX research  
+- **Priority: Won’t Have This Time** – Postponed for this cycle   
 
 </details>
 
@@ -160,11 +134,10 @@ These labels represent the complexity or difficulty level of a task.
 <summary>Click to See Level Series Label Examples</summary>
 <br>
 
+- **Level: Good First Issue** – Suitable for onboarding 
 - **Level: Easy** – Beginner-friendly  
 - **Level: Medium** – Moderate difficulty  
-- **Level: Hard** – Requires advanced knowledge  
-- **Level: Good First Issue** – Suitable for onboarding  
-- **Level: Missing** – Difficulty not yet assessed  
+- **Level: Hard** – Requires advanced knowledge     
 
 </details>
 
@@ -188,25 +161,28 @@ These labels estimate the time or effort needed to complete a task, often measur
 - **Size: 5 pt** – 19–30 hours  
 - **Size: 8 pt** – 31–48 hours  
 - **Size: 13+ pt** – Too large; must be split  
-- **Size: Missing** – No estimate available  
 
 </details>
 
 ---
 
-## 🎯 The `Milestone` Series
+## 🎯 The `Missing` Series
 
-While GitHub provides a built-in milestone feature, this label is used when an issue hasn't been assigned one.
+Missing labels are important to know for issue creators. These missing labels indicate that a label of a certain series is missing from the issue
 
-**Label Format:** `Milestone: [Status]`
+**Label Format:** `Missing: [Status]`
 
 <details>
-<summary>Click to See Milestone Series Label Example</summary>
+<summary>Click to See Missing Series Label Example</summary>
 <br>
 
-- **Milestone: Missing** – Milestone not yet set  
-
-_Note: GitHub milestones are the primary method; this label serves as a fallback._  
+- **Missing: Role** – Role assignment not yet added
+- **Missing: Feature** - Feature label is missing from the issue
+- **Missing: P-Feature** – P-Feature label is missing from the issue
+- **Missing: Priority** - Importance of this issue is missing
+- **Missing: Level** – the complexity or difficulty level of the issue is missing 
+- **Missing: Size** - time evaluation is missing for this label
+- **Missing: Deck** – Deck label is missing from the issue
 
 </details>
 
@@ -222,21 +198,43 @@ These labels indicate where the issue appears in terms of internal presentation 
 <summary>Click to See Deck Series Label Examples</summary>
 <br>
 
-- **Deck: Staging** – Prepared for internal review  
+- **Deck: Staging** – Prepared for internal review
+- **Deck: Add to Staging** – Deck needs to be added to staging 
 - **Deck: Stakeholder Presentation** – Stakeholder-ready  
 - **Deck: Staging Not for Stakeholders** – Internal only  
-- **Deck: Missing** – Not yet assigned to any deck  
 
 </details>
 
 ---
 
-## 🔗 The `Dependency` Series
+## ✅ The `Ready For` Series
+
+These labels indicate when an issue is ready for a specific team or role to take action. Applied by leads after quality and requirements are verified.
+
+**Label Format:** `Ready For: [Team or Role]`
+
+<details>
+<summary>Click to See Ready For Series Label Examples</summary>
+<br>
+
+- **Ready For: Prioritization** – Ready to be put in the prioritized backlog 
+- **Ready For: Product** – Ready for product team  
+- **Ready For: Dev Lead** – Ready for development lead  
+- **Ready For: Design Lead** – Ready for design assignment  
+- **Ready For: Developer** – Ready for coding  
+- **Ready For: Content Lead** – Ready for content updates  
+- **Ready For: Research Lead** – Ready for UX research  
+
+</details>
+
+---
+
+## 🔗 The `Dependency` Label
 
 Use this label when an issue is blocked by another unresolved issue.
 
 <details>
-<summary>Click to See Dependency Series</summary>
+<summary>Click to See Dependency Label</summary>
 <br>
 
 - **Dependency** – Task cannot begin until a related issue is resolved  
