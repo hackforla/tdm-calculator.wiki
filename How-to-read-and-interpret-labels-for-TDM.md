@@ -7,13 +7,13 @@ Labels provide everyone with a quick overview of what an issue is about and help
 Understanding the purpose of each label is a responsibility shared by the entire team.  
 This guide introduces our labeling system, explains how to read labels, and shows how to use them effectively.
 
+Information about each label can be found below:
+* **Name**: `the name of a label`
+* **Description**: The official description of the label
+
 ---
 
 ## 📌 Label Categories
-
-Information about each label can be found below:
-
-- **Name** and **Description** 
 
 <details>
 <summary>Click to See All Label Categories</summary>
