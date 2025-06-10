@@ -1,6 +1,6 @@
 ## **Introduction**
 
-Labels are key to keeping our big project organized.
+Labels are key to keeping our project organized.
 Each label provides a small piece of information that quickly summarizes the content of an issue before it’s even read.
 In most cases, it helps us determine what action to take—saving time and reducing confusion. Labels provide everyone a quick overview of what an issue is about and help streamline our workflow.
 Understanding the purpose of each label is a responsibility shared by the entire team.
