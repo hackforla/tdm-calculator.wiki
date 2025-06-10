@@ -186,7 +186,8 @@ These labels indicate where the issue appears in terms of internal presentation 
 
 ---
 
-## Note : All the issues definitely get above listed labels Role, Feature, P-Feature, Priority, Level, Size, Deck and only some issues get 'dependency' and 'ready for' label (They are only used when needed)
+## Note : 
+All the issues definitely get above listed labels 'Role', 'Feature', 'P-Feature', 'Priority', 'Level', 'Size', 'Deck' and only some issues get 'dependency' and 'ready for' label (They are only used when needed)
 
 ---
 ## 🎯 The `Missing` Series
