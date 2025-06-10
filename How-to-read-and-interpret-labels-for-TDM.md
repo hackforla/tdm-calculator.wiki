@@ -197,7 +197,7 @@ Only some issues receive **Dependency** and **Ready For** labels—these are app
 
 Missing labels are important for issue creators. These labels indicate when a required label from a specific series is missing.
 
-**Label Format:** `Missing: [Status]`
+**Label Format:** `Missing: [Label]`
 
 <details>
 <summary>Click to See Missing Series Label Examples</summary>
