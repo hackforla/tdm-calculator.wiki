@@ -167,6 +167,24 @@ These labels estimate the time or effort needed to complete a task, often measur
 
 ---
 
+## 📚 The `Deck` Series
+
+These labels indicate where the issue appears in terms of internal presentation or stakeholder-facing decks.
+
+**Label Format:** `Deck: [Stage or Audience]`
+
+<details>
+<summary>Click to See Deck Series Label Examples</summary>
+<br>
+
+- **Deck: Staging** – Prepared for internal review
+- **Deck: Add to Staging** – Deck needs to be added to staging 
+- **Deck: Stakeholder Presentation** – Stakeholder-ready  
+- **Deck: Staging Not for Stakeholders** – Internal only  
+
+</details>
+
+---
 ## 🎯 The `Missing` Series
 
 Missing labels are important to know for issue creators. These missing labels indicate that a label of a certain series is missing from the issue
@@ -184,25 +202,6 @@ Missing labels are important to know for issue creators. These missing labels in
 - **Missing: Level** – the complexity or difficulty level of the issue is missing 
 - **Missing: Size** - time evaluation is missing for this label
 - **Missing: Deck** – Deck label is missing from the issue
-
-</details>
-
----
-
-## 📚 The `Deck` Series
-
-These labels indicate where the issue appears in terms of internal presentation or stakeholder-facing decks.
-
-**Label Format:** `Deck: [Stage or Audience]`
-
-<details>
-<summary>Click to See Deck Series Label Examples</summary>
-<br>
-
-- **Deck: Staging** – Prepared for internal review
-- **Deck: Add to Staging** – Deck needs to be added to staging 
-- **Deck: Stakeholder Presentation** – Stakeholder-ready  
-- **Deck: Staging Not for Stakeholders** – Internal only  
 
 </details>
 
