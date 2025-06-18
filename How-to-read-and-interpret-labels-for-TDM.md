@@ -47,14 +47,15 @@ These labels specify which role is responsible for the issue. Useful when assign
 <summary>Click to See Role Series Label Examples</summary>
 <br>
 
-- **Role: Dev Lead** – Development lead tasks  
+
+- **Role: UX/UI Research Lead** – UX research leadership 
 - **Role: UX/UI Research** – User research  
-- **Role: UX/UI Design** – Interface design  
+- **Role: UX/UI Design** – Interface design 
+- **Role: UX Content Writing** – UX writing   
+- **Role: Dev Lead** – Development lead tasks  
 - **Role: Backend/DevOps** – Backend or DevOps engineering  
 - **Role: Frontend** – Frontend development  
 - **Role: Product Management** – Product or project management  
-- **Role: UX Content Writing** – UX writing  
-- **Role: UX/UI Research Lead** – UX research leadership  
 - **Role: Missing** – Role assignment not yet added  
 
 </details>
