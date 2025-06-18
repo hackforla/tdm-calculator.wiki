@@ -1,10 +1,13 @@
 ## **Introduction**
 
 Labels are key to keeping our project organized.  
+
 Each label provides a small piece of information that quickly summarizes the content of an issue before it’s even read.  
-In most cases, it helps us determine what action to take—saving time and reducing confusion.  
-Labels provide everyone with a quick overview of what an issue is about and help streamline our workflow.  
+
+The labels are most used by product managers who need to prioritize and volunteers looking for their next issue to work on.
+
 Understanding the purpose of each label is a responsibility shared by the entire team.  
+
 This guide introduces our labeling system, explains how to read labels, and shows how to use them effectively.
 
 Information about each label can be found below:
