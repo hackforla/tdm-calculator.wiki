@@ -28,7 +28,7 @@ Information about each label can be found below:
 - **Priority Series** – Importance of the task  
 - **Level Series** – Technical difficulty  
 - **Size Series** – Estimated effort (in points and hours)  
-- **Deck Series** – Presentation or staging location  
+- **Deck Series** – Slide deck the issue appears in (Presentation or staging) 
 - **Missing Series** – All missing label indicators  
 - **Ready For Series** – Whether an issue is ready for a team lead and/or an action  
 - **Dependency** – Whether another issue must be completed first  
