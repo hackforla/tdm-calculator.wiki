@@ -27,7 +27,7 @@ Information about each label can be found below:
 - **P-Feature Series** – Specific pages or UI components  
 - **Priority Series** – Importance of the task  
 - **Level Series** – Technical difficulty  
-- **Size Series** – Estimated effort (in hours or points)  
+- **Size Series** – Estimated effort (in hours and points)  
 - **Deck Series** – Presentation or staging location  
 - **Missing Series** – All missing label indicators  
 - **Ready For Series** – Whether an issue is ready for a team lead and/or an action  
