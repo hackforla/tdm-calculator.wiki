@@ -2,39 +2,40 @@
 
 1. [Overview](#overview)
 1. [Setting up the development environment](#setting-up-the-development-environment)
-    1. [Copy development `.env` file](#copy-development-env-file)
-        1. [For external developers](#for-external-developers)
-        1. [For TDM team members](#for-tdm-team-members)
-    1. [Build the docker images](#build-the-docker-images)
-    1. [Run the development environment](#run-the-development-environment)
-    1. [How to access the development environment](#how-to-access-the-development-environment)
-        1. [Frontend](#frontend)
-        1. [Backend](#backend)
-        1. [Sendgrid mock](#sendgrid-mock)
-        1. [Database](#database)
-    1. [The `npm run env` command](#the-npm-run-env-command)
-        1. [Environments](#environments)
-        1. [Actions](#actions)
+   1. [Copy development `.env` file](#copy-development-env-file)
+      1. [For external developers](#for-external-developers)
+      1. [For TDM team members](#for-tdm-team-members)
+   1. [Build the docker images](#build-the-docker-images)
+   1. [Run the development environment](#run-the-development-environment)
+   1. [How to access the development environment](#how-to-access-the-development-environment)
+      1. [Frontend](#frontend)
+      1. [Backend](#backend)
+      1. [Sendgrid mock](#sendgrid-mock)
+      1. [Database](#database)
+   1. [The `npm run env` command](#the-npm-run-env-command)
+      1. [Environments](#environments)
+      1. [Actions](#actions)
 1. [Explanations](#explanations)
-    1. [`compose.yml` file](#composeyml-file)
-        1. [Services](#services)
-            1. [Client service](#client-service)
-            1. [API service (server)](#api-service-server)
-            1. [Database migration service](#database-migration-service)
-            1. [Database initialization service](#database-initialization-service)
-            1. [Database service](#database-service)
-            1. [Sendgrid mock service](#sendgrid-mock-service)
-    1. [Configurations](#configurations)
-        1. [Client settings](#client-settings)
-        1. [Root `.env`](#root-env)
-        1. [Client settings overrides: `env/docker/vite`](#client-settings-overrides-envdockervite)
-        1. [External URLs overrides](#external-urls-overrides)
-        1. [Server settings overrides](#server-settings-overrides)
-        1. [Database settings overrides](#database-settings-overrides)
-        1. [Mock sendgrid settings overrides](#mock-sendgrid-settings-overrides)
-        1. [Host database settings overrides](#host-database-settings-overrides)
-        1. [Host mock sendgrid settings overrides](#host-mock-sendgrid-settings-overrides)
-    1. [`package.json` changes](#packagejson-changes)
+   1. [`compose.yml` file](#composeyml-file)
+      1. [Services](#services)
+         1. [Client service](#client-service)
+         1. [API service (server)](#api-service-server)
+         1. [Database migration service](#database-migration-service)
+         1. [Database initialization service](#database-initialization-service)
+         1. [Database service](#database-service)
+         1. [Sendgrid mock service](#sendgrid-mock-service)
+   1. [Configurations](#configurations)
+      1. [Client settings](#client-settings)
+      1. [Root `.env`](#root-env)
+      1. [Client settings overrides: `env/docker/vite`](#client-settings-overrides-envdockervite)
+      1. [External URLs overrides](#external-urls-overrides)
+      1. [Server settings overrides](#server-settings-overrides)
+      1. [Database settings overrides](#database-settings-overrides)
+      1. [Mock sendgrid settings overrides](#mock-sendgrid-settings-overrides)
+      1. [Host database settings overrides](#host-database-settings-overrides)
+      1. [Host mock sendgrid settings overrides](#host-mock-sendgrid-settings-overrides)
+   1. [Scripts](#scripts)
+   1. [`package.json` changes](#packagejson-changes)
 1. [Helpful tools/commands](#helpful-toolscommands)
 1. [Resources](#resources)
 1. [Decisions made](#decisions-made)
@@ -623,6 +624,12 @@ SENDGRID_EXPOSED_PORT=7001
 SENDGRID_HOST=localhost
 ```
 
+### Scripts
+
+The scripts are defined in the root `package.json` file and include `start-env.sh` and `copy-env.sh`.
+
+`start-env.sh` calls `copy-env.sh` to enable the relevant override files, and then starts the development environment by calling `docker compose` or an `npm run` command, or both. Enabling an override file means copying it to a file that doesn't end in `.example`.
+
 ### `package.json` changes
 
 1. Added `dotenvx` package.
@@ -630,19 +637,35 @@ SENDGRID_HOST=localhost
     - This is the successor to `dotenv`.
     - It allows us to load multiple env files.
 
-1. Modified `scripts` section.
-
-    This applies to both `server` and `client` projects.
+1. Modified `scripts` section in the server.
 
     ```json
     "scripts": {
-        "start": "env-cmd -f ../.env nodemon",
-        "start-in-docker": "nodemon"
+        "start": "nodemon",
+        "start-local": "dotenvx run -f .env -f ../env/host/sendgrid -f ../env/host/db --overload -- nodemon"
     }
     ```
 
-    1. The host npm will run the `start` script, which will load the `.env` file from the parent directory, which is the project root.
-    1. The Docker container npm will run the `start-in-docker` script, and have the `.env` file loaded by docker compose.
+    1. The host npm will run the `start` script like before to connect to the shared database.
+    1. The host npm will run the `start-local` script to connect to the local database, which will load the host override files from another directory.
+    1. The Dockerized npm will run the `start` script, and have the `.env` file loaded by docker compose.
+
+1. Modified `scripts` section in the root
+
+    ```json
+    "scripts": {
+        "start": "concurrently --names \"BACKEND,FRONTEND\" -c \"bgBlue.bold,bgMagenta.bold\" \"npm run start:backend\" \"npm run start:frontend\" ",
+        "start:local-db": "concurrently --names \"BACKEND,FRONTEND\" -c \"bgBlue.bold,bgMagenta.bold\" \"npm run start:backend-local\" \"npm run start:frontend\" ",
+        "start:backend": "cd ./server && npm start",
+        "start:backend-local": "cd ./server && npm run start-local",
+        "env": "bash scripts/start-env.sh"
+    }
+    ```
+
+    1. The `start` and `start:backend` scripts are the same as before
+    1. The `start:local-db` runs `start:frontend` and the new `start:backend-local` command
+    1. The `start:backend-local` runs the `start-local` npm command in the server directory, which connects to the local dockerized database.
+    1. The `env` script runs the `start-env.sh` script, which starts one of the development environments, or it can end up calling the `start` or the `start:local-db` script here.
 
 ## Helpful tools/commands
 
@@ -735,7 +758,7 @@ SENDGRID_HOST=localhost
         1. This enables running sendgrid email tests locally.
             - No need to connect to the network for development
     - The bottomline:
-        1. Everything works locally inside docker containers.
+        1. It's the last piece to have everything working locally inside docker containers.
 
 1. Added `db-init` service
 
@@ -806,28 +829,20 @@ SENDGRID_HOST=localhost
     - The bottomline:
         1. This is necessary to make it run in both the local host and in docker.
 
-1. Make `.env.example` default to the docker environment.
-
-    The file is moved from `server/.env.example` to `./.env.example`
-
-    - The good:
-        1. This makes it easier to run in docker.
-            - It doesn't have the values needed to run locally anyway.
-    - The bottomline:
-        1. The docker environment becomes a 1-step setup for external developers.
-
-1. Add a commented out "Docker" section to the gDrive `dotenv` file
+1. Added a root `.env` file along with several `*.example` env files in the `env` directory.
 
     - The good:
         1. This maintains a non-breaking change.
-            - It keeps the local development environment settings as the default while having the docker settings as an option.
-            - Developers can uncomment the section to run just the app or all in docker.
+            - It keeps the local development environment settings as the default while having optional override settings for docker and host environments.
+            - The included scripts automatically applies the correct override files for the environment the developer wants to run.
+    - The bad:
+        1. It adds a lot of env files.
     - Future work:
-        1. The docker option should be the default if it works well.
+        1. Some of the override files can be combined to reduce the number of env files and some settings can be moved to different files if they make more sense there.
     - The bottomline:
         1. This adds docker as an option to TDM developers.
 
-1. There's 6 containers from 5 images.
+1. There are 6 containers from 5 images.
 
     - The good:
         1. This is how a docker environment should work.
@@ -846,36 +861,13 @@ SENDGRID_HOST=localhost
     - The bottomline:
         1. The docker environment becomes a 1-step setup for external developers.
 
-1. Replaced `dotenv` with `env-cmd`.
+1. Replaced `dotenv` with `dotenvx`.
 
     - The good:
-        1. It moves the environment variable loading logic from the application to the command line.
+        1. It enables us to load multiple environment files.
             - Just pass the `.env` file path to `env-cmd` before starting the application
-        1. It allows us tomove the `.env` file from the client and server directories into the project root directory.
-            - This lets `docker compose` use the same `.env` file as the containers do. It eliminates repeating the same variables and values in multiple places. For example: `PORT` is used by both `docker compose` and the `api` container.
-    - Future work:
-        1. `dotenvx` is another possibility that is similar to `env-cmd` but made by the `dotenv` author and has more features. The documentation is very good.
     - The bottomline:
-        1. It doesn't affect the production build.
-            - The production environment variables are loaded separately.
-
-1. Moved `(root)/server/.env.example` to `(root)/.env.example`
-
-    - The good:
-        1. This is to simplify the `docker compose` call from the command line.
-            - `docker compose up` vs. `docker compose -e .env -e client/.env -e server/.env up`
-            - `docker compose` by default looks for `.env` in the current directory. If it uses values in client and server `.env` files, it will have to load those files using the `-e` option.
-        1. This reduces having redundant env variables at different levels.
-            - The client and server both use the same `PORT` env variable for the server port.
-            - Docker compose and the server both use the same `SQL_SERVER_NAME` env variable.
-    - The bad:
-        1. It makes both projects use the same `.env` file.
-            - There's env info leakage, but that's probably okay for local development. Production doesn't use `.env` files.
-        1. It makes the client and server projects depend on being under the parent directory.
-            - This is easy to change back later if nessary, by taking away the `../` from `../.env` in the client and server `package.json` files.
-    - The bottomline:
-        1. It doesn't affect the production build.
-            - The production environment variables are loaded separately.
+        1. It doesn't affect the existing setup.
 
 1. Added docker compose service dependencies.
 
