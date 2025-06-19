@@ -56,12 +56,10 @@ This uses the `compose.yml` docker compose script, which, in turn, uses the `Doc
 
 Use the `.env.example` file in the `server/` directory.
 
-````
 ```bash
 # Rename to .env
 mv server/.env.example server/.env
 ```
-````
 
 #### For TDM team members
 
@@ -69,12 +67,10 @@ Use the `dotenv` file from gDrive in place of `.env.example`
 
 Copy the `dotenv` file from gDrive into the `server/` directory
 
-````
 ```bash
 # Rename to .env
 mv dotenv server/.env
 ```
-````
 
 ### Build the docker images
 
