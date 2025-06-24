@@ -208,7 +208,6 @@ Missing labels are important for issue creators. These labels indicate when a re
 
 - **Missing: Role** – Role assignment not yet added  
 - **Missing: Feature** – Feature label is missing from the issue  
-- **Missing: P-Feature** – P-Feature label is missing from the issue  
 - **Missing: Priority** – Importance of the issue is missing  
 - **Missing: Level** – Complexity or difficulty level is missing  
 - **Missing: Size** – Time estimate is missing  
