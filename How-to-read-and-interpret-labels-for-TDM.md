@@ -56,7 +56,6 @@ These labels specify which role is responsible for the issue. Useful when assign
 - **Role: Backend/DevOps** – Backend or DevOps engineering  
 - **Role: Frontend** – Frontend development  
 - **Role: Product Management** – Product or project management  
-- **Role: Missing** – Role assignment not yet added  
 
 </details>
 
