@@ -8,7 +8,7 @@ The labels are most used by product managers who need to prioritize and voluntee
 
 Understanding the purpose of each label is a responsibility shared by the entire team.  
 
-This guide introduces our labeling system, explains how to read labels, and shows how to use them effectively.
+This guide introduces our labeling system, explains how to read labels.
 
 Information about each label can be found below:
 * **Name**: `the name of a label`
