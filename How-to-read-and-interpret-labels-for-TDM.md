@@ -37,216 +37,214 @@ Information about each label can be found below:
 
 ---
 
-## 🎭 The `Role` Series
+## 🎭 The **Role** Series
 
-These labels specify which role is responsible for the issue. Useful when assigning, triaging, or searching issues by team.
+These labels identify the role responsible for an issue. They're especially useful when you're:  
+- Searching for tasks in your area of expertise  
+- Assigning or triaging issues by team  
+- Reviewing which team members should be involved
 
-**Label Format:** `Role: [Team or Responsibility]`
+**Label format:** `Role: [Team or Responsibility]`
 
 <details>
-<summary>Click to See Role Series Label Examples</summary>
+<summary>Click to see Role series label examples</summary>
 <br>
 
-
-- **Role: UX/UI Research Lead** – UX research leadership 
-- **Role: UX/UI Research** – User research  
-- **Role: UX/UI Design** – Interface design 
-- **Role: UX Content Writing** – UX writing   
-- **Role: Dev Lead** – Development lead tasks  
-- **Role: Backend/DevOps** – Backend or DevOps engineering  
-- **Role: Frontend** – Frontend development  
-- **Role: Product Management** – Product or project management  
+- `Role: UX/UI Research Lead` – UX research leadership  
+- `Role: UX/UI Research` – User research  
+- `Role: UX/UI Design` – Interface design  
+- `Role: UX Content Writing` – UX writing  
+- `Role: Dev Lead` – Development lead tasks  
+- `Role: Backend/DevOps` – Backend or DevOps engineering  
+- `Role: Frontend` – Frontend development  
+- `Role: Product Management` – Product or project management  
 
 </details>
 
 ---
 
-## ⚙️ The `Feature` Series
+## ⚙️ The **Feature** Series
 
-These labels indicate, broadly, what the issue involves. They identify cross-functional or global project-level issues and describe their high-level purpose.
+These labels describe the broader system or project area the issue involves. They're useful for identifying cross-functional work, infrastructure needs, or global project concerns.
 
-**Label Format:** `Feature: [System or Topic]`
+**Label format:** `Feature: [System or Topic]`
 
 <details>
-<summary>Click to See Feature Series Label Examples</summary>
+<summary>Click to see Feature series label examples</summary>
 <br>
 
-- **Feature: Accessibility** – Accessibility improvements  
-- **Feature: DevOps** – Infrastructure and CI/CD  
-- **Feature: Wiki** – Documentation updates  
-- **Feature: Recruiting** – Hiring and outreach  
-- **Feature: Analytics** – Metrics and tracking  
-- **Feature: Style Guide** – Visual design standards  
-- **Feature: Code Clean Up** – Refactoring or linting  
-- **Feature: Security Testing** – Vulnerability assessments  
-- **Feature: Team Instructions** – Team workflow guidance  
-- **Feature: Spelling** – Minor typo fixes  
+- `Feature: Accessibility` – Accessibility improvements  
+- `Feature: DevOps` – Infrastructure and CI/CD  
+- `Feature: Wiki` – Documentation updates  
+- `Feature: Recruiting` – Hiring and outreach  
+- `Feature: Analytics` – Metrics and tracking  
+- `Feature: Style Guide` – Visual design standards  
+- `Feature: Code Clean Up` – Refactoring or linting  
+- `Feature: Security Testing` – Vulnerability assessments  
+- `Feature: Team Instructions` – Team workflow guidance  
+- `Feature: Spelling` – Minor typo fixes  
 
 </details>
 
 ---
 
-## 🧩 The `P-Feature` Series
+## 🧩 The **P-Feature** Series
 
-These labels refer to specific UI screens or components of the TDM Calculator. In general, each P-Feature label involves either a page on our website or a reusable component.
+These labels refer to specific screens or components in the TDM Calculator. Use them to identify issues related to individual pages or reusable interface elements.
 
-**Label Format:** `P-Feature: [Page or Component]`
+**Label format:** `P-Feature: [Page or Component]`
 
 <details>
-<summary>Click to See P-Feature Series Label Examples</summary>
+<summary>Click to see P-Feature series label examples</summary>
 <br>
 
-- **P-Feature: Header** – Global navigation header  
-- **P-Feature: Footer** – Universal footer  
-- **P-Feature: FAQ Screen** – FAQ page  
-- **P-Feature: My Account** – User profile section  
-- **P-Feature: Registration Page** – Sign-up UI  
-- **P-Feature: Bonus Packages** – Bonus display pages  
-- **P-Feature: Strategy Cost** – Cost estimation tool  
-- **P-Feature: DRO Lookup** – Data lookup utility  
-- **P-Feature: Admin Guide** – Admin documentation  
+- `P-Feature: Header` – Global navigation header  
+- `P-Feature: Footer` – Universal footer  
+- `P-Feature: FAQ Screen` – FAQ page  
+- `P-Feature: My Account` – User profile section  
+- `P-Feature: Registration Page` – Sign-up UI  
+- `P-Feature: Bonus Packages` – Bonus display pages  
+- `P-Feature: Strategy Cost` – Cost estimation tool  
+- `P-Feature: DRO Lookup` – Data lookup utility  
+- `P-Feature: Admin Guide` – Admin documentation  
 
 </details>
 
 ---
 
-## 🚦 The `Priority` Series
+## 🚦 The **Priority** Series
 
-These labels indicate the importance or urgency of a task in relation to project goals.
+These labels indicate how important or time-sensitive a task is. They help prioritize work based on project goals and delivery timelines.
 
-**Label Format:** `Priority: [Level]`
+**Label format:** `Priority: [Level]`
 
 <details>
-<summary>Click to See Priority Series Label Examples</summary>
+<summary>Click to see Priority series label examples</summary>
 <br>
 
-- **Priority: Must Have** – Essential for MVP or release  
-- **Priority: Should Have** – Highly recommended  
-- **Priority: Could Have** – Optional, time-permitting  
-- **Priority: Won’t Have This Time** – Postponed for this cycle  
+- `Priority: Must Have` – Essential for MVP or release  
+- `Priority: Should Have` – Highly recommended  
+- `Priority: Could Have` – Optional, time-permitting  
+- `Priority: Won’t Have This Time` – Postponed for this cycle  
 
 </details>
 
 ---
 
-## 🧠 The `Level` Series
+## 🧠 The **Level** Series
 
-These labels represent the complexity or difficulty level of a task.
+These labels show how complex or difficult a task is, helping volunteers choose work of increasing difficulty (e.g., `Level: Good First Issue` when starting on the project, progressing to `Level: Medium`, and then `Level: Hard` as they gain experience).
 
-**Label Format:** `Level: [Difficulty]`
+**Label format:** `Level: [Difficulty]`
 
 <details>
-<summary>Click to See Level Series Label Examples</summary>
+<summary>Click to see Level series label examples</summary>
 <br>
 
-- **Level: Good First Issue** – Suitable for onboarding  
-- **Level: Easy** – Beginner-friendly  
-- **Level: Medium** – Moderate difficulty  
-- **Level: Hard** – Requires advanced knowledge  
+- `Level: Good First Issue` – Suitable for onboarding  
+- `Level: Easy` – Beginner-friendly  
+- `Level: Medium` – Moderate difficulty  
+- `Level: Hard` – Requires advanced knowledge  
 
 </details>
 
 ---
 
-## ⏳ The `Size` Series
+## ⏳ The **Size** Series
 
-These labels estimate the time or effort needed to complete a task, often measured in story points.
+These labels estimate how much time or effort a task will take, measured in points and hours. They help you plan your work, manage expectations, and help team leads estimate time to completion for features.
 
-**Label Format:** `Size: [Points]`
+**Label format:** `Size: [Points]`
 
 <details>
-<summary>Click to See Size Series Label Examples</summary>
+<summary>Click to see Size series label examples</summary>
 <br>
 
-- **Size: 0.25 pt** – 1.5 hours  
-- **Size: 0.5 pt** – 2–3 hours  
-- **Size: 1 pt** – 4–6 hours  
-- **Size: 2 pt** – 7–12 hours  
-- **Size: 3 pt** – 13–18 hours  
-- **Size: 5 pt** – 19–30 hours  
-- **Size: 8 pt** – 31–48 hours  
-- **Size: 13+ pt** – Too large; must be split  
+- `Size: 0.25 pt` – 1.5 hours  
+- `Size: 0.5 pt` – 2–3 hours  
+- `Size: 1 pt` – 4–6 hours  
+- `Size: 2 pt` – 7–12 hours  
+- `Size: 3 pt` – 13–18 hours  
+- `Size: 5 pt` – 19–30 hours  
+- `Size: 8 pt` – 31–48 hours  
+- `Size: 13+ pt` – Too large; must be split  
 
 </details>
 
 ---
 
-## 📚 The `Deck` Series
+## 📚 The **Deck** Series
 
-These labels indicate where the issue appears in terms of internal presentation or stakeholder-facing decks.
+These labels show which slide deck or presentation an issue appears in, whether for internal review or stakeholder updates. They also indicate if an issue needs to be added to a deck or if its deck placement is yet to be decided.
 
-**Label Format:** `Deck: [Stage or Audience]`
+**Label format:** `Deck: [Stage or Audience]`
 
 <details>
-<summary>Click to See Deck Series Label Examples</summary>
+<summary>Click to see Deck series label examples</summary>
 <br>
 
-- **Deck: Staging** – Prepared for internal review  
-- **Deck: Add to Staging** – Needs to be added to staging  
-- **Deck: Stakeholder Presentation** – Stakeholder-ready  
-- **Deck: Staging Not for Stakeholders** – Internal only  
+- `Deck: Staging` – Prepared for internal review  
+- `Deck: Add to Staging` – Needs to be added to staging  
+- `Deck: Stakeholder Presentation` – Stakeholder-ready  
+- `Deck: Staging Not for Stakeholders` – Internal only  
 
 </details>
 
 ---
 
-## **Note:**  
-All issues receive the labels listed above: **Role**, **Feature**, **P-Feature**, **Priority**, **Level**, **Size**, and **Deck**.  
-Only some issues receive **Dependency** and **Ready For** labels—these are applied only when needed.
+## 🎯 The **Missing** Series
 
----
+These labels help issue creators by flagging when required labels from a particular series have not been added yet. They also notify team leads (design, research, dev, product), who, when the issue is in their area, are sometimes the only ones authorized to add certain labels (e.g., complexity or size).
 
-## 🎯 The `Missing` Series
-
-Missing labels are important for issue creators. These labels indicate when a required label from a specific series is missing.
-
-**Label Format:** `Missing: [Label]`
+**Label format:** `Missing: [Label]`
 
 <details>
-<summary>Click to See Missing Series Label Examples</summary>
+<summary>Click to see Missing series label examples</summary>
 <br>
 
-- **Missing: Role** – Role assignment not yet added  
-- **Missing: Feature** – Feature label is missing from the issue  
-- **Missing: Priority** – Importance of the issue is missing  
-- **Missing: Level** – Complexity or difficulty level is missing  
-- **Missing: Size** – Time estimate is missing  
-- **Missing: Deck** – Deck label is missing from the issue  
+- `Missing: Role` – Role assignment not yet added  
+- `Missing: Feature` – Feature label is missing from the issue  
+- `Missing: Priority` – Importance of the issue is missing  
+- `Missing: Level` – Complexity or difficulty level is missing  
+- `Missing: Size` – Time estimate is missing  
+- `Missing: Deck` – Deck label is missing from the issue  
 
 </details>
 
 ---
 
-## ✅ The `Ready For` Series
+## ✅ The **Ready For** Series
 
-These labels indicate when an issue is ready for a specific team or role to take action. Applied by leads after quality and requirements are verified.
+These labels indicate when an issue is ready for a particular team or role to take the next step. They can be added by anyone working on or reviewing the issue who believes another role needs to take action.
 
-**Label Format:** `Ready For: [Team or Role]`
+**Label format:** `Ready For: [Team or Role]`
 
 <details>
-<summary>Click to See Ready For Series Label Examples</summary>
+<summary>Click to see Ready For series label examples</summary>
 <br>
 
-- **Ready For: Prioritization** – Ready to be added to the prioritized backlog  
-- **Ready For: Product** – Ready for the product team  
-- **Ready For: Dev Lead** – Ready for the development lead  
-- **Ready For: Design Lead** – Ready for design assignment  
-- **Ready For: Developer** – Ready for development  
-- **Ready For: Content Lead** – Ready for content updates  
-- **Ready For: Research Lead** – Ready for UX research  
+- `Ready For: Prioritization` – Ready to be added to the prioritized backlog  
+- `Ready For: Product` – Ready for the product team  
+- `Ready For: Dev Lead` – Ready for the development lead  
+- `Ready For: Design Lead` – Ready for design assignment  
+- `Ready For: Developer` – Ready for development  
+- `Ready For: Content Lead` – Ready for content updates  
+- `Ready For: Research Lead` – Ready for UX research  
 
 </details>
 
 ---
 
-## 🔗 The `Dependency` Label
+## 🔗 The **Dependency** Label
 
 Use this label when an issue is blocked by another unresolved issue.
 
+**Label format:** `Dependency`
+
 <details>
-<summary>Click to See Dependency Label</summary>
+<summary>Click to see Dependency label details</summary>
 <br>
 
-- **Dependency** – Task cannot begin until a related issue is resolved  
+- `Dependency` – Task cannot begin until a related issue is resolved  
 
 </details>
