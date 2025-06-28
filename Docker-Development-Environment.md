@@ -54,18 +54,17 @@ This uses the `compose.yml` docker compose script, which, in turn, uses the `Doc
 
 #### For external developers
 
-Use the `.env.example` file in the `server/` directory.
+Create a blank `server/.env` file.
 
 ```bash
-# Rename to .env
-mv server/.env.example server/.env
+touch server/.env
 ```
 
 #### For TDM team members
 
 Use the `dotenv` file from gDrive in place of `.env.example`
 
-Copy the `dotenv` file from gDrive into the `server/` directory
+Move the `dotenv` file into the `server/` directory
 
 ```bash
 # Rename to .env
@@ -81,8 +80,30 @@ npm run env -- all build
 
 ### Run the development environment
 
+Choose one of the following setups.
+
+```mermaid
+---
+config:
+  quadrantChart:
+    chartWidth: 400
+    chartHeight: 400
+  themeVariables:
+    quadrant1TextFill: "ff0000"
+---
+quadrantChart
+    title Development Environment Choices
+    x-axis app on host --> app in docker
+    y-axis shared DB --> DB in docker
+    quadrant-1 all - All in docker
+    quadrant-2 local-db - Local DB
+    quadrant-3 shared-db - Shared DB
+    quadrant-4 app - App in docker
+```
+
+
 <details>
-<summary>Running app on host + connecting to the shared database</summary>
+<summary>[shared-db] Running the app on host + connecting to the shared database (current setup)</summary>
 
 - This is the current way to run development environment.
 - Be sure to run `npm install` in the `server/` directory and `npm install --legacy-peer-deps` in the `client/` directory before running this command.
@@ -91,23 +112,26 @@ npm run env -- all build
 # start the app locally
 npm run env -- shared-db
 
+# app is running at http://localhost:3000
+
 # do development work
 
 # stop the app locally
 ctrl-c
 ```
 
-- app is running at http://localhost:3000
-- [x] works
-
 </details>
 
 <details>
-<summary>Running app in docker + connecting to the shared database</summary>
+<summary>[app] Running the app in docker + connecting to the shared database (containerized app)</summary>
+
+- This might be a good replacement for the current setup.
 
 ```bash
 # start the development environment
 npm run env -- app up -d
+
+# app is running at http://localhost:3001
 
 # do development work
 
@@ -115,17 +139,17 @@ npm run env -- app up -d
 npm run env -- app down
 ```
 
-- app is running at http://localhost:3001
-- [x] works
-
 </details>
 
 <details>
-<summary>Running everything in docker</summary>
+<summary>[all] Running everything in docker</summary>
 
 ```bash
 # start the development environment
 npm run env -- all up -d
+
+# app is running at http://localhost:3001
+# sendgrid mock service is at http://localhost:7001
 
 # do development work
 
@@ -134,20 +158,17 @@ npm run env -- all down
 # add -v flag to remove the volumes: docker compose down -v
 ```
 
-- app is running at http://localhost:3001
-- sendgrid mock service is at http://localhost:7001
-- [x] works
-
 </details>
 
 <details>
-<summary>Running the database in docker + running the app on host</summary>
+<summary>[docker-db] Running the database in docker + running the app on host</summary>
 
 ```bash
 # start the database and sendgrid mock service in docker
 npm run env -- local-db up -d
 
-# the app will start locally
+# app is running at http://localhost:3000
+# sendgrid mock service is at http://localhost:7001
 
 # do development work
 
@@ -157,10 +178,6 @@ ctrl-c
 # stop the database and sendgrid mock service
 npm run env -- local-db down
 ```
-
-- app is running at http://localhost:3000
-- sendgrid mock service is at http://localhost:7001
-- [x] works
 
 </details>
 
