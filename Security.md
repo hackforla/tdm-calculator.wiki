@@ -13,8 +13,8 @@
   - Figma [TDM Calculator Handoff, User-Facing Screens]
 
 ### Issue label
-- Issue Label on Issue tab: [feature: security admin]
-- Issue label on Project Board: [feature: security admin]
+- Issue Label on Issue tab: [p-feature: Security Admin page](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen%20is%3Aissue%20label%3A%22p-feature%3A%20Security%20Admin%20page%22)
+- Issue label on Project Board: [p-feature: Security Admin page]
 
 ### Screen shots of page
 <img width="955" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/655341e5-929f-4284-83d3-9ab887b416e5">
