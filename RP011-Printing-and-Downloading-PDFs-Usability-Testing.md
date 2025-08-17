@@ -29,7 +29,7 @@ The purpose of this study is to understand user behaviors and expectations relat
       - [RP011: Printing/Downloading PDFs Research Plan](https://docs.google.com/document/d/1vqpFtkMDAc9vRvPyA54DvbBX4mCzDolfkwTzzjCbMEY/edit?pli=1&tab=t.0)
          - Referenced prior usability testing [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM.
-         - Created [RP011: Participant Tracker - De-Identified] from the templates used in previous rounds of testing. 
+         - Created [RP011: Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1Aa-thsy12a4F0GmNCErFeh1ofRuNpsp-SqblOi13PyA/edit?usp=drive_link) from the templates used in previous rounds of testing. 
 
 ## 2 - Preparation
 ### i - Website Overview Page
@@ -57,7 +57,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 ## 4 - Interview Logistics
 ### i - Interview Materials
    - Referenced prior usability testing [RP002: Usability Testing 2](https://github.com/hackforla/tdm-calculator/wiki/RP002-Usability-Testing-Round-2).
-   - Created [RP011: Printing/Downloading PDFs Testing Script]
+   - Created [RP011: Printing/Downloading PDFs Testing Script](https://docs.google.com/spreadsheets/d/1nk1dqSrn6OirTC-xzy6DUckzXqYDhCK-yNZdM5H3Bm0/edit?usp=drive_link)
       - Interview script for 1:1 interviews includes intro, site testing, and closing questions, which helps UXR to follow the same procedures for all interview sessions and make notes accordingly as interviews proceed. A copy of this template is created for each interview and the link placed into the Usability Testing Session Table.
    - Used the TDM [background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session. 
 
