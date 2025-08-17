@@ -29,7 +29,7 @@ The purpose of this study is to understand user behaviors and expectations relat
       - [RP012: Test the Functionality of the Sidebar Research Plan](https://docs.google.com/document/d/18jbaIa2pHMmzcqHmO5qik6zJMRoI_WUk29bW3fCKfQQ/edit?tab=t.0)
          - Referenced prior usability testing [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM.
-         - Created [RP012: Participant Tracker - De-Identified] from the templates used in previous rounds of testing. 
+         - Created [RP012: Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1old761SIUM8hlvUC50dyM5eZIdWKVOALc3M69z4Fo5Q/edit?usp=drive_link) from the templates used in previous rounds of testing. 
 
 ## 2 - Preparation
 ### i - Website Overview Page
@@ -50,7 +50,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ## 3 - Recruitment
 ### i - End Users 
-- Sent out a [recruitment message] via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
+- Sent out a [recruitment message](https://docs.google.com/document/d/1QgSO_XyoOtKdyC49iBB7vPe87Oss5f42fuce3McMP7Y/edit?usp=drive_link) via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
 - Recorded participant appointments on the [RP012: TDM Participant Tracker - De-Identified]
     - [Full participant tracker in the PII drive] contains information about each participant’s name, interviewer, testing date and time, and landing page assignment. Contact research lead for access if needed.
 
