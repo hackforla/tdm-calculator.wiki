@@ -5,7 +5,7 @@ Thank you for your interest in the TDM Calculator's UX research! Below you will 
 - **Time Commitment:** 20-30 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to all--no expertise needed
-- **Sign-Up:** Complete the [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfU923-ETIGS0bMkFfMBM5c-uzJoxzmc4uSrb-71odAJWuw-g/viewform?usp=header) to connect with our research team
+- **Sign-Up:** Complete the [interest form](insert link) to connect with our research team
 
 # Previous Usability Tests
 
