@@ -11,9 +11,4 @@ Thank you for your interest in the TDM Calculator's UX research! Below you will 
 
 
 
-Google form
-current usability test available to sign up for with sign up 
-past section 
 
-This is how we normally recruit section - dogfooding explained
-This is how close we are to launch 
