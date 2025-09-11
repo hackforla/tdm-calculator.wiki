@@ -1,4 +1,4 @@
-Thank you for your interest in the TDM Calculator's UX research! Below you will find information and interest forms for our current usability studies as well as information and documentation about previously completed studies. 
+Thank you for your interest in the TDM Calculator's user experience! Below you will find information and interest forms for our current usability studies, as well as information and documentation about previously completed studies. 
 
 # Current Usability Tests
 ## Title of Test
