@@ -27,13 +27,11 @@ Thank you for your interest in the TDM Calculator's user experience! Below you w
 - **Time Commitment:** 20-30 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to HfLA members--no expertise needed
-- **Sign-Up:** Complete the [interest form](insert link) to connect with our research team
 ## [RP006:My Projects Page Icon Size Preference Testing](https://github.com/hackforla/tdm-calculator/wiki/RP006-My-Project-Page-Icon-Size-Preference-Testing)
 - **Status:** Testing Concluded
 - **Time Commitment:** 10-15 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to HfLA members--no expertise needed
-- **Sign-Up:** Complete the [interest form](insert link) to connect with our research team
 ## [RP005: My Projects Page Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test)
 - **Status:** Testing Concluded
 - **Time Commitment:** 30-45 minutes
