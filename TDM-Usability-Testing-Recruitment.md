@@ -26,34 +26,34 @@ Thank you for your interest in the TDM Calculator's user experience! Below you w
 - **Status:** Testing Concluded
 - **Time Commitment:** 20-30 minutes
 - **Format:** Remote, moderated session using Zoom
-- **Eligibility:** Open to all--no expertise needed
+- **Eligibility:** Open to HfLA members--no expertise needed
 - **Sign-Up:** Complete the [interest form](insert link) to connect with our research team
 ## [RP006:My Projects Page Icon Size Preference Testing](https://github.com/hackforla/tdm-calculator/wiki/RP006-My-Project-Page-Icon-Size-Preference-Testing)
 - **Status:** Testing Concluded
 - **Time Commitment:** 10-15 minutes
 - **Format:** Remote, moderated session using Zoom
-- **Eligibility:** Open to all--no expertise needed
+- **Eligibility:** Open to HfLA members--no expertise needed
 - **Sign-Up:** Complete the [interest form](insert link) to connect with our research team
 ## [RP005: My Projects Page Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test)
 - **Status:** Testing Concluded
 - **Time Commitment:** 30-45 minutes
 - **Format:** Remote, asynchronous preference testing survey 
-- **Eligibility:** Open to all--no expertise needed
+- **Eligibility:** Open to HfLA members--no expertise needed
 ## [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test)
 - **Status:** Testing Concluded
 - **Time Commitment:** 20-30 minutes
 - **Format:** Remote, moderated session using Zoom
-- **Eligibility:** Open to all--no expertise needed
+- **Eligibility:** Open to HfLA members--no expertise needed
 ## [RP003: Tooltip Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP003-Tooltip-Usability-Test)
 - **Status:** Testing Concluded
 - **Time Commitment:** 20-30 minutes
 - **Format:** Remote, moderated session using Zoom
-- **Eligibility:** Open to all--no expertise needed
+- **Eligibility:** Open to HfLA members--no expertise needed
 ## [RP002: Usability Testing Round 2](https://github.com/hackforla/tdm-calculator/wiki/RP002-Usability-Testing-Round-2)
 - **Status:** Testing Concluded
 - **Time Commitment:** 1 hour
 - **Format:** Remote, moderated session using Zoom
-- **Eligibility:** Open to all--no expertise needed
+- **Eligibility:** Restricted--A representative sample of professionals who will be affected by LADOT new regulations. These users were sourced users by the LADOT Stakeholders.
 ## [RP001: Usability Testing Round 1](https://github.com/hackforla/tdm-calculator/wiki/RP001-Usability-Testing-Round1)
 - **Status:** Testing Concluded
 - **Time Commitment:** 1-2 hours
