@@ -9,6 +9,19 @@ Thank you for your interest in the TDM Calculator's user experience! Below you w
 - **Eligibility:** Open to all--no expertise needed
 - **Sign-Up:** Complete the [interest form](insert link) to connect with our research team
 ```
+## RP012
+- **Status:** Actively Recruiting
+- **Time Commitment:** 20-30 minutes
+- **Format:** Remote, moderated session using Zoom
+- **Eligibility:** Open to all--no expertise needed
+- **Sign-Up:** Complete the [interest form](insert link) to connect with our research team
+## RP011
+- **Status:** Actively Recruiting
+- **Time Commitment:** 15-20 minutes
+- **Format:** Remote, moderated session using Zoom
+- **Eligibility:** Open to all--prefer users with access to printer
+- **Sign-Up:** Complete the [interest form](insert link) to connect with our research team
+
 # Previous Usability Tests
 ## [RP007:Download Project to CSV File Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP007-Download-Project-to-CSV-File-Usability-Test)
 - **Status:** Testing Concluded
