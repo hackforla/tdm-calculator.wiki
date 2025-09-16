@@ -2,13 +2,13 @@ Thank you for your interest in the TDM Calculator's user experience! Below you w
 
 # Current Usability Tests
 ## RP012
-- **Status:** Actively Recruiting
+- **Status:** Actively Recruiting (need 4 users)
 - **Time Commitment:** 20-30 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to all--no expertise needed
 - **Sign-Up:** Complete the [interest form](insert link) to connect with our research team
 ## RP011
-- **Status:** Actively Recruiting
+- **Status:** Actively Recruiting (need 4 users)
 - **Time Commitment:** 15-20 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to all--prefer users with access to printer
