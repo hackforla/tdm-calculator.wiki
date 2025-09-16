@@ -3,7 +3,7 @@ Thank you for your interest in the TDM Calculator's user experience! Below you w
 # Current Usability Tests
 ```
 ## Title of Test
-- **Status:** Actively Recruiting
+- **Status:** Actively Recruiting vs. Testing Concluded
 - **Time Commitment:** 20-30 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to all--no expertise needed
