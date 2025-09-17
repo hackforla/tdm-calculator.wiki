@@ -97,21 +97,26 @@ git branch -d release-1.0.1
 
 ### Generating release notes
 
-We are using [`gren`](https://github.com/github-tools/github-release-notes) with .grenrc.json config file and generating the log from Github Issues. See [this page](https://github-tools.github.io/github-release-notes/concept.html) on the recommended convention for writing issue titles. We use the `enhancement` and `bug` labels to categorize issues for release notes.
+To generate release notes:
+1. Go to https://github.com/hackforla/tdm-calculator/releases
 
-First, go to the GitHub Project Board and look at the "On Dev - Not Yet Pushed to Production" column. Any development issues you find should have one of the following labels: enhancement, bug, system update, or refactor. If not, it will not be picked up for the Release Notes, so you want to add one of these labels to any development issues that do not already have one.
+<img width="1387" height="641" alt="image" src="https://github.com/user-attachments/assets/3d7c6f76-17e4-461b-94aa-821754d3d93b" />
 
-1. Follow instructions on the [`gren` setup section](https://github.com/github-tools/github-release-notes#setup) to generate and install your `Github token`.
+2. Click on Draft a new release
+<img width="959" height="771" alt="image" src="https://github.com/user-attachments/assets/59b41679-939e-4627-bdcc-f2ccfda39452" />
 
-1. Be in the project root directory
+Select the new tag from the Tag drop-down.
+Give the release a Title - e.g., Release 0.2.63 in the example below.
+Press the Generate release notes button to generate the release notes.
+Make sure the Set as latest release check box is checked.
 
-1. Run the script to update the notes
+The page might look  similar to this:
 
-```
-npm run release-notes
-```
-1. This script is a bit finicky.  The first  time it is run, it associates ALL the historical release notes with the current release. To fix this, just run the same script again.  When the script is complete, you should be able to see the correct release notes [here](https://github.com/hackforla/tdm-calculator/releases)
-1. After the release notes look correct, go back to the project board and drag all the issues from the "On Dev - not yet pushed to Prod" column to the "Released" column.
+<img width="938" height="753" alt="image" src="https://github.com/user-attachments/assets/ebcdec02-dd4d-4fe6-9006-29845d4db097" />
+
+3. Press the Publish release button.
+4. Go back to the releases page and you should see the new release information.
+
 
 ## Creating a HotFix
 A HotFix is a quick fix to a release. In almost all cases, a full release is preferred, but it may be necessary if a small fix is necessary to the production release without including changes that have already been merged with the develop branch.
