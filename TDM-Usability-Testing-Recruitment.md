@@ -1,7 +1,3 @@
-<!-- This is a comment -->
-[comment]: # (This is a hidden comment)
-
-
 Thank you for your interest in usability testing for the TDM Calculator! Below you will find information and interest forms for our current usability studies, as well as information and documentation about previously completed studies.
 
 # Current Usability Tests
@@ -17,16 +13,21 @@ Thank you for your interest in usability testing for the TDM Calculator! Below y
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to all--prefer users with access to printer
 - **Sign-Up:** Complete the [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfU923-ETIGS0bMkFfMBM5c-uzJoxzmc4uSrb-71odAJWuw-g/viewform?usp=header) to connect with our research team
-## Don't see a usability test you can join?
-If we do not have a current usability test that fits your schedule, please fill out our [general interest form](https://docs.google.com/forms/d/e/1FAIpQLSfHr_UivEm6a5lmHGHUF4O9OEorWgJJv2kZiim3lpjYFBFTRA/viewform?usp=header) to participate in future usability testing. 
-```
+
+<!-- TEMPLATE FOR NEXT USABILITY TEST
 ## Title of Test
 - **Status:** Actively Recruiting vs. Testing Concluded
 - **Time Commitment:** 20-30 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to all--no expertise needed
 - **Sign-Up:** Complete the [interest form](insert link) to connect with our research team
-```
+
+-->
+
+## Don't see a usability test you can join?
+If we do not have a current usability test that fits your schedule, please fill out our [general interest form](https://docs.google.com/forms/d/e/1FAIpQLSfHr_UivEm6a5lmHGHUF4O9OEorWgJJv2kZiim3lpjYFBFTRA/viewform?usp=header) to participate in future usability testing. 
+
+
 # Previous Usability Tests
 ## [RP007:Download Project to CSV File Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP007-Download-Project-to-CSV-File-Usability-Test)
 - **Status:** Testing Concluded
