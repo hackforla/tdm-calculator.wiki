@@ -24,11 +24,12 @@ Thank you for your interest in usability testing for the TDM Calculator! Below y
 
 -->
 
-## Don't see a usability test you can join?
+## :eyes: Don't see a usability test you can join?
 If we do not have a current usability test that fits your schedule, please fill out our [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfHr_UivEm6a5lmHGHUF4O9OEorWgJJv2kZiim3lpjYFBFTRA/viewform?usp=header) to participate in future usability testing. 
 
 
 # Previous Usability Tests
+The TDM Calculator is an open-source project developed for the City of Los Angeles and the Los Angeles Department of Transportation. While we strictly protect the privacy of all research participants, our research documentation is open to the public to ensure transparency. Please see the details of our completed usability tests below if you are interested in learning about our research process and results!
 ## [RP007:Download Project to CSV File Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP007-Download-Project-to-CSV-File-Usability-Test)
 - **Status:** Testing Concluded
 - **Time Commitment:** 20-30 minutes
