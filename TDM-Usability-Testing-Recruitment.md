@@ -6,13 +6,13 @@ Thank you for your interest in usability testing for the TDM Calculator! Below y
 - **Time Commitment:** 20-30 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to all--no expertise needed
-- **Sign-Up:** Complete the [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfU923-ETIGS0bMkFfMBM5c-uzJoxzmc4uSrb-71odAJWuw-g/viewform?usp=header) to connect with our research team
+- **Sign-Up:** Use our [Google Calendar](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3rwI-dfMl9T-UuEotn9bU3Zi5AMALxcu2IR0MCMYwGluwtYGygxfLYX9rhQvLX_cYRqcLryjnG) to sign up for a testing session.  
 ## RP011
 - **Status:** Actively Recruiting (need 4 users)
 - **Time Commitment:** 15-20 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to all--prefer users with access to printer
-- **Sign-Up:** Complete the [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfU923-ETIGS0bMkFfMBM5c-uzJoxzmc4uSrb-71odAJWuw-g/viewform?usp=header) to connect with our research team
+- **Sign-Up:** Use our [Google Calendar](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3rwI-dfMl9T-UuEotn9bU3Zi5AMALxcu2IR0MCMYwGluwtYGygxfLYX9rhQvLX_cYRqcLryjnG) to sign up for a testing session. 
 
 <!-- TEMPLATE FOR NEXT USABILITY TEST
 ## Title of Test
@@ -25,7 +25,7 @@ Thank you for your interest in usability testing for the TDM Calculator! Below y
 -->
 
 ## Don't see a usability test you can join?
-If we do not have a current usability test that fits your schedule, please fill out our [general interest form](https://docs.google.com/forms/d/e/1FAIpQLSfHr_UivEm6a5lmHGHUF4O9OEorWgJJv2kZiim3lpjYFBFTRA/viewform?usp=header) to participate in future usability testing. 
+If we do not have a current usability test that fits your schedule, please fill out our [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfHr_UivEm6a5lmHGHUF4O9OEorWgJJv2kZiim3lpjYFBFTRA/viewform?usp=header) to participate in future usability testing. 
 
 
 # Previous Usability Tests
