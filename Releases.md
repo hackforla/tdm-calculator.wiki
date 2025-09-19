@@ -100,10 +100,10 @@ git branch -d release-1.0.1
 To generate release notes:
 1. Go to https://github.com/hackforla/tdm-calculator/releases
 
-<img width="1387" height="641" alt="image" src="https://github.com/user-attachments/assets/3d7c6f76-17e4-461b-94aa-821754d3d93b" />
+<img width="1000" height="641" alt="image" src="https://github.com/user-attachments/assets/3d7c6f76-17e4-461b-94aa-821754d3d93b" />
 
 2. Click on Draft a new release
-<img width="959" height="771" alt="image" src="https://github.com/user-attachments/assets/59b41679-939e-4627-bdcc-f2ccfda39452" />
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/59b41679-939e-4627-bdcc-f2ccfda39452" />
 
 Select the new tag from the Tag drop-down.
 Give the release a Title - e.g., Release 0.2.63 in the example below.
@@ -112,7 +112,7 @@ Make sure the Set as latest release check box is checked.
 
 The page might look  similar to this:
 
-<img width="938" height="753" alt="image" src="https://github.com/user-attachments/assets/ebcdec02-dd4d-4fe6-9006-29845d4db097" />
+<img width="938" alt="image" src="https://github.com/user-attachments/assets/ebcdec02-dd4d-4fe6-9006-29845d4db097" />
 
 3. Press the Publish release button.
 4. Go back to the releases page and you should see the new release information.
