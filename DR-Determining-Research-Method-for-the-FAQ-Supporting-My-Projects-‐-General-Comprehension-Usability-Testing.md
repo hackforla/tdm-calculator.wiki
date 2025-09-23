@@ -20,7 +20,7 @@ _Resources for Content Testing/ Comprehension Usability Testing_
 - [Content testing-Intuit](https://contentdesign.intuit.com/foundations/content-testing/)
 - [Comprehension testing - User Testing](https://help.usertesting.com/hc/en-us/articles/11880340106397-Comprehension-testing)
 
-### Highlight Tests Literary Findings That Influenced Decision 
+### Highlight Tests Literary Findings That Influenced Decision
 
 ###  Highlight testing: Best for getting direct content feedback
 - **Source:** Maze Guides, [CHAPTER 2 - 8 Content testing methods you need to know: Step-by-step for evaluating UX content](https://maze.co/guides/content-testing/methods/)
