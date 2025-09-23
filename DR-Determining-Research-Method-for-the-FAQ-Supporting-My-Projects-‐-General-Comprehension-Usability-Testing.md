@@ -21,3 +21,4 @@ _Resources for Content Testing/ Comprehension Usability Testing_
 - [Comprehension testing - User Testing](https://help.usertesting.com/hc/en-us/articles/11880340106397-Comprehension-testing)
 
 **Feasibility Determination**
+Highlighter testing is the most feasible solution as it allows the UXR team to utilize dogfooding which is the better approach for testing with novice users and requires less time needed for recruitment and less resources utilized. 
