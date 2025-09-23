@@ -7,7 +7,8 @@ Issue #2456
 Determining the best Research Method for the FAQ Supporting My Projects ‐ General Comprehension Usability Testing
 
 **Potential Solution**
-The two possible usability testings that the UXR team determined as possible options for this test were Cloze and Hightlighter Tests. Below is the initial resources that informed this decsion: 
+The two possible usability testings that the UXR team determined as possible options for this test were Cloze and Hightlighter Tests. Below is the initial resources that informed this decsion:
+ 
 _Resources for Content Testing/ Comprehension Usability Testing_
 - [Content Testing for UX: From Copy to Conversion - Maze](https://maze.co/guides/content-testing/)
 - [How to Test Content with Users - Nielsen Norman Group](https://www.nngroup.com/articles/testing-content-websites/)
