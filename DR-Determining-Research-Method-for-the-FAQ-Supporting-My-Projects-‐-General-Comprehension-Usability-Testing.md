@@ -1,12 +1,15 @@
 This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
 
 **Issue**
+
 Issue #2456
 
 **Problem Statement**
+
 Determining the best Research Method for the FAQ Supporting My Projects ‐ General Comprehension Usability Testing
 
 **Potential Solution**
+
 The two possible usability testings that the UXR team determined as possible options for this test were Cloze and Hightlighter Tests. Below is the initial resources that informed this decsion:
  
 _Resources for Content Testing/ Comprehension Usability Testing_
