@@ -2,7 +2,7 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 
 **Issue**
 
-Issue #2456
+Issue [#2456](https://github.com/hackforla/tdm-calculator/issues/2456#issuecomment-2918424478)
 
 **Problem Statement**
 
