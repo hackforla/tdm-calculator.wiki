@@ -46,7 +46,7 @@ The purpose of this study is to understand user behaviors and expectations relat
       
 
 ### iii - Sample Project Landing Pages
-   - Reused the basic landing page structure from RP004: Reset Button Testing to create the [RP007 Download Project to CSV File Usability Test Landing Page].
+   - Reused the basic landing page structure from RP004: Reset Button Testing to create the [RP007 Download Project to CSV File Usability Test Landing Page](https://sites.google.com/hackforla.org/rp007testing/resources?authuser=1).
 
 ## 3 - Recruitment
 ### i - End Users 
