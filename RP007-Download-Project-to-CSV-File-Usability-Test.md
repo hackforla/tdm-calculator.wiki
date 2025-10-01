@@ -52,7 +52,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 ### i - End Users 
 - Sent out a [recruitment message](https://docs.google.com/document/d/1FQlX1B5s65ICrp7sGEERc_ciMmVxuKiU6Xcx75s34yg/edit?tab=t.0#heading=h.7c4pf5x9wrqg) via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
 - Recorded participant appointments on the [RP007: TDM Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1zf_FnTfr4-ayA_cuMJt-kkMbsvMYLYpykmt5ItXRUxM/edit?gid=2081793183#gid=2081793183)
-    - [Full participant tracker in the PII drive] contains information about each participant’s name, interviewer, testing date and time, and landing page assignment. Contact research lead for access if needed.
+    - [Full participant tracker in the PII drive](https://drive.google.com/drive/u/0/folders/1M2eM891OBoZCX1RAGb9uvc7pSPzcA_LQ) contains information about each participant’s name, interviewer, testing date and time, and landing page assignment. Contact research lead for access if needed.
 
 ## 4 - Interview Logistics
 ### i - Interview Materials
@@ -76,12 +76,13 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ## 5 - Results
 ### i - Interview Records
-- Saved [interview records] in the PII drive. Contact research lead for access if needed. 
+- Saved [interview records](https://drive.google.com/drive/u/0/folders/1M2eM891OBoZCX1RAGb9uvc7pSPzcA_LQ) in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
-- Conducted the initial organization of the quantitative data in the [RP007: Download Project to CSV File Analysis]
+- Conducted the initial organization of the quantitative data in the [RP007: Data Analysis Spreadsheet]
 - Utilized FigJam to analyze data:
    - Created a [sticky note grid] using the questions in the [RP007: TDM Calculator Interview Script](https://docs.google.com/spreadsheets/d/1L9C78gcxWMRleAh0hPUK84fkF5zMJ3XoNJdU9_hu26k/edit?gid=0#gid=0) and organized participant responses to the questions. 
    - Created [affinity diagram] to further code interview responses based on trends and themes in the responses.
+- Compiled the [RP007: Identified Issues and Potential Solutions](https://docs.google.com/spreadsheets/d/17RWfpT9mMj9vTGBexAbnAlFXy-B93LIFG1ZiOrAp-qE/edit?gid=898344401#gid=898344401) spreadsheet based on the quantitative and qualitative data analysis. 
  
 ### iii - Findings
 - Created [Round 7 User Testing Insights Presentation](https://docs.google.com/presentation/d/1WtE5YJHkxCYdJsootGfIa3cb2mDzKhFB-gnEOadNiVg/edit) to discuss findings and potential solutions with stakeholders. 
