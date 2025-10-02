@@ -81,7 +81,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 - Conducted the initial organization of the quantitative data in the [RP007: Data Analysis Spreadsheet]
 - Utilized FigJam to analyze data:
    - Created a [sticky note grid] using the questions in the [RP007: TDM Calculator Interview Script](https://docs.google.com/spreadsheets/d/1L9C78gcxWMRleAh0hPUK84fkF5zMJ3XoNJdU9_hu26k/edit?gid=0#gid=0) and organized participant responses to the questions. 
-   - Created [affinity diagram] to further code interview responses based on trends and themes in the responses.
+   - Created [RP007: Affinity Diagram](https://drive.google.com/file/d/1PZnYRMBwUQaOKe24aJoQFgXrE0dqiZ_i/view?usp=sharing) to further code interview responses based on trends and themes in the responses.
 - Compiled the [RP007: Identified Issues and Potential Solutions](https://docs.google.com/spreadsheets/d/17RWfpT9mMj9vTGBexAbnAlFXy-B93LIFG1ZiOrAp-qE/edit?gid=898344401#gid=898344401) spreadsheet based on the quantitative and qualitative data analysis. 
  
 ### iii - Findings
