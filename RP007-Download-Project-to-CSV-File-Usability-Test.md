@@ -78,7 +78,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 ### i - Interview Records
 - Saved [interview records](https://drive.google.com/drive/u/0/folders/1M2eM891OBoZCX1RAGb9uvc7pSPzcA_LQ) in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
-- Conducted the initial organization of the quantitative data in the [RP007: Data Analysis Spreadsheet]
+- Conducted the initial organization of the quantitative data in the [RP007: Data Analysis Spreadsheet](https://docs.google.com/spreadsheets/d/1gNvWSeXDCdUyZWecWtvirKc_Kd_9bRIwcl5ZcmOVGMA/edit?gid=1591150933#gid=1591150933)
 - Utilized FigJam to analyze data:
    - Created a [sticky note grid](https://drive.google.com/file/d/14ZZT73OKt-4fen2L8tS4cO9SRXvOnyQZ/view?usp=sharing) using the questions in the [RP007: TDM Calculator Interview Script](https://docs.google.com/spreadsheets/d/1L9C78gcxWMRleAh0hPUK84fkF5zMJ3XoNJdU9_hu26k/edit?gid=0#gid=0) and organized participant responses to the questions. 
    - Created [RP007: Affinity Diagram](https://drive.google.com/file/d/1PZnYRMBwUQaOKe24aJoQFgXrE0dqiZ_i/view?usp=sharing) to further code interview responses based on trends and themes in the responses.
