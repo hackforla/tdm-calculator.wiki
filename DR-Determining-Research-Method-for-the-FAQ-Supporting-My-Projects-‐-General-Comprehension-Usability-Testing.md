@@ -87,7 +87,7 @@ Additionally, having a facilitator enables specific, personalized follow-up and 
 The table below contains more examples of valuable follow-up questions for content studies.
 
 <img width="773" alt="Image" src="https://github.com/user-attachments/assets/a470d1aa-dd37-4539-b0d9-35f24a1cd2c6" />
-</deatils>
+</details>
 
 **Feasibility Determination**
 
