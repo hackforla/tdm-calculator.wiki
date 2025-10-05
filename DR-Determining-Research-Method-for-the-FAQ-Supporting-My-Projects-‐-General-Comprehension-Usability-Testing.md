@@ -20,7 +20,7 @@ _Resources for Content Testing/ Comprehension Usability Testing_
 - [Content testing-Intuit](https://contentdesign.intuit.com/foundations/content-testing/)
 - [Comprehension testing - User Testing](https://help.usertesting.com/hc/en-us/articles/11880340106397-Comprehension-testing)
 
-<details>
+- <details>
   <summary>Highlight Tests Literary Findings That Influenced Decision</summary>
 
 ### Highlight testing: Best for getting direct content feedback
@@ -43,6 +43,41 @@ Running a highlighter test is relatively simple:
 This method will help you find out if the copywriting content you created conveys the right tone of voice to the customer. 
 - Determine your priorities in whether you want to sound friendly, professional, trustworthy, etc. Then put your content in a Google Document and ask the participants to highlight with green all words and sentences that made them feel that way. Any parts that they felt the opposite about or the ones they were confused about can be highlighted in red and yellow respectively. 
 After the study, you’ll have colorful text which will perfectly represent how you’ve managed to convey the right tone of voice with your content. Eliminate or rewrite the phrases highlighted in red and try the test again to see if it helped.  
+<details>
+
+- <details>
+  <summary>Cloze Test Literary Findings That Influenced Decision</summary>
+
+### Cloze Tests 
+
+### Cloze test: Best for measuring content comprehension
+- **Source:** Maze Guides, [CHAPTER 2 - 8 Content testing methods you need to know: Step-by-step for evaluating UX content](https://maze.co/guides/content-testing/methods/)
+- [Cloze testing](https://maze.co/templates/cloze-test/) is a content testing method in which participants fill in missing words from a passage. This method helps you evaluate how understandable your content is. You can design a cloze test by taking a 125- to 250-word piece of text and removing one every few words, typically every fifth or sixth.
+You present this text to a test participant and see how many of the missing words they can guess correctly. An overall score of 60% or above is deemed comprehensible enough to meet user needs.
+
+<img width="734" alt="Image" src="https://github.com/user-attachments/assets/15236cf2-f85f-4bbb-9236-474125ea8891" />
+
+### Cloze tests
+- **Source:** [3 Effective Methods for Content Tests (Beyond Usability Testing)](https://www.dscout.com/people-nerds/content-testing), Nikki Anderson-Stanier & Thumy Phan in People Nerds 2021
+- A cloze test is a fancy way of describing what some of us might remember as "Mad Libs." In this test, you take a sample of text, remove specific words, and ask participants to fill in what they believe the missing words are. Through this test, participants must rely on the context and their knowledge of your product.
+Cloze tests are great for determining how appropriate and understandable text is for your audience. These tests are beneficial when dealing with highly complex topics, such as legal or healthcare information. However, you can still use a cloze test to assess the understandability of any website.
+If you're interested in running a cloze test, follow these steps:
+Take a bit of text from your website, about 250 words. Use text you aren't sure about, or people have had problems with in the past. For example, if customer support gets many calls on how your product works, test the text currently on your website about that subject.
+Once you choose the text, take out every fifth word and replace it with a blank space. You will, ideally, have around 25 blanks in your text and no more than 50. Mad Libs can be cognitively exhausting!
+Ask participants to fill in the blank spaces with the word they believe should be used.
+To score the test, count the number of correct answers and divide that by the total blank words. Then, turn this number into a percentage. For example, if I had 25 total blanks and a participant got 15 right, they would get a score of 60%.
+
+<img width="794" alt="Image" src="https://github.com/user-attachments/assets/484f5b97-eadb-4760-b652-da1817c8f1e8" />
+
+### Cloze test
+- **Source:** [How to Do Content Testing? 5 Key Content Testing Methods That Help Improve Conversions](https://www.uxtweak.com/content-testing/methods/), by Marek Strba, 2025 
+
+A [Cloze test](https://www.nngroup.com/articles/cloze-test-reading-comprehension/) helps you measure reading comprehension of your content and find out how well users understand its context. To run such a test, you’ll need a piece of text, for example from your website’s homepage.
+
+You then remove every 6th word from it and ask testers to fill out the gaps. If they get more than 60% of the words right, your text is comprehensive enough. See the below example of a Cloze test by [NN/group](https://www.nngroup.com/) (Facebook privacy policy used as basis):
+
+<img width="667" alt="Image" src="https://github.com/user-attachments/assets/eed87f4c-84a6-4bef-a21a-51e4b3d99268" />
+
 <details>
 
 **Feasibility Determination**
