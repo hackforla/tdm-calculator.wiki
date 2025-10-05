@@ -22,6 +22,7 @@ _Resources for Content Testing/ Comprehension Usability Testing_
 
 <details>
   <summary>Highlight Tests literary findings that influenced decision</summary>
+
 ### Highlight testing: Best for getting direct content feedback
 - **Source:** Maze Guides, [CHAPTER 2 - 8 Content testing methods you need to know: Step-by-step for evaluating UX content](https://maze.co/guides/content-testing/methods/)
 - A highlight test is particularly useful for pinpointing strengths and weaknesses in your content—whether that’s in terms of branding, customer confidence, comprehension, or any other aspect. It’s a versatile method that you can use to measure anything from comprehension to content effectiveness.
@@ -42,6 +43,7 @@ After the study, you’ll have colorful text which will perfectly represent how 
 </details>
 <details>
   <summary>Cloze Tests iterary findings that influenced decision</summary>
+
 ### Cloze test: Best for measuring content comprehension
 - **Source:** Maze Guides, [CHAPTER 2 - 8 Content testing methods you need to know: Step-by-step for evaluating UX content](https://maze.co/guides/content-testing/methods/)
 - [Cloze testing](https://maze.co/templates/cloze-test/) is a content testing method in which participants fill in missing words from a passage. This method helps you evaluate how understandable your content is. You can design a cloze test by taking a 125- to 250-word piece of text and removing one every few words, typically every fifth or sixth.
@@ -71,7 +73,21 @@ You then remove every 6th word from it and ask testers to fill out the gaps. If 
 <img width="667" alt="Image" src="https://github.com/user-attachments/assets/eed87f4c-84a6-4bef-a21a-51e4b3d99268" />
 
 </details>
+<details>
+   <summary>Testing content with users literary findings that influenced decision<summary>
 
+### How to Test Content with Users
+- **Source:** [Kate Moran](https://www.nngroup.com/articles/author/kate-moran/), 2021 for the Nielsen Norman Group 
+
+### Use Moderated Instead of Unmoderated Studies
+- In [remote unmoderated studies](http://www.nngroup.com/articles/remote-usability-tests/), participants work on their own, with no facilitator present. Even though this variation of usability testing is cheaper, we recommend that you do not use it for content studies. When trying to discover how people research a topic, compare offerings, and make decisions, the best approach is to [conduct a moderated study](https://www.nngroup.com/articles/moderated-remote-usability-test/), where a facilitator is present (physically or [remotely](https://www.nngroup.com/courses/remote-studies/)). 
+Facilitators can ensure that participants process the content naturalistically instead of approaching the task superficially. 
+Content studies tend to have long stretches of time when the user is simply scanning page after page—in silence. When left alone (such as in a remote unmoderated test), participants may feel awkward and wonder whether they’re helpful. Without proper feedback and reassurance, participants may rush through the test and approach the task in  superficial manner. This behavior is often reinforced by the shorter session times common in unmoderated testing (typically 20–30 minutes).
+Additionally, having a facilitator enables specific, personalized follow-up and clarification questions, such as “I noticed you hesitated on this paragraph, can you tell me what you were thinking?” 
+The table below contains more examples of valuable follow-up questions for content studies.
+
+<img width="773" alt="Image" src="https://github.com/user-attachments/assets/a470d1aa-dd37-4539-b0d9-35f24a1cd2c6" />
+</deatils>
 
 **Feasibility Determination**
 
