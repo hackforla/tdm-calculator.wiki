@@ -74,7 +74,7 @@ You then remove every 6th word from it and ask testers to fill out the gaps. If 
 
 </details>
 <details>
-   <summary>Testing content with users literary findings that influenced decision<summary>
+  <summary>Testing content with users literary findings that influenced decision</summary>
 
 ### How to Test Content with Users
 - **Source:** [Kate Moran](https://www.nngroup.com/articles/author/kate-moran/), 2021 for the Nielsen Norman Group 
