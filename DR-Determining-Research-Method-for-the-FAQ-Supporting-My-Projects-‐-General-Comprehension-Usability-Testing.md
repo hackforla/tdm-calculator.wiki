@@ -89,6 +89,8 @@ The table below contains more examples of valuable follow-up questions for conte
 <img width="773" alt="Image" src="https://github.com/user-attachments/assets/a470d1aa-dd37-4539-b0d9-35f24a1cd2c6" />
 </details>
 
+
+
 **Feasibility Determination**
 
 Highlighter testing is the most feasible solution as it allows the UXR team to utilize dogfooding which is the better approach for testing with novice users and requires less time needed for recruitment and less resources utilized. 
