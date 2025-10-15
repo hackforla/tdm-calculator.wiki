@@ -4,8 +4,8 @@
 - Current Author: RC
 ---
 ## Table of Contents
-- Motivation for Accessibility Compliance
-- TDM WAVE Audits
+- [Motivation for Accessibility Compliance](https://github.com/hackforla/tdm-calculator/wiki/Accessibility-Audits#motivation-for-accessibility-compliance)
+- [TDM WAVE Audits](https://github.com/hackforla/tdm-calculator/wiki/Accessibility-Audits#tdm-wave-audits)
 
 ## Motivation for Accessibility Compliance
 
@@ -31,4 +31,22 @@ The success criteria are what determine “conformance” to WCAG. That is, in o
 - https://wave.webaim.org/extension/
 
 ## TDM WAVE Audits
+
+### How to Perform WAVE Audits
+1. Download the WAVE extension for your browser
+   - e.g. for Chrome, download extension [here](https://chromewebstore.google.com/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh)
+2. Run the WAVE browser extension
+   - "To run a WAVE report, simply click on the WAVE icon to the right of your browser address bar, or select "WAVE this page" from the context menu."
+3. Collect the results from the Summary page and Details pane
+   - see screenshots below
+
+### References
+
+**Summary Pane**
+<img height="670" alt="Summary pane" src="https://github.com/user-attachments/assets/e0eef2d2-6ae5-4c0f-87c9-7c6973398d86" />
+
+**Details Pane**
+<img width="670" height="1378" alt="Details pane" src="https://github.com/user-attachments/assets/3681e541-6459-484a-9de2-d458991ad98a" />
+
+
 
