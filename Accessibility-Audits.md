@@ -43,10 +43,14 @@ The success criteria are what determine “conformance” to WCAG. That is, in o
 ### References
 
 **Summary Pane**
-<img height="670" alt="Summary pane" src="https://github.com/user-attachments/assets/e0eef2d2-6ae5-4c0f-87c9-7c6973398d86" />
+<br/>
+> <img height="670" alt="Summary pane" src="https://github.com/user-attachments/assets/e0eef2d2-6ae5-4c0f-87c9-7c6973398d86" />
+
+<br/><br/>
 
 **Details Pane**
-<img height="670" alt="Details pane" src="https://github.com/user-attachments/assets/3681e541-6459-484a-9de2-d458991ad98a" />
+<br/>
+> <img height="670" alt="Details pane" src="https://github.com/user-attachments/assets/3681e541-6459-484a-9de2-d458991ad98a" />
 
 
 
