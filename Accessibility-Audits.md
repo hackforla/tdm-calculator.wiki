@@ -33,11 +33,11 @@ The success criteria are what determine “conformance” to WCAG. That is, in o
 ## TDM WAVE Audits
 
 ### How to Perform WAVE Audits
-1. Download the WAVE extension for your browser
-   - e.g. for Chrome, download extension [here](https://chromewebstore.google.com/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh)
-2. Run the WAVE browser extension
+1. [Download the WAVE extension for your browser](https://wave.webaim.org/extension/)
+2. Navigate to the page you want to run the extension on
+3. Run the WAVE browser extension
    - "To run a WAVE report, simply click on the WAVE icon to the right of your browser address bar, or select "WAVE this page" from the context menu."
-3. Collect the results from the Summary page and Details pane
+4. See the results from the Summary page and Details pane
    - see screenshots below
 
 ### References
