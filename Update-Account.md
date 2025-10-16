@@ -2,7 +2,7 @@ Update Your Account Form
 
 If a user want to edit account details, the Update Account feature will allow them to update/modify it.
 
-- User will be able to edit their First Name, Last Name and email address in Update Your Account page.
+- Logged-in users can update their First Name, Last Name and email address in Update Your Account page.
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/updateaccount
