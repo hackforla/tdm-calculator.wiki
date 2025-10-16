@@ -7,6 +7,7 @@ It helps user in modify account detail. For more details, please visit: [Update 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/register
 - Prod URL: https://tdm.ladot.lacity.org/register
+  - Allows anyone to create a new account with name, email, and password. Successful registration logs the user in.
 - GitHub location: 
 - Figma Design: 
   - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
