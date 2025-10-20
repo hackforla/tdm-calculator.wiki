@@ -25,7 +25,7 @@
 
 ## Outstanding task items
 - ~Research Structure Set-up~
-- Research Plan
+- [Research Plan](https://docs.google.com/document/d/1wT3clXMjZkv93vy1_C_IXZ_Ns8CmdPPpbbw32DJKimA/edit?pli=1&tab=t.0)
 - Create Script Questions
 - Conduct User Testing
 - Data Analysis
