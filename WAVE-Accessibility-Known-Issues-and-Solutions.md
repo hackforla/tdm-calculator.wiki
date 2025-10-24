@@ -1,5 +1,4 @@
 
-# Known Issues and Solutions
 This page assists the entire team in identifying issues someone else has already encountered and provides accepted solutions to similar problems.
 
 ## How to Use
