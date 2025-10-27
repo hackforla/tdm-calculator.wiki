@@ -15,9 +15,10 @@ Sample issue snippet
 
 ```
 
-### Solution: **Example codelines,  **Source File:** (file/location), **Source Line:** (line number/range, if available)
+### Solution: Example codelines,  **Source File:** (file/location), **Source Line:** (line number/range, if available)
 ```
 sample solution snippet
+
 ```
 
 
