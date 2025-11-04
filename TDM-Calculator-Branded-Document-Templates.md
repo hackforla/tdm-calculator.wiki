@@ -10,6 +10,7 @@
 
 #### [Email Signature](https://docs.google.com/document/d/1tNx4Kd6ChqsRQsmKHjrNxqYgEGCWMpZ-KiD6TVP5kB0/edit?tab=t.0)
 
-<img width="679" height="149" alt="image" src="https://github.com/user-attachments/assets/55a1eed2-d26e-4b16-9ec6-928c96ea9f94" />
+<img width="589" height="107" alt="image" src="https://github.com/user-attachments/assets/112158a7-5d66-4d20-bce6-6ff9c0dc3a99" />
+
 
 
