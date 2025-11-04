@@ -17,7 +17,7 @@ Preview and Copy Link: [Hack for LA TDM Calculator Spreadsheet template] < LINK 
 [INSERT IMAGE]
 
 ### Email Signature
-Preview: [Email Signature](https://docs.google.com/document/d/1tNx4Kd6ChqsRQsmKHjrNxqYgEGCWMpZ-KiD6TVP5kB0/preview)
+Preview and Copy Link: [Email Signature](https://docs.google.com/document/d/1tNx4Kd6ChqsRQsmKHjrNxqYgEGCWMpZ-KiD6TVP5kB0/preview)
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/112158a7-5d66-4d20-bce6-6ff9c0dc3a99" />
 
