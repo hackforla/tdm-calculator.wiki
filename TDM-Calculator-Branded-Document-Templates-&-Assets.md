@@ -13,6 +13,7 @@ Preview and Copy Link: [Hack for LA TDM Calculator letterhead template](https://
 
 #### Spreadsheet Template
 Preview and Copy Link: [Hack for LA TDM Calculator Spreadsheet template] < LINK THIS
+
 [INSERT IMAGE]
 
 #### Email Signature
