@@ -19,7 +19,7 @@ Welcome Researchers!
 - Google Docs
 
 ### Templates
-- Branded Assets
+- [TDM Branded Assets](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets)
 - [Hack for LA TDM Calculator Interview Script template](https://docs.google.com/spreadsheets/d/1clVrAqRtf2CF9HwTUyeSO-c4T4ew7Z8exrxNoDX6cNQ)
 
 [TDM Wiki, Document and Issue templates](Research-Templates)
