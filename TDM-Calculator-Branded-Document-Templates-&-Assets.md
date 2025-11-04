@@ -12,9 +12,12 @@ Preview and Copy Link: [Hack for LA TDM Calculator letterhead template](https://
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/d4210c66-2585-4597-8477-4f798e54b5b0" />
 
 ### Spreadsheet Template
-Preview and Copy Link: [Hack for LA TDM Calculator Spreadsheet template] < LINK THIS
+Preview and Copy Link: [Hack for LA TDM Calculator Spreadsheet template](https://docs.google.com/spreadsheets/d/1XH2aJ-K-JxB6CJ11R9UQWpqFPAm3bhpoFlSBPd2MsLM/template/preview)
 
-[INSERT IMAGE]
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/b9ae137c-6bb4-4d6c-87cd-0d5f94d0846b" />
+<br>
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2f37765f-ddb3-4d4e-bcb8-c56a3b5f6126" />
+
 
 ### Email Signature
 Preview and Copy Link: [Email Signature](https://docs.google.com/document/d/1tNx4Kd6ChqsRQsmKHjrNxqYgEGCWMpZ-KiD6TVP5kB0/preview)
