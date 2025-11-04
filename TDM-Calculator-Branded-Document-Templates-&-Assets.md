@@ -27,7 +27,7 @@ Preview: [Email Signature](https://docs.google.com/document/d/1tNx4Kd6ChqsRQsmKH
 - [Hack for LA TDM Calculator large profile image logo, 640x640](https://drive.google.com/file/d/15EjxnFi3hO6Mlj_ycrZDEvH2Ocr93Rwn/view)
 - [Hack for LA TDM Calculator Project Card, 600x400](https://drive.google.com/file/d/1MvpgFsvuxb6lfCbF5ffByUYR57OIWqdo/view)
 
-### Figma Assets
+### Figma
 [Figma page - Branded assets](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18525-44&p=f&t=9cTGxd4xfzjyJE8Z-0)
 
 ### Google Drive 
