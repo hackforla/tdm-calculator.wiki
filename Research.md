@@ -19,7 +19,10 @@ Welcome Researchers!
 - Google Docs
 
 ### Templates
-- [TDM Wiki, Document and Issue templates](Research-Templates)
+- Branded Assets
+- [Hack for LA TDM Calculator Interview Script template](https://docs.google.com/spreadsheets/d/1clVrAqRtf2CF9HwTUyeSO-c4T4ew7Z8exrxNoDX6cNQ)
+
+[TDM Wiki, Document and Issue templates](Research-Templates)
 
 
 ### Examples of other projects research wikis
