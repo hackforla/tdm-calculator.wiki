@@ -20,11 +20,13 @@ Welcome Researchers!
 
 ### Templates
 - [TDM Branded Assets](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets)
-   - logo files
    - Report Template
    - Letterhead Template
    - Spreadsheet Template
-   - Signature Template
+   - Email Signature Template
+   - logos
+   - Figma File
+   - Google Drive
 - Branded templates that have been customized for specific use
    - [Hack for LA TDM Calculator Interview Script template](https://docs.google.com/spreadsheets/d/1clVrAqRtf2CF9HwTUyeSO-c4T4ew7Z8exrxNoDX6cNQ)
 
