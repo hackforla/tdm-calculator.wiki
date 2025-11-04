@@ -9,11 +9,14 @@ TDM Calculator Branded Templates
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/d4210c66-2585-4597-8477-4f798e54b5b0" />
 
+#### [Hack for LA TDM Calculator Spreadsheet template](https://docs.google.com/spreadsheets/d/1clVrAqRtf2CF9HwTUyeSO-c4T4ew7Z8exrxNoDX6cNQ)
+[INSERT IMAGE]
+
 #### [Email Signature](https://docs.google.com/document/d/1tNx4Kd6ChqsRQsmKHjrNxqYgEGCWMpZ-KiD6TVP5kB0/preview)
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/112158a7-5d66-4d20-bce6-6ff9c0dc3a99" />
 
-#### [Hack for LA TDM Calculator Spreadsheet template](https://docs.google.com/spreadsheets/d/1clVrAqRtf2CF9HwTUyeSO-c4T4ew7Z8exrxNoDX6cNQ)
+
 
 TDM Calculator Branded Assests
 - [Hack for LA TDM Calculator small profile image logo, 320x320](https://drive.google.com/file/d/1VmTkRpf_D867E_4_ii5cgqNRaC-qc3LZ/view)
