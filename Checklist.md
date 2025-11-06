@@ -18,7 +18,8 @@
 - [label:"p-feature: Check List" on Project Board](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Check+List%22+)
 
 ### Screen shots of page
-<img width="1269" alt="image" src="https://github.com/user-attachments/assets/0963ded3-2006-4468-beee-486f2328373c" />
+<img width="1266" alt="image" src="https://github.com/user-attachments/assets/17c192e8-70c2-46ef-9069-ad3c6bdde526" />
+
 
 
 ### Technical Details
