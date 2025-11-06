@@ -18,7 +18,8 @@
 - [label:"p-feature: Check List" on Project Board](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Check+List%22+)
 
 ### Screen shots of page
-<img width="1693" alt="image" src="https://github.com/user-attachments/assets/3e6ff1a0-f3ed-44d0-b5bf-0c43ce2a467a" />
+<img width="1269" alt="image" src="https://github.com/user-attachments/assets/0963ded3-2006-4468-beee-486f2328373c" />
+
 
 ### Technical Details
 This is [static JSX content](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Checklist/ChecklistContent.jsx).
