@@ -43,7 +43,7 @@
 - Issue label on Project Board: [p-feature: My Projects Page](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+My+Projects+Page%22+)
 
 ### Screen shots of page
-<img width="1796" height="908" alt="image" src="https://github.com/user-attachments/assets/d14a96dc-4c8c-4a7d-83ed-2faebcecce4e" />
+<img width="1796" alt="image" src="https://github.com/user-attachments/assets/d14a96dc-4c8c-4a7d-83ed-2faebcecce4e" />
 
 
 ### Technical Details
