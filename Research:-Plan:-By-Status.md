@@ -1,4 +1,4 @@
-# Research: Plan: By Process: Current Research
+# Research: Plan: By Status
 
 ### Prioritized Backlog
 ### Setup
