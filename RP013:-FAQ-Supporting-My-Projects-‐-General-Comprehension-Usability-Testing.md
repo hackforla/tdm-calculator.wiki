@@ -1,5 +1,3 @@
-# FAQ Supporting My Projects - General Comprehension Usability Testing
-
 ### Intro
 The purpose of this study is to 
 
