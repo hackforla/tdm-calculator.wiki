@@ -13,7 +13,7 @@ This page will house all the research done by the TDM UX Research team. It's cur
 - [User Roles](https://github.com/hackforla/tdm-calculator/wiki/User-Roles) Also see application user role permissions.
 
 ## Research Plan By Status
-- [Current Research](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plan:-By-Process:-Current-Research) 
+- [Research Plan By Status](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plan:-By-Process:-Current-Research) 
 
 ## Research by Plan Number
 - [Research Plans, sorted by number](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plans:-by-Number) - DRAFT
