@@ -23,6 +23,6 @@ This page will house all the research done by the TDM UX Research team. It's cur
 
 ## Related Wiki Pages
 - [Research Home page](https://github.com/hackforla/tdm-calculator/wiki/Research-Home-Page)
-- [Research Wiki Template](https://github.com/hackforla/internship/wiki/research-wiki-template) - this is temp pointing at internship project, will update with a version for this project after Internship is done and the HfLA generic one is made. 
+
 
 
