@@ -9,9 +9,9 @@
 - [TDM Usability Testing Recruitment](https://github.com/hackforla/tdm-calculator/wiki/TDM-Usability-Testing-Recruitment) - a WIKI page that we use in usability recruitment messaging
 
 #### Google Drive
-- [Google Drive Research Folder](https://drive.google.com/drive/folders/1ZqUC61tWT3OHX0elCcBpe9f6x1e4ayQV)
-   - [UX Research Guides](https://drive.google.com/drive/u/1/folders/1dbI6K_LvKbyX-ai6qDEZywugRj-M7ZyN)
-   - [Templates](https://drive.google.com/drive/u/0/folders/1OUCOSOD0gxaUYjQPljvljLQwkRoo1mAP)
+- [TDM Google Drive > UI/UX > Current Research](https://drive.google.com/drive/folders/1ZqUC61tWT3OHX0elCcBpe9f6x1e4ayQV)
+   - [TDM Google Drive > UI/UX > Current Research > UX Research Guides](https://drive.google.com/drive/u/1/folders/1dbI6K_LvKbyX-ai6qDEZywugRj-M7ZyN)
+   - [TDM Google Drive > UI/UX > Current Research > Templates](https://drive.google.com/drive/u/0/folders/1OUCOSOD0gxaUYjQPljvljLQwkRoo1mAP)
 
 
 
