@@ -37,9 +37,6 @@
 - [TDM + Hack for LA Research Glossary](https://docs.google.com/spreadsheets/d/1zeS8gQneSPKrnaqDjzymN57gjg41QGBPTYCKM9QxurE/edit?gid=0#gid=0)
    - to add terms input on: [TDM + Hack for LA Research Glossary, input tab](https://docs.google.com/spreadsheets/d/1zeS8gQneSPKrnaqDjzymN57gjg41QGBPTYCKM9QxurE/edit?gid=107052018#gid=107052018)
 
-### Templates
-- https://github.com/hackforla/tdm-calculator/wiki/Research-Templates
-
 ---
 
 
