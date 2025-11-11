@@ -14,7 +14,7 @@
 
 #### Wiki Templates
 - [WIKI template for Research Roadmap]
-- [Wiki Page Template for Research Plan](https://github.com/hackforla/tdm-calculator/wiki/Research-Wiki-Template)
+- [Wiki Template for Research Plan](https://github.com/hackforla/tdm-calculator/wiki/Research-Wiki-Template)
 
 #### Google Doc Templates
 
