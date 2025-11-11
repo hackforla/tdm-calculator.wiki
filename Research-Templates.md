@@ -16,6 +16,8 @@
 - [WIKI template for Research Roadmap]
 - [Wiki Template for Research Plan](https://github.com/hackforla/tdm-calculator/wiki/Research-Wiki-Template)
 
+
+
 #### Google Doc Templates
 
 
@@ -28,6 +30,8 @@
 - [Zoom Background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session.
 
 ### Template issues
+Link to each Research Issue Template in this section.  See [how to create or change new issue templates](https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates)
+
 - [Research: Roadmap] The start of a new roadmap
 - [Research: Setup Structure] The prework before a new research plan
 - [Research: Update] Guides you through updating the wiki with the research project info
