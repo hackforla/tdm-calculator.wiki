@@ -6,7 +6,6 @@ Welcome Researchers!
 
 ### Research Output
 - [Research Output Overview](https://github.com/hackforla/tdm-calculator/wiki/Research-Output-Overview)
-- [TDM Usability Testing Recruitment](https://github.com/hackforla/tdm-calculator/wiki/TDM-Usability-Testing-Recruitment)
 
 ### Tools
 - [Google Drive, Research Folder](https://drive.google.com/drive/folders/1ZqUC61tWT3OHX0elCcBpe9f6x1e4ayQV)
