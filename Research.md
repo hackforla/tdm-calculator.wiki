@@ -6,7 +6,3 @@ Welcome Researchers!
 
 ### Research Output
 - [Research Output Overview](https://github.com/hackforla/tdm-calculator/wiki/Research-Output-Overview)
-
-
-
-[TDM Wiki, Document and Issue templates](Research-Templates)
