@@ -29,18 +29,7 @@
    - to add terms input on: [TDM + Hack for LA Research Glossary, input tab](https://docs.google.com/spreadsheets/d/1zeS8gQneSPKrnaqDjzymN57gjg41QGBPTYCKM9QxurE/edit?gid=107052018#gid=107052018)
 
 ### Templates
-- [TDM Branded Assets](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets)
-   - Report Template
-   - Letterhead Template
-   - Spreadsheet Template
-   - Email Signature Template
-   - logos
-   - Figma File
-   - Google Drive
-- Branded templates that have been customized for specific use
-   - [Hack for LA TDM Calculator Interview Script template](https://docs.google.com/spreadsheets/d/1clVrAqRtf2CF9HwTUyeSO-c4T4ew7Z8exrxNoDX6cNQ/template/preview)
-   - [Zoom Background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session.
-   - Research Plan
+- https://github.com/hackforla/tdm-calculator/wiki/Research-Templates
 
 ---
 
