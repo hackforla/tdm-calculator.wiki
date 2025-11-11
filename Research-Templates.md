@@ -1,12 +1,31 @@
-### TDM Design Process Overview
-- [Design Process Overview]
+## UX Research Guides & Templates
 
-### Wiki Templates
-- [Research Wiki Template](https://github.com/hackforla/tdm-calculator/wiki/Research-Wiki-Template)
+### TDM Generic Templates
+- [TDM Branded Assets](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets)
+   - Report Template
+   - Letterhead Template
+   - Spreadsheet Template
+   - Email Signature Template
+   - logos
+   - Figma File
+   - Google Drive
 
-### UX Research Guides & Templates
+### Research Templates
+
+#### Wiki Templates
 - [WIKI template for Research Roadmap]
-- [TDM Calculator Branded Assets](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets)
+- [Wiki Page Template for Research Plan](https://github.com/hackforla/tdm-calculator/wiki/Research-Wiki-Template)
+
+#### Google Doc Templates
+
+
+#### Google Sheet Templates
+   - [Hack for LA TDM Calculator Interview Script template](https://docs.google.com/spreadsheets/d/1clVrAqRtf2CF9HwTUyeSO-c4T4ew7Z8exrxNoDX6cNQ/template/preview)
+
+#### Google Form Templates
+
+#### Google Slide Templates
+- [Zoom Background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session.
 
 ### Template issues
 - [Research: Roadmap] The start of a new roadmap
@@ -22,19 +41,6 @@
 ---
 - See Internship template page for example https://github.com/hackforla/internship/wiki/UX-Research-Guides-Templates
 
----
-### Templates
-- [TDM Branded Assets](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets)
-   - Report Template
-   - Letterhead Template
-   - Spreadsheet Template
-   - Email Signature Template
-   - logos
-   - Figma File
-   - Google Drive
-- Branded templates that have been customized for specific use
-   - [Hack for LA TDM Calculator Interview Script template](https://docs.google.com/spreadsheets/d/1clVrAqRtf2CF9HwTUyeSO-c4T4ew7Z8exrxNoDX6cNQ/template/preview)
-   - [Zoom Background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session.
-   - Research Plan
+
 ---
 [Research Home page](https://github.com/hackforla/internship/wiki/Research)
