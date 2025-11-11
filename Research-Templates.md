@@ -32,6 +32,8 @@
 ### Template issues
 Link to each Research Issue Template in this section.  See [how to create or change new issue templates](https://github.com/hackforla/tdm-calculator/wiki/Issue-Templates)
 
+Not sure what this is: https://github.com/hackforla/tdm-calculator/wiki/example-of-a-page-with-an-issue-template
+
 - [Research: Roadmap] The start of a new roadmap
 - [Research: Setup Structure] The prework before a new research plan
 - [Research: Update] Guides you through updating the wiki with the research project info
