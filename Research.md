@@ -7,27 +7,7 @@ Welcome Researchers!
 ### Research Output
 - [Research Output Overview](https://github.com/hackforla/tdm-calculator/wiki/Research-Output-Overview)
 
-### Tools
-- [Google Drive, Research Folder](https://drive.google.com/drive/folders/1ZqUC61tWT3OHX0elCcBpe9f6x1e4ayQV)
-- [ArcGIS Survey 123] - only used in the past
-- [Lyssna (formerly usabilityhub)]
-- [TDM + Hack for LA Research Glossary](https://docs.google.com/spreadsheets/d/1zeS8gQneSPKrnaqDjzymN57gjg41QGBPTYCKM9QxurE/edit?gid=0#gid=0)
-   - to add terms input on: [TDM + Hack for LA Research Glossary, input tab](https://docs.google.com/spreadsheets/d/1zeS8gQneSPKrnaqDjzymN57gjg41QGBPTYCKM9QxurE/edit?gid=107052018#gid=107052018)
 
-
-### Templates
-- [TDM Branded Assets](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets)
-   - Report Template
-   - Letterhead Template
-   - Spreadsheet Template
-   - Email Signature Template
-   - logos
-   - Figma File
-   - Google Drive
-- Branded templates that have been customized for specific use
-   - [Hack for LA TDM Calculator Interview Script template](https://docs.google.com/spreadsheets/d/1clVrAqRtf2CF9HwTUyeSO-c4T4ew7Z8exrxNoDX6cNQ/template/preview)
-   - [Zoom Background image](https://drive.google.com/file/d/16aNtApSem_NmGORgHeZn3ZULSeZBIjFu/view?usp=sharing) for each interview session.
-   - Research Plan
 
 [TDM Wiki, Document and Issue templates](Research-Templates)
 
