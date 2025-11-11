@@ -10,7 +10,7 @@
    - Figma File
    - Google Drive
 
-### Research Templates
+### TDM Research Templates
 
 #### Wiki Templates
 - [WIKI template for Research Roadmap]
