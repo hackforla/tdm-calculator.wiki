@@ -1,4 +1,6 @@
-# Template for presenting research on wiki
+# Wiki Template for Research Plan
+Template for presenting research on wiki
+
 ```
 #  [Name of Research]
 
