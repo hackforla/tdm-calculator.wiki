@@ -6,9 +6,14 @@
   - Research by Plan Number: [All Research Plans](https://drive.google.com/drive/folders/1st19M-g1J7FKkIZ7l-F66lYy5-6SY7tq)
 
 ### Research Assets
-- [Google Drive Research Folder](https://drive.google.com/drive/folders/1ZqUC61tWT3OHX0elCcBpe9f6x1e4ayQV)
-- [UX Research Guides](https://drive.google.com/drive/u/1/folders/1dbI6K_LvKbyX-ai6qDEZywugRj-M7ZyN) and [Templates](https://drive.google.com/drive/u/0/folders/1OUCOSOD0gxaUYjQPljvljLQwkRoo1mAP) for the TDM UXR team
 - [TDM Usability Testing Recruitment](https://github.com/hackforla/tdm-calculator/wiki/TDM-Usability-Testing-Recruitment) - a WIKI page that we use in usability recruitment messaging
+
+#### Google Drive
+- [Google Drive Research Folder](https://drive.google.com/drive/folders/1ZqUC61tWT3OHX0elCcBpe9f6x1e4ayQV)
+   - [UX Research Guides](https://drive.google.com/drive/u/1/folders/1dbI6K_LvKbyX-ai6qDEZywugRj-M7ZyN)
+   - [Templates](https://drive.google.com/drive/u/0/folders/1OUCOSOD0gxaUYjQPljvljLQwkRoo1mAP)
+
+
 
 ### Research Issues 
 - [Project Board](https://github.com/orgs/hackforla/projects/68/views/1) (where you can find issues)
