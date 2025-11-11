@@ -7,6 +7,15 @@
 
 ### Research Assets
 - [TDM Usability Testing Recruitment](https://github.com/hackforla/tdm-calculator/wiki/TDM-Usability-Testing-Recruitment) - a WIKI page that we use in usability recruitment messaging
+- [Research Templates & Guides](https://github.com/hackforla/tdm-calculator/wiki/Research-Templates)
+   - Templates
+      - Wiki pages
+      - Docs
+      - Spreadsheets
+      - Forms
+      - Slides
+      - Issues
+   - Guides
 
 #### Google Drive
 - [TDM Google Drive > UI/UX > Current Research](https://drive.google.com/drive/folders/1ZqUC61tWT3OHX0elCcBpe9f6x1e4ayQV)
