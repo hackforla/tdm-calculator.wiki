@@ -7,7 +7,7 @@
 - [RP008: FAQ Page Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP008:-FAQ-Page-Usability-Testing)
 - [RP009: FAQ Instructions and Features Usability Testing Stage 1](https://github.com/hackforla/tdm-calculator/wiki/RP009:-FAQ-Instructions-and-Features-Usability-Testing-Stage-1)
 - [RP010: Helpfile Guidelines/Instructions Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP010:-Helpfile-Guidelines-Instructions-Usability-Testing)
-- [RP013 FAQ Supporting My Projects - General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
+- [RP013: FAQ Supporting My Projects - General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
 
 ### Interview Prep
 
@@ -20,7 +20,14 @@
 - [RP012: Sidebar Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP012:-Sidebar-Usability-Testing)
 
 ### Reporting and dissemination
+- [RP001: Usability Test 1](https://github.com/hackforla/tdm-calculator/wiki/RP001-Usability-Testing-Round1)
+- [RP002: Calculator Usability Test 2](https://github.com/hackforla/tdm-calculator/wiki/RP002-Usability-Testing-Round-2)
+- [RP003: Tooltip Discoverability User Testing](https://github.com/hackforla/tdm-calculator/wiki/RP003-Tooltip-Usability-Test)
+- [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test)
+- [RP005: My Projects Page Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test)
+- [RP006: My Projects Page Icon Size Preference Testing](https://github.com/hackforla/tdm-calculator/wiki/RP006-My-Project-Page-Icon-Size-Preference-Testing)
 - [RP007: Download Project to CSV File Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP007:-Download-Project-to-CSV-File-Usability-Test)
+
 
 
 ## Related Wiki Pages
