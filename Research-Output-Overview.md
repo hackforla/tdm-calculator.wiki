@@ -6,7 +6,7 @@ This page will house all the research done by the TDM UX Research team. It's cur
 1. [Unregistered Users](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plans:-by-Participant-Type:--Unregistered-User)
 2. [Regular Users](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plans:-by-Participant-Type:-Regular-User)
 3. [Security Admin](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plans:-by-Participant-Type:-Security-Admin)
-4. [Admin](https://drive.google.com/drive/folders/1ERYbB9dSXD_4QxeJcgOjTvDZi17gedrp)
+4. [Admin](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plans:-by-Participant-Type:-Admin)
 5. [Hack for LA Volunteers (HfLAV)](https://drive.google.com/drive/folders/1aCyEn55rA06ai9zMTstq2OKnkUtcDQWo) 
 6. [Other](https://drive.google.com/drive/folders/1v7aGA8KtyUL173D7ERx6hTU5XE_lSwGx)
 
