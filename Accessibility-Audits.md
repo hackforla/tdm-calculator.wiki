@@ -77,11 +77,23 @@ This is the same solution that libraries like `Bootstrap`
 
 The reactjs-popup was causing an issue where it would add an aria-describedby attribute to the trigger but not to another element.
 
-After a deeper dive onto this reactjs-popup aria-describedby issue. Has anyone found a way to fix this issue. My findings that are causing headaches for us.
+After a deeper dive onto this reactjs-popup aria-describedby issue. My findings that are causing headaches for us.
+
 - reactjs-popup clones the trigger element and strips any attributes: https://github.com/yjose/reactjs-popup/blob/640f95a287051262297a5d0df3bb82b7ec8d826d/src/index.tsx#L238
 - I believe this means not only can we not set our own aria-describedby but we can't even set a ref in order to try to change their id to our id on load.
 - Using vanilla js and dom manipulation isn't reliable because there seem to be some race conditions (unsure what is happening here, can keep digging).
 - The best solution would be to migrate away from a reactjs-popup to a better library that we can control, but obviously it might be late in the game to be doing something like that.
 - I think the second best solution would be to figure out a way to just strip any aria-describedby after the trigger is drawn on the screen and set an aria-controls or something. We just have to figure out this race condition.
 </details>
+
+I have created a custom hook in order to keep us from having to rewrite code to strip the attribute added by reactjs-popup.
+
+#### useRemovePopupAriaIssue
+
+| Prop | Type | Required | Description |
+| -------- | :------: | :------: | :------- |
+| elementId | string | yes | The id added to trigger element. **You have to set this on the element** |
+| deps | array | yes | dependency array to add to a useEffect |
+| setControls | boolean | no | whether you want to set an aria-controls attribute to the element that pops up. **You have to set this on the new element** |
+
 
