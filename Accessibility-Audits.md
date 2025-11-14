@@ -70,10 +70,11 @@ This is the same solution that libraries like `Bootstrap`
 - There is a table header that's empty but the column still has functionality to convey
   - https://github.com/hackforla/tdm-calculator/blob/40cfb727672fd749980c7ff65d9272ba4f579cc7/client/src/components/Projects/ProjectsPage.jsx#L1046
 
-### Popupjs aria-describedby issue
+
+## Custom Hooks Documentation
 
 <details>
-<summary>Overview of issue</summary>
+<summary>**Background of issue**</summary>
 
 The reactjs-popup was causing an issue where it would add an aria-describedby attribute to the trigger but not to another element.
 
@@ -88,12 +89,114 @@ After a deeper dive onto this reactjs-popup aria-describedby issue. My findings 
 
 I have created a custom hook in order to keep us from having to rewrite code to strip the attribute added by reactjs-popup.
 
-#### useRemovePopupAriaIssue
+## **useRemovePopupAriaIssue Hook - Step-by-Step Usage Guide**
+
+### **Overview**
+This custom hook manages ARIA attributes for trigger elements that control popup menus. It automatically removes the incorrect `aria-describedby` attribute and optionally sets the correct `aria-controls` attribute.
+
+### **Step-by-Step Instructions**
+
+#### **Step 1: Import the Hook**
+At the top of your component file, import the hook:
+```javascript
+import { useRemovePopupAriaIssue } from "hooks/useRemovePopupAriaIssue";
+```
+
+#### **Step 2: Add an ID to Your Trigger Element**
+Add a unique `id` to the button/element that triggers the popup. This ID will be used by the hook to locate the element.
+
+Example:
+```jsx
+<button
+  id={`context-menu-button-${project.id}`}
+  aria-label="context menu button"
+>
+  <MdMoreVert />
+</button>
+```
+
+**Important:** The `elementId` prop you pass to the hook must match this ID exactly. And like any id, it must be unique.
+
+#### **Step 3: Add an ID to Your Popup Content (If Using setControls)**
+If you plan to use the optional `setControls` prop, add an id to the content inside your popup following the naming convention: `popup-content-{elementId}`
+
+Example:
+```jsx
+<Popup
+  trigger={...}
+>
+  <div id={`popup-content-${project.id}`}>
+    {/* popup content */}
+  </div>
+</Popup>
+```
+
+**Note:** The hook will automatically append `popup-content-` to your `elementId`, so ensure your popup content ID follows this pattern.
+
+#### **Step 4: Call the Hook in Your Component**
+Inside your component, call the hook with the required configuration:
+
+```javascript
+useRemovePopupAriaIssue({
+  elementId: `context-menu-button-${project.id}`,
+  deps: [projectRules, project.id],
+  setControls: true  // optional
+});
+```
+
+### **Props Reference**
 
 | Prop | Type | Required | Description |
 | -------- | :------: | :------: | :------- |
-| elementId | string | yes | The id added to trigger element. **You have to set this on the element** |
-| deps | array | yes | dependency array to add to a useEffect |
-| setControls | boolean | no | whether you want to set an aria-controls attribute to the element that pops up. **You have to set this on the new element** |
+| `elementId` | string | Yes | The id added to trigger element. **You have to set this on the element** |
+| `deps` | array | Yes | Dependency array to add to the internal useEffect |
+| `setControls` | boolean | No | Whether you want to set an aria-controls attribute to the element. **You have to set the corresponding id on the popup element** |
+
+### **What the Hook Does**
+
+1. **Removes `aria-describedby`** - Clears the incorrect ARIA attribute that may have been set by a popup library
+2. **Sets `aria-controls` (optional)** - If `setControls` is true, sets the correct ARIA relationship between the trigger and the popup using the format: `popup-content-{elementId}`
+
+### **Complete Example**
+
+```jsx
+import { useRemovePopupAriaIssue } from "hooks/useRemovePopupAriaIssue";
+import Popup from "reactjs-popup";
+
+function MyComponent({ project }) {
+  // Call the hook
+  useRemovePopupAriaIssue({
+    elementId: `context-menu-button-${project.id}`,
+    deps: [project.id],
+    setControls: true
+  });
+
+  return (
+    <Popup
+      trigger={
+        <button
+          id={`context-menu-button-${project.id}`}
+          aria-label="context menu button"
+        >
+          Menu
+        </button>
+      }
+    >
+      <div id={`popup-content-${project.id}`}>
+        {/* Menu items */}
+      </div>
+    </Popup>
+  );
+}
+```
+
+### **Dependency Array Tips**
+
+The `deps` array should include any values that, when changed, would require re-running the ARIA attribute updates. Common examples:
+- State that affects whether the popup is rendered
+- IDs that change dynamically
+- Any conditionals that affect the trigger element's presence
+
+In the example above, the hook reruns whenever `project.id` changes, ensuring the ARIA attributes stay in sync.
 
 
