@@ -15,11 +15,6 @@ Sample issue snippet
 
 ```
 
-### Solution: Example codelines,  **Source File:** (file/location), **Source Line:** (line number/range, if available)
-```
-sample solution snippet
-
-```
 
 ## Known Solutions
 This section will model Decision Records, it will be an index of all WAVE errors that we have solutions for on the TDM dev team
