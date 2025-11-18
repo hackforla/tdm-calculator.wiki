@@ -21,6 +21,8 @@ sample solution snippet
 
 ```
 
+## Known Solutions
+This section will model Decision Records, it will be an index of all WAVE errors that we have solutions for on the TDM dev team
 
 
 
