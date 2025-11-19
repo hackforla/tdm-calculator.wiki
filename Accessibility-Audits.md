@@ -105,7 +105,22 @@ import { useRemovePopupAriaIssue } from "hooks/useRemovePopupAriaIssue";
 #### **Step 2: Add an ID to Your Trigger Element**
 Add a unique `id` to the button/element that triggers the popup. This ID will be used by the hook to locate the element.
 
-Example:
+*Recommended:* Create a variable to hold your element ID—this prevents accidental mismatches:
+```javascript
+const elementId = `context-menu-button-${project.id}`;
+```
+
+Then use it on your trigger element:
+```jsx
+<button
+  id={elementId}
+  aria-label="context menu button"
+>
+  <MdMoreVert />
+</button>
+```
+
+Or set the ID directly:
 ```jsx
 <button
   id={`context-menu-button-${project.id}`}
@@ -115,47 +130,52 @@ Example:
 </button>
 ```
 
-**Important:** The `elementId` prop you pass to the hook must match this ID exactly. And like any id, it must be unique.
-
-#### **Step 3: Add an ID to Your Popup Content (If Using setControls)**
-If you plan to use the optional `setControls` prop, add an id to the content inside your popup following the naming convention: `popup-content-{elementId}`
-
-Example:
-```jsx
-<Popup
-  trigger={...}
->
-  <div id={`popup-content-${project.id}`}>
-    {/* popup content */}
-  </div>
-</Popup>
-```
-
-**Note:** The hook will automatically append `popup-content-` to your `elementId`, so ensure your popup content ID follows this pattern.
-
-#### **Step 4: Call the Hook in Your Component**
-Inside your component, call the hook with the required configuration:
+#### **Step 3: Call the Hook in Your Component**
+Inside your component, call the hook with the required configuration. If you set `setControls` to `true`, the hook will return a `popupContentId` that you can use directly on your popup content:
 
 ```javascript
-useRemovePopupAriaIssue({
+const { popupContentId } = useRemovePopupAriaIssue({
   elementId: `context-menu-button-${project.id}`,
   deps: [projectRules, project.id],
   setControls: true  // optional
 });
 ```
 
+#### **Step 4: Use the popupContentId on Your Popup Content (If Using setControls)**
+If you used `setControls: true`, apply the returned `popupContentId` to the content inside your popup:
+
+Example:
+```jsx
+<Popup
+  trigger={...}
+>
+  <div id={popupContentId}>
+    {/* popup content */}
+  </div>
+</Popup>
+```
+
+**Note:** No need to remember the naming pattern—the hook handles it for you!
+
 ### **Props Reference**
 
 | Prop | Type | Required | Description |
 | -------- | :------: | :------: | :------- |
-| `elementId` | string | Yes | The id added to trigger element. **You have to set this on the element** |
+| `elementId` | string | Yes | The id added to trigger element |
 | `deps` | array | Yes | Dependency array to add to the internal useEffect |
-| `setControls` | boolean | No | Whether you want to set an aria-controls attribute to the element. **You have to set the corresponding id on the popup element** |
+| `setControls` | boolean | No | Whether you want to set an aria-controls attribute to the element |
+
+### **Return Value**
+
+| Return | Type | Description |
+| -------- | :------: | :------- |
+| `popupContentId` | string \| undefined | The ID to use on your popup content element. Only returned if `setControls` is true |
 
 ### **What the Hook Does**
 
 1. **Removes `aria-describedby`** - Clears the incorrect ARIA attribute that may have been set by a popup library
-2. **Sets `aria-controls` (optional)** - If `setControls` is true, sets the correct ARIA relationship between the trigger and the popup using the format: `popup-content-{elementId}`
+2. **Sets `aria-controls` (optional)** - If `setControls` is true, sets the correct ARIA relationship between the trigger and the popup
+3. **Returns `popupContentId` (optional)** - If `setControls` is true, returns the generated ID for you to use on your popup content, eliminating the need to remember the ID pattern
 
 ### **Complete Example**
 
@@ -164,9 +184,12 @@ import { useRemovePopupAriaIssue } from "hooks/useRemovePopupAriaIssue";
 import Popup from "reactjs-popup";
 
 function MyComponent({ project }) {
-  // Call the hook
-  useRemovePopupAriaIssue({
-    elementId: `context-menu-button-${project.id}`,
+  // Recommended: Create a variable for your element ID to prevent mismatches
+  const elementId = `context-menu-button-${project.id}`;
+  
+  // Call the hook and get the popupContentId
+  const { popupContentId } = useRemovePopupAriaIssue({
+    elementId,
     deps: [project.id],
     setControls: true
   });
@@ -175,14 +198,14 @@ function MyComponent({ project }) {
     <Popup
       trigger={
         <button
-          id={`context-menu-button-${project.id}`}
+          id={elementId}
           aria-label="context menu button"
         >
           Menu
         </button>
       }
     >
-      <div id={`popup-content-${project.id}`}>
+      <div id={popupContentId}>
         {/* Menu items */}
       </div>
     </Popup>
