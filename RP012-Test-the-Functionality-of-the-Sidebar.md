@@ -78,13 +78,13 @@ The purpose of this study is to understand user behaviors and expectations relat
 ### i - Interview Records
 - Saved [interview records] in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
-- Conducted the initial organization of the quantitative data in the [RP009: My Projects Page Analysis]
+- Conducted the initial organization of the quantitative data in the [RP012: Data Analysis Spreadsheet](https://docs.google.com/spreadsheets/d/1BeSnRkRASWKRroINTkSzeYVHcSq5XFsz71UsBTseebk/edit?gid=1591150933#gid=1591150933)
 - Utilized FigJam to analyze data:
    - Created a [sticky note grid] and organized participant responses to the questions. 
    - Created [affinity diagram] to further code interview responses based on trends and themes in the responses.
  
 ### iii - Findings
-- Created [Round 12 User Testing Insights Presentation] to discuss findings and potential solutions with stakeholders. 
+- Created [Round 12 User Testing Insights Presentation](https://docs.google.com/presentation/d/1J8G9o8QUl9TYNschuNcgMvp5e-JefU2pzDUHazL025k/edit?slide=id.p&pli=1#slide=id.p) to discuss findings and potential solutions with stakeholders. 
 
 
 ## 6 - Additional Resources
