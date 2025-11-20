@@ -42,17 +42,16 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ### ii - Target Users
    - Utilized HfLA community to represent users for usability testing.
-      - [DR Determining who to recruit for the FAQ Instructions and Features Usability Testing Stage 1]
       
 
 ### iii - Sample Project Landing Pages
-   - Reused the basic landing page structure from RP004: Reset Button Testing to create the [RP009: FAQ Instructions/Features Landing Page].
+   - Reused the basic landing page structure from RP004: Reset Button Testing.
 
 ## 3 - Recruitment
 ### i - End Users 
 - Sent out a [recruitment message](https://docs.google.com/document/d/1QgSO_XyoOtKdyC49iBB7vPe87Oss5f42fuce3McMP7Y/edit?usp=drive_link) via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
-- Recorded participant appointments on the [RP012: TDM Participant Tracker - De-Identified]
-    - [Full participant tracker in the PII drive] contains information about each participant’s name, interviewer, testing date and time, and landing page assignment. Contact research lead for access if needed.
+- Recorded participant appointments on the [RP012: TDM Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1old761SIUM8hlvUC50dyM5eZIdWKVOALc3M69z4Fo5Q/edit)
+    - [Full participant tracker in the PII drive](https://docs.google.com/spreadsheets/d/1m1QxMe6icjEEPVMMaesKZxC8YbfPemCsRrEzlrZjyXg/edit) contains information about each participant’s name, interviewer, testing date and time, and landing page assignment. Contact research lead for access if needed.
 
 ## 4 - Interview Logistics
 ### i - Interview Materials
@@ -69,10 +68,9 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 
 ### iii - UXRs Training 
-   - UXR leads reviewed [RP002: TDM UXR Team Lead Responsibilities for Usability Testing ](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing procedures and the My Projects page testing.
-   - Created [RP012: Researcher Instructions] to ensure all interview procedures follow the same format and to address any issues with the process before conducting live interviews.
-   - Created [RP012: Interview Process Guide] to provide researchers instructions for accessing the tools and materials needed to conduct interviews. 
-   - Created [RP012: Documenting Observations and Starting the Affinity Diagram] to ensure all researchers followed the same process for analyzing transcripts and contributing to the affinity diagram. 
+   - UXR leads reviewed [RP002: TDM UXR Team Lead Responsibilities for Usability Testing](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing procedures and the My Projects page testing.
+   - Referenced [Researcher Instructions Template](https://docs.google.com/document/d/1nVTdi2shjQCXeHM9A1PaztBbYdoI_jy13xmj7Elh9YI/edit?tab=t.0) to ensure all interview procedures follow the same format and to address any issues with the process before conducting live interviews. Additionally, this document's purpose is to provide researchers instructions for accessing the tools and materials needed to conduct interviews. 
+   - Referenced, [Documenting Observations and Starting the Affinity Diagram](https://docs.google.com/document/d/1o8WkwjCdfQgsrcBK94X8ltZILjrxnMVqto_sV3-nAFo/edit?tab=t.0) to ensure all researchers followed the same process for analyzing transcripts and contributing to the affinity diagram. 
 
 ## 5 - Results
 ### i - Interview Records
@@ -80,8 +78,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 ### ii - Data Analysis
 - Conducted the initial organization of the quantitative data in the [RP012: Data Analysis Spreadsheet](https://docs.google.com/spreadsheets/d/1BeSnRkRASWKRroINTkSzeYVHcSq5XFsz71UsBTseebk/edit?gid=1591150933#gid=1591150933)
 - Utilized FigJam to analyze data:
-   - Created a [sticky note grid] and organized participant responses to the questions. 
-   - Created [affinity diagram] to further code interview responses based on trends and themes in the responses.
+   - Created a [sticky note grid](https://drive.google.com/file/d/1O9trNWBo0wEmyNp1Yb3XyT9oHrF70VXV/view?usp=drive_link) and organized participant responses to the questions, and further coded interview responses based on trends and themes in the responses.
  
 ### iii - Findings
 - Created [Round 12 User Testing Insights Presentation](https://docs.google.com/presentation/d/1J8G9o8QUl9TYNschuNcgMvp5e-JefU2pzDUHazL025k/edit?slide=id.p&pli=1#slide=id.p) to discuss findings and potential solutions with stakeholders. 
