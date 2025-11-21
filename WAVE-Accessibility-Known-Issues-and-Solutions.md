@@ -1,23 +1,27 @@
 
-This page assists the entire team in identifying issues someone else has already encountered and provides accepted solutions to similar problems.
+# WAVE Index: Known Issues and Solutions
+
+This page is a compilation of WAVE Accessibility resources:
+- Known WAVE issues with solutions from the TDM team (wiki pages)
+- Outstanding WAVE issues that are yet to be solved by the TDM (soon-to-be wiki pages)
+
+The wiki pages created from this template will be used for future audits (across many teams) so that volunteers can easily identify and refer to technical solutions to WAVE accessibility errors.
 
 ## How to Use
-- Add new issues when you come across
-- Clearly describe where, what, and why the issue occurs.
-- Document the solution with details: code snippet, file, line number, and references when possible.
+- While conducting audits of the TDM Calculator, auditors should refer to the Known Issues index to confirm if we have encountered a specific WAVE Error
+- If a known issue cannot be found, then the auditor should use the WAVE: Known Accessibility Issue template specified on this page to create a new corresponding page
 
+### Instructions
+1. Replace all bracketed `[placeholders]` with actual content
+2. Update the date in `YYYY-MM-DD` format
+3. Fill in the WAVE Tool Reference section with content from the official WAVE documentation
+4. Provide specific details in the TDM Solution section based on your issue and PR
+5. Add actual screenshot URLs to replace `IMAGE_URL` placeholders
+6. Add all contributor GitHub handles in the Credits section (wiki page author, PR author and reviewers)
+7. Remove or add screenshot sections as needed
 
-## Issue Template
+## Wiki Page Template
 
-### Issue: **Where:** _(file, function, or area)_, **What:** _(brief description of the problem)_
-```
-Sample issue snippet
-
-```
-
-
-## Known Solutions
-This section will model Decision Records, it will be an index of all WAVE errors that we have solutions for on the TDM dev team
-
-
-
+Copy/paste this template into the new wiki page editor:
+- title: `WAVE: Known Accessibility Issue: [Error/Alert/Warning] - [WAVE Error Name]`
+- body: (see below)
