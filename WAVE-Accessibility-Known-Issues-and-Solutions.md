@@ -7,7 +7,7 @@ This page is a compilation of WAVE Accessibility resources:
 
 The wiki pages created from this template will be used for future audits (across many teams) so that volunteers can easily identify and refer to technical solutions to WAVE accessibility errors.
 
-## How to Use
+## How to Use The Wiki Page Template
 - While conducting audits of the TDM Calculator, auditors should refer to the Known Issues index to confirm if we have encountered a specific WAVE Error
 - If a known issue cannot be found, then the auditor should use the WAVE: Known Accessibility Issue template specified on this page to create a new corresponding page
 
@@ -20,8 +20,19 @@ The wiki pages created from this template will be used for future audits (across
 6. Add all contributor GitHub handles in the Credits section (wiki page author, PR author and reviewers)
 7. Remove or add screenshot sections as needed
 
-## Wiki Page Template
+### Wiki Page Template
 
 Copy/paste this template into the new wiki page editor:
 - title: `WAVE: Known Accessibility Issue: [Error/Alert/Warning] - [WAVE Error Name]`
-- body: (see below)
+- body: (WIP - currently being drafted on the [WAVE Accessibility Audit Epic](https://github.com/hackforla/tdm-calculator/issues/2410))
+
+## Accessibility Known Issues Index
+- Errors
+  - 🟥 [WAVE Known Accessibility Issue: Error - Empty Table Header](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3499491660)
+  - 🟥 [WAVE Known Accessibility Issue: Error - Broken ARIA Reference](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3529531703)
+  - 🟥 [WAVE Known Accessibility Issue: Error - Empty Button](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3529558253)
+- Contrast Errors
+  - 🚨 todo - add issues here
+- Alerts
+  - ⚠️ [WAVE Known Accessibility Issue: Alert - Orphaned Form Label](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3529617713)
+
