@@ -1,5 +1,5 @@
 
-# WAVE Index: Known Issues and Solutions
+# WAVE Known Issues and Solutions: Index and Wiki Template
 
 This page is a compilation of WAVE Accessibility resources:
 - Known WAVE issues with solutions from the TDM team (wiki pages)
