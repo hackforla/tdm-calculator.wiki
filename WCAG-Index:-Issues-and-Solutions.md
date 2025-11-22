@@ -2,10 +2,10 @@
 # WAVE Accessibility: Known Issues and Solutions
 
 ##### Table of Contents
-[1. How To Use The Wiki Page Template](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions#how-to-use-the-wiki-page-template)
-   - [Wiki Page Template](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions#how-to-use-the-wiki-page-template)
+[1. How To Use The Wiki Page Template](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions/#1-how-to-use-the-wiki-page-template)
+   - [Wiki Page Template](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions/#page-template)
 
-[2. Accessibility Known Issues Index](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions#how-to-use-the-wiki-page-template)
+[2. Accessibility Known Issues Index](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions/#2-accessibility-known-issues-index)
 
 ---
 
