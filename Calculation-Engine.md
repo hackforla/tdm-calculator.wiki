@@ -49,6 +49,107 @@ Most of the other fields in each rule are related to how the rule is rendered in
 * The minValue, maxValue and required fields indicate validation rules on inputs or measures that the UI should enforce.
 * For rules with a dataType of "choice", the choices column is a JSON representation of an array of possible choices.
 
+## Calculation Side-Effects
+There are several situations where changing an input or strategy value is required to have a side-effect of changing one or more other inputs or strategies. This was originally implemented on the client in javascript, but Issue #2789 moved most of these side-effects to be represented in the 
+database, to allow for versioning the calculation. The desired implementations are fairly detailed, so this section describes how side-effects are
+represented in the rules, and enumerates each side-effect implemented in the current version of the calculation, along with an explanation of how
+and why the side-effect is needed.
+
+### How Side-Effects are Implemented
+A side-effect supports making a change to one or more inputs or strategy rule values when a particular input or strategy is changed by the user. 
+
+For example, when the "Affordable Housing" checkbox on the "Determine Project Level" page is checked, the Affordable Housing Strategy on the Strategies
+page should automatically be set to "100% Affordable" to be consistent.  When the checkbox is unchecked, we don't really know what the Affordable Housing Strategy should be set to, so it will be set to "N/A".  Conversely, if the user changes the Affordable Housing Strategy selection on the Strategies Page to "100% Affordable", the Affordable Housing checkbox on the "Determine Project Level" page should be checked, but if a different Affordable Housing selection is made, the checkbox should be unchecked.  This can be represented by two side-effects, one that takes place when the user checks or unchecks the checkbox and one that is triggered when the user makes a different selection for the Affordable Housing Strategy.  To represent side-effects, we
+added a `sideEffects` column to the `CalculationRule` table, which contains a JSON data structure defining what should happen when a rule's value is changed.  The data structure for changes to the Affordable Housing rule, i.e., the checkbox (code: AFFORDABLE_HOUSING) looks like this:
+```
+[
+  {
+    "value": true,
+    "effects": [
+      {"code": "STRATEGY_AFFORDABLE", "value": "4"} 
+    ]
+  },
+  {
+    "value": false,
+    "effects": [
+      {"code": "STRATEGY_AFFORDABLE", "value": "0"}
+    ]
+  }
+]
+```
+This is an array of objects for each possible value of the AFFORDABLE_HOUSING rule. If the rule's value is changed to the
+value indicated by one of the objects, then the `effects` array defines what other input or measure rule needs to be changed,
+and what it's new value should be. `effects` is an array, since we might need to change the values of multiple other rules.
+So in this example, if the Affordable Housing checkbox is checked (set to `true`), then the STRATEGY_AFFORDABLE drop-down 
+should be set to value "4" (100% Affordable), or if the Affordable Housing checkbox is unchecked (set to 'false"), then the
+STRATEGY_AFFORDABLE drop-down should be set to "0" (N/A).
+
+To complete the example, the `sideEffects` column for the STRATEGY_AFFORDABLE rule (Affordable Housing Strategy) looks like this:
+```
+[
+  {
+    "value": "4",
+    "effects": [
+      {"code": "AFFORDABLE_HOUSING", "value": true} 
+    ]
+  },
+  {
+    "value": "default",
+    "effects": [
+      {"code": "AFFORDABLE_HOUSING", "value": false}
+    ]
+  }
+]
+```
+When the Affordable Housing Strategy drop-down is set to "100% Affordable" (value "4"), we want to set the AFFORDABLE_HOUSING rule's 
+value to true (checked).  If the drop-down is set to any other value (we use "default" as a fallback for any choice not explicitly
+represented in any of the other objects in the array to avoid excessive duplication of objects that essentially define the same side-effect 
+for several different values), then the checkbox will be unchecked.
+
+The side effects currently implemented this way include:
+
+- Affordable Housing Strategy: (described above)
+- Affordable Housing Checkbox: (described above)
+- Car Share Membership: When the Car Share Membership Strategy is set to "Blue LA", then the Car Sharing Electric Vehicle Strategy 
+should be automatically checked. When the Car Share Membership Strategy is set to some other value, then the Car Sharing Electric
+Vehicle Strategy should be automatically unchecked.
+
+- Residential Package: 
+  - When the Residential Package checkbox is checked, then the following other inputs should be made:
+    - The Parking - Pricing/Unbundling strategy should be set to $220/mo
+    - The Information - Encouragement Program should be set to "Education, Marketing & Outreach" if it is not already set to "Voluntary Behavior Change Program"
+    - The High Occupancy Vehicles - HOV Program should be unchecked.
+
+  - When the Residential Package checkbox is unchecked, then the following other input changes should be made:
+    - The Parking - Pricing/Unbundling strategy should be set to "N/A".
+    - The Information - Encouragement Program should be set to "N/A".
+    - The School Package should be set to unchecked (since the Encouragement Program strategy is part of the School Package, it no longer applies).
+
+  Note that it's not exactly clear what should happen when a package is "unapplied", since it might have an effect on the school package, and it's 
+  not really clear whether Pricing/Unbundling and Encouragement should be set to "N/A", vs. some other value.
+
+- School Package: 
+  - When the School Package is checked, then:
+    - The Information - Encouragement Program should be set to "Voluntary Behavior Change Program".
+    - The High Occupancy Vehicles - HOV Program should be checked.
+    - The Mobility Investment - Mobility Management strategy should be set to "$550,000-$699,999"
+  - When the School Package is unchecked, then:
+    - The Information - Encouragement Program should be set to "N/A".
+    - The High Occupancy Vehicles - HOV Program should be unchecked.
+    - The Mobility Investment - Mobility Management strategy should be set to "N/A"
+    - The Residential or Employment Package should be unchecked, since the Encouragement Program is part of that package.
+
+- Encouragement Program Strategy: When the value is set to "N/A", then the Residential or Employment Package and School Package should be unchecked. When it is set to "Education. Marketing & Outreach", then the School Package should be unchecked.
+
+- Parking - Pricing/Unbundling: When the value is set to anything other than "$220/mo", then the Residential or Employment Package should be unchecked.
+
+- Mobility Investment - Mobility Management: When the value is set to something less than "$550,000-$699,999", then the School Package should
+be unchecked.
+
+- High Occupancy Vehicle - HOV Program: When this is unchecked, the School Package should be unchecked.
+
+
+
 ## Performing Calculations and Saving as Projects
 When the user opens a new project, the rules from the database are used to create an array of rules for the calculation engine to operate on.
 The "empty" rules structure is used to construct the Wizard UI as described in the previous section. Initially there are no values in any of the input or measure fields, but then any time the user modifies any of the inputs, the entire calculation is run, and the resulting modified rules array will contain values for the rules used in the calculation. When a project is saved, selected elements of the calculated rules array are saved in the Project table in the database, including a formInputs field that contains a JSON representation of all the input and measure rule values entered by the user.  
