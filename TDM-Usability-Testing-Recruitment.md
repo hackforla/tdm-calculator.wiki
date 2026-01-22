@@ -25,7 +25,7 @@ If we do not have a current usability test that fits your schedule, please fill 
 
 # :white_check_mark: Completed Usability Tests
 The TDM Calculator is an open-source project developed for the City of Los Angeles and the Los Angeles Department of Transportation. While we strictly protect the privacy of all research participants, our research documentation is open to the public to ensure transparency. Please see the details of our completed usability tests below if you are interested in learning about our research process and results!
-## RP012: Sidebar Testing
+## [RP012: Sidebar Testing](https://github.com/hackforla/tdm-calculator/wiki/RP012-Test-the-Functionality-of-the-Sidebar)
 - **Status:** Testing Concluded
 - **Time Commitment:** 20-30 minutes
 - **Format:** Remote, moderated session using Zoom
