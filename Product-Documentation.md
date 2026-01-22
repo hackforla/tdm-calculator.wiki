@@ -15,7 +15,7 @@
    * Archive Projects
    * Archive Accounts
 * [Submissions]
-* [Manage Submissions)]
+* [Manage Submissions]
 * [[FAQ]]
 * [[Feedback]]
 * [[Terms and Conditions]]
