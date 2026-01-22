@@ -1,12 +1,7 @@
 Thank you for your interest in usability testing for the TDM Calculator! Below you will find information about our current usability studies, as well as information and documentation about previously completed studies.
 
 # :mega: Current Usability Tests
-## RP012
-- **Status:** Actively Recruiting (need 4 users)
-- **Time Commitment:** 20-30 minutes
-- **Format:** Remote, moderated session using Zoom
-- **Eligibility:** Open to all--no expertise needed
-- **Sign-Up:** Use our [Google Calendar](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3rwI-dfMl9T-UuEotn9bU3Zi5AMALxcu2IR0MCMYwGluwtYGygxfLYX9rhQvLX_cYRqcLryjnG) to sign up for a testing session.  
+ 
 ## RP011
 - **Status:** Actively Recruiting (need 4 users)
 - **Time Commitment:** 15-20 minutes
@@ -30,6 +25,11 @@ If we do not have a current usability test that fits your schedule, please fill 
 
 # :white_check_mark: Completed Usability Tests
 The TDM Calculator is an open-source project developed for the City of Los Angeles and the Los Angeles Department of Transportation. While we strictly protect the privacy of all research participants, our research documentation is open to the public to ensure transparency. Please see the details of our completed usability tests below if you are interested in learning about our research process and results!
+## RP012: Sidebar Testing
+- **Status:** Testing Concluded
+- **Time Commitment:** 20-30 minutes
+- **Format:** Remote, moderated session using Zoom
+- **Eligibility:** Open to all--no expertise needed
 ## [RP007: Download Project to CSV File Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP007-Download-Project-to-CSV-File-Usability-Test)
 - **Status:** Testing Concluded
 - **Time Commitment:** 20-30 minutes
