@@ -27,7 +27,7 @@ Each submission includes the following details:
 - Filters and sorting can be cleared using **Reset Filters/Sort**.
 
 #### Navigation
-- Clicking the **Project Name** opens the related project details.
+- Clicking the Project Name opens the related project details.
 - Pagination and items-per-page controls are available at the bottom of the table.
 
 ### What Users Can Do
