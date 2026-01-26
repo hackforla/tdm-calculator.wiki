@@ -1,11 +1,11 @@
-## Submissions
+### Submissions
 - Users will find all submitted snapshots under the Submissions tab.
 - This page provides a read-only view of snapshots that have already been submitted to LADOT.
 - Submissions are created from the My Projects section, not from this page.
 - Users can track the status and review progress of each submitted snapshot.
 - Only submissions created by the logged-in user are visible.
 
-## Available Information
+### Available Information
 
 Each submission includes the following details:
 
@@ -20,7 +20,7 @@ Each submission includes the following details:
 - **Assigned Date** — date staff was assigned  
 - **Invoice Status** — billing status (e.g., Not Sent)
 
-## URLS
+### URLS
 - Dev URL: 
 - Prod URL: 
 - GitHub location: 
@@ -29,20 +29,20 @@ Each submission includes the following details:
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
   - Figma [TDM Calculator Handoff, User-Facing Screens]
  
-## Features
+### Features
 
-### Search and Filtering
+#### Search and Filtering
 - Users can search submissions by project name, address, or description.
 - Users can filter and sort submissions using table column filters.
 - Filters and sorting can be cleared using **Reset Filters/Sort**.
 
-### Navigation
+#### Navigation
 - Clicking the **Project Name** opens the related project details.
 - Pagination and items-per-page controls are available at the bottom of the table.
 
 ---
 
-## What Users Can Do
+### What Users Can Do
 
 - View all submitted snapshots
 - Track submission and review status
@@ -51,7 +51,7 @@ Each submission includes the following details:
 
 ---
 
-## What Users Cannot Do
+### What Users Cannot Do
 
 - Create a new submission
 - Edit or delete a submission
