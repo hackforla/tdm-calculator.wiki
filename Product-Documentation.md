@@ -14,7 +14,7 @@
 * [[Security]]
    * Archive Projects
    * Archive Accounts
-* [Submissions]
+* [[Submissions]]
 * [Manage Submissions]
 * [[FAQ]]
 * [[Feedback]]
