@@ -4,7 +4,7 @@
 - Submissions are created from the My Projects section, not from this page.
 - Users can track the status and review progress of each submitted snapshot.
 - Only submissions created by the logged-in user are visible.
----
+
 ### Available Information
 Each submission includes the following details:
 - **ID** — unique submission identifier  
@@ -18,7 +18,6 @@ Each submission includes the following details:
 - **Assigned Date** — date staff was assigned  
 - **Invoice Status** — billing status (e.g., Not Sent)
 
---- 
 ### Features
 
 #### Search and Filtering
@@ -30,8 +29,6 @@ Each submission includes the following details:
 - Clicking the **Project Name** opens the related project details.
 - Pagination and items-per-page controls are available at the bottom of the table.
 
----
-
 ### What Users Can Do
 
 - View all submitted snapshots
@@ -39,15 +36,14 @@ Each submission includes the following details:
 - Search, filter, and sort submissions
 - Open related projects for more details
 
----
-
 ### What Users Cannot Do
 
 - Create a new submission
 - Edit or delete a submission
 - Manage or review submissions
+
 To submit a new snapshot, users must navigate to **My Projects** and submit from the project workflow. 
----
+
 ### URLS
 - Dev URL: 
 - Prod URL: 
