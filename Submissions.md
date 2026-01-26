@@ -46,7 +46,6 @@ Each submission includes the following details:
 - Create a new submission
 - Edit or delete a submission
 - Manage or review submissions
-
 To submit a new snapshot, users must navigate to **My Projects** and submit from the project workflow. 
 ---
 ### URLS
@@ -57,17 +56,17 @@ To submit a new snapshot, users must navigate to **My Projects** and submit from
   - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
   - Figma [TDM Calculator Handoff, User-Facing Screens]
- 
+---
 ### Issue label
 - [label:"p-feature: Submit Snapshot" on Issue tab]
 - [label:"p-feature: Submit Snapshot" on Project Board]
-
+---
 ### Screen shots of page
 
-
+---
 ### Technical Details
 
-
+---
 ### Files that mention Checklist and how they interact
 #### Core Files
 
