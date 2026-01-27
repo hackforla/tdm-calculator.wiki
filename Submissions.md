@@ -59,7 +59,8 @@ To submit a new snapshot, users must navigate to [[My Projects]] and submit from
 - Issue label on Project Board: [p-feature: Submit Snapshot](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Submit+Snapshot%22+)
 
 ### Screen shots of page
-<img width="1796" alt="image" src="https://github.com/user-attachments/assets/d9e6b365-95e4-425f-98d8-2ffad86903ce" />
+
+<img width="2468" alt="Screenshot 2026-01-26 162406" src="https://github.com/user-attachments/assets/767d3892-22f5-4f2e-8dd6-dde744f1a3a9" />
 
 ### Technical Details
 
