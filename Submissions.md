@@ -1,7 +1,7 @@
 ### Submissions
 - Users will find all submitted snapshots under the Submissions tab.
 - This page provides a read-only view of snapshots that have already been submitted to LADOT.
-- Submissions are created from the My Projects section, not from this page.
+- Submissions are created from the [[My Projects]] section, not from this page.
 - Users can track the status and review progress of each submitted snapshot.
 - Only submissions created by the logged-in user are visible.
 
@@ -43,7 +43,7 @@ Each submission includes the following details:
 - Edit or delete a submission
 - Manage or review submissions
 
-To submit a new snapshot, users must navigate to **My Projects** and submit from the project workflow. 
+To submit a new snapshot, users must navigate to [[My Projects]] and submit from the project workflow. 
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/submissions
@@ -59,6 +59,7 @@ To submit a new snapshot, users must navigate to **My Projects** and submit from
 - Issue label on Project Board: [p-feature: Submit Snapshot](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Submit+Snapshot%22+)
 
 ### Screen shots of page
+<img width="2468" height="1397" alt="Screenshot 2026-01-26 162406" src="https://github.com/user-attachments/assets/ad8a9f6d-ccc1-418a-b95a-614e083c8450" />
 
 ### Technical Details
 
