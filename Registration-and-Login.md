@@ -1,8 +1,8 @@
 ## Registration Form
 ### This page 
-- This functionality helps new user to Register for an account as well as existing user to Sign in and Sign out into the TDM calculator website. For more details, please visit: [Registration and Login](https://github.com/hackforla/tdm-calculator/wiki/Registration-and-Login).
-- Once user is logged in it will allow user to work on projects and save projects.
-It helps user in modify account detail. For more details, please visit: [Update Account](https://github.com/hackforla/tdm-calculator/wiki/Update-Account).
+- This functionality helps new user to register for an account to allow you to sign in to the TDM calculator.
+- Once the user is logged in, it will allow the user to work on projects and save projects.
+It helps user to modify account detail. For more details, please visit: [Update Account](https://github.com/hackforla/tdm-calculator/wiki/Update-Account).
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/register
