@@ -14,8 +14,8 @@
   
 
 ### Issue label
-- [label:"p-feature: Check List" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Check+List%22) 
-- [label:"p-feature: Check List" on Project Board](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Check+List%22+)
+- [label:"p-feature: Checklist" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Checklist%22) 
+- [label:"p-feature: Checklist" on Project Board](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Checklist%22)
 
 ### Screen shots of page
 <img width="1266" alt="image" src="https://github.com/user-attachments/assets/17c192e8-70c2-46ef-9069-ad3c6bdde526" />
