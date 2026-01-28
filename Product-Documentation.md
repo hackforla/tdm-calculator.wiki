@@ -4,7 +4,7 @@
 
 #### Pages/elements on the website
 * [[Login]]
-  * [[Registration and Login]]
+  * [[Registration]]
   * [[Update Account]]
   * [[Forgot Password]]
   * [Create Account]
