@@ -88,27 +88,40 @@ These labels describe the broader system or project area the issue involves. The
 
 ---
 
-## 🧩 The **P-Feature** Series
+## 🧩 The **p-Feature** Series
 
 These labels refer to specific screens or components in the TDM Calculator. Use them to identify issues related to individual pages or reusable interface elements.
 
-**Label format:** `P-Feature: [Page or Component]`
+**Label format:** `p-Feature: [Page or Component]`
 
 <details>
-<summary>Click to see P-Feature series label examples</summary>
+<summary>Click to see p-Feature series label examples</summary>
 <br>
 
-- `P-Feature: Header` – Global navigation header  
-- `P-Feature: Footer` – Universal footer  
-- `P-Feature: FAQ` – FAQ page  
-- `P-Feature: Update Account` – User profile section  
-- `P-Feature: Create Account` – Sign-up UI  
-- `P-Feature: Bonus Packages` – Bonus display pages  
-- `P-Feature: Strategy Cost` – Cost estimation tool  
-- `P-Feature: DRO Lookup` – Data lookup utility  
-- `P-Feature: Admin Guide` – Admin documentation  
+- `p-Feature: Header` – Global navigation header  
+- `p-Feature: Footer` – Universal footer  
+- `p-Feature: FAQ` – FAQ page  
+- `p-Feature: Update Account` – User profile section  
+- `p-Feature: Create Account` – Sign-up UI  
+- `p-Feature: Bonus Packages` – Bonus display pages  
+- `p-Feature: Strategy Cost` – Cost estimation tool  
+- `p-Feature: DRO Lookup` – Data lookup utility  
+- `p-Feature: Admin Guide` – Admin documentation  
 
 </details>
+
+### Rules for creating labels for page
+
+1. Don't use the word 'Page' in the label name (e.g. 'p-feature: About' instead of 'p-feature: About Page')
+1. Capitalize the first letter of each page name (e.g.  'p-feature: Create Account' instead of 'p-feature: create account' or 'p-feature: Create account')
+1. If a label name must include words other than the page name, do not capitalize those words (e.g. 'p-feature: Submissions and process' instead of 'p-feature: Submissions and Process')
+1. In some cases, the label name will not match the URL (e.g. the label name for the /projects page is 'p-feature: My Projects' and the label name for the /roles page is 'p-feature: Security')
+1. Use lowercase 'and' where needed (e.g. 'p-feature: Terms and Conditions' and not 'p-feature: Terms And Conditions')
+1. Capitalize all letters if the label name is an acronym (e.g. 'p-feature: FAQ' instead of 'p-feature: faq')
+
+
+
+
 
 ---
 
