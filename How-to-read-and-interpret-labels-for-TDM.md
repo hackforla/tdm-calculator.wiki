@@ -110,7 +110,7 @@ These labels refer to specific screens or components in the TDM Calculator. Use 
 
 </details>
 
-### Rules for creating labels for page
+#### Rules for creating labels for page
 
 1. Don't use the word 'Page' in the label name (e.g. 'p-feature: About' instead of 'p-feature: About Page')
 1. Capitalize the first letter of each page name (e.g.  'p-feature: Create Account' instead of 'p-feature: create account' or 'p-feature: Create account')
