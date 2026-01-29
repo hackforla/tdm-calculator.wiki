@@ -1,4 +1,4 @@
-## Registration Form
+## Registration
 - This functionality helps new user to register for an account to allow you to sign in to the TDM calculator.
 - Once the user is logged in, it will allow the user to work on projects and save projects.
 
