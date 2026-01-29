@@ -100,9 +100,9 @@ These labels refer to specific screens or components in the TDM Calculator. Use 
 
 - `P-Feature: Header` – Global navigation header  
 - `P-Feature: Footer` – Universal footer  
-- `P-Feature: FAQ Screen` – FAQ page  
+- `P-Feature: FAQ` – FAQ page  
 - `P-Feature: Update Account` – User profile section  
-- `P-Feature: Registration` – Sign-up UI  
+- `P-Feature: Create Account` – Sign-up UI  
 - `P-Feature: Bonus Packages` – Bonus display pages  
 - `P-Feature: Strategy Cost` – Cost estimation tool  
 - `P-Feature: DRO Lookup` – Data lookup utility  
