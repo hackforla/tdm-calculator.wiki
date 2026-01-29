@@ -11,8 +11,8 @@
   - Figma [TDM Calculator Handoff, User-Facing Screens]
 
 ### Issue label
-- Issue Label on Issue tab: p-feature: [p-feature: Registration Page](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Registration+Page%22)
-- Issue label on Project Board: [p-feature: Registration Page](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Registration+Page%22+)
+- Issue Label on Issue tab: p-feature: [p-feature: Forgot Password](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Forgot%20Password%22)
+- Issue label on Project Board: [p-feature: Forgot Password](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=forgot+label%3A%22p-feature%3A+Forgot+Password%22)
 
 ### Screen shots of page
 <img width="959" alt="image" src="https://github.com/user-attachments/assets/c6d80c80-3d5e-43a5-b8b9-51a00ae6974d">
