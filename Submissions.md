@@ -1,7 +1,7 @@
 ### Submissions
 - Users will find all the snapshots they submitted under the Submissions tab.
 - This page provides a read-only view of snapshots that have already been submitted to LADOT.
-- Submissions are created from the [[My Projects]] or [[INSERT WHATEVER PAGE 5 LINK IS]] pages, not from this page.
+- Submissions are created from the [[My Projects]] or [[Create Project]] pages, not from this page.
 - Users can track the status and review progress of each submitted snapshot.
 
 
