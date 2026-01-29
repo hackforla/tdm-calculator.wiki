@@ -15,8 +15,8 @@
   - Figma [TDM Calculator Handoff, User-Facing Screens]
 
 ### Issue label
-- Issue Label on Issue tab: [p-feature: Registration Page](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Registration+Page%22)
-- Issue label on Project Board: [p-feature: Registration Page](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Registration+Page%22+)
+- Issue Label on Issue tab: [p-feature: Create Account](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Create%20Account%22)
+- Issue label on Project Board: [p-feature: Create Account](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=Create+label%3A%22p-feature%3A+Create+Account%22)
 
 ### Screen shots of page
 <img width="946" alt="image" src="https://github.com/user-attachments/assets/6877eb9c-077b-460f-aa61-25331a3df601">
