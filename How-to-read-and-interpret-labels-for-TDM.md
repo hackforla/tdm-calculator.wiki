@@ -88,25 +88,25 @@ These labels describe the broader system or project area the issue involves. The
 
 ---
 
-## 🧩 The **p-Feature** Series
+## 🧩 The **p-feature** Series
 
 These labels refer to specific screens or components in the TDM Calculator. Use them to identify issues related to individual pages or reusable interface elements.
 
-**Label format:** `p-Feature: [Page or Component]`
+**Label format:** `p-feature: [Page or Component]`
 
 <details>
-<summary>Click to see p-Feature series label examples</summary>
+<summary>Click to see p-feature series label examples</summary>
 <br>
 
-- `p-Feature: Header` – Global navigation header  
-- `p-Feature: Footer` – Universal footer  
-- `p-Feature: FAQ` – FAQ page  
-- `p-Feature: Update Account` – User profile section  
-- `p-Feature: Create Account` – Sign-up UI  
-- `p-Feature: Bonus Packages` – Bonus display pages  
-- `p-Feature: Strategy Cost` – Cost estimation tool  
-- `p-Feature: DRO Lookup` – Data lookup utility  
-- `p-Feature: Admin Guide` – Admin documentation  
+- `p-feature: Header` – Global navigation header  
+- `p-feature: Footer` – Universal footer  
+- `p-feature: FAQ` – FAQ page  
+- `p-feature: Update Account` – User profile section  
+- `p-feature: Create Account` – Sign-up UI  
+- `p-feature: Bonus Packages` – Bonus display pages  
+- `p-feature: Strategy Cost` – Cost estimation tool  
+- `p-feature: DRO Lookup` – Data lookup utility  
+- `p-feature: Admin Guide` – Admin documentation  
 
 </details>
 
@@ -118,10 +118,6 @@ These labels refer to specific screens or components in the TDM Calculator. Use 
 1. In some cases, the label name will not match the URL (e.g. the label name for the /projects page is 'p-feature: My Projects' and the label name for the /roles page is 'p-feature: Security')
 1. Use lowercase 'and' where needed (e.g. 'p-feature: Terms and Conditions' and not 'p-feature: Terms And Conditions')
 1. Capitalize all letters if the label name is an acronym (e.g. 'p-feature: FAQ' instead of 'p-feature: faq')
-
-
-
-
 
 ---
 
