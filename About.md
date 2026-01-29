@@ -13,8 +13,8 @@
   - Figma [TDM Calculator Handoff, User-Facing Screens]
 
 ### Issue label
-- Issue Label on Issue tab: [p-feature: About Page](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+About+Page%22)
-- Issue label on Project Board: [p-feature: About Page](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=p-feature%3A+About+Page)
+- Issue Label on Issue tab: [p-feature: About](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20About%22)
+- Issue label on Project Board: [p-feature: About](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+About%22)
 
 ### Screen shots of page
 <img width="957" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/76e8bc25-a8ac-4e1f-ac33-48985abd6641">
