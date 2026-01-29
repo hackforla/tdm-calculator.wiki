@@ -15,7 +15,7 @@
 
 ### Issue label
 - Issue Label on Issue tab: [p-feature: Login](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Login%22)
-- Issue label on Project Board: [p-feature: Login](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=login+label%3A%22p-feature%3A+Login%22)
+- Issue label on Project Board: [p-feature: Login](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Login%22)
 
 ### Screen shots of page
 <img width="957" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/58ecdd43-8c6a-4f89-a1ba-57a6f766d2b5">
