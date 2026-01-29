@@ -1,7 +1,7 @@
 ## Forgot Password Form
 - This functionality helps user to reset the old password.
-- Has link to page
-   - [Create Account]
+- Has link to page:
+   - [Create Account](https://github.com/hackforla/tdm-calculator/wiki/Registration)
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/forgotpassword
