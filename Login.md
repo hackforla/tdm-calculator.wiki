@@ -1,4 +1,4 @@
-### Login Form
+### Login
 - Users log into the application
 - Once user is logged in it will allow user to work on projects and save projects.
 - Has links to other pages
