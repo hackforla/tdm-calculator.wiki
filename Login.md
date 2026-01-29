@@ -14,7 +14,7 @@
   - Handoff Figma: [Login page mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=114-2002&t=dl9mbIZeiartKbnd-1)
 
 ### Issue label
-- Issue Label on Issue tab: [p-feature: Login](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Registration+Page%22)
+- Issue Label on Issue tab: [p-feature: Login](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20login%20page%22)
 - Issue label on Project Board: [p-feature: Login](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Registration+Page%22)
 
 ### Screen shots of page
