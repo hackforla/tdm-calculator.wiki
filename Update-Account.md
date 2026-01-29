@@ -1,4 +1,4 @@
-Update Your Account Form
+## Update Your Account
 
 If a user want to edit account details, the Update Account feature will allow them to update/modify it.
 
