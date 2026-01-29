@@ -1,5 +1,7 @@
 ## Forgot Password Form
 - This functionality helps user to reset the old password.
+- Has link to page
+   - [Create Account]
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/forgotpassword
