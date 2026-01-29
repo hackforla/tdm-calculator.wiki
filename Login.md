@@ -3,7 +3,7 @@
 - Once user is logged in it will allow user to work on projects and save projects.
 - Has links to other pages
    - [Forgot Password](https://github.com/hackforla/tdm-calculator/wiki/Forgot-Password)
-   - [Create Account]
+   - [Create Account](https://github.com/hackforla/tdm-calculator/wiki/Registration)
 
 ### URLs
 - Dev URL: https://tdm-dev.azurewebsites.net/login
