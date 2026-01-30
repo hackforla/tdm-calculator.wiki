@@ -16,12 +16,11 @@ Submissions are visualized in a table with the following columns:
 -  **DRO** — district (e.g., Central, Valley, West LA)    
 - **Staff Assigned** — assigned LADOT staff (when applicable)  
 - **Assigned Date** — date staff was assigned (when applicable) 
-- **Invoice Status** — billing status (e.g., Not Sent, Invoice Not Generated, Sent, Paid)
+- **Invoice Status** — billing status (e.g., Not Sent, Sent, Paid)
 - **Invoice Paid Date** — date the invoice was paid (when applicable) 
 - **On Hold** — indicates whether the submission is currently on hold 
 - **Approval Status** — current approval state of the submission (e.g., Pending, Terminated, Withdrawn, Denied, Approved, Approved with Conditions)
-- **CoFo Date** — certificate / final approval date (when applicable) 
-
+- **CofO Date** — certificate of Occupancy date (when applicable)
 
 ### Features
 
