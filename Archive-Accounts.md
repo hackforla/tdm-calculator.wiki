@@ -3,6 +3,8 @@
 ###  Overview
 The Archived Accounts page allows Security Admin users to view and manage user accounts that have been archived.
 Archived users no longer have access to project or submission data, but their accounts can be restored if access is needed.
+When an archived account is restored, the user’s previous permissions and roles are automatically reinstated.
+
 
 
 ###  What Archiving an Account Means (vs Deleting)
@@ -14,11 +16,11 @@ Permanently deleting an account removes the account entirely and cannot be undon
 Only users with the Security Admin role can view, restore, or permanently delete archived accounts.
 
 
-###  Access and Data Implications
-- Archived users cannot log in
+### Access and Data Implications
+- Archived users cannot log in or access their account; only a LADOT/LACP Security Admin can restore access by unarchiving the account
 - Archived users do not have access to project or submission data
 - Account data is retained while archived
-- Archived accounts do not appear in the Security Roles page until restored
+- Archived accounts do not appear in the [[Security Roles page]] until restored
 
 
 ###  Step-by-Step: Viewing and Managing Archived Accounts
@@ -35,7 +37,8 @@ From the options menu (⋮), Security Admins can perform the following actions:
 ####  Restore Account
 - Restores the account to active status
 - Allows the user to log in again
-- Returns the account to the Security Roles page
+- Returns the account to the [[Security Roles]] page
+- Restores the user’s previous permissions
 
 ####  Permanently Delete Account
 - Permanently deletes the user account
@@ -44,8 +47,8 @@ From the options menu (⋮), Security Admins can perform the following actions:
 
 
 ###  Navigation Between Related Pages
-- "Return to Active Accounts" navigates to the Security Roles page
-- "See All Archived Projects" navigates to the Archived Projects page
+- "Return to Active Accounts" navigates to the [[Security]] Roles page
+- "See All Archived Projects" navigates to the [[Archived Projects]] page
 
 
 ###  Relationship Between Accounts and Projects
