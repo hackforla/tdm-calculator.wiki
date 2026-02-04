@@ -66,7 +66,9 @@ Archived accounts may have associated archived projects, which are listed separa
 - [label:"p-feature: Archived Accounts" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Archived%20Accounts%22)
 - [label:"p-feature: Archived Accounts" on Project Board](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Archived+Accounts%22)
 
-### Screen shots of page
+### Screen sh
+<img width="2468" alt="Screenshot 2026-02-03 172948" src="https://github.com/user-attachments/assets/f6c0f9b1-0383-44dd-a23e-4ba162105b28" />
+ots of page
 
 ### Technical Details
 
