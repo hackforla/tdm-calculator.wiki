@@ -12,7 +12,7 @@
 * [[About]]
 * [[Security]]
    * Archive Projects
-   * Archive Accounts
+   * [[Archive Accounts]]
 * [[Submissions]]
 * [Manage Submissions]
 * [[FAQ]]
