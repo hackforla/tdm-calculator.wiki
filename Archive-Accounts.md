@@ -20,7 +20,7 @@ Only users with the Security Admin role can view, restore, or permanently delete
 - Archived users cannot log in or access their account; only a LADOT/LACP Security Admin can restore access by unarchiving the account
 - Archived users do not have access to project or submission data
 - Account data is retained while archived
-- Archived accounts do not appear in the [[Security Roles page]] until restored
+- Archived accounts do not appear in the [[Security]] Roles page until restored
 
 
 ###  Step-by-Step: Viewing and Managing Archived Accounts
@@ -37,7 +37,7 @@ From the options menu (⋮), Security Admins can perform the following actions:
 ####  Restore Account
 - Restores the account to active status
 - Allows the user to log in again
-- Returns the account to the [[Security Roles]] page
+- Returns the account to the [[Security]] Roles page
 - Restores the user’s previous permissions
 
 ####  Permanently Delete Account
