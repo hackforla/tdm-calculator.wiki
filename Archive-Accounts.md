@@ -13,7 +13,7 @@ Permanently deleting an account removes the account entirely and cannot be undon
 
 
 ###  Who Can Archive or Manage Accounts
-Only users with the Security Admin role can view, restore, or permanently delete archived accounts.
+Only users with the Security Admin role can view, archive, restore, or permanently delete archived accounts.
 
 
 ### Access and Data Implications
