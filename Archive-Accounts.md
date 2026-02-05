@@ -1,26 +1,23 @@
 ###   Archived Accounts
 
 ###  Overview
-The Archived Accounts page allows Security Admin users to view and manage user accounts that have been archived.
-Archived users no longer have access to project or submission data, but their accounts can be restored if access is needed.
-When an archived account is restored, the user’s previous permissions and roles are automatically reinstated.
-
+The Archive Accounts page allows Security Admins to manage user accounts that are no longer active. Archived users cannot log in or access project or submission data. If restored, the user’s previous roles and permissions are automatically reinstated.
 
 
 ###  What Archiving an Account Means (vs Deleting)
-Archiving an account removes the user’s ability to log in and access data while preserving the account and its related records.
-Permanently deleting an account removes the account entirely and cannot be undone.
+Archiving disables login and access while preserving the account and related records.
+Permanent deletion removes the account entirely and cannot be undone.
 
 
-###  Who Can Archive or Manage Accounts
-Only users with the Security Admin role can view, archive, restore, or permanently delete archived accounts.
+###  Permissions
+- Only users with the Security Admin role can view, archive, restore, or permanently delete archived accounts.
 
 
 ### Access and Data Implications
-- Archived users cannot log in or access their account; only a LADOT/LACP Security Admin can restore access by unarchiving the account
-- Archived users do not have access to project or submission data
-- Account data is retained while archived
-- Archived accounts do not appear in the [[Security]] Roles page until restored
+- Archived users cannot log in or access account, project, or submission data. 
+- Only a LADOT/LACP Security Admin can restore access by unarchiving the account.
+- Account data is retained while archived.
+- Archived accounts do not appear in the [[Security]] Roles page until restored.
 
 
 ###  Step-by-Step: Viewing and Managing Archived Accounts
@@ -32,23 +29,21 @@ Only users with the Security Admin role can view, archive, restore, or permanent
 
 
 ###  Available Actions on Archived Accounts
-From the options menu (⋮), Security Admins can perform the following actions:
-
 ####  Restore Account
-- Restores the account to active status
-- Allows the user to log in again
-- Returns the account to the [[Security]] Roles page
-- Restores the user’s previous permissions
+- Reactivates the account.
+- Allows the user to log in.
+- Restores previous permissions and roles.
+- Returns the account to the [[Security]] Roles page.
+
 
 ####  Permanently Delete Account
-- Permanently deletes the user account
-- This action cannot be undone
-- Deleted accounts cannot be restored
+- Permanently deletes the user account.
+- This action cannot be undone.
 
 
 ###  Navigation Between Related Pages
-- "Return to Active Accounts" navigates to the [[Security]] Roles page
-- "See All Archived Projects" navigates to the [[Archived Projects]] page
+- Return to Active Accounts → [[Security]] Roles page
+- See All Archived Projects → [[Archived Projects]] page
 
 
 ###  Relationship Between Accounts and Projects
