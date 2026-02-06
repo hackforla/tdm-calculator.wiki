@@ -1,7 +1,7 @@
 ###   Archived Accounts
 
 ###  Overview
-The Archive Accounts page allows Security Admins to manage user accounts that are no longer active. Archived users cannot log in or access project or submission data. If restored, the user’s previous roles and permissions are automatically reinstated.
+This page describes how Security Admins manage archived user accounts.
 
 
 ###  What Archiving an Account Means (vs Deleting)
