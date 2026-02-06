@@ -46,10 +46,10 @@ Permanent deletion removes the account entirely and cannot be undone.
 - See All Archived Projects → [[Archived Projects]] page
 
 
-###  Relationship Between Accounts and Projects
-User accounts and projects are separate entities.
-Accounts control authentication and permissions, while projects represent user-created data.
-Archived accounts may have associated archived projects, which are listed separately.
+### Relationship Between Accounts and Projects
+- Only user accounts can be archived.
+- Associated projects are archived automatically.
+- Access is restored when the account is restored.
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/archivedaccounts
