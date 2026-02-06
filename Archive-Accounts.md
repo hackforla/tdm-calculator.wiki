@@ -66,7 +66,6 @@ Permanent deletion removes the account entirely and cannot be undone.
 
 ### Screen shots of page
 <img width="2468" alt="Screenshot 2026-02-03 172948" src="https://github.com/user-attachments/assets/f6c0f9b1-0383-44dd-a23e-4ba162105b28" />
-ots of page
 
 ### Technical Details
 
