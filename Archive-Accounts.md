@@ -5,8 +5,8 @@ This page describes how Security Admins manage archived user accounts.
 
 
 ###  What Archiving an Account Means (vs Deleting)
-Archiving disables login and access while preserving the account and related records.
-Permanent deletion removes the account entirely and cannot be undone.
+- Archiving disables login and access while preserving the account and related records.
+- Permanent deletion removes the account entirely and cannot be undone.
 
 
 ###  Permissions
@@ -16,7 +16,7 @@ Permanent deletion removes the account entirely and cannot be undone.
 ### Access and Data Implications
 - Archived users cannot log in or access account, project, or submission data. 
 - Only a LADOT/LACP Security Admin can restore access by unarchiving the account.
-- Account data is retained while archived.
+- All account data is retained while archived.
 - Archived accounts do not appear in the [[Security]] Roles page until restored.
 
 
