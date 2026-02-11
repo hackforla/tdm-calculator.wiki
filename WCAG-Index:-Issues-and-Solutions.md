@@ -30,6 +30,8 @@ Copy/paste this template into the new wiki page editor:
 - Title: WCAG: [Category]-[Error]
 - Body:
 
+<details><summary>Body</summary>
+
 ````
 # WAVE Known Accessibility Issue: [Category] - [Error]
 - WAVE Category: [Category]
@@ -149,6 +151,7 @@ All HfLA members who contributed to this wiki page and/or contributed to Pull Re
 
 - [Contributors]
 ````
+</details>
 
 ## 2. Accessibility Known Issues Index
 
