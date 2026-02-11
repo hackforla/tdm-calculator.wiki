@@ -4,7 +4,7 @@
 - If a known issue cannot be found, then the auditor should use the WAVE: Known Accessibility Issue template specified on this page to create a new corresponding page
 
 ##### Table of Contents
-- [Wiki Page Template](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions/#1-how-to-use-the-wiki-page-template)
+- [Wiki Page Template](https://github.com/hackforla/tdm-calculator/wiki/WCAG:-Error%E2%80%90Empty-Table-Header)
 - [Accessibility Known Issues Index](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions/#2-accessibility-known-issues-index)
 
 ---
