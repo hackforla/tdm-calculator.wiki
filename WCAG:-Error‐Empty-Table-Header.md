@@ -30,7 +30,10 @@ WAVE Tool's Reference material on Empty Table Header may not specifically addres
 > ### Standards and Guidelines
 > - [1.3.1 Info and Relationships (Level A)](https://webaim.org/standards/wcag/checklist#sc1.3.1)
 
-> #### DOM Snippet Generated From WAVE Tool
+</p>
+</details> 
+
+#### DOM Snippet Generated From WAVE Tool
 
 > ```html
 > <th>
@@ -41,9 +44,6 @@ WAVE Tool's Reference material on Empty Table Header may not specifically addres
 >     </div>
 > </th>
 > ```
-
-</p>
-</details> 
 
 
 ## TDM Error guidance
