@@ -69,8 +69,6 @@ WAVE Tool's Reference material on [REPLACE WITH WAVE ERROR NAME] may not specifi
 ### Standards and Guidelines
 [REPLACE WITH WAVE CONTENT FOR Standards and Guidelines]
 
-<!-- WIP JUMP TO -->
-
 </p>
 </details> 
 
@@ -86,28 +84,29 @@ WAVE Tool's Reference material on [REPLACE WITH WAVE ERROR NAME] may not specifi
 The following material covers how the TDM team has provided a solution to the [Error] WAVE error.
 
 ### TDM Calculator Page Details
-- TDM Page name: [Page Name or "ALL"]
-- TDM Staging URL: [URL or "N/A"]
-- Required User Role: [Visitor/Logged in user/Admin/Security Admin]
+- TDM Page name: [INSERT PAGE NAME or "ALL"]
+- TDM Staging URL: [INSERT URL or "N/A"]
+- Required User Role: [INSERT ONE OF: Visitor, Logged in user, Admin, Security Admin]
 ### TDM Calculator Issue and PR details
 - Related GitHub Issue(s):
-  - [Issue URL]
+  - [INSERT ISSUE URL]
 - Related Pull Request(s):
-  - [PR URL or "Add once PR is created for this fix (PR # TBD)"]
+  - [INSERT PR URL]
 - React Component(s)
-  - `[file/path/to/Component.jsx]`
+  - [INSERT PATH: e.g. path/to/Component.jsx]
 
 ### TDM Solution
 
 #### What is the specific problem that was occurring?
-[Detailed explanation of the specific accessibility problem, including context about when/where it occurs, what elements are involved, and why it's problematic for assistive technology users]
+<!-- Author Instructions: Add a detailed explanation of the specific accessibility problem, including context about when/where it occurs, what elements are involved, and why it's problematic for assistive technology users -->
+[INSERT CONTENT]
 
 #### What is the proposed solution to this problem?
-[A few sentences describing the fix. "Why the Fix Works" comes later (see below). If there are lots of instructions required to explain the solution, include them in Developer Resources below]
+<!-- Author Instructions: Add a few sentences describing the fix. "Why the Fix Works" comes later (see below). If there are lots of instructions required to explain the solution, include them in Developer Resources below -->
+[INSERT CONTENT]
 
 #### Step-By-Step Guide
-<!-- Write N/A if this does not apply -->
-
+<!-- Author Instructions: Replace details dropdown with N/A if this does not apply -->
 
 <details><summary>Click to see step-by-step guide</summary>
 <p>
@@ -118,12 +117,12 @@ The following material covers how the TDM team has provided a solution to the [E
 </details> 
 
 #### Other Technical Details
-<!-- Write N/A if this does not apply -->
+<!-- Author Instructions: Write N/A if this does not apply -->
 
 <details><summary>Click to see other technical details</summary>
 <p>
 
-[ e.g. Prop References, Return Value ]
+[ INSERT OTHER DETAILS e.g. Code Blocks, Prop References, Return Value ]
 
 </p>
 </details> 
