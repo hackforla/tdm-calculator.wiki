@@ -2,14 +2,14 @@
 # WAVE Accessibility: Known Issues and Solutions
 
 ##### Table of Contents
-[Wiki Page Template](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions/#1-how-to-use-the-wiki-page-template)
-[Accessibility Known Issues Index](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions/#2-accessibility-known-issues-index)
+- [Wiki Page Template](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions/#1-how-to-use-the-wiki-page-template)
+- [Accessibility Known Issues Index](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions/#2-accessibility-known-issues-index)
 
 ---
 
 The wiki pages created from this template will be used for future audits (across many teams) so that volunteers can easily identify and refer to technical solutions to WAVE accessibility errors.
 
-## 1. How to Use The Wiki Page Template
+## Wiki Page Template
 - While conducting audits of the TDM Calculator, auditors should refer to the Known Issues index to confirm if we have encountered a specific WAVE Error
 - If a known issue cannot be found, then the auditor should use the WAVE: Known Accessibility Issue template specified on this page to create a new corresponding page
 
