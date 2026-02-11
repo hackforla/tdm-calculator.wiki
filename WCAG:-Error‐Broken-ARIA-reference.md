@@ -1,12 +1,3 @@
-> [!WARNING]
->  This draft needs to be updated with a new solution, as described by the following:
-> - PR: https://github.com/hackforla/tdm-calculator/pull/2786
->   - follow-up commit: https://github.com/hackforla/tdm-calculator/commit/16072c43a7aa7d18656d133c302190d5a1e53ee9
-> - Doc: https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3561030939
-
-# WAVE Known Accessibility Issue: Error - Broken ARIA reference
-- created on: 2025-11-23
-
 ## WAVE Error guidance
 
 Click to see the WAVE Tool's Reference material on Broken ARIA reference. These guidelines may not specifically address your problem, but they might provide context for getting started.
@@ -14,34 +5,38 @@ Click to see the WAVE Tool's Reference material on Broken ARIA reference. These 
 <details><summary>Click to see WAVE Tool Reference</summary>
 <p>
 
-> 
-> ### WAVE Category
-> Error
-> 
-> ### WAVE Error
-> Broken ARIA reference
-> 
-> ### What It Means
-> An aria-labelledby or aria-describedby reference exists, but the target for the reference does not exist.
-> 
-> ### Why It Matters
-> ARIA labels and descriptions will not be presented if the element referenced does not exist in the page.
-> 
-> ### What To Do
-> Ensure the element referenced in the aria-labelledby or aria-describedby attribute value is present within the page and presents a proper label or description.
-> 
-> ### The Algorithm... in English
-> An element has an aria-labelledby or aria-describedby value that does not match the id attribute value of another element in the page.
-> 
-> ### Standards and Guidelines
-> - [1.3.1 Info and Relationships (Level A)](https://webaim.org/standards/wcag/checklist#sc1.3.1)
-> - [4.1.2 Name, Role, Value (Level A)](https://webaim.org/standards/wcag/checklist#sc4.1.2)
-> 
-> 
+### WAVE Category
+Error
+
+### WAVE Error
+Broken ARIA reference
+
+### What It Means
+An aria-labelledby or aria-describedby reference exists, but the target for the reference does not exist.
+
+### Why It Matters
+ARIA labels and descriptions will not be presented if the element referenced does not exist in the page.
+
+### What To Do
+Ensure the element referenced in the aria-labelledby or aria-describedby attribute value is present within the page and presents a proper label or description.
+
+### The Algorithm... in English
+An element has an aria-labelledby or aria-describedby value that does not match the id attribute value of another element in the page.
+
+### Standards and Guidelines
+- [1.3.1 Info and Relationships (Level A)](https://webaim.org/standards/wcag/checklist#sc1.3.1)
+- [4.1.2 Name, Role, Value (Level A)](https://webaim.org/standards/wcag/checklist#sc4.1.2)
 
 </p>
 </details> 
 
+## Example of a DOM Snippet Generated From WAVE Tool
+
+```html
+<span aria-describedby="popup-1" style="cursor: pointer;">
+  <a id="cy-login-menu-item" class="link-0-1-13 lastItem-0-1-18" href="/login">Login</a>
+</span>
+```
 ## TDM Error guidance
 
 The following material covers how the TDM team has provided a solution to the Broken Aria reference WAVE error.
@@ -54,7 +49,8 @@ The following material covers how the TDM team has provided a solution to the Br
 - Related GitHub Issue(s):
   - https://github.com/hackforla/tdm-calculator/issues/2531
 - Related Pull Request(s):
-  - https://github.com/hackforla/tdm-calculator/pull/2558
+  - https://github.com/hackforla/tdm-calculator/pull/2786
+    - follow-up commit: https://github.com/hackforla/tdm-calculator/commit/16072c43a7aa7d18656d133c302190d5a1e53ee9
 - React Component(s)
   - `client/src/components/Layout/NavBarLogin.jsx`
 
@@ -64,9 +60,38 @@ The following material covers how the TDM team has provided a solution to the Br
 Dismissing the NavBarLogin's popup removes the Popup component from the DOM, but it does not also purge the `aria-describedby="popup-1"` attribute from NavBarLogin. At that point, a screen reader may attempt to process the DOM element with `id="popup-1", which will then lead to an unexpected or undesirable behavior.
 
 Note: failure to remove `aria-describedby` is a bug in the `react-js-popup` open source project.
+#### What is the proposed solution to this problem?
+<!-- Author Instructions: Add a few sentences describing the fix. "Why the Fix Works" comes later (see below). If there are lots of instructions required to explain the solution, include them in Developer Resources below -->
+[INSERT CONTENT]
 
-#### Code Snippet
-- Component: `NavBarLogin.jsx`
+
+#### Step-By-Step Guide
+<!-- Author Instructions: Replace details dropdown with N/A if this does not apply -->
+
+<details><summary>Click to see step-by-step guide</summary>
+<p>
+
+[TODO]
+
+</p>
+</details> 
+
+#### Other Technical Details
+<!-- Author Instructions: Write N/A if this does not apply -->
+
+<details><summary>Click to see other technical details</summary>
+<p>
+
+Reference: https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3561030939
+
+</p>
+</details> 
+
+
+#### Code Snippet With Solution
+<details><summary>Click to see code snippets...</summary>
+
+Component: `NavBarLogin.jsx`
 
 ```jsx
 const NavBarLogin = ({ ... }) => {
@@ -89,6 +114,10 @@ const NavBarLogin = ({ ... }) => {
   ) // end-return
 ```
 
+</details>
+
+#### Code Snippet
+
 #### Why the Fix Works
 By deleting the `aria-describedby` attribute when the modal is closed, AT will no longer associate NavBarLogin's login link with the non-existent popup, which will let screen readers read aloud the login link text as expected.
 
@@ -96,12 +125,7 @@ By deleting the `aria-describedby` attribute when the modal is closed, AT will n
 - Pop-ups, Modals and things that get dismissed by users
 - Anytime an HTML element gets removed from the DOM by a user interaction
 
-#### DOM Snippet Generated From WAVE Tool
-```html
-<span aria-describedby="popup-1" style="cursor: pointer;">
-  <a id="cy-login-menu-item" class="link-0-1-13 lastItem-0-1-18" href="/login">Login</a>
-</span>
-```
+
 
 #### Screenshots of WAVE Error
 
