@@ -33,7 +33,7 @@ WAVE Tool's Reference material on Empty Table Header may not specifically addres
 </p>
 </details> 
 
-#### DOM Snippet Generated From WAVE Tool
+## Example of a DOM Snippet Generated From WAVE Tool
 
 > ```html
 > <th>
