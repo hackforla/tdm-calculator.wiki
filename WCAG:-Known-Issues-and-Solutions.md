@@ -139,12 +139,14 @@ The following material covers how the TDM team has provided a solution to the [E
 </details>
 
 #### Why the Fix Works
-[Explanation of how the code changes resolve the accessibility issue and why this approach was chosen]
+<!-- Author Instruction: Add an explanation of how the code changes resolve the accessibility issue and why this approach was chosen -->
+[INSERT CONTENT]
 
 #### Where this solution is applicable 
-- [Context or scenario 1 where this solution applies]
-- [Context or scenario 2 where this solution applies]
-- [Additional contexts as needed]
+<!-- Author Instruction: Add a bullet point list of scenarios that might trigger this error and would be fixed by applying the provided solution, e.g. particular groupings of html elements, user interactivity, code-specific edge cases -->
+- [INSERT SCENARIO 1]
+- [INSERT SCENARIO 2]
+- [INSERT SCENARIO N]
 
 #### Screenshots of WAVE Error
 
@@ -158,8 +160,7 @@ The following material covers how the TDM team has provided a solution to the [E
 </details> 
 
 ## Credits/Authors
-All HfLA members who contributed to this wiki page and/or contributed to Pull Requests that provided solutions for this page.
-
+<!-- Author Instructions: Add bullet points with GitHub handles of all HfLA members who contributed to this wiki page and/or contributed to Pull Requests that provided solutions for this page -->
 - [INCLUDE Contributor 1]
 - [INCLUDE Contributor 2]
 - [INCLUDE Contributor N]
