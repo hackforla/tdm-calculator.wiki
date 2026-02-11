@@ -5,7 +5,7 @@
 
 ##### Table of Contents
 - [Wiki Page Template](https://github.com/hackforla/tdm-calculator/wiki/WCAG:-Error%E2%80%90Empty-Table-Header)
-- [Accessibility Known Issues Index](https://github.com/hackforla/tdm-calculator/wiki/WCAG-Index%3A-Issues-and-Solutions/#2-accessibility-known-issues-index)
+- [Accessibility Known Issues Index](https://github.com/hackforla/tdm-calculator/wiki/WCAG:-Error%E2%80%90Empty-Table-Header)
 
 ---
 
