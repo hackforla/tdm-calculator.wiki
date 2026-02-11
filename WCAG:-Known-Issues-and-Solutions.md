@@ -184,22 +184,22 @@ The following material covers how the TDM team has provided a solution to the [E
 - Errors
   - Missing form label
     - Issue: https://github.com/hackforla/tdm-calculator/issues/2709
-    - PR: https://github.com/hackforla/tdm-calculator/pull/2803
-- 🟣 [Dev: WAVE Page Audit: Privacy Policy #2716](https://github.com/hackforla/tdm-calculator/issues/2716)
-  - ➕ [Privacy policy - h3 -> h2 #2760](https://github.com/hackforla/tdm-calculator/pull/2760)
-- 🟣 [Dev: WAVE Page Audit: My Projects #2702](https://github.com/hackforla/tdm-calculator/issues/2702)
-- 🟣 [Dev: WAVE Accessibility: Header (Mobile) #2411](https://github.com/hackforla/tdm-calculator/issues/2411)
-- 🟣 [Dev: Update disabled state for button and pagination components #2524](https://github.com/hackforla/tdm-calculator/issues/2524)
-- 🟣 [Improve color contrast within disabled buttons #2370](https://github.com/hackforla/tdm-calculator/issues/2370)
-- 🟣 [Dev: WAVE Page Audit: Update Account #2697](https://github.com/hackforla/tdm-calculator/issues/2697)
-  - ➕ [2697 WAVE fixes - Update Account page #2784](https://github.com/hackforla/tdm-calculator/pull/2784)
-- 🟣 [Dev: WAVE Page Audit: Forgot Password #2701](https://github.com/hackforla/tdm-calculator/issues/2701)
-  - ➕ [2701 WAVE fixes - Forgot Password page #2779](https://github.com/hackforla/tdm-calculator/pull/2779)
-- 🟣 [Dev: WAVE Page Audit: Manage Submissions #2705](https://github.com/hackforla/tdm-calculator/issues/2705)
-  - ➕ [WAVE - Manage Submissions - Skipped Heading Level Alert Fix #2799](https://github.com/hackforla/tdm-calculator/pull/2799)
-- no issue
-  - ➕ [feat: add custom hook to handle reactjs-popup attribute stripping issue #2786](https://github.com/hackforla/tdm-calculator/pull/2786) 
+      - PR: https://github.com/hackforla/tdm-calculator/pull/2803
+    - Issue: https://github.com/hackforla/tdm-calculator/issues/2697
+      - PR: https://github.com/hackforla/tdm-calculator/pull/2784
+- Alerts
+  - Skipped heading level
+    - Issue: https://github.com/hackforla/tdm-calculator/issues/2716
+      - PR: https://github.com/hackforla/tdm-calculator/pull/2760
+    - Issue: https://github.com/hackforla/tdm-calculator/issues/2701
+      - PR: https://github.com/hackforla/tdm-calculator/pull/2779
+    - Issue: https://github.com/hackforla/tdm-calculator/issues/2705
+      - PR: https://github.com/hackforla/tdm-calculator/pull/2799
+  - Broken Aria Reference
+    - no issue
+      - PR: https://github.com/hackforla/tdm-calculator/pull/2786
 
 ---
+
 ## Other Related Pages
-https://github.com/hackforla/tdm-calculator/wiki/Accessibility-Audits  
+- https://github.com/hackforla/tdm-calculator/wiki/Accessibility-Audits  
