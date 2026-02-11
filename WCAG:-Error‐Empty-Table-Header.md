@@ -4,7 +4,7 @@
 
 ## WAVE's Error Guidance
 
-Click to see the WAVE Tool's Reference material on Empty Table Header. These guidelines may not specifically address your problem, but they might provide context for getting started.
+WAVE Tool's Reference material on Empty Table Header may not specifically address your problem, but they might provide context for getting started.
 
 <details><summary>Click to see WAVE Tool Reference</summary>
 <p>
@@ -53,7 +53,7 @@ The following material covers how the TDM team has provided a solution to the [E
 ### TDM Calculator Page Details
 - TDM Page name: Projects Page
 - TDM Staging URL: http://tdm-dev.azurewebsites.net/projects
-- Required User Role: User 2
+- Required User Role: User (logged in)
 
 ### TDM Calculator Issue and PR details
 - Related GitHub Issue(s):
