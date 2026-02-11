@@ -145,6 +145,6 @@ By adding the `id` and `name` attributes to the input element with values matchi
 
 ## Credits/Authors
 <!-- Author Instructions: Add bullet points with GitHub handles of all HfLA members who contributed to this wiki page and/or contributed to Pull Requests that provided solutions for this page -->
-- [INCLUDE Contributor 1]
-- [INCLUDE Contributor 2]
-- [INCLUDE Contributor N]
+- @heejung-hong 
+- @eburdekin 
+- @geolunalg 
