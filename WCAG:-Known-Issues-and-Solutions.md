@@ -1,4 +1,3 @@
-
 # WAVE Accessibility
 - While conducting audits of the TDM Calculator, auditors should refer to the Known Issues index to confirm if we have encountered a specific WAVE Error
 - If a known issue cannot be found, then the auditor should use the WAVE: Known Accessibility Issue template specified on this page to create a new corresponding page
@@ -29,54 +28,58 @@ Copy/paste this template into the new wiki page editor:
 <details><summary>Title</summary>
 
 ```
-WCAG: [Category]-[Error]
+WCAG: [REPLACE WITH WAVE CATEGORY]-[REPLACE WITH WAVE ERROR NAME]
 ```
 </details>
 
 <details><summary>Body</summary>
 
 ````
-# WAVE Known Accessibility Issue: [Category] - [Error]
-- WAVE Category: [Category]
-- WAVE Error: [Error]
+# WAVE Known Accessibility Issue: [REPLACE WITH WAVE CATEGORY] - [REPLACE WITH WAVE ERROR NAME]
+- WAVE Category: [REPLACE WITH WAVE CATEGORY]
+- WAVE Error: [REPLACE WITH WAVE ERROR NAME]
 
 ## WAVE Error guidance
 
-Click to see the WAVE Tool's Reference material on [WAVE Error Name]. These guidelines may not specifically address your problem, but they might provide context for getting started.
+WAVE Tool's Reference material on [REPLACE WITH WAVE ERROR NAME] may not specifically address your problem.  We provide it here for optional reading.
 
 <details><summary>Click to see WAVE Tool Reference</summary>
 <p>
 
-> 
-> ### WAVE Category
-> [Category]
-> 
-> ### WAVE Error
-> [Error]
-> 
-> ### What It Means
-> [Brief explanation of what this error indicates]
-> 
-> ### Why It Matters
-> [Explanation of accessibility impact and why this matters for users]
-> 
-> ### What To Do
-> [General guidance on how to fix this type of error]
-> 
-> ### The Algorithm... in English
-> [Plain language description of how WAVE detects this error]
-> 
-> ### Standards and Guidelines
-> - [WCAG Guideline Link and Level]
-> - [Additional WCAG Guidelines if applicable]
-> 
-> ### DOM Snippet Generated From WAVE Tool
+<!-- Note For Wiki Author: WAVE Tool text content will use text that break markdown generation for the details dropdown. If the copy/pasted text includes angle brackets, surround them with backticks to avoid this problem. -->
+
+### WAVE Category
+[REPLACE WITH WAVE CATEGORY]
+
+### WAVE Error
+[REPLACE WITH WAVE ERROR NAME]
+
+### What It Means
+[REPLACE WITH WAVE CONTENT FOR What It Means]
+
+### Why It Matters
+[REPLACE WITH WAVE CONTENT FOR Why It Matters]
+
+### What To Do
+[REPLACE WITH WAVE CONTENT FOR What To Do]
+
+### The Algorithm... in English
+[REPLACE WITH WAVE CONTENT FOR The Algorithm... In English]
+
+### Standards and Guidelines
+[REPLACE WITH WAVE CONTENT FOR Standards and Guidelines]
+
+<!-- WIP JUMP TO -->
+
+</p>
+</details> 
+
+## Example of a DOM Snippet Generated From WAVE Tool
+
 > ```html
 > [HTML snippet showing the problematic code structure that WAVE detected]
 > ```
 
-</p>
-</details> 
 
 ## TDM Error guidance
 
@@ -109,7 +112,7 @@ The following material covers how the TDM team has provided a solution to the [E
 <details><summary>Click to see step-by-step guide</summary>
 <p>
 
-[ Provide detailed instructions how to apply your fix here ]
+[ADD DETAILED INSTRUCTIONS HERE]
 
 </p>
 </details> 
