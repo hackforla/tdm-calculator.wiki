@@ -194,6 +194,7 @@ Same WAVE Icon but also showing Dev Tools Inspector
 
 ## Credits/Authors
 <!-- Author Instructions: Add bullet points with GitHub handles of all HfLA members who contributed to this wiki page and/or contributed to Pull Requests that provided solutions for this page -->
-- [INCLUDE Contributor 1]
-- [INCLUDE Contributor 2]
-- [INCLUDE Contributor N]
+- @JRParryY 
+- @nchanyal 
+- @anh628 
+- @ryanfchase
