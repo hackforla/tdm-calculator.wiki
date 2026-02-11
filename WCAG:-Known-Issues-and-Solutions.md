@@ -173,12 +173,12 @@ The following material covers how the TDM team has provided a solution to the [E
 ### Solutions Index
 - Errors
   - 🟥 [WCAG: Error‐Empty Table Header](https://github.com/hackforla/tdm-calculator/wiki/WCAG:-Error%E2%80%90Empty-Table-Header)
-  - 🟥 [WAVE Known Accessibility Issue: Error - Broken ARIA Reference](https://github.com/hackforla/tdm-calculator/wiki/WCAG:-Error%E2%80%90Broken-ARIA-reference)
-  - 🟥 [WAVE Known Accessibility Issue: Error - Empty Button](https://github.com/hackforla/tdm-calculator/wiki/WCAG:-Error%E2%80%90Empty-Button)
+  - 🟥 [WCAG: Error‐Broken ARIA reference](https://github.com/hackforla/tdm-calculator/wiki/WCAG:-Error%E2%80%90Broken-ARIA-reference)
+  - 🟥 [WCAG: Error‐Empty Button](https://github.com/hackforla/tdm-calculator/wiki/WCAG:-Error%E2%80%90Empty-Button)
 - Contrast Errors
   - 🚨 todo - add issues here
 - Alerts
-  - ⚠️ todo - add issues here
+  - ⚠️ [WCAG: Alert‐Orphaned form label](https://github.com/hackforla/tdm-calculator/wiki/WCAG:-Alert%E2%80%90Orphaned-form-label)
 
 ### Drafts
 - Errors
@@ -186,7 +186,7 @@ The following material covers how the TDM team has provided a solution to the [E
 - Contrast Errors
   - n/a
 - Alerts
-  - ⚠️ [WAVE Known Accessibility Issue: Alert - Orphaned Form Label](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3529617713)
+  - n/a
 
 ### Known Issues (Needs drafting and Wiki Pages)
 - Errors
