@@ -72,7 +72,7 @@ Some table headers did not have text content, which violates WCAG 2.2 guidelines
 Any tables that does not provide text in the column header column as a control, rather than text content, should apply a special class, `.sr-only` to an inner span or div.
 
 #### Step-By-Step Guide
-- simply add `.sr-only` to the class list of the offending span or div
+- simply add `sr-only` to the class list of the offending span or div
 
 #### Other Technical Details
 - n/a
