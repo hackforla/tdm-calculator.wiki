@@ -180,14 +180,6 @@ The following material covers how the TDM team has provided a solution to the [E
 - Alerts
   - ⚠️ [WCAG: Alert‐Orphaned form label](https://github.com/hackforla/tdm-calculator/wiki/WCAG:-Alert%E2%80%90Orphaned-form-label)
 
-### Drafts
-- Errors
-  - n/a
-- Contrast Errors
-  - n/a
-- Alerts
-  - n/a
-
 ### Known Issues (Needs drafting and Wiki Pages)
 - Errors
   - Missing form label
