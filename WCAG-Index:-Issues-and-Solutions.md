@@ -28,7 +28,7 @@ The wiki pages created from this template will be used for future audits (across
 
 Copy/paste this template into the new wiki page editor:
 
-<details><summary>Title></summary>
+<details><summary>Title</summary>
 
 ```
 WCAG: [Category]-[Error]
