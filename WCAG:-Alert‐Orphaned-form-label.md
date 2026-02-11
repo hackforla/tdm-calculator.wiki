@@ -18,28 +18,28 @@ Alert
 Orphaned form label
 
 ### What It Means
-[REPLACE WITH WAVE CONTENT FOR What It Means]
+A form label is present, but it is not correctly associated with a form control.
 
 ### Why It Matters
-[REPLACE WITH WAVE CONTENT FOR Why It Matters]
+If a label is not associated with a control, screen reader users may not know the function or purpose of the form control.
 
 ### What To Do
-[REPLACE WITH WAVE CONTENT FOR What To Do]
+If the label is for a form control that is present on the page, ensure that the for attribute of the label references the id value of the associated form control. If no form control is present, either remove the label or add the missing control.
 
 ### The Algorithm... in English
 [REPLACE WITH WAVE CONTENT FOR The Algorithm... In English]
 
 ### Standards and Guidelines
-[REPLACE WITH WAVE CONTENT FOR Standards and Guidelines]
+A `<label>` element does not have a properly associated form control. A label must have a for attribute value that matches the id value of a form control, or it must surround the form control itself.
 
 </p>
 </details> 
 
 ## Example of a DOM Snippet Generated From WAVE Tool
 
-> ```html
-> [HTML snippet showing the problematic code structure that WAVE detected]
-> ```
+```html
+<label for="searchString" class="textInputLabel-0-1-36">Search for user:</label>
+```
 
 
 ## TDM Error guidance
@@ -47,16 +47,24 @@ Orphaned form label
 The following material covers how the TDM team has provided a solution to the [Error] WAVE error.
 
 ### TDM Calculator Page Details
-- TDM Page name: [INSERT PAGE NAME or "ALL"]
-- TDM Staging URL: [INSERT URL or "N/A"]
-- Required User Role: [INSERT ONE OF: Visitor, Logged in user, Admin, Security Admin]
+- TDM Page name: Create Project
+- TDM Staging URL: https://tdm-dev.azurewebsites.net/calculation/1/0
+- Required User Role: Logged in user
+
 ### TDM Calculator Issue and PR details
+Related GitHub Issue(s):
+https://github.com/hackforla/tdm-calculator/issues/2572
+Related Pull Request(s):
+https://github.com/hackforla/tdm-calculator/pull/2611
+React Component(s)
+client/src/components/ProjectWizard/RuleInput/MultiInput.jsx
+
 - Related GitHub Issue(s):
-  - [INSERT ISSUE URL]
+  - https://github.com/hackforla/tdm-calculator/issues/2572
 - Related Pull Request(s):
-  - [INSERT PR URL]
+  - https://github.com/hackforla/tdm-calculator/pull/2611
 - React Component(s)
-  - [INSERT PATH: e.g. path/to/Component.jsx]
+  - `client/src/components/ProjectWizard/RuleInput/MultiInput.jsx`
 
 ### TDM Solution
 
