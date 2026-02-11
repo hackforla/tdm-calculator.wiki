@@ -126,7 +126,7 @@ Example of `.sr-only` in source code...
 <details><summary>Screenshot 1: Projects Page with Empty Table Header highlighted</summary>
 <p>
 
-<img width="3379" height="1567" alt="Image" src="https://github.com/user-attachments/assets/91adfff5-6942-436a-99be-d3a1b9d7b319" />
+<img width="3379" alt="Image" src="https://github.com/user-attachments/assets/91adfff5-6942-436a-99be-d3a1b9d7b319" />
 
 </p>
 </details> 
@@ -134,7 +134,7 @@ Example of `.sr-only` in source code...
 <details><summary>Screenshot 2: My Projects page with WAVE annotations on</summary>
 <p>
 
-<img width="3387" height="1575" alt="Image" src="https://github.com/user-attachments/assets/7d4b76c5-177d-4951-89d5-6372f85bcf38" />
+<img width="3387" alt="Image" src="https://github.com/user-attachments/assets/7d4b76c5-177d-4951-89d5-6372f85bcf38" />
 
 </p>
 </details> 
