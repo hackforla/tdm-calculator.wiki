@@ -4,7 +4,7 @@
 
 ## WAVE's Error Guidance
 
-WAVE Tool's Reference material on Empty Table Header may not specifically address your problem, but they might provide context for getting started.
+WAVE Tool's Reference material on Empty Table Header may not specifically address your problem.  We provide it here for optional reading.
 
 <details><summary>Click to see WAVE Tool Reference</summary>
 <p>
