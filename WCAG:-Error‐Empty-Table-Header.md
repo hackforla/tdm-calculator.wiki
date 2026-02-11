@@ -111,6 +111,8 @@ Example of `.sr-only` in source code...
 }
 ```
 #### Why the Fix Works
+When applying this class to a span or div, the inner text will not render onto the screen, yet it remains accessible to AT for screen reader capability.
+- Source: https://webaim.org/techniques/css/invisiblecontent/
 
 #### Where this solution is applicable
   - checkboxes with no text (e.g. a "select-all" checkbox in left-most column of table)
