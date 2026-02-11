@@ -9,39 +9,38 @@ Click to see the WAVE Tool's Reference material on Empty Table Header. These gui
 <details><summary>Click to see WAVE Tool Reference</summary>
 <p>
 
+### WAVE Category
+Error
 
-> ### WAVE Category
-> Error
-> 
-> ### WAVE Error
-> Empty Table Header
-> 
-> ### What it Means
-> A `<th>` (table header) contains no text.
-> 
-> ### Why It Matters
-> The `<th>` element helps associate table cells with the correct row/column headers. A `<th>` that contains no text may result in cells with missing or incorrect header information.
-> 
-> ### What To Do
-> If the table cell is a header, provide text within the cell that describes the column or row. If the cell is not a header or must remain empty (such as the top-left cell in a data table), make the cell a <td> rather than a `<th>`.
-> 
-> ### The Algorithm In English
-> A `<th>` element does not contain any text (or contains only spaces) and no images with alternative text.
-> 
-> ### Standards and Guidelines
-> - [1.3.1 Info and Relationships (Level A)](https://webaim.org/standards/wcag/checklist#sc1.3.1)
->
-> #### DOM Snippet Generated From WAVE Tool
->
-> ```html
-> <th>
->     <div style="width: 100%; height: 100%;">
->         <span>
->             <input type="checkbox" style="height: 15px;">
->         </span>
->     </div>
-> </th>
-> ```
+### WAVE Error
+Empty Table Header
+
+### What it Means
+A `<th>` (table header) contains no text.
+
+### Why It Matters
+The `<th>` element helps associate table cells with the correct row/column headers. A `<th>` that contains no text may result in cells with missing or incorrect header information.
+
+### What To Do
+If the table cell is a header, provide text within the cell that describes the column or row. If the cell is not a header or must remain empty (such as the top-left cell in a data table), make the cell a `<td>` rather than a `<th>`.
+
+### The Algorithm In English
+A `<th>` element does not contain any text (or contains only spaces) and no images with alternative text.
+
+### Standards and Guidelines
+- [1.3.1 Info and Relationships (Level A)](https://webaim.org/standards/wcag/checklist#sc1.3.1)
+
+#### DOM Snippet Generated From WAVE Tool
+
+```html
+<th>
+    <div style="width: 100%; height: 100%;">
+        <span>
+            <input type="checkbox" style="height: 15px;">
+        </span>
+    </div>
+</th>
+```
 
 </p>
 </details> 
