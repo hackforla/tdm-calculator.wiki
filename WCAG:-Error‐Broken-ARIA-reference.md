@@ -57,13 +57,18 @@ The following material covers how the TDM team has provided a solution to the Br
 ### TDM Solution
 
 #### What is the specific problem that was occurring?
-Dismissing the NavBarLogin's popup removes the Popup component from the DOM, but it does not also purge the `aria-describedby="popup-1"` attribute from NavBarLogin. At that point, a screen reader may attempt to process the DOM element with `id="popup-1", which will then lead to an unexpected or undesirable behavior.
+Dismissing the NavBarLogin's popup removes the Popup component from the DOM, but it does not also purge the `aria-describedby="popup-1"` attribute from NavBarLogin. At that point, a screen reader may attempt to process the DOM element with `id="popup-1"`, which no longer exists, leading to the “Broken ARIA reference” error.
 
 Note: failure to remove `aria-describedby` is a bug in the `react-js-popup` open source project.
-#### What is the proposed solution to this problem?
-<!-- Author Instructions: Add a few sentences describing the fix. "Why the Fix Works" comes later (see below). If there are lots of instructions required to explain the solution, include them in Developer Resources below -->
-[INSERT CONTENT]
 
+#### What is the proposed solution to this problem?
+There are two workable patterns, depending on how reusable you need the fix to be:
+
+1) **One-off fix (component-specific):** Augment the popup “close” handler so it removes the stray `aria-describedby` from the trigger element when the popup unmounts.
+
+2) **Reusable fix (recommended):** Use a small custom hook (`useReplaceAriaAttribute`) to reliably remove the incorrect ARIA attribute added by `reactjs-popup` (typically `aria-describedby`) and replace it with a safer attribute (often `aria-controls`) that references a stable element ID you control.
+
+This hook-based approach exists specifically because `reactjs-popup` may clone the trigger and strip attributes, making it difficult to set or override ARIA props directly on the trigger, and DOM manipulation can be subject to race conditions.
 
 #### Step-By-Step Guide
 <!-- Author Instructions: Replace details dropdown with N/A if this does not apply -->
@@ -71,10 +76,60 @@ Note: failure to remove `aria-describedby` is a bug in the `react-js-popup` open
 <details><summary>Click to see step-by-step guide</summary>
 <p>
 
-[TODO]
+## Option A: Component-specific fix (simple + local)
+
+1. Add a stable `id` to the trigger wrapper (the element that ends up receiving `aria-describedby`).
+2. In the popup `onClose` handler, call `removeAttribute("aria-describedby")` on that element before unmount completes.
+
+## Option B: Reusable fix using `useReplaceAriaAttribute` (recommended)
+
+### Step 1: Import the hook
+```js
+import { useReplaceAriaAttribute } from "hooks/useReplaceAriaAttribute";
+```
+
+### Step 2: Add a unique `id` to your target element
+Recommended pattern (avoids mismatches):
+```js
+const elementId = `context-menu-button-${project.id}`;
+```
+
+Use it on the element:
+```jsx
+<button id={elementId} aria-label="context menu button">
+  <MdMoreVert />
+</button>
+```
+
+### Step 3: Call the hook in your component
+```js
+useReplaceAriaAttribute({
+  elementId,
+  deps: [projectRules],
+  attrToRemove: "aria-describedby",
+  attrToAdd: "aria-controls",
+  value: `popup-content-${elementId}`,
+});
+```
+
+### Step 4 (optional but common): Ensure the referenced element exists
+If you set `aria-controls` to some id, ensure the popup content uses that id:
+```jsx
+<Popup trigger={...}>
+  <div id={`popup-content-${elementId}`}>
+    {/* popup content */}
+  </div>
+</Popup>
+```
+
+### Dependency array tips
+Include in `deps` anything that could change whether:
+- the trigger exists / is re-rendered
+- the element id changes
+- the popup structure changes
 
 </p>
-</details> 
+</details>
 
 #### Other Technical Details
 <!-- Author Instructions: Write N/A if this does not apply -->
@@ -82,7 +137,11 @@ Note: failure to remove `aria-describedby` is a bug in the `react-js-popup` open
 <details><summary>Click to see other technical details</summary>
 <p>
 
-Reference: https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3561030939
+- `reactjs-popup` clones the trigger element and strips any attributes, which can prevent setting ARIA attributes or refs directly on the trigger.
+- Ad-hoc DOM manipulation can be subject to timing/race issues if you do it in many components.
+- A hook centralizes the workaround so components don’t each reinvent their own “removeAttribute” logic.
+
+Reference (discussion): https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3561030939
 
 </p>
 </details> 
@@ -114,18 +173,50 @@ const NavBarLogin = ({ ... }) => {
   ) // end-return
 ```
 
+
+Reusable hook approach (`useReplaceAriaAttribute`)
+
+```jsx
+import { useReplaceAriaAttribute } from "hooks/useReplaceAriaAttribute";
+import Popup from "reactjs-popup";
+
+function MyComponent({ project }) {
+  const elementId = `context-menu-button-${project.id}`;
+  const popupContentId = `popup-content-${elementId}`;
+
+  useReplaceAriaAttribute({
+    elementId,
+    deps: [projectRules],
+    attrToRemove: "aria-describedby",
+    attrToAdd: "aria-controls",
+    value: popupContentId,
+  });
+
+  return (
+    <Popup
+      trigger={
+        <button id={elementId} aria-label="context menu button">
+          Menu
+        </button>
+      }
+    >
+      <div id={popupContentId}>
+        {/* Menu items */}
+      </div>
+    </Popup>
+  );
+}
+```
+
 </details>
 
-#### Code Snippet
-
 #### Why the Fix Works
-By deleting the `aria-describedby` attribute when the modal is closed, AT will no longer associate NavBarLogin's login link with the non-existent popup, which will let screen readers read aloud the login link text as expected.
+By deleting (or replacing) the `aria-describedby` attribute when the modal is closed or when the trigger is rendered, assistive tech will no longer associate the trigger with a non-existent tooltip/popup element. This prevents the “broken ARIA reference” error and avoids confusing behavior in screen readers.
 
 #### Where this solution is applicable 
-- Pop-ups, Modals and things that get dismissed by users
+- Pop-ups, modals, and UI that can be dismissed/unmounted by users
 - Anytime an HTML element gets removed from the DOM by a user interaction
-
-
+- Particularly relevant for libraries like `reactjs-popup` that may inject ARIA attributes and/or clone/strip trigger props
 
 #### Screenshots of WAVE Error
 
