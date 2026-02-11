@@ -78,6 +78,8 @@ Any tables that does not provide text in the column header column as a control, 
 - n/a
 
 #### Code Snippet With Solution
+<details><summary>Click to see code snippets...</summary>
+
 Example of `.sr-only` in source code...
 ```jsx
 /* client/src/components/Projects/ProjectsPage.jsx */
@@ -110,6 +112,9 @@ Example of `.sr-only` in source code...
   border: 0;
 }
 ```
+
+</details>
+
 #### Why the Fix Works
 When applying this class to a span or div, the inner text will not render onto the screen, yet it remains accessible to AT for screen reader capability.
 - Source: https://webaim.org/techniques/css/invisiblecontent/
