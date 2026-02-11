@@ -84,6 +84,7 @@ Any tables that does not provide text in the column header column as a control, 
 <p>
 
 #### Code Snippets
+Example of `.sr-only` in source code...
 ```jsx
 /* client/src/components/Projects/ProjectsPage.jsx */
         <>
