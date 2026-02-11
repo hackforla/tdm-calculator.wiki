@@ -160,15 +160,21 @@ All HfLA members who contributed to this wiki page and/or contributed to Pull Re
 
 ### Solutions Index
 - Errors
-  - 🟥 [WAVE Known Accessibility Issue: Error - Empty Table Header](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3499491660)
-  - 🟥 [WAVE Known Accessibility Issue: Error - Broken ARIA Reference](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3529531703)
-  - 🟥 [WAVE Known Accessibility Issue: Error - Empty Button](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3529558253)
+  - 🟥 todo - add issues here
 - Contrast Errors
   - 🚨 todo - add issues here
 - Alerts
+  - ⚠️ todo - add issues here
+
+### Drafts
+- Errors
+  - 🟥 [WAVE Known Accessibility Issue: Error - Empty Table Header](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3499491660)
+  - 🟥 [WAVE Known Accessibility Issue: Error - Broken ARIA Reference](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3529531703)
+  - 🟥 [WAVE Known Accessibility Issue: Error - Empty Button](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3529558253)
+- Alerts
   - ⚠️ [WAVE Known Accessibility Issue: Alert - Orphaned Form Label](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3529617713)
 
-### Known Issues (Needs Wiki Pages)
+### Known Issues (Needs drafting and Wiki Pages)
 - 🟣 [Dev: WAVE Page Audit: Privacy Policy #2716](https://github.com/hackforla/tdm-calculator/issues/2716)
   - ➕ [Privacy policy - h3 -> h2 #2760](https://github.com/hackforla/tdm-calculator/pull/2760)
 - 🟣 [Dev: WAVE Page Audit: My Projects #2702](https://github.com/hackforla/tdm-calculator/issues/2702)
