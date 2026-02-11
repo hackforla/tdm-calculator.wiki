@@ -122,15 +122,14 @@ The following material covers how the TDM team has provided a solution to the [E
 <details><summary>Click to see other technical details</summary>
 <p>
 
-[ INSERT OTHER DETAILS e.g. Code Blocks, Prop References, Return Value ]
+[ INSERT OTHER DETAILS e.g. Prop References, Return Value ]
 
 </p>
 </details> 
 
-#### Code Snippet
+#### Code Snippet With Solution
+[INSERT PATH file/path/to/Snippet.jsx]
 ```jsx
-// [file/path/to/Component.jsx]
-
 [Code example showing the fix/solution]
 ```
 
