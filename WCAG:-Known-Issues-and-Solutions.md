@@ -174,6 +174,10 @@ All HfLA members who contributed to this wiki page and/or contributed to Pull Re
   - ⚠️ [WAVE Known Accessibility Issue: Alert - Orphaned Form Label](https://github.com/hackforla/tdm-calculator/issues/2410#issuecomment-3529617713)
 
 ### Known Issues (Needs drafting and Wiki Pages)
+- Errors
+  - Missing form label
+    - Issue: https://github.com/hackforla/tdm-calculator/issues/2709
+    - PR: https://github.com/hackforla/tdm-calculator/pull/2803
 - 🟣 [Dev: WAVE Page Audit: Privacy Policy #2716](https://github.com/hackforla/tdm-calculator/issues/2716)
   - ➕ [Privacy policy - h3 -> h2 #2760](https://github.com/hackforla/tdm-calculator/pull/2760)
 - 🟣 [Dev: WAVE Page Audit: My Projects #2702](https://github.com/hackforla/tdm-calculator/issues/2702)
