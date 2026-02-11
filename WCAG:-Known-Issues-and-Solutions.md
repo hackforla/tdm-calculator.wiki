@@ -128,10 +128,15 @@ The following material covers how the TDM team has provided a solution to the [E
 </details> 
 
 #### Code Snippet With Solution
+<details><summary>Click to see code snippets...</summary>
+
 [INSERT PATH file/path/to/Snippet.jsx]
+
 ```jsx
 [Code example showing the fix/solution]
 ```
+
+</details>
 
 #### Why the Fix Works
 [Explanation of how the code changes resolve the accessibility issue and why this approach was chosen]
@@ -143,9 +148,11 @@ The following material covers how the TDM team has provided a solution to the [E
 
 #### Screenshots of WAVE Error
 
+<!-- Author Instructions: when including markdown images, ensure they are responsive by specifying EITHER width OR height. Do not provide both. -->
+
 <details><summary>1. [Descriptive Title for Screenshot Set 1]</summary>
 
-<img width="400" height="400" alt="Image" src="https://github.com/user-attachments/assets/123456789" />
+<img width="400" alt="Image" src="https://github.com/user-attachments/assets/123456789" />
 
 </p>
 </details> 
@@ -153,7 +160,10 @@ The following material covers how the TDM team has provided a solution to the [E
 ## Credits/Authors
 All HfLA members who contributed to this wiki page and/or contributed to Pull Requests that provided solutions for this page.
 
-- [Contributors]
+- [INCLUDE Contributor 1]
+- [INCLUDE Contributor 2]
+- [INCLUDE Contributor N]
+
 ````
 </details>
 
