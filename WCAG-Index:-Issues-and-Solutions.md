@@ -188,4 +188,8 @@ All HfLA members who contributed to this wiki page and/or contributed to Pull Re
 - 🟣 [Dev: WAVE Page Audit: Manage Submissions #2705](https://github.com/hackforla/tdm-calculator/issues/2705)
   - ➕ [WAVE - Manage Submissions - Skipped Heading Level Alert Fix #2799](https://github.com/hackforla/tdm-calculator/pull/2799)
 - no issue
-  - ➕ [feat: add custom hook to handle reactjs-popup attribute stripping issue #2786](https://github.com/hackforla/tdm-calculator/pull/2786)   
+  - ➕ [feat: add custom hook to handle reactjs-popup attribute stripping issue #2786](https://github.com/hackforla/tdm-calculator/pull/2786) 
+
+---
+## Other Related Pages
+https://github.com/hackforla/tdm-calculator/wiki/Accessibility-Audits  
