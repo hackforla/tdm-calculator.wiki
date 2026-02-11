@@ -68,11 +68,6 @@ The following material covers how the TDM team has provided a solution to the [E
 #### What is the specific problem that was occurring?
 Some table headers did not have text content, which violates WCAG 2.2 guidelines: For all table headers that do not portray visible text, we should supply an AT-friendly CSS class to table headers so that screen readers can still access and dictate a useful description.
 
-Applicable HTML elements:
-  - a "select-all" checkbox
-  - columns whose cells provide on-hover option menus
-  - images with special on-click behavior
-
 #### What is the proposed solution to this problem?
 Any tables that does not provide text in the column header column as a control, rather than text content, should apply a special class, `.sr-only` to an inner span or div.
 
@@ -80,10 +75,9 @@ Any tables that does not provide text in the column header column as a control, 
 - n/a
 
 #### Other Technical Details
-<details><summary>Click to see other technical details</summary>
-<p>
+- n/a
 
-#### Code Snippets
+#### Code Snippet With Solution
 Example of `.sr-only` in source code...
 ```jsx
 /* client/src/components/Projects/ProjectsPage.jsx */
@@ -116,9 +110,12 @@ Example of `.sr-only` in source code...
   border: 0;
 }
 ```
-</p>
-</details> 
+#### Why the Fix Works
 
+#### Where this solution is applicable
+  - checkboxes with no text (e.g. a "select-all" checkbox in left-most column of table)
+  - columns whose cells provide on-hover option menus
+  - images with special on-click behavior
 
 
 #### Screenshots of WAVE Error
