@@ -54,7 +54,7 @@ To submit a new snapshot, users must navigate to [[My Projects]] and submit from
 - Figma Design: 
   - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Submissions](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-3101&t=bkFVWLosYmjvwBdS-0)
-  - Figma [TDM Calculator Handoff, User-Facing Screens]
+  - Figma [TDM Calculator Handoff, User-Facing Screens](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=184-1464&t=BP3opYtKElgmHxR7-0)
 
 ### Issue label
 - Issue Label on Issue tab: [p-feature: Submissions and process](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Submissions%20and%20process%22)
