@@ -53,7 +53,7 @@ To submit a new snapshot, users must navigate to [[My Projects]] and submit from
 - GitHub location: [Code Search Results for repo:hackforla/tdm-calculator submission](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+submission&type=code)
 - Figma Design: 
   - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Sumissions](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-3101&t=bkFVWLosYmjvwBdS-0)
+  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Submissions](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-3101&t=bkFVWLosYmjvwBdS-0)
   - Figma [TDM Calculator Handoff, User-Facing Screens]
 
 ### Issue label
