@@ -3,11 +3,11 @@ Thank you for your interest in usability testing for the TDM Calculator! Below y
 # :mega: Current Usability Tests
  
 ## RP011
-- **Status:** Actively Recruiting (need 4 users)
+- **Status:** Actively Recruiting
 - **Time Commitment:** 15-20 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to all--prefer users with access to printer
-- **Sign-Up:** Use our [Google Calendar](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3rwI-dfMl9T-UuEotn9bU3Zi5AMALxcu2IR0MCMYwGluwtYGygxfLYX9rhQvLX_cYRqcLryjnG) to sign up for a testing session. 
+- **Sign-Up:** Use our [Google Calendar](https://calendar.app.google/mPhFEfi46fnCue69A) to sign up for a testing session. 
 
 <!-- TEMPLATE FOR NEXT USABILITY TEST
 ## Title of Test
