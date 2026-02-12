@@ -9,8 +9,8 @@
 - GitHub location: 
 - Figma Design: 
   - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
-  - Figma [TDM Calculator Handoff, User-Facing Screens]
+  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Terms & Conditions]
+  - Figma [TDM Calculator Handoff, User-Facing Screens, Terms & Conditions]
 
 ### Issue label
 - Issue Label on Issue tab: [p-feature: Terms and Conditions](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Terms+and+Conditions%22)
