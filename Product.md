@@ -71,7 +71,7 @@ What is the MoSCoW method?
    - [ ] [Sena](https://github.com/hackforla/tdm-calculator/issues/assigned/senakim18)
    - [ ] [Vihar](https://github.com/hackforla/tdm-calculator/issues/assigned/Vihardesai20)
    - [ ] [Jasika](https://github.com/hackforla/tdm-calculator/issues/assigned/JasikaKalra)
-   - [ ] [NAME OF PMS]
+   - [ ] [Natallya](https://github.com/hackforla/tdm-calculator/issues/assigned/ngorokh)
 
 #### All Completed Issues Should have Assignees
 - Product: Make sure that all issues get properly attributed weekly [#2525](https://github.com/hackforla/tdm-calculator/issues/2525)
