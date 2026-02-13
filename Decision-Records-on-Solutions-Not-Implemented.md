@@ -17,10 +17,10 @@ This page is part of the [Decision Record](https://github.com/hackforla/tdm-calc
 ```
 
 ## Records
-- [DR Implement Thunderclient Web API test request scripts](https://github.com/hackforla/tdm-calculator/wiki/DR-Implement-Thunderclient-Web-API-test-request-scripts)
+- [DR: Implement Thunderclient Web API test request scripts](https://github.com/hackforla/tdm-calculator/wiki/DR-Implement-Thunderclient-Web-API-test-request-scripts)
 - [DR: Hide projects from all admins](https://github.com/hackforla/tdm-calculator/wiki/%E2%9B%94-DR:-hide-projects-from-all-admins)
 - [DR: User Application withdrawal through TDM site](https://github.com/hackforla/tdm-calculator/wiki/DR-User-application-withdrawal-through-the-TDM-site)
-- [Visual inconsistency in warning modals: red warning icon paired with a green primary action button](https://github.com/hackforla/tdm-calculator/wiki/Visual-inconsistency-in-warning-modals:-red-warning-icon-paired-with-a-green-primary-action-button.)
+- [DR: Visual inconsistency in warning modals: red warning icon paired with a green primary action button](https://github.com/hackforla/tdm-calculator/wiki/Visual-inconsistency-in-warning-modals:-red-warning-icon-paired-with-a-green-primary-action-button.)
 
 
 --- 
