@@ -39,9 +39,12 @@
 - Type folder: [Unregistered Users](https://drive.google.com/drive/folders/1CPY3Dtcqcy4OvWzREmIcQ0eblGueD5Yi)
 - RP Folder: [RP012](https://drive.google.com/drive/folders/1dKislMLX3agFkQdtquOdmwStDMyFtn15)
 
-### Research Plan (including Audience Identification documentation)
+### Research Plan
+- [RP012: Research Plan](https://docs.google.com/document/d/18jbaIa2pHMmzcqHmO5qik6zJMRoI_WUk29bW3fCKfQQ/edit?tab=t.0)
 
 ### Scripts
+- [RP012: Testing Script - Version A Dev](https://docs.google.com/spreadsheets/d/143gku2CEXXfGDAemzTcrSTnnReMSUWvbH5IqsbUL8eA/edit?gid=0#gid=0)
+- [RP012: Testing Script - Version B Prod](https://docs.google.com/spreadsheets/d/1y4wn1K0yQRL3wDW_J02aczWfL0cOkBz9EqR_phHuL-U/edit?gid=0#gid=0)
 
 ### Interview recordings & transcripts 
 
