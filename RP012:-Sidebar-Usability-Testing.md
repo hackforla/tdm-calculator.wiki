@@ -26,13 +26,13 @@
 
 ## Outstanding task items
 - ~Research Structure Set-up~
-- Research Plan
-- Create Script Questions
-- Conduct User Testing
-- Data Analysis
-- Reporting/Provide Feedback
-- Wiki Documentation Audit
-- Reviewing the Google Drive for PII Removal
+- ~Research Plan~
+- ~Create Script Questions~
+- ~Conduct User Testing~
+- ~Data Analysis~
+- ~Reporting/Provide Feedback~
+- ~Wiki Documentation Audit~
+- ~Reviewing the Google Drive for PII Removal~
 
 ## Assets
 ### Google Drive folders
