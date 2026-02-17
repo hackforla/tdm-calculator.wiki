@@ -19,7 +19,7 @@
 - Usability Testing - Interviews
 - Dogfooding - interviewing Hack for LA Volunteers
 ## Current Status
-- Team is working to complete the setup
+- COMPLETED
 
 ## All Issues
 - Label: [Research: RP012](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Research%3A%20RP012%22%20)
