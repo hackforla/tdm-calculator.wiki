@@ -10,14 +10,13 @@
 - [RP013: FAQ Supporting My Projects - General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
 
 ### Interview Prep
+- [RP011: Printing/Downloading PDFs Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP011:-Printing-Downloading-PDFs-Usability-Testing)
 
 ### Interviews
 
 ### Data collection and preprocessing
 
 ### Data analysis and synthesis
-- [RP011: Printing/Downloading PDFs Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP011:-Printing-Downloading-PDFs-Usability-Testing)
-- [RP012: Sidebar Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP012:-Sidebar-Usability-Testing)
 
 ### Reporting and dissemination
 - [RP001: Usability Test 1](https://github.com/hackforla/tdm-calculator/wiki/RP001-Usability-Testing-Round1)
@@ -27,6 +26,7 @@
 - [RP005: My Projects Page Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test)
 - [RP006: My Projects Page Icon Size Preference Testing](https://github.com/hackforla/tdm-calculator/wiki/RP006-My-Project-Page-Icon-Size-Preference-Testing)
 - [RP007: Download Project to CSV File Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP007:-Download-Project-to-CSV-File-Usability-Test)
+- [RP012: Sidebar Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP012-Test-the-Functionality-of-the-Sidebar)
 
 
 
