@@ -49,7 +49,10 @@
 
 ### Presentation of Findings	
 
-### Action Items Spreadsheet
+### Next Steps
+- Change the production site to use the dial design. - COMPLETED
+- Include a demo of the sidebar in application training.
+- Additional post-launch research could be useful to help determine how to make the sidebar in general more noticeable, as this research indicates that novice users did not immediately use the sidebar information to guide their inputs.
 
 ---
 ### Related Wiki Pages
