@@ -35,3 +35,5 @@ Welcome Designer!
 Title III of the Americans with Disabilities Act (ADA) requires that all websites be accessible to people with disabilities. The World Wide Web (W3C) Consortium's Web Content Accessibility Guidelines (WCAG) 2.0 Level AA function as the current legal standard for website accessibility.
 
 Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.htm
+
+This project has integrated checking of WCAG issues in developed pages.  WIKI page with current status: [WCAG: Known Issues and Solutions](https://github.com/hackforla/tdm-calculator/wiki/WCAG%3A-Known-Issues-and-Solutions)
