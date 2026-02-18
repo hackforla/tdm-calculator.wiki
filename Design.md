@@ -36,4 +36,4 @@ Title III of the Americans with Disabilities Act (ADA) requires that all website
 
 Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.htm
 
-This project has integrated checking of WCAG issues in developed pages.  WIKI page with current status: [WCAG: Known Issues and Solutions](https://github.com/hackforla/tdm-calculator/wiki/WCAG%3A-Known-Issues-and-Solutions)
+See [Accessibility Audits](https://github.com/hackforla/tdm-calculator/wiki/Accessibility-Audits) for more info
