@@ -9,7 +9,7 @@
   * [[Docker Development Environment]]
   * [[Coding Conventions]]
   * [[Spell Checking]]
-  * [Accessibility]]
+  * [[Accessibility]]
 
 ### Database Management
   * [[Local Database]]
