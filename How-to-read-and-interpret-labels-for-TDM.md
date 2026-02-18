@@ -254,6 +254,6 @@ Use this label when an issue is blocked by another unresolved issue.
 <summary>Click to see Dependency label details</summary>
 <br>
 
-- `Dependency` – Task cannot begin until a related issue is resolved  
+- `dependency` – Task cannot begin until a related issue is resolved  
 
 </details>
