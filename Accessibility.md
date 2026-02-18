@@ -1,7 +1,9 @@
 # Accessibility (WIP)
 
 - Page Status: In Progress
-- Current Author: RC
+- Current Authors: 
+   - Ryan Chase
+   - Bonnie Wolfe
 ---
 ## Table of Contents
 - [Motivation for Accessibility Compliance](https://github.com/hackforla/tdm-calculator/wiki/Accessibility-Audits#motivation-for-accessibility-compliance)
