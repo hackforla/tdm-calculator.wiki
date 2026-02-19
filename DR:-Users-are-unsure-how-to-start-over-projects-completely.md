@@ -1,10 +1,10 @@
 This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
 
-#### Issue
+#### Issues
 
-[Issue #868](https://github.com/hackforla/tdm-calculator/issues/868)
-[Issue #898](https://github.com/hackforla/tdm-calculator/issues/898)
-[Issue #1344](https://github.com/hackforla/tdm-calculator/issues/1344)
+- [Issue #868](https://github.com/hackforla/tdm-calculator/issues/868)
+- [Issue #898](https://github.com/hackforla/tdm-calculator/issues/898)
+- [Issue #1344](https://github.com/hackforla/tdm-calculator/issues/1344)
 
 #### Problem Statement
 
