@@ -94,3 +94,6 @@ The table below contains more examples of valuable follow-up questions for conte
 **Feasibility Determination**
 
 Highlighter testing is the most feasible solution as it allows the UXR team to utilize dogfooding which is the better approach for testing with novice users and requires less time needed for recruitment and less resources utilized. 
+
+--- 
+This page is part of the [Decision Record](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records) section of the wiki
