@@ -1,7 +1,7 @@
 #   Archived Accounts
 
 ## Temporary note
-The Archived accounts page in the application is being redsigned in this issue: https://github.com/hackforla/tdm-calculator/issues/2374.  This wiki page will need to be revised after it, and the dev issue are completed.
+⚠️ The Archived accounts page in the application is being redsigned in this issue: https://github.com/hackforla/tdm-calculator/issues/2374.  This wiki page will need to be revised after it, and the dev issue are completed.
 
 ###  Overview
 This page describes how Security Admins manage archived user accounts.
