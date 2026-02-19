@@ -18,6 +18,7 @@ This page describes how Security Admins manage archived user accounts.
 - Only a LADOT/LACP Security Admin can restore access by unarchiving the account.
 - All account data is retained while archived.
 - Archived accounts do not appear in the [[Security]] Roles page until restored.
+- Accounts with shared snapshots can be archived but not deleted.
 
 
 ###  Step-by-Step: Viewing and Managing Archived Accounts
