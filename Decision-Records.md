@@ -8,7 +8,7 @@ It is important for our team to keep track of Decisions we have made and the det
 
 ### All the decision records
 * ⛔ [DR: Implement Thunderclient Web API test request scripts](https://github.com/hackforla/tdm-calculator/wiki/DR-Implement-Thunderclient-Web-API-test-request-scripts)
-* ⛔ [DR: Hide projects from all admins](https://github.com/hackforla/tdm-calculator/wiki/%E2%9B%94-DR:-hide-projects-from-all-admins)
+* ⛔ [DR: Hide projects from all admins](https://github.com/hackforla/tdm-calculator/wiki/DR%3A-Hide-projects-from-all-admins)
 * ⛔ [DR: User Application withdrawal through TDM site](https://github.com/hackforla/tdm-calculator/wiki/DR-User-application-withdrawal-through-the-TDM-site)
  - [RP003: Tooltip Discoverability Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP003-Tooltip-Usability-Test)
     - ✅ [DR Enhanced tooltip discoverability testing needed to assess current design limitations](https://github.com/hackforla/tdm-calculator/wiki/DR-Enhanced-tooltip-discoverability-testing-needed-to-assess-current-design-limitations)
