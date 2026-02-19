@@ -12,6 +12,7 @@ The UXR team determined that a more focused testing on Tooltip discoverability w
 This will be done by having the design team create more iterations of tooltips and test with users to determine which design is most visible to the user. After the previous two rounds of testing, UXR team conducted dogfooding testing for tooltip discoverability to see if we should go back to the drawing board or can move to full scale end user testing. 
 #### Feasibility Determination
 Internal testing/Dogfooding is more compatible with UXR team capacity at this stage of development. Additionally, it will be beneficial to have a fresh user group to test that is naive to the terms and site they will be tested on to have more generalized results that unfamiliar parties to the site will be able to understand. 
+
 --- 
 This page is part of the [Decision Record](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records) section of the wiki
 
