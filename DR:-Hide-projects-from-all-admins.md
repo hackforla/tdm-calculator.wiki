@@ -1,4 +1,4 @@
-This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/website/wiki/Decision-Records-on-Solutions-Not-Implemented).
+This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/wtdm-calculator/wiki/Decision-Records-on-Solutions-Not-Implemented).
 
 #### Issue 
 - [#2005](https://github.com/hackforla/tdm-calculator/issues/2005)
