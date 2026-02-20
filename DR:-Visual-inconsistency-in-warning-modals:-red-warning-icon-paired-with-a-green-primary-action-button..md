@@ -1,4 +1,4 @@
-This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
+This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/wtdm-calculator/wiki/Decision-Records-on-Solutions-Not-Implemented).
 
 #### Issue
 Visual inconsistency in warning modals: red warning icon paired with a green primary action button.
