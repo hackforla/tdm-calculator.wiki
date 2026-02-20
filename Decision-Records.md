@@ -10,6 +10,8 @@ It is important for our team to keep track of Decisions we have made and the det
 * ⛔ [DR: Implement Thunderclient Web API test request scripts](https://github.com/hackforla/tdm-calculator/wiki/DR-Implement-Thunderclient-Web-API-test-request-scripts)
 * ⛔ [DR: Hide projects from all admins](https://github.com/hackforla/tdm-calculator/wiki/DR%3A-Hide-projects-from-all-admins)
 * ⛔ [DR: User Application withdrawal through TDM site](https://github.com/hackforla/tdm-calculator/wiki/DR-User-application-withdrawal-through-the-TDM-site)
+* ⛔ [DR: Visual inconsistency in warning modals: red warning icon paired with a green primary action button](https://github.com/hackforla/tdm-calculator/wiki/DR:-Visual-inconsistency-in-warning-modals:-red-warning-icon-paired-with-a-green-primary-action-button.)
+
  - [RP003: Tooltip Discoverability Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP003-Tooltip-Usability-Test)
     - ✅ [DR Enhanced tooltip discoverability testing needed to assess current design limitations](https://github.com/hackforla/tdm-calculator/wiki/DR-Enhanced-tooltip-discoverability-testing-needed-to-assess-current-design-limitations)
     - ✅ [DR Determine who to recruit for the tooltip discoverability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determine-who-to-recruit-for-the-tooltip-discoverability-testing)
@@ -21,6 +23,6 @@ It is important for our team to keep track of Decisions we have made and the det
 - [RP013: FAQ Supporting My Projects - General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
     - ✅ [DR Determining who to recruit for the FAQ Supporting My Projects ‐ General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
 * ✅ [Snapshot Submission Email Format & Details](https://github.com/hackforla/tdm-calculator/wiki/DR%3A-Snapshot-Submission-Email-Format-%26-Details)
-* ⛔ [DR: Visual inconsistency in warning modals: red warning icon paired with a green primary action button](https://github.com/hackforla/tdm-calculator/wiki/DR:-Visual-inconsistency-in-warning-modals:-red-warning-icon-paired-with-a-green-primary-action-button.)
+
 
 
