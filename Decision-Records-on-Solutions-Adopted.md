@@ -27,7 +27,7 @@ This page is part of the [Decision Record](https://github.com/hackforla/tdm-calc
    - [DR Determining who to recruit for the FAQ Supporting My Projects ‐ General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
    - [DR Determining Research Method for the FAQ Supporting My Projects ‐ General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-Research-Method-for-the-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
 - [DR: Snapshot Submission Email Format & Details](https://github.com/hackforla/tdm-calculator/wiki/DR%3A-Snapshot-Submission-Email-Format-%26-Details)
-- [DR: Visual inconsistency in warning modals: red warning icon paired with a green primary action button](https://github.com/hackforla/tdm-calculator/wiki/DR:-Visual-inconsistency-in-warning-modals:-red-warning-icon-paired-with-a-green-primary-action-button.)
+
 
 --- 
 This page is part of the [Decision Record](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records) section of the wiki
