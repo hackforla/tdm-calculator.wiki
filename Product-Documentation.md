@@ -35,3 +35,7 @@
 ---
 
 #### Template for making future wiki pages in this Product Documentation
+
+<details><summary>Copy template</summary>
+
+</details>
