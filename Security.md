@@ -5,7 +5,6 @@
 - Has links to other pages
    - View [Archived Accounts]
 
-
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/roles
 - Prod URL: https://tdm.ladot.lacity.org/roles
@@ -14,6 +13,12 @@
   - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
   - Figma [TDM Calculator Handoff, User-Facing Screens]
+
+### User Access
+- Requires sign in: TRUE
+- Can access page directly from URL: FALSE
+- User Profile Required for Security page: security admin
+   - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
 
 ### Issue label
 - Issue Label on Issue tab: [p-feature: Security](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Security%22)
