@@ -14,6 +14,7 @@
 
 ### User Access
 - User Profile Required for About page: visitor (not logged in)
+   - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
 
 ### Issue label
 - Issue Label on Issue tab: [p-feature: About](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20About%22)
