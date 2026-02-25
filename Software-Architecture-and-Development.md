@@ -9,7 +9,7 @@
   * [[Docker Development Environment]]
   * [[Coding Conventions]]
   * [[Spell Checking]]
-  * [[Accessibility]]
+  * [Accessibility](https://github.com/hackforla/accessibility/blob/main/docs/index.md) - located in a special purpose repo
   * [[Architecture-Security]]
 
 ### Database Management
