@@ -14,6 +14,12 @@
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, FAQ]
   - Figma [TDM Calculator Handoff, User-Facing Screens, FAQ]
 
+### User Access
+- Requires sign in: FALSE
+- Can access page directly from URL: TRUE OR FALSE
+- User Profile Required for FAQs page: visitor (not logged in)/user/admin/security admin
+   - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
+
 ### Issue label
 - Issue Label on Issue tab: [p-feature: FAQ](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20FAQ%22)
 - Issue label on Project Board: [p-feature: FAQ](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+FAQ%22)
