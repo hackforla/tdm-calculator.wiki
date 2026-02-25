@@ -53,7 +53,7 @@
   - Figma [TDM Calculator Handoff, User-Facing Screens]
 
 ### User Access
-- User Profile Required for [ADD PAGE NAME] page: [ADD WHO HAS ACCESS BY ROLE]
+- User Profile Required for [ADD PAGE NAME] page: [REPLACE WITH USER TYPE: visitor (not logged in)/user/admin/security admin/]
    - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
 
 ### Issue label
