@@ -13,7 +13,6 @@
   - Figma [TDM Calculator Handoff, User-Facing Screens, About]
 
 ### User Access
-See [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview) for all page role access
 - User Profile Required for About page: visitor (not logged in)
 
 ### Issue label
