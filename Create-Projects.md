@@ -26,6 +26,12 @@
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
   - Figma [TDM Calculator Handoff, User-Facing Screens]
 
+### User Access
+- Requires sign in: FALSE
+- Can access page directly from URL: TRUE
+- User Profile Required for Create Projects page: visitor (not logged in)/user
+   - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
+
 ### Issue label
 - Issue Label on Issue tab: 
    - [p-feature: Project Page p1](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Page%20p1)
