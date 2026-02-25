@@ -12,6 +12,11 @@
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Checklist]
   - Figma [TDM Calculator Handoff, User-Facing Screens, Checklist]
   
+### User Access
+- Requires sign in: FALSE
+- Can access page directly from URL: FALSE
+- User Profile Required for Checklist page: visitor (not logged in)
+   - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
 
 ### Issue label
 - [label:"p-feature: Checklist" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Checklist%22) 
