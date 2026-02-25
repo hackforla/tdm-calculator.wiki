@@ -38,4 +38,32 @@
 
 <details><summary>Copy template</summary>
 
+```
+### [Name of page]
+- [DETAILS]
+- [DETAILS]
+
+### URLS
+- Dev URL: https://tdm-dev.azurewebsites.net/[ADD PAGE NAME] (INDICATE USER ACCESS REQUIRED)
+- Prod URL: https://tdm.ladot.lacity.org/[ADD PAGE NAME]
+- GitHub location: [repo:hackforla/tdm-calculator "[ADD PAGE NAME]"][GO TO THIS LINK AND CHANGE THE PAGE NAME IN THE SEARCH BAR AND THEN REPLACE URL (https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+%22Archived+Accounts%22&type=code)]
+- Figma Design: 
+  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
+  - Figma [TDM Calculator Handoff, User-Facing Screens]
+
+### Issue label
+- [label:"p-feature: ADD PAGE NAME ON LABEL" on Issue tab][GO TO THE ISSUE TAB AND SELECT THE LABEL AND THEN ADD THE URL IN THE PARENTHESIS()]
+- [label:"p-feature: Submissions and process" on Project Board][GO TO THE PROJECT BOARD AND SELECT THE LABEL AND THEN ADD THE URL IN THE PARENTHESIS()]
+
+### Screen shots of page
+
+### Technical Details
+
+### Files that mention Checklist and how they interact
+
+#### Core Files
+
+#### Other files
+```
 </details>
