@@ -15,7 +15,7 @@
 ### User Access
 - Requires sign in: FALSE
 - Can access page directly from URL: TRUE
-- User Profile Required for [ADD PAGE NAME] page: visitor (not logged in)
+- User Profile Required for Forgot Password page: visitor (not logged in)
    - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
 
 ### Issue label
