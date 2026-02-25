@@ -7,3 +7,6 @@ The page you are looking for is either
 or
 
 - https://github.com/hackforla/accessibility/blob/main/docs/known-issues-and-solutions/solutions-index/index.md
+
+
+If you are coming here from an issue, please update it with the new link.
