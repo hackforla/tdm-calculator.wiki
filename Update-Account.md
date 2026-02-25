@@ -13,6 +13,12 @@ If a user want to edit account details, the Update Account feature will allow th
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Update Account]
   - Figma [TDM Calculator Handoff, User-Facing Screens, Update Account]
 
+### User Access
+- Requires sign in: TRUE
+- Can access page directly from URL: FALSE
+- User Profile Required for Update Account page: user/admin/security admin
+   - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
+
 ### Issue label
 - Issue Label on Issue tab: [p-feature: Update Account](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Update%20Account%22).
 - Issue label on Project Board: [p-feature: Update Account](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Update+Account%22).
