@@ -16,7 +16,7 @@
 
 ### User Access
 - Requires sign in: FALSE
-- Can access page directly from URL: TRUE OR FALSE
+- Can access page directly from URL: TRUE
 - User Profile Required for FAQs page: visitor (not logged in)/user/admin/security admin
    - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
 
