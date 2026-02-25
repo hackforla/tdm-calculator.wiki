@@ -11,6 +11,13 @@
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Privacy Policy]
   - Figma [TDM Calculator Handoff, User-Facing Screens, Privacy Policy]
 
+### User Access
+- Requires sign in: FALSE
+- Can access page directly from URL: TRUE
+- User Profile Required for Privacy Policy page: visitor (not logged in)
+   - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
+
+
 ### Issue label
 - Issue Label on Issue tab: [p-feature: Privacy Policy](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3A%22p-feature%3A+Privacy+Policy%22)
 - Issue label on Project Board: [p-feature: Privacy Policy](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Privacy+Policy%22+)
