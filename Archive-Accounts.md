@@ -64,6 +64,12 @@ This page describes how Security Admins manage archived user accounts.
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
   - Figma [TDM Calculator Handoff, User-Facing Screens]
 
+### User Access
+- Requires sign in: TRUE
+- Can access page directly from URL: FALSE
+- User Profile Required for Archive Accounts page: security admin
+   - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
+
 ### Issue label
 - [label:"p-feature: Archived Accounts" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Archived%20Accounts%22)
 - [label:"p-feature: Archived Accounts" on Project Board](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Archived+Accounts%22)
