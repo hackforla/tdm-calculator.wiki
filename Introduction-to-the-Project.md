@@ -31,7 +31,7 @@ The LA TDM Calculator is a web app, created in conjunction with the L.A. Departm
 
 #### [Postmortem 2/4/2020 (after Dept of Planning Intro)](https://docs.google.com/document/d/1rulcUvqcRuuVAAenlVgscfJhA3UAzN0YHb15xon9LTU/edit?usp=sharing)
 
-#### Original TDM tool from San Francisco, that LADOT's request to Hack for LA was modeled on [San Francisco’s SF's TDM Tool](http://www.sftdmtool.org/)
+#### Original TDM tool from San Francisco, that LADOT's request to Hack for LA was modeled on [San Francisco’s SF's TDM Tool](https://sfplanninggis.org/tdm_v3/)
 
 ## General TDM Information
 
