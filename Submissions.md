@@ -25,7 +25,7 @@ Submissions are visualized in a table with the following columns:
 ### Features
 
 #### Search and Filtering
-- Users can search submissions by Name, Address, Oner Name, or Assignee Name.
+- Users can search submissions by Name, Address, Owner Name, or Assignee Name.
 - Users can filter and sort submissions using table column filters.
 - Filters and sorting can be cleared using **Reset Filters/Sort**.
 
