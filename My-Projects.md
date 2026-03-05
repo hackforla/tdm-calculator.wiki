@@ -20,12 +20,11 @@
 - Share Snapshots (share with 3rd parties who will need to become users in order to see)
 - Submit Snapshot (to LADOT)
 
-#### Narrowing your results
+#### Search and Filtering
+- Users can search submissions by: [ADD WHAT YOU CAN SEARCH FOR IN THE SEARCH BOX]
+- Users can filter and sort submissions using table column filters.
+- Filters and sorting can be cleared using Reset Filters/Sort.
 - Hiding Projects
-- Search Projects
-- Sort Projects
-- Filter projects
-  - Reset Filters/Sort
 - Pagination and Items per page
 - View Deleted Projects (in design/dev)
 
