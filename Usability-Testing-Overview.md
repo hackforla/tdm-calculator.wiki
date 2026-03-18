@@ -81,4 +81,4 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 ### RP014: Delete/Restore Projects Usability Testing 
 - Date: TBD
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
-- Details: [RP014 Delete/Restore Projects Usability Testing]
+- Details: [RP014 Delete/Restore Projects Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP014:-Delete-Restore-Projects-Usability-Testing)
