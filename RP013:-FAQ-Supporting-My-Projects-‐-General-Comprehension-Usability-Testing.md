@@ -1,5 +1,5 @@
 ### Intro
-The purpose of this study is to 
+The purpose of this study is to determine if the FAQ content related to the My Projects page provides the appropriate level of support novice users might need to use the My Projects page, and if the content is comprehendable to a variety of audiences. 
 
 # Contents
 1. [Prerequisites](#1---Prerequisites)
