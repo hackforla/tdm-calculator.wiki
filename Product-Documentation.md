@@ -20,7 +20,7 @@
 * [[Terms and Conditions]]
 * [[Privacy Policy]]
 * [[Checklist]]
-* [Navigation] - this will be added via https://github.com/hackforla/tdm-calculator/issues/2680
+* [[Navigation]] 
 * [Credits] - this will be added via https://github.com/hackforla/tdm-calculator/issues/2681
 
 ### Functions
