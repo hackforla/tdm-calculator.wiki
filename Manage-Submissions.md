@@ -1,31 +1,32 @@
-### Submissions
-- Users will find all the snapshots they submitted under the Submissions tab.
-- This page provides a read-only view of snapshots that have already been submitted to LADOT.
-- Submissions are created from the [[My Projects]] or [[Create Projects]] pages, not from this page.
-- Users can track the status and review progress of each submitted snapshot.
+### Manage Submissions
+- This is an admin-only page, where admins can find all the snapshots submitted by users or other admins to LADOT.
+- Admins can view or edit the details, and view the change log/history of each of the submitted snapshots.
+- Submissions are created from the [[My Projects]] or [[Create Projects]] pages.
 
 
 ### Available Information
 Submissions are visualized in a table with the following columns:
 - **ID** — unique submission identifier  
 - **Project Name** — clickable link to the related project  
-- **Address** — project address  
-- **Date Submitted** — submission date  
-- **Status Updated** — last update to the submission status  
+- **Created By** — username of the user who submitted the snapshot
 - **Level** — project level  
--  **DRO** — district (e.g., Central, Valley, West LA)    
-- **Staff Assigned** — assigned LADOT staff (when applicable)  
-- **Assigned Date** — date staff was assigned (when applicable) 
+- **DRO** — district (e.g., Central, Valley, West LA) 
+- **Assignee** — assigned LADOT staff   
+- **Assigned** — date staff was assigned
 - **Invoice Status** — billing status (e.g., Not Sent, Sent, Paid)
 - **Invoice Paid Date** — date the invoice was paid (when applicable) 
 - **On Hold** — indicates whether the submission is currently on hold 
 - **Approval Status** — current approval state of the submission (e.g., Pending, Terminated, Withdrawn, Denied, Approved, Approved with Conditions)
+- **Admin Notes** — any information the admin might want to retain
 - **CofO Date** — certificate of Occupancy date (when applicable)
+
+- **Date Submitted** — submission date (to be added #3034)
+
 
 ### Features
 
 #### Search and Filtering
-- Users can search submissions by Name, Address, Owner Name, or Assignee Name.
+- Users can search submissions by Project Name, Address, Owner Name, or Assignee Name.
 - Users can filter and sort submissions using table column filters.
 - Filters and sorting can be cleared using **Reset Filters/Sort**.
 
@@ -48,9 +49,9 @@ Submissions are visualized in a table with the following columns:
 To submit a new snapshot, users must navigate to [[My Projects]] and submit from the project workflow. 
 
 ### URLS
-- Dev URL: https://tdm-dev.azurewebsites.net/submissions
-- Prod URL: https://tdm.ladot.lacity.org/submissions
-- GitHub location: [Code Search Results for repo:hackforla/tdm-calculator submission](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+submission&type=code)
+- Dev URL: https://tdm-dev.azurewebsites.net/managesubmissions
+- Prod URL: https://tdm.ladot.lacity.org/managesubmissions
+- GitHub location: [Code Search Results for repo:hackforla/tdm-calculator manage submission](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+submission&type=code)
 - Figma Design: 
   - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
   - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Submissions](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-3101&t=bkFVWLosYmjvwBdS-0)
