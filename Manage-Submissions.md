@@ -70,7 +70,7 @@ To submit a new snapshot, users must navigate to [[My Projects]] and submit from
 
 ### Screen shots of page
 
-<img width="1920" height="873" alt="image" src="https://github.com/user-attachments/assets/e734108a-eeba-4467-bb4e-f515907c9597" />
+<img width="1920" height="600" alt="image" src="https://github.com/user-attachments/assets/e734108a-eeba-4467-bb4e-f515907c9597" />
 
 ### Technical Details
 
