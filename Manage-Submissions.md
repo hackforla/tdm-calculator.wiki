@@ -17,16 +17,16 @@ Submissions are visualized in a table with the following columns:
 - **Invoice Paid Date** — date the invoice was paid (when applicable) 
 - **On Hold** — indicates whether the submission is currently on hold 
 - **Approval Status** — current approval state of the submission (e.g., Pending, Terminated, Withdrawn, Denied, Approved, Approved with Conditions)
-- **Admin Notes** — any information the admin might want to retain
+- **Admin Notes** — any information the admin might want to retain (if available)
 - **CofO Date** — certificate of Occupancy date (when applicable)
 
-- **Date Submitted** — submission date (to be added #3034)
+- **Date Submitted** — submission date (to be added in issue [#2965](https://github.com/hackforla/tdm-calculator/issues/2965))
 
 
 ### Features
 
 #### Search and Filtering
-- Users can search submissions by Project Name, Address, Owner Name, or Assignee Name.
+- Users can search submissions by Project Name, Created By, Assignee. (to be addressed in issue [#3034](https://github.com/hackforla/tdm-calculator/issues/3034))
 - Users can filter and sort submissions using table column filters.
 - Filters and sorting can be cleared using **Reset Filters/Sort**.
 
@@ -36,15 +36,16 @@ Submissions are visualized in a table with the following columns:
 
 ### What Users Can Do
 
-- View all their submitted snapshots
-- Track submission and review status
+- View and Edit all their submitted snapshots by themselves and all users
+- View change log for each submission
 - Search, filter, and sort submissions
 - Open related projects for more details
+- Add admin notes to any submission
 
 ### What Users Cannot Do
 
 - Create a new submission
-- Edit or delete a submission
+- Delete a submission
 
 To submit a new snapshot, users must navigate to [[My Projects]] and submit from the project workflow. 
 
@@ -60,16 +61,16 @@ To submit a new snapshot, users must navigate to [[My Projects]] and submit from
 ### User Access
 - Requires sign in: TRUE
 - Can access page directly from URL: FALSE
-- User Profile Required for Submissions page: user/security admin
+- User Profile Required for Submissions page: Admin
    - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
 
 ### Issue label
-- Issue Label on Issue tab: [p-feature: Submissions and process](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Submissions%20and%20process%22)
-- Issue label on Project Board: [p-feature: Submissions and process](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Submissions+and+process%22)
+- Issue Label on Issue tab: [p-feature: Manage Submissions](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Manage%20Submissions%22)
+- Issue label on Project Board: [p-feature: Manage Submissions](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Submissions+and+process%22)
 
 ### Screen shots of page
 
-<img width="2468" alt="Screenshot 2026-01-26 162406" src="https://github.com/user-attachments/assets/767d3892-22f5-4f2e-8dd6-dde744f1a3a9" />
+<img width="1920" height="873" alt="image" src="https://github.com/user-attachments/assets/e734108a-eeba-4467-bb4e-f515907c9597" />
 
 ### Technical Details
 
