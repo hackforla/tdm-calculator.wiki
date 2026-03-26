@@ -8,7 +8,7 @@
   * [[Update Account]]
   * [[Forgot Password]]
 * [[My Projects]]
-* [[Create Projects]]
+* [[Create Project]]
 * [[About]]
 * [[Security]]
    * Archive Projects - this will be added via https://github.com/hackforla/tdm-calculator/issues/2672
