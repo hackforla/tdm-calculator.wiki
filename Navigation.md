@@ -5,7 +5,7 @@ This page documents which navigation items are visible for each user role and lo
 It is intended to support QA, user support, security review, design, development, and product work by providing a clear, role-based reference for navigation visibility and access.
 
 
-### [[User Roles]] Covered
+### [[User Roles]] Covered:
 
 - Visitor (Not Logged In)
 - User
