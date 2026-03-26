@@ -26,8 +26,8 @@ It is intended to support QA, user support, security review, design, development
 | [[About]]                | ✅     | ✅   | ✅    | ✅       | ✅               |
 | [[FAQ]]                  | ✅     | ✅   | ✅    | ✅       | ✅               |
 | [[Feedback]]             | ❌     | ✅   | ❌    | ✅       | ❌               |
-| [[User Profile]]         | ❌     | ✅   | ✅    | ✅       | ✅               |
-| [[Logout]]               | ❌     | ✅   | ✅    | ✅       | ✅               |
+| User Profile         | ❌     | ✅   | ✅    | ✅       | ✅               |
+| Logout              | ❌     | ✅   | ✅    | ✅       | ✅               |
 
 
 <br>
