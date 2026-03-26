@@ -1,6 +1,6 @@
 ### Feedback Form
 - Feedback page will allow a user without admin rights to log any issues/concerns or questions they have and our team will get back to you as soon as possible.
-- To access feedback page, you do not need to be a registered user. But if user is logged in with a non-admin account, the user should also be able to select one or more of their own projects that they have concerns with.
+- To access feedback page, you need to be a registered non admin user.  The user should also be able to select one or more of their  projects that they have concerns with.
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/feedback
