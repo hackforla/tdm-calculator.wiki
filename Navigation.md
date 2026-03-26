@@ -18,9 +18,9 @@ It is intended to support QA, user support, security review, design, development
 
 | Navigation Item       | Visitor | User | Admin | Security | Admin + Security |
 |----------------------|--------|------|-------|----------|------------------|
-| Create Project       | ✅     | ✅   | ✅    | ✅       | ✅               |
+| [[Create Project]]       | ✅     | ✅   | ✅    | ✅       | ✅               |
 | My Projects          | ❌     | ✅   | ✅    | ✅       | ✅               |
-| Submissions          | ❌     | ✅   | ❌    | ✅       | ❌               |
+| [[Submissions]]          | ❌     | ✅   | ❌    | ✅       | ❌               |
 | Manage Submissions   | ❌     | ❌   | ✅    | ❌       | ✅               |
 | Security             | ❌     | ❌   | ❌    | ✅       | ✅               |
 | About                | ✅     | ✅   | ✅    | ✅       | ✅               |
