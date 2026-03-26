@@ -19,15 +19,15 @@ It is intended to support QA, user support, security review, design, development
 | Navigation Item       | Visitor | User | Admin | Security | Admin + Security |
 |----------------------|--------|------|-------|----------|------------------|
 | [[Create Project]]       | ✅     | ✅   | ✅    | ✅       | ✅               |
-| My Projects          | ❌     | ✅   | ✅    | ✅       | ✅               |
+| [[My Projects]]          | ❌     | ✅   | ✅    | ✅       | ✅               |
 | [[Submissions]]          | ❌     | ✅   | ❌    | ✅       | ❌               |
-| Manage Submissions   | ❌     | ❌   | ✅    | ❌       | ✅               |
-| Security             | ❌     | ❌   | ❌    | ✅       | ✅               |
-| About                | ✅     | ✅   | ✅    | ✅       | ✅               |
-| FAQ                  | ✅     | ✅   | ✅    | ✅       | ✅               |
-| Feedback             | ❌     | ✅   | ❌    | ✅       | ❌               |
-| User Profile         | ❌     | ✅   | ✅    | ✅       | ✅               |
-| Logout               | ❌     | ✅   | ✅    | ✅       | ✅               |
+| [[Manage Submissions]]   | ❌     | ❌   | ✅    | ❌       | ✅               |
+| [[Security]]             | ❌     | ❌   | ❌    | ✅       | ✅               |
+| [[About]]                | ✅     | ✅   | ✅    | ✅       | ✅               |
+| [[FAQ]]                  | ✅     | ✅   | ✅    | ✅       | ✅               |
+| [[Feedback]]             | ❌     | ✅   | ❌    | ✅       | ❌               |
+| [[User Profile]]         | ❌     | ✅   | ✅    | ✅       | ✅               |
+| [[Logout]]               | ❌     | ✅   | ✅    | ✅       | ✅               |
 
 
 <br>
