@@ -5,7 +5,7 @@ This page documents which navigation items are visible for each user role and lo
 It is intended to support QA, user support, security review, design, development, and product work by providing a clear, role-based reference for navigation visibility and access.
 
 
-### [[User Roles]] Covered:
+### User Roles Covered:
 _For detailed information about user roles and permissions, see the [[User Roles]] wiki page._
 
 - Visitor (Not Logged In)
@@ -17,6 +17,8 @@ _For detailed information about user roles and permissions, see the [[User Roles
 
 ### Summary: Navigation by Role
 _The navigation items listed below link to their corresponding pages. You can click on each item to explore more details._
+
+<br>
 
 | Navigation Item       | Visitor | User | Admin | Security | Admin + Security |
 |----------------------|--------|------|-------|----------|------------------|
