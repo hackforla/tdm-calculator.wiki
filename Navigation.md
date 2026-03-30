@@ -6,7 +6,7 @@ It is intended to support QA, user support, security review, design, development
 
 
 ### [[User Roles]] Covered:
-- For detailed information about user roles and permissions, see the [[User Roles]] wiki page.
+_For detailed information about user roles and permissions, see the [[User Roles]] wiki page._
 
 - Visitor (Not Logged In)
 - User
@@ -16,7 +16,7 @@ It is intended to support QA, user support, security review, design, development
 
 
 ### Summary: Navigation by Role
-- The navigation items listed below link to their corresponding pages. You can click on each item to explore more details.
+_The navigation items listed below link to their corresponding pages. You can click on each item to explore more details._
 
 | Navigation Item       | Visitor | User | Admin | Security | Admin + Security |
 |----------------------|--------|------|-------|----------|------------------|
