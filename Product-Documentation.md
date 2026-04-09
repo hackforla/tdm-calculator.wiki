@@ -11,7 +11,7 @@
 * [[Create Project]]
 * [[About]]
 * [[Security]]
-   * Archive Projects - this will be added via https://github.com/hackforla/tdm-calculator/issues/2672
+   * [[Archive Projects]]
    * [[Archive Accounts]]
 * [[Submissions]]
 * [Manage Submissions] - this will be added via https://github.com/hackforla/tdm-calculator/issues/2675
