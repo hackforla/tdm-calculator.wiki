@@ -52,7 +52,8 @@ After confirmation, the project will appear on the Archived Projects page.
 
 ### Screen shots of page
 
-<img width="1796" alt="Image" src="https://github.com/user-attachments/assets/846720e5-7d72-477f-bb16-a1cfd7891112" />
+<img width="1796" alt="image" src="https://github.com/user-attachments/assets/73e879bc-41d1-43e6-bdfe-2de92ee0e77d" />
+
 
 ### Technical Details
 
