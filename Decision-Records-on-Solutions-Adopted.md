@@ -24,7 +24,7 @@ This page is part of the [Decision Record](https://github.com/hackforla/tdm-calc
 - [RP005: My Projects Page Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test)
    - [DR Determining who to recruit for the My Projects Page usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-My-Projects-page-usability-testing)
 - [RP013: FAQ Supporting My Projects - General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
-   - [DR Determining who to recruit for the FAQ Supporting My Projects ‐ General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
+   - [DR Determining who to recruit for the FAQ Supporting My Projects ‐ General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/DR:-Determining-who-to-recruit-for-the-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
    - [DR Determining Research Method for the FAQ Supporting My Projects ‐ General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-Research-Method-for-the-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
 - [DR: Snapshot Submission Email Format & Details](https://github.com/hackforla/tdm-calculator/wiki/DR%3A-Snapshot-Submission-Email-Format-%26-Details)
 - [DR: Use of `dangerouslySetInnerHTML](https://github.com/hackforla/tdm-calculator/wiki/DR:-Use-of-%60dangerouslySetInnerHTML%60)
