@@ -52,6 +52,8 @@ After confirmation, the project will appear on the Archived Projects page.
 
 ### Screen shots of page
 
+<img width="1440" height="775" alt="Image" src="https://github.com/user-attachments/assets/846720e5-7d72-477f-bb16-a1cfd7891112" />
+
 ### Technical Details
 
 ### Files that mention Checklist and how they interact
