@@ -7,7 +7,7 @@ Thank you for your interest in usability testing for the TDM Calculator! Below y
 - **Time Commitment:** 15-20 minutes
 - **Format:** Remote, moderated session using Zoom
 - **Eligibility:** Open to all--prefer users with access to printer
-- **Sign-Up:** Use our [Google Calendar](https://calendar.app.google/mPhFEfi46fnCue69A) to sign up for a testing session. 
+- **Sign-Up:** Use our [Google Calendar](https://calendar.app.google/KFU6dok9v5au1Y2t8) to sign up for a testing session. 
 
 <!-- TEMPLATE FOR NEXT USABILITY TEST
 ## Title of Test
