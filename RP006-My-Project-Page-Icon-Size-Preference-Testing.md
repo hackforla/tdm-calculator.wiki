@@ -29,7 +29,7 @@ The purpose of this testing is to gather user feedback on different potential ic
 ## 2 - Preparation
 ### ii - Target Users
    - Utilized HfLA community to represent users for usability testing.
-      - [DR Determining who to recruit for the My Projects page usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Determining-who-to-recruit-for-the-My-Projects-page-usability-testing)
+      - [DR Research: Determining who to recruit for usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Research:-Determining-who-to-recruit-for-usability-testing)
 
 ## 3 - Recruitment
 ### i - End Users 
