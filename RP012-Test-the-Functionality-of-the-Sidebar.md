@@ -42,6 +42,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ### ii - Target Users
    - Utilized HfLA community to represent users for usability testing.
+      - [DR Research: Determining who to recruit for usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Research:-Determining-who-to-recruit-for-usability-testing)
       
 
 ### iii - Sample Project Landing Pages
