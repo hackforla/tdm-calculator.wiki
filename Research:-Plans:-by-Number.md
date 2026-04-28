@@ -12,6 +12,7 @@
 - [Research Plan 11: Printing/Downloading PDFs Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP011-Printing-and-Downloading-PDFs-Usability-Testing)
 - [Research Plan 12: Sidebar Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP012-Test-the-Functionality-of-the-Sidebar)
 - [Research Plan 13: FAQ Supporting My Projects](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
+- [RP014: Delete/Restore Usability Testing]
 
 ## Related Wiki Pages
 - [Research Home page](https://github.com/hackforla/tdm-calculator/wiki/Research-Home-Page)
