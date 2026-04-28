@@ -14,7 +14,7 @@
    * [[Archive Projects]]
    * [[Archive Accounts]]
 * [[Submissions]]
-* [text](https://github.com/hackforla/tdm-calculator/wiki/Manage-Submissions)
+* [Manage Submissions](https://github.com/hackforla/tdm-calculator/wiki/Manage-Submissions)
 * [[FAQ]]
 * [[Feedback]]
 * [[Terms and Conditions]]
