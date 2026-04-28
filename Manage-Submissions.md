@@ -26,7 +26,7 @@ Submissions are visualized in a table with the following columns:
 The following fields are available for the admin to edit:
 - DRO
 - Staff Assigned
-- Assigned
+- Assigned On
 - Invoice Status
 - Invoice Paid Date
 - On Hold
