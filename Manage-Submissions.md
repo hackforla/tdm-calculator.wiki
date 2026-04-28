@@ -37,7 +37,7 @@ The following fields are available for the admin to edit:
 ### Features
 
 #### Search and Filtering
-- Users can search submissions by Project Name, Created By, Assignee. (to be addressed via https://github.com/hackforla/tdm-calculator/issues/3034)
+- Users can search submissions by Project Name, Created By, Assignee.
 - Users can filter and sort submissions using table column filters.
 - Filters and sorting can be cleared using **Reset Filters/Sort** button.
 
