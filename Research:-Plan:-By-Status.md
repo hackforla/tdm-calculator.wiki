@@ -11,9 +11,9 @@
 - [RP014: Delete/Restore Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP014:-Delete-Restore-Usability-Testing)
 
 ### Interview Prep
-- [RP011: Printing/Downloading PDFs Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP011:-Printing-Downloading-PDFs-Usability-Testing)
 
 ### Interviews
+- [RP011: Printing/Downloading PDFs Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP011:-Printing-Downloading-PDFs-Usability-Testing)
 
 ### Data collection and preprocessing
 
