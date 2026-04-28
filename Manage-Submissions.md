@@ -1,7 +1,7 @@
-### Manage Submissions
-- This is an admin-only page, where admins can find all the snapshots submitted by users or other admins to LADOT.
-- Admins can view or edit the details, and view the change log/history of each of the submitted snapshots.
-- Submissions are created from the [[My Projects]] or [[Create Projects]] pages.
+## Manage Submissions
+- This is an admin-only page, where admins can find all the snapshots submitted by users to LADOT.
+- Admins can view or update workflow details, and view the change log/history of each of the submitted snapshots.
+- Projects are created from the [[Create Project]] pages. Submissions are made from [[My Projects]] and Page 5 of the [[Create Project]] wizard.
 
 
 ### Available Information
@@ -20,57 +20,67 @@ Submissions are visualized in a table with the following columns:
 - **Admin Notes** — any information the admin might want to retain (if available)
 - **CofO Date** — certificate of Occupancy date (when applicable)
 
-- **Date Submitted** — submission date (to be added in issue [#2965](https://github.com/hackforla/tdm-calculator/issues/2965))
+- **Date Submitted** — submission date (to be added via https://github.com/hackforla/tdm-calculator/issues/2965)
 
+### Editable Workflow Details
+The following fields are available for the admin to edit:
+- DRO
+- Staff Assigned
+- Assigned
+- Invoice Status
+- Invoice Paid Date
+- On Hold
+- Approval Status
+- Certificate of Occupancy Date / CofO Date
 
 ### Features
 
 #### Search and Filtering
-- Users can search submissions by Project Name, Created By, Assignee. (to be addressed in issue [#3034](https://github.com/hackforla/tdm-calculator/issues/3034))
+- Users can search submissions by Project Name, Created By, Assignee. (to be addressed via https://github.com/hackforla/tdm-calculator/issues/3034)
 - Users can filter and sort submissions using table column filters.
-- Filters and sorting can be cleared using **Reset Filters/Sort**.
+- Filters and sorting can be cleared using **Reset Filters/Sort** button.
 
 #### Navigation
 - Clicking the Project Name opens the related project to calculator, page 5 (project summary).
 - Pagination and items-per-page controls are available at the bottom of the table.
 
-### What Users Can Do
+### What Users (Admins) Can Do
 
-- View and Edit all their submitted snapshots by themselves and all users
+- View and Edit all their submitted snapshots by users
 - View change log for each submission
 - Search, filter, and sort submissions
-- Open related projects for more details
+- View project details (as appears in summary page 5)
 - Add admin notes to any submission
 
-### What Users Cannot Do
+### What Users (Admins) Cannot Do
 
-- Create a new submission
 - Delete a submission
+- Create a submission. To submit a new snapshot, users must navigate to [[My Projects]] and submit from the project workflow. 
 
-To submit a new snapshot, users must navigate to [[My Projects]] and submit from the project workflow. 
+Note: While Admins CAN create snapshots, they will not create projects for any purpose other than testing. 
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/managesubmissions
 - Prod URL: https://tdm.ladot.lacity.org/managesubmissions
-- GitHub location: [Code Search Results for repo:hackforla/tdm-calculator manage submission](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+submission&type=code)
+- GitHub location: Code Search Results for [repo:hackforla/tdm-calculator "manageSubmission"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+manageSubmissions&type=code) and [repo:hackforla/tdm-calculator "manage submissions"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+%22manage+submissions%22&type=code)
 - Figma Design: 
   - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Submissions](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-3101&t=bkFVWLosYmjvwBdS-0)
-  - Figma [TDM Calculator Handoff, User-Facing Screens](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=184-1464&t=BP3opYtKElgmHxR7-0)
+  - Figma [TDM Calculator Figma Pages and Structure, Admin-Facing Screens, Manage Submissions](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=26191-3902&t=uqbXV0qUQFuzXmmd-4)
+  - Figma [TDM Calculator Handoff, Admin-Facing Screens](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=101-3&p=f&t=zDgglIv3n5k2uCSA-0) (Note: This does not have the Manage Submissions frame yet)
 
 ### User Access
 - Requires sign in: TRUE
 - Can access page directly from URL: FALSE
-- User Profile Required for Submissions page: Admin
-   - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
+- User Profile Required for Submissions page: Admin 
+   - To see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
 
 ### Issue label
 - Issue Label on Issue tab: [p-feature: Manage Submissions](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Manage%20Submissions%22)
-- Issue label on Project Board: [p-feature: Manage Submissions](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Submissions+and+process%22)
+- Issue label on Project Board: [p-feature: Manage Submissions](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Manage+Submissions%22)
 
 ### Screen shots of page
 
-<img width="1920" height="600" alt="image" src="https://github.com/user-attachments/assets/e734108a-eeba-4467-bb4e-f515907c9597" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/e734108a-eeba-4467-bb4e-f515907c9597" />
 
 ### Technical Details
 
