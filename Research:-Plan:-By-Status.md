@@ -8,6 +8,7 @@
 - [RP009: FAQ Instructions and Features Usability Testing Stage 1](https://github.com/hackforla/tdm-calculator/wiki/RP009:-FAQ-Instructions-and-Features-Usability-Testing-Stage-1)
 - [RP010: Helpfile Guidelines/Instructions Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP010:-Helpfile-Guidelines-Instructions-Usability-Testing)
 - [RP013: FAQ Supporting My Projects - General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
+- [RP014: Delete/Restore Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP014:-Delete-Restore-Usability-Testing)
 
 ### Interview Prep
 - [RP011: Printing/Downloading PDFs Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP011:-Printing-Downloading-PDFs-Usability-Testing)
