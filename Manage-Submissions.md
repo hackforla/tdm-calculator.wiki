@@ -11,6 +11,7 @@ Submissions are visualized in a table with the following columns:
 - **Created By** — username of the user who submitted the snapshot
 - **Level** — project level  
 - **DRO** — district (e.g., Central, Valley, West LA) 
+- **Submitted** — submission date
 - **Assignee** — assigned LADOT staff   
 - **Assigned** — date staff was assigned
 - **Invoice Status** — billing status (e.g., Not Sent, Sent, Paid)
@@ -20,7 +21,7 @@ Submissions are visualized in a table with the following columns:
 - **Admin Notes** — any information the admin might want to retain (if available)
 - **CofO Date** — certificate of Occupancy date (when applicable)
 
-- **Date Submitted** — submission date (to be added via https://github.com/hackforla/tdm-calculator/issues/2965)
+
 
 ### Editable Workflow Details
 The following fields are available for the admin to edit:
