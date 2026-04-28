@@ -19,7 +19,7 @@ Submissions are visualized in a table with the following columns:
 - **On Hold** — indicates whether the submission is currently on hold 
 - **Approval Status** — current approval state of the submission (e.g., Pending, Terminated, Withdrawn, Denied, Approved, Approved with Conditions)
 - **Admin Notes** — any information the admin might want to retain (if available)
-- **CofO Date** — certificate of Occupancy date (when applicable)
+- **C of O** — certificate of Occupancy date (when applicable)
 
 
 
