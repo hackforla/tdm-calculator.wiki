@@ -15,7 +15,7 @@ Submissions are visualized in a table with the following columns:
 - **Assignee** — assigned LADOT staff   
 - **Assigned** — date staff was assigned
 - **Invoice Status** — billing status (e.g., Not Sent, Sent, Paid)
-- **Invoice Paid Date** — date the invoice was paid (when applicable) 
+- **Invoice Paid** — date the invoice was paid (when applicable) 
 - **On Hold** — indicates whether the submission is currently on hold 
 - **Approval Status** — current approval state of the submission (e.g., Pending, Terminated, Withdrawn, Denied, Approved, Approved with Conditions)
 - **Admin Notes** — any information the admin might want to retain (if available)
