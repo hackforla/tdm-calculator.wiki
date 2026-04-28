@@ -1,4 +1,4 @@
-## Manage Submissions
+### Manage Submissions
 - This is an admin-only page, where admins can find all the snapshots submitted by users to LADOT.
 - Admins can view or update workflow details, and view the change log/history of each of the submitted snapshots.
 - Projects are created from the [[Create Project]] pages. Submissions are made from [[My Projects]] and Page 5 of the [[Create Project]] wizard.
