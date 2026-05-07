@@ -1,7 +1,7 @@
 This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Not-Implemented).
 
 #### Issue 
-[2740](https://github.com/hackforla/tdm-calculator/issues/2740)
+- #[2740](https://github.com/hackforla/tdm-calculator/issues/2740)
 #### Problem Statement
 Checkboxes can not be tabbed to unless a setting is turned on in safari.
 #### Potential Solution
