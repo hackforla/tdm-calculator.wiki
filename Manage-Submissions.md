@@ -44,6 +44,8 @@ The following fields are available for the admin to edit:
 #### Navigation
 - Clicking the Project Name opens the related project to calculator, page 5 (project summary).
 - Pagination and items-per-page controls are available at the bottom of the table.
+- Clicking the pencil icon at the leftmost position in a row opens up the "Edit Submission Status" modal, which contains editable fields for the process details and admin notes. _Note: Admin notes can also be accessed from the "Admin Notes" column._
+- Clicking the bulleted list icon next to the pencil icon opens up the "Submission Log" modal, containing the change log for the respective line item.
 
 ### What Users (Admins) Can Do
 
@@ -51,7 +53,7 @@ The following fields are available for the admin to edit:
 - View change log for each submission
 - Search, filter, and sort submissions
 - View project details (as appears in summary page 5)
-- Add admin notes to any submission
+- Add admin notes to any submission and edit process details by clicking the pencil icon
 
 ### What Users (Admins) Cannot Do
 
@@ -81,7 +83,19 @@ Note: While Admins CAN create snapshots, they will not create projects for any p
 
 ### Screen shots of page
 
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/e734108a-eeba-4467-bb4e-f515907c9597" />
+#### Manage Submissions Main Screen
+##### With horizontal scroll
+<img width="1920" alt="Image" src="https://github.com/user-attachments/assets/cf1d2c30-e2d5-45e8-bbb8-badd7032f8b5" />
+
+##### All column view
+<img width="1920" alt="Image" src="https://github.com/user-attachments/assets/2aad8547-9c5a-4b68-9a82-b5948bf88793" />
+
+#### Edit Submission Modal
+<img width="1300" alt="Image" src="https://github.com/user-attachments/assets/4c28fa5a-932a-4760-99aa-a8d37ae9c9ca" />
+
+#### Change Log Modal
+<img width="1920" alt="Image" src="https://github.com/user-attachments/assets/8b865925-49ac-4121-89ab-5df4778b0e60" />
+
 
 ### Technical Details
 
