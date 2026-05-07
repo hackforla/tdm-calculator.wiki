@@ -3,6 +3,7 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 #### Issue 
 - [#1663: Research EPIC: Usability Testing - My Projects page](https://github.com/hackforla/tdm-calculator/issues/1663)
 - [#2058: Design: Make "Restore from Trash" more discoverable](https://github.com/hackforla/tdm-calculator/issues/2058)
+- [#2908: Research EPIC: Retest Delete/Restore Function on the My Projects Page](https://github.com/hackforla/tdm-calculator/issues/2908)
 
 #### Problem Statement
 During the [RP005: My Projects Page Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test) the UXR team discovered that 58% users who were tasked with restoring a deleted project on the My Projects page either failed to complete the task within 2 minutes or abandoned the task all together.
