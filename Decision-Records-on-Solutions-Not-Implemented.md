@@ -21,6 +21,7 @@ This page is part of the [Decision Record](https://github.com/hackforla/tdm-calc
 - [DR: Hide projects from all admins](https://github.com/hackforla/tdm-calculator/wiki/DR:-hide-projects-from-all-admins)
 - [DR: User Application withdrawal through TDM site](https://github.com/hackforla/tdm-calculator/wiki/DR-User-application-withdrawal-through-the-TDM-site)
 - [DR: Visual inconsistency in warning modals: red warning icon paired with a green primary action button](https://github.com/hackforla/tdm-calculator/wiki/DR:-Visual-inconsistency-in-warning-modals:-red-warning-icon-paired-with-a-green-primary-action-button.)
+- [DR: Azure Private Link networking](https://github.com/hackforla/tdm-calculator/wiki/Azure-Private-Link-networking)
 
 
 --- 
