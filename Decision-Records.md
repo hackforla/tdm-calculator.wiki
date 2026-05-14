@@ -11,6 +11,8 @@ It is important for our team to keep track of Decisions we have made and the det
 * ⛔ [DR: Hide projects from all admins](https://github.com/hackforla/tdm-calculator/wiki/DR%3A-Hide-projects-from-all-admins)
 * ⛔ [DR: User Application withdrawal through TDM site](https://github.com/hackforla/tdm-calculator/wiki/DR-User-application-withdrawal-through-the-TDM-site)
 * ⛔ [DR: Visual inconsistency in warning modals: red warning icon paired with a green primary action button](https://github.com/hackforla/tdm-calculator/wiki/DR:-Visual-inconsistency-in-warning-modals:-red-warning-icon-paired-with-a-green-primary-action-button.)
+* ⛔ [DR: Azure Private Link networking](https://github.com/hackforla/tdm-calculator/wiki/DR:-Azure-Private-Link-networking)
+
 
  - [RP003: Tooltip Discoverability Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP003-Tooltip-Usability-Test)
     - ✅ [DR: Enhanced tooltip discoverability testing needed to assess current design limitations](https://github.com/hackforla/tdm-calculator/wiki/DR:-Enhanced-tooltip-discoverability-testing-needed-to-assess-current-design-limitations)
