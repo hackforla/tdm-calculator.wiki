@@ -4,7 +4,7 @@
 
 #### Pages/elements on the website
 * [[Login]]
-  * [[Registration]]
+  * [[Registration]] - aka Create an Account
   * [[Update Account]]
   * [[Forgot Password]]
 * [[My Projects]]
