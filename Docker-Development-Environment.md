@@ -1,7 +1,7 @@
 # Docker Development Environment
 
 > [!NOTE]
-> This page is meant to be used with PR #2529
+> This page is meant to be used with PR [#2529](https://github.com/hackforla/tdm-calculator/pull/2529)
 
 1. [Overview](#overview)
 1. [Setting up the development environment](#setting-up-the-development-environment)
