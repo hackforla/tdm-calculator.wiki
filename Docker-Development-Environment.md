@@ -1,5 +1,8 @@
 # Docker Development Environment
 
+> [!NOTE]
+> This page is meant to be used with PR #2529
+
 1. [Overview](#overview)
 1. [Setting up the development environment](#setting-up-the-development-environment)
    1. [Copy development `.env` file](#copy-development-env-file)
