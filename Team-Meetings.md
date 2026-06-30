@@ -4,7 +4,7 @@ See all Meeting Times for TDM in your timezone here: https://www.hackforla.org/p
 Meeting Name | Who Attends | Time | Day of the Week | Frequency
 -- | -- | -- | -- | --
 PM | PMs | 6PM Pacific | Wednesday | Weekly
-Design | Designers | 6PM Pacific | Wednesday | Weekly
+Design | Designers | 6:30PM Pacific | Wednesday | Weekly
 Developer | All Developers | 6:30PM Pacific | Wednesday | Weekly
 Research Leads | Research Leads | 3PM Pacific | Tuesdays | Weekly
 Research | ALL Researchers | 8PM Pacific | Wednesday | Weekly
