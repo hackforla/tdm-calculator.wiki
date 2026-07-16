@@ -69,7 +69,7 @@ For a list of _other development topics, see [Development](https://github.com/ha
    npm install
    ```
 
-1. Obtain the `.env` file from the tdm-calculator/Developers G-Drive folder and place it in this /server directory. It contains private info (i.e., the production database connection string) that we cannot put in this public GitHub repo.
+1. Create a file named .env in this /server directory. It contains private info (i.e., database connection strings) that we cannot put in this public GitHub repo. To get the needed contents for this file, go to the 1Password vault "P: TDM - Dev" and find the entry called ".env File Contents (for Developers)", then copy and paste the ".env file contents from here into the .env file you created.
 
 1. Change to the client directory:
 
