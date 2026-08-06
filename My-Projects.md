@@ -5,6 +5,22 @@
 - User can customize projects on single page based on items per page selection at the bottom which has different selections i.e. 10,25,50,100 and All.
 
 ### Features
+
+#### Table Display: My Projects are shown in a table with the following fields:
+- Visibility
+- Status
+- ID
+- Project Name
+- Address
+- Alt No.
+- Created By
+- Created On
+- Last Saved (default sort)
+- Submitted
+- DRO
+- Project Options
+- No Saved Projects
+
 #### Data Exports
 - Printing of projects to PDF
 - Exporting of projects to a .CSV
