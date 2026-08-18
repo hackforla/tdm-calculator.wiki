@@ -13,7 +13,6 @@
 ### Interview Prep
 
 ### Interviews
-- [RP011: Printing/Downloading PDFs Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP011:-Printing-Downloading-PDFs-Usability-Testing)
 
 ### Data collection and preprocessing
 
@@ -27,6 +26,7 @@
 - [RP005: My Projects Page Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test)
 - [RP006: My Projects Page Icon Size Preference Testing](https://github.com/hackforla/tdm-calculator/wiki/RP006-My-Project-Page-Icon-Size-Preference-Testing)
 - [RP007: Download Project to CSV File Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP007-Download-Project-to-CSV-File-Usability-Test)
+- [RP011: Printing/Downloading PDFs Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP011:-Printing-Downloading-PDFs-Usability-Testing)
 - [RP012: Sidebar Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP012-Test-the-Functionality-of-the-Sidebar)
 
 
