@@ -42,27 +42,6 @@ NOTE: Due to circumstances discussed in the below documentation, this research r
       2. [Referenced Resources](#ii---Referenced-Resources)
       3. [Contact Us](#iii---Contact-Us)
 
-~1. [Prerequisites](#1---Prerequisites)
-   1. [Test Plan](#i---Test-Plan)
-2. [Preparation](#2---Preparation)
-   1. [Website Overview Page](#i---Website-Overview-Page)
-   2. [Target Users](#ii---Target-Users)
-   3. [Sample Project Landing Pages](#iii---Sample-Project-Landing-Pages)
-3. [Recruitment](#3---Recruitment)
-   1. [End Users](#i---End-Users)
-4. [Interview Logistics](#4---Interview-Logistics)
-   1. [Interview Materials](#i---Interview-Materials)
-   2. [Tool Setup](#ii---Tool-Setup)
-   3. [UXR Training](#iii---UXR-Training)
-5. [Results](#5---Results)
-   1. [Interview Records](#i---Interview-Records)
-6. [Decision Record](#6---Decsion-Record)
-   2. [Data Analysis](#ii---Data-Analysis)
-   3. [Findings](#iii---Findings)
-7. [Additional Resources](#7---Additional-Resources)
-   1. [Guide to Usability Testing](#i---Guide-to-Usability-Testing**)
-   2. [Referenced Resources](#ii---Referenced-Resources)
-   3. [Contact Us](#iii---Contact-Us)~
 
 ## Round 1 of Testing
 ### 1 - Round 1 Prerequisites
@@ -85,7 +64,6 @@ NOTE: Due to circumstances discussed in the below documentation, this research r
    - Utilized HfLA community to represent users for usability testing.
       - [DR Research: Determining who to recruit for usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Research:-Determining-who-to-recruit-for-usability-testing)
       
-
 ### iii - Sample Project Landing Pages
    - Reused the basic landing page structure from RP004: Reset Button Testing to create the [RP009: FAQ Instructions/Features Landing Page].
 
@@ -118,12 +96,9 @@ NOTE: Due to circumstances discussed in the below documentation, this research r
 ## 5 - Results
 ### i - Interview Records - round 1
 - Saved [interview records - round 1] in the PII drive. Contact research lead for access if needed. 
-
-## 6 - Decision Record
+### ii - Decision Record
 - Due to bias being introduced during the testing in round 1, the following decision was made by the team [DR Re‐doing RP011 usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Re%E2%80%90doing-RP011-usability-testing). To maintain efficiency on testing and eliminate bias in round 2 of testing, the UXR team completed the following: rewrote testing scripts, recruited new interviewees, and completed the interviews in round 2 of testing. 
-   - Edited the [TESTING SCRIPT]
-   - Recruited new interviewees, utilizing the same recruitment messaging that was used in round 1 of testing
-   - Completed user interviews 
+
 
 # Round 2 of Testing
 ## 1 - Prerequisites - round 1
