@@ -157,10 +157,10 @@ NOTE: Due to circumstances discussed in the below documentation, this research r
 ### i - Interview Records
 - Saved [round 2 interview records](https://drive.google.com/drive/folders/1V85tOSokNM-sdeE2agYMzbzHL6zX5m88?usp=drive_link) in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
-- Conducted the initial organization of the quantitative data in the [RP009: My Projects Page Analysis]
+- Conducted the initial organization of the quantitative data in the [RP011: Data Analysis Spreadsheet - Round 2](https://docs.google.com/spreadsheets/d/1bCVz-YB9ZydAvRadvH2x66cnPCFHknWSI3TudFS-YFs/edit?usp=drive_link)
 - Utilized FigJam to analyze data:
-   - Created a [sticky note grid] and organized participant responses to the questions. 
-   - Created [affinity diagram] to further code interview responses based on trends and themes in the responses.
+   - Created a [RP011: Sticky Note Grid](https://drive.google.com/file/d/1z27t2UTyCDuC9cmjetRHnPWscCO6n_zj/view?usp=drive_link) and organized participant responses to the questions. 
+   - Created [RP011: Affinity Diagram](https://drive.google.com/file/d/1scLeze3anHm362Urm0yCFoNfZvNZuZ05/view?usp=drive_link) to further code interview responses based on trends and themes in the responses.
  
 ### iii - Findings
 - Created [RP011: TDM Calculator UXR Presentation](https://docs.google.com/presentation/d/1WNhL-QrBfR8hig2-UuBztU6ZbMaQGDfMbNDutBBqYvw) to discuss findings and potential solutions with stakeholders. 
