@@ -66,7 +66,7 @@ NOTE: Due to circumstances discussed in the below documentation, this research r
       - [DR Research: Determining who to recruit for usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Research:-Determining-who-to-recruit-for-usability-testing)
       
 ### iii - Sample Project Landing Pages
-   - Reused the basic landing page structure from RP004: Reset Button Testing to create the [RP009: FAQ Instructions/Features Landing Page].
+   - Reused the basic landing page structure from RP004: Reset Button Testing to create the [RP011: Printing and Downloading PDFs Landing Page](https://sites.google.com/hackforla.org/rp011/resources).
 
 ## 3 - Round 1 Recruitment
 ### i - End Users 
