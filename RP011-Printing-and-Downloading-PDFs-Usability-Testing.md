@@ -1,7 +1,7 @@
 ### Intro
 The purpose of this study is to understand user behaviors and expectations related to the Printing and Downloading PDFs on page 5 of the "create project" form and the "my projects" page of the TDM Calculator. 
 
-NOTE: Due to circumstances discussed in the below documentation, this research required 2 rounds of testing. Therefore, readers will find multiple versions of documents distinguished by "round 1" and "round 2". These labels outline the differences between the first and second round of testing.   
+NOTE: Due to circumstances discussed in the below documentation, this research required 2 rounds of testing. Therefore, readers will find multiple versions of documents distinguished by "round 1" and "round 2." These labels outline the differences between the first and second round of testing.   
 
 # Contents
 1. [Round 1 of Testing](#1---Round-1-of-Testing)
