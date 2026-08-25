@@ -4,7 +4,45 @@ The purpose of this study is to understand user behaviors and expectations relat
 NOTE: Due to circumstances discussed in the below documentation, this research required 2 rounds of testing. Therefore, readers will find multiple versions of documents distinguished by "round 1" and "round 2". These labels outline the differences between the first and second round of testing.   
 
 # Contents
-1. [Prerequisites](#1---Prerequisites)
+1. [Round 1 of Testing](#1---Round-1-of-Testing)
+   1. [Round 1 Prerequisites](#1---Round-1-Prerequisites)
+      1. [Test Plan](#i---Test-Plan)
+   2. [Round 1 Preparation](#2---Round-1-Preparation)
+      1. [Website Overview Page](#i---Website-Overview-Page)
+      2. [Target Users](#ii---Target-Users)
+      3. [Sample Project Landing Pages](#iii---Sample-Project-Landing-Pages)
+   3. [Round 1 Recruitment](#3---Round-1-Recruitment)
+      1. [End Users](#i---End-Users)
+   4. [Round 1 Interview Logistics](#4---Round-1-Interview-Logistics)
+      1. [Interview Materials](#i---Interview-Materials)
+      2. [Tool Setup](#ii---Tool-Setup)
+      3. [UXR Training](#iii---UXR-Training)
+   5. [Round 1 Results](#5---Round-1-Results)
+      1. [Interview Records](#i---Interview-Records)
+      2. [Decision Record](#ii---Decision-Record)
+2. [Round 2 of Testing](#1---Round-2-of-Testing)
+   1. [Round 2 Prerequisites](#1---Round-2-Prerequisites)
+      1. [Test Plan](#i---Test-Plan)
+   2. [Round 2 Preparation](#2---Round-2-Preparation)
+      1. [Website Overview Page](#i---Website-Overview-Page)
+      2. [Target Users](#ii---Target-Users)
+      3. [Sample Project Landing Pages](#iii---Sample-Project-Landing-Pages)
+   3. [Round 2 Recruitment](#3---Round-2-Recruitment)
+      1. [End Users](#i---End-Users)
+   4. [Round 2 Interview Logistics](#4---Round-2-Interview-Logistics)
+      1. [Interview Materials](#i---Interview-Materials)
+      2. [Tool Setup](#ii---Tool-Setup)
+      3. [UXR Training](#iii---UXR-Training)
+   5. [Round 2 Results](#5---Round-2-Results)
+      1. [Interview Records](#i---Interview-Records)
+      2. [Data Analysis](#ii---Data-Analysis)
+      3. [Findings](#iii---Findings)
+   6. [Additional Resources](#7---Additional-Resources)
+      1. [Guide to Usability Testing](#i---Guide-to-Usability-Testing**)
+      2. [Referenced Resources](#ii---Referenced-Resources)
+      3. [Contact Us](#iii---Contact-Us)
+
+~1. [Prerequisites](#1---Prerequisites)
    1. [Test Plan](#i---Test-Plan)
 2. [Preparation](#2---Preparation)
    1. [Website Overview Page](#i---Website-Overview-Page)
@@ -24,17 +62,17 @@ NOTE: Due to circumstances discussed in the below documentation, this research r
 7. [Additional Resources](#7---Additional-Resources)
    1. [Guide to Usability Testing](#i---Guide-to-Usability-Testing**)
    2. [Referenced Resources](#ii---Referenced-Resources)
-   3. [Contact Us](#iii---Contact-Us)
+   3. [Contact Us](#iii---Contact-Us)~
 
-# Round 1 of Testing
-## 1 - Prerequisites - round 1
-### i - Test Plan
+## Round 1 of Testing
+### 1 - Round 1 Prerequisites
+#### i - Test Plan
    - Created test plan for the Printing/Downloading PDFs.
       - [RP011: Printing/Downloading PDFs Research Plan](https://docs.google.com/document/d/1vqpFtkMDAc9vRvPyA54DvbBX4mCzDolfkwTzzjCbMEY/edit?pli=1&tab=t.0)
          - Referenced prior usability testing [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM.
          - Created [RP011: Participant Tracker - De-Identified](https://docs.google.com/spreadsheets/d/1Aa-thsy12a4F0GmNCErFeh1ofRuNpsp-SqblOi13PyA/edit?usp=drive_link) from the templates used in previous rounds of testing.
-## 2 - Preparation - round 1
+### 2 - Round 1 Preparation
 ### i - Website Overview Page
    - Reused the [overview webpage](https://govcalc.org/) [webpage needs update], which presents the TDM Calculator project.
       - Introduces LA TDM Calculator Project with details about:
@@ -51,13 +89,13 @@ NOTE: Due to circumstances discussed in the below documentation, this research r
 ### iii - Sample Project Landing Pages
    - Reused the basic landing page structure from RP004: Reset Button Testing to create the [RP009: FAQ Instructions/Features Landing Page].
 
-## 3 - Recruitment
+## 3 - Round 1 Recruitment
 ### i - End Users 
 - Sent out a [recruitment message](https://docs.google.com/document/d/1FLvcc8dwyu9nBmQ9higLYcDCy_HTpc3zB__ZvrBVQfA/edit?usp=drive_link) via Slack that allowed participants to sign up for usability testing time slot via a Google Calendar link. 
 - Recorded participant appointments on the [RP010: TDM Participant Tracker - De-Identified]
     - [Full participant tracker in the PII drive] contains information about each participant’s name, interviewer, testing date and time, and landing page assignment. Contact research lead for access if needed.
 
-## 4 - Interview Logistics
+## 4 - Round 1 Interview Logistics
 ### i - Interview Materials
    - Referenced prior usability testing [RP002: Usability Testing 2](https://github.com/hackforla/tdm-calculator/wiki/RP002-Usability-Testing-Round-2).
    - Created [RP011: Printing/Downloading PDFs Testing Script](https://docs.google.com/spreadsheets/d/1nk1dqSrn6OirTC-xzy6DUckzXqYDhCK-yNZdM5H3Bm0/edit?usp=drive_link)
