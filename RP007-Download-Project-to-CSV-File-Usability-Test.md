@@ -70,9 +70,9 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ### iii - UXRs Training 
    - UXR leads reviewed [RP002: TDM UXR Team Lead Responsibilities for Usability Testing ](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing procedures and the My Projects page testing.
-   - Created [RP007: Researcher Instructions](https://docs.google.com/document/d/16sgLnqhCVhw_zqkcrVaw2Ua2DBzAF1mjQuOQY0ZQ0-A/edit?usp=drive_web&ouid=101728139896904767153) to ensure all interview procedures follow the same format and to address any issues with the process before conducting live interviews.
-   - Created [RP007: Interview Process Guide](https://docs.google.com/document/d/1xxsdoaoQh0KiHQc6tHrjWe0TmXtew6RG_IrXLv-tDPY/edit?tab=t.0) to provide researchers instructions for accessing the tools and materials needed to conduct interviews. 
-   - Referenced [RP005: Documenting Observations and Starting the Affinity Diagram](https://docs.google.com/document/d/1BL8rOIerNlvzdhO0gzeSR3MdwabI-S8ywksKjZDsEnI/edit?tab=t.0) to ensure all researchers followed the same process for analyzing transcripts and contributing to the affinity diagram. 
+   - Reviewed [TDM Calculator: Researcher Instructions for Usability Testing](https://docs.google.com/document/d/1nVTdi2shjQCXeHM9A1PaztBbYdoI_jy13xmj7Elh9YI/edit?usp=drive_link) to ensure all interview procedures follow the same format and to address any issues with the process before conducting live interviews.
+   - Reviewed [Guide: How to Use Zoom for User Testing](https://docs.google.com/document/d/1v8qjSyMpbTRMt4Qw1lLEi5Zhq-cNr4i0t--SDTZIS-Q/edit?usp=drive_link) and [Guide: How to use Google Calendar for User Testing](https://docs.google.com/document/d/1gqpTYmZ8k02LRcWOfbbb_E26wnWRtUsMVlMQyRCVCNU/edit?usp=drive_link) to provide researchers instructions for accessing the tools and materials needed to conduct interviews. 
+   - Reviewed [TDM Calculator: Researcher Instructions for Affinity Diagramming](https://docs.google.com/document/d/1o8WkwjCdfQgsrcBK94X8ltZILjrxnMVqto_sV3-nAFo/edit?tab=t.0) to ensure all researchers followed the same process for analyzing transcripts and contributing to the affinity diagram. 
 
 ## 5 - Results
 ### i - Interview Records
