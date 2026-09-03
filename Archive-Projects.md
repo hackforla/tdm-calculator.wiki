@@ -46,13 +46,6 @@ After confirmation, the project will appear on the Archived Projects page.
   - Figma [TDM Calculator Figma Pages and Structure, Security-Facing User-Facing Screens](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=27790-2774&t=L1Wvo5Texj9BT6xx-0)
   - Figma [TDM Calculator Handoff, Security-Facing User-Facing Screens](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=184-1468&t=a2DHWA3Tvnyzyc9C-0) (Note: This does not have the Archived Projects frame yet)
 
-### User Access
-- Requires sign in: [REPLACE WITH TRUE OR FALSE]
-- Can access page directly from URL: [REPLACE WITH TRUE OR FALSE]
-- User Profile Required for [ADD PAGE NAME] page: [REPLACE WITH USER TYPE: visitor (not logged in)/user/admin/security admin/]
-   - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
-
-
 ### Issue label
 - [label:"p-feature: Archived Projects" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Archived%20Projects%22)
 - [label:"p-feature: Archived Projects" on Project Board](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Archived+Projects%22)
