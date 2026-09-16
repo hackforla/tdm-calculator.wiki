@@ -1,4 +1,4 @@
-### My Projects 
+### My Projects (now called My TDM Plans)
 - User will find all of their saved projects under My Projects tab.
 - They have an ability to select one project and can export as CSV, print or create a Duplicate of the project to edit it. If you are admin, then user will be able to see all the projects created by you as well as other users but will not have permission to disable the visibility or delete the projects create by others users. If you are Security user or user, you will have access to view your projects but not other user projects.
 - Users have the ability to search and filter by project type, status, visibility, project name, address, author, alternative number, created on date and modified on date parameters.
