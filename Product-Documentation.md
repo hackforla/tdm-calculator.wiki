@@ -10,7 +10,7 @@
   * [[Registration]] - aka Create an Account
   * [[Update Account]]
   * [[Forgot Password]]
-* [[My TDM Plans]]
+* [My TDM Plans](https://github.com/hackforla/tdm-calculator/wiki/TDM-Plans)
 * [[Create Project]]
 * [[About]]
 * [[Security]]
