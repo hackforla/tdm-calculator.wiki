@@ -10,7 +10,7 @@
   * [[Registration]] - aka Create an Account
   * [[Update Account]]
   * [[Forgot Password]]
-* [[My Projects]]
+* [[My TDM Plans]]
 * [[Create Project]]
 * [[About]]
 * [[Security]]
