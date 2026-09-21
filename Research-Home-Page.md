@@ -1,8 +1,7 @@
 ### Research Roadmaps
 - [Research Output Overview](https://github.com/hackforla/tdm-calculator/wiki/Research-Output-Overview)
   - Research Overviews by: [Participant Type](https://github.com/hackforla/tdm-calculator/wiki/Research-Output-Overview#research-documents-by-participant-type)
-  - Research Plan by Process: [Current Research](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plan:-By-Process:-Current-Research)
-  - Research Plan by Process: Future Research
+  - Research Plan by Status: [Current Research](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plan:-By-Status)
   - Research by Plan Number: [All Research Plans](https://drive.google.com/drive/folders/1st19M-g1J7FKkIZ7l-F66lYy5-6SY7tq)
 
 ### Research Assets
