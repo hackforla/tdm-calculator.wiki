@@ -2,7 +2,7 @@
 - [Research Output Overview](https://github.com/hackforla/tdm-calculator/wiki/Research-Output-Overview)
   - Research Overviews by: [Participant Type](https://github.com/hackforla/tdm-calculator/wiki/Research-Output-Overview#research-documents-by-participant-type)
   - Research Plan by Status: [Current Research](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plan:-By-Status)
-  - Research by Plan Number: [All Research Plans](https://drive.google.com/drive/folders/1st19M-g1J7FKkIZ7l-F66lYy5-6SY7tq)
+  - Research by Plan Number: [All Research Plans](https://github.com/hackforla/tdm-calculator/wiki/Research:-Plans:-by-Number)
 
 ### Research Assets
 - [TDM Usability Testing Recruitment](https://github.com/hackforla/tdm-calculator/wiki/TDM-Usability-Testing-Recruitment) - a WIKI page that we use in usability recruitment messaging
