@@ -2,7 +2,7 @@
 
 ### TDM Generic Templates
 - [TDM Branded Assets](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets)
-   - Report Template
+   - [Report Template](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets#report-template)
    - Letterhead Template
    - Spreadsheet Template
    - Email Signature Template
