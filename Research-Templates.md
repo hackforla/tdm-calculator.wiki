@@ -22,7 +22,6 @@
    - [TDM: Blank Document with Design Template](https://docs.google.com/document/d/15zhjuTErqf87OeQcCsNnSkJn7QpYqChvIANgRsCAwL0/edit?tab=t.0)
    - [TDM: RPXXX: Research Plan Template](https://docs.google.com/document/d/1IfOO7UD0-C7MU5LpKAzys_on9f9ZT1tzucJeKH6pJVg/edit?usp=drive_link)
    - [TDM: RPXXX: Recruitment Message Template](https://docs.google.com/document/d/1MkOjeSiQ8fILaTKHCTFTPDKt3e2L4pMMfuvMsqPONdI/edit?usp=drive_link)
-   - 
 
 #### Google Sheet Templates
    - [Hack for LA TDM Calculator Interview Script template](https://docs.google.com/spreadsheets/d/1clVrAqRtf2CF9HwTUyeSO-c4T4ew7Z8exrxNoDX6cNQ/template/preview)
