@@ -1,8 +1,8 @@
 ## UX Research Guides & Templates
 
 ### TDM Generic Templates
-- [TDM Branded Assets](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets)
-   - [Report Template](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets#report-template)
+- [TDM Branded Assets](https://github.com/hackforla/tdm-calculator/wiki/TDM-Calculator-Branded-Document-Templates-%26-Assets) - the following templates are available on this page
+   - Report Template
    - Letterhead Template
    - Spreadsheet Template
    - Email Signature Template
