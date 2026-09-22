@@ -29,7 +29,7 @@
   - [Project Board filtered by UX research lead label](https://github.com/orgs/hackforla/projects/68/views/5?filterQuery=label%3A%22role%3A+ui%2Fux+research%22%2C%22ready+for+research+lead%22%2C%22pbv%3A+research%22%22research+lead%22)
 
 ### External Tools
-- [ArcGIS Survey 123] - only used in the past
+- [ArcGIS Survey 123](https://survey123.arcgis.com/) - only used in the past
 - [Lyssna (formerly usabilityhub)](https://www.lyssna.com/)
 
 ### Misc.
