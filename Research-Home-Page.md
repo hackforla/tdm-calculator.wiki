@@ -30,7 +30,7 @@
 
 ### External Tools
 - [ArcGIS Survey 123] - only used in the past
-- [Lyssna (formerly usabilityhub)]
+- [Lyssna (formerly usabilityhub)](https://www.lyssna.com/)
 
 ### Misc.
 - [TDM + Hack for LA Research Glossary](https://docs.google.com/spreadsheets/d/1zeS8gQneSPKrnaqDjzymN57gjg41QGBPTYCKM9QxurE/edit?gid=0#gid=0)
