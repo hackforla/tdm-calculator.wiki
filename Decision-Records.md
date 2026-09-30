@@ -13,6 +13,7 @@ It is important for our team to keep track of Decisions we have made and the det
 * ⛔ [DR: Visual inconsistency in warning modals: red warning icon paired with a green primary action button](https://github.com/hackforla/tdm-calculator/wiki/DR:-Visual-inconsistency-in-warning-modals:-red-warning-icon-paired-with-a-green-primary-action-button.)
 * ⛔ [DR: Azure Private Link networking](https://github.com/hackforla/tdm-calculator/wiki/DR:-Azure-Private-Link-networking)
 * ⛔ [DR: Tab to all setting in Safari browser for checkboxes](https://github.com/hackforla/tdm-calculator/wiki/DR:-Tab-to-all-setting-in-Safari-browser-for-checkboxes)
+* ⛔ [DR: Selected project checkboxes are cleared after clicking Reset in filter modal](https://github.com/hackforla/tdm-calculator/wiki/DR-Selected-project-checkboxes-are-cleared-after-clicking-Reset-in-filter-modal)
 
 
  - [RP003: Tooltip Discoverability Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP003-Tooltip-Usability-Test)
