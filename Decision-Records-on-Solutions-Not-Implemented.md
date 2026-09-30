@@ -23,6 +23,7 @@ This page is part of the [Decision Record](https://github.com/hackforla/tdm-calc
 - [DR: Visual inconsistency in warning modals: red warning icon paired with a green primary action button](https://github.com/hackforla/tdm-calculator/wiki/DR:-Visual-inconsistency-in-warning-modals:-red-warning-icon-paired-with-a-green-primary-action-button.)
 - [DR: Azure Private Link networking](https://github.com/hackforla/tdm-calculator/wiki/DR:-Azure-Private-Link-networking)
 - [DR: Tab to all setting in Safari browser for checkboxes](https://github.com/hackforla/tdm-calculator/wiki/DR:-Tab-to-all-setting-in-Safari-browser-for-checkboxes)
+- [DR: Selected project checkboxes are cleared after clicking Reset in filter modal](https://github.com/hackforla/tdm-calculator/wiki/DR-Selected-project-checkboxes-are-cleared-after-clicking-Reset-in-filter-modal)
 
 
 --- 
