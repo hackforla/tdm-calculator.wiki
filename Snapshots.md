@@ -12,7 +12,7 @@ When Snapshots are submitted to LADOT there will be a fee for the review.
 - Manage Submissions
 
 ### User Access
-Only logged in users can create or see snapshots
+Only logged in users can create or see snapshots.
 
 ### Constraints/Features for general users
 Users will be able to make the following changes to a snapshot
