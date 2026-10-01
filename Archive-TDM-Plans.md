@@ -40,7 +40,7 @@ After confirmation, the TDM Plan will appear on the Archived TDM Plans page.
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/archivedprojects
 - Prod URL: https://tdm.ladot.lacity.org/archivedprojects
-- GitHub location: [repo:hackforla/tdm-calculator "Archived TDM Plans"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+%22Archived+Projects%22&type=code)
+- GitHub location: [repo:hackforla/tdm-calculator "Archived"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+%22Archived%22&type=code)
 - Figma Design: 
   - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
   - Figma [TDM Calculator Figma Pages and Structure, Security-Facing User-Facing Screens](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=27790-2774&t=L1Wvo5Texj9BT6xx-0)
