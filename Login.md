@@ -1,6 +1,6 @@
 ### Login
 - Users log into the application
-- Once user is logged in it will allow user to work on projects and save projects.
+- Once user is logged in it will allow user to work on and save TDM Plans.
 - Has links to other pages
    - [Forgot Password](https://github.com/hackforla/tdm-calculator/wiki/Forgot-Password)
    - [Create Account](https://github.com/hackforla/tdm-calculator/wiki/Registration)
