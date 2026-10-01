@@ -29,7 +29,7 @@
 ### User Access
 - Requires sign in: FALSE
 - Can access page directly from URL: TRUE
-- User Profile Required for Create Projects page: visitor (not logged in)/user
+- User Profile Required for Create TDM Plan page: visitor (not logged in)/user
    - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
 
 ### Issue label
@@ -58,7 +58,7 @@
 <img width="902" alt="image" src="https://github.com/hackforla/tdm-calculator/assets/167944477/8d781ca6-c206-4012-b10f-6de0bcb82beb">
 
 ### Technical Details
-See [Calculation Engine](https://github.com/hackforla/tdm-calculator/wiki/Calculation-Engine) for an overview of how the Calculation Wizard works, including Web API calls for retrieving calculation rules, retrieving existing project data, and saving new projects or changes to existing projects. The wizard is also used to edit existing projects (in which case the above urls will have a path that ends with the projectId of the saved project, instead of zero).  If you use the reset project links on a new project, the Wizard inputs are cleared.  if you use the reset project links on an existing project, the inputs are reset to the previously saved values on all pages.
+See [Calculation Engine](https://github.com/hackforla/tdm-calculator/wiki/Calculation-Engine) for an overview of how the Calculation Wizard works, including Web API calls for retrieving calculation rules, retrieving existing project data, and saving new TDM Plans or changes to existing TDM Plans. The wizard is also used to edit existing TDM Plans (in which case the above urls will have a path that ends with the projectId of the saved project, instead of zero).  If you use the reset project links on a new project, the Wizard inputs are cleared.  if you use the reset project links on an existing project, the inputs are reset to the previously saved values on all pages.
 The left sidebar and page navigation footer are common to all pages, though each has different controls displayed and enabled, depending on the state of the calculation and current page.  
 
 The UI is built with a Model-Presentation pattern, where the (non-visual) model is implemented in the [TdmCalculationContainer](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/TdmCalculationContainer.jsx) component and the [TdmCalculationWizard](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/TdmCalculationWizard.jsx) component contains the (visual) presentation of the calculation as a child of the container.  Of particular note, a filter object on the TdmCalculationContainer defines the logic for which rules are rendered on each page of the Wizard. With each change to an of the controls on the first four pages of the wizard, the calculation engine is re-run.
@@ -73,6 +73,6 @@ The TdmCalculationWizard, in turn, is comprised of a whole hierarchy of componen
 
 * Page 4 is [Project Strategies](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/WizardPages/ProjectMeasures.jsx). It is where the user chooses the various TDM Strategies and can see the points they earned toward the Target Points. The available strategies are disabled if they are not applicable (usually based on land uses, mutual exclusivity of related strategies, project level and parking provided). Most have an accordion-style drop-down with a detailed explanation of what the strategy entails.
 
-* Page 5 is the (read-only) [Project Summary](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/WizardPages/ProjectSummary/ProjectSummary.jsx). This page shows all the information about the calculation. It also provides a number of controls that do not affect the calculation itself, but are more about managing the project it represents - such as printing, converting to a snapshot, submitting a snapshot, etc.  Eventually these Call to Action controls should provide the same set of options that are available on the kebab menu of the My Projects page, and frequently invoke modal dialogs to complete the corresponding operation.
+* Page 5 is the (read-only) [Project Summary](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/WizardPages/ProjectSummary/ProjectSummary.jsx). This page shows all the information about the calculation. It also provides a number of controls that do not affect the calculation itself, but are more about managing the project it represents - such as printing, converting to a snapshot, submitting a snapshot, etc.  Eventually these Call to Action controls should provide the same set of options that are available on the kebab menu of the My TDM Plans page, and frequently invoke modal dialogs to complete the corresponding operation.
 
  
