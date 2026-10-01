@@ -1,4 +1,4 @@
-### My Projects (now called My TDM Plans)
+### My TDM Plans (formerly called My TDM Projects)
 - User will find all of their saved TDM Plans under My TDM Plans tab.
 - They have an ability to select one TDM Plan and can export as CSV, print or create a Duplicate of the TDM Plan to edit it. If you are admin, then user will be able to see all the TDM Plans created by you as well as other users but will not have permission to disable the visibility or delete the TDM Plans create by others users. If you are Security user or user, you will have access to view your TDM Plans but not other user TDM Plans.
 - Users have the ability to search and filter by TDM Plan type, status, visibility, TDM Plan name, address, author, alternative number, created on date and modified on date parameters.
