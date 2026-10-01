@@ -60,19 +60,19 @@ imports NavBarLogin, It refers to the functionality and display elements handled
 
 #### LoginId
 
-- [ProjectsDropdown.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Dropdown/ProjectsDropdown.jsx#L44) loginId refers to the unique identifier of the user who created or is associated with a specific project.
+- [ProjectsDropdown.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Dropdown/ProjectsDropdown.jsx#L44) loginId refers to the unique identifier of the user who created or is associated with a specific TDM Plan.
 
 - [ProjectList.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Feedback/ProjectList.jsx#L135)
 loginId represents the unique identifier of the user associated with each listed project
 
 - [PdfFooter.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/PdfPrint/PdfFooter.jsx#L54)
-refers to the unique identifier of the user who is associated with the specific project being displayed in the PDF footer.
+refers to the unique identifier of the user who is associated with the specific TDM Plan being displayed in the PDF footer.
 
 - [MultiProjectToolbarMenu.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Projects/MultiProjectToolbarMenu.jsx#L88)
-loginId refers to the unique identifier of the user who created a specific project, used to determine if the currently logged-in user is the owner of that project.
+loginId refers to the unique identifier of the user who created a specific TDM Plan, used to determine if the currently logged-in user is the owner of that project.
 
 - [ProjectContextMenu.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Projects/ProjectContextMenu.jsx#L71)
-loginId refers to the unique identifier of the user who created the specific project, used to determine if the currently logged-in user (account?.id) is the owner of that project and therefore has permission to perform certain actions (like renaming or deleting the snapshot).
+loginId refers to the unique identifier of the user who created the specific TDM Plan, used to determine if the currently logged-in user (account?.id) is the owner of that project and therefore has permission to perform certain actions (like renaming or deleting the snapshot).
 
 - [SubmitSnapshotPage.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/SubmitSnapshot/SubmitSnapshotPage.jsx#L67)
 "Login" here is used to retrieve the logged-in user's email for error handling and to filter the displayed projects to only those associated with that user's loginId.
@@ -83,7 +83,7 @@ when User's session has expired, to let React know they are logged out and redir
 This code redirects the user to the login page if it tries to fetch a project and gets a "not found" error, suggesting they might not be logged in or authorized.
 
 - [TdmCalculationWizard.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/TdmCalculationWizard.jsx)
-If a user tries to access a specific project without being logged in, this code sends them to the login page first.
+If a user tries to access a specific TDM Plan without being logged in, this code sends them to the login page first.
 
 - [WizardFooter.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/WizardFooter.jsx#L150)
 "Login" here provides the ID of the currently logged-in user to determine how to display the project's snapshot status.
