@@ -14,8 +14,8 @@
 * [[Create Project]]
 * [[About]]
 * [[Security]]
-   * [[Archive Projects]]
-   * [[Archive Accounts]]
+   * [[Archived TDM Plans]]
+   * [[Archived Accounts]]
 * [[Submissions]]
 * [Manage Submissions](https://github.com/hackforla/tdm-calculator/wiki/Manage-Submissions)
 * [[FAQ]]
