@@ -62,8 +62,8 @@
 
 
 ### Issue label
-- Issue Label on Issue tab: [p-feature: My TDM Plans](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20My%20Projects%22)
-- Issue label on Project Board: [p-feature: My Projects](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+My+Projects%22)
+- Issue Label on Issue tab: [p-feature: My TDM Plans](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20My%20TDM%20Plans%22)
+- Issue label on Project Board: [p-feature: My Projects](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A%20My%20TDM%20Plans%22)
 
 ### Screen shots of page
 <img width="1796" alt="image" src="https://github.com/user-attachments/assets/d14a96dc-4c8c-4a7d-83ed-2faebcecce4e" />
