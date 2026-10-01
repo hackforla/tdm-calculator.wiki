@@ -49,7 +49,7 @@ After confirmation, the TDM Plan will appear on the Archived TDM Plans page.
 ### User Access
 - Requires sign in: TRUE
 - Can access page directly from URL: FALSE
-- User Profile Required for Archive TDM Plans page: security admin
+- User Profile Required for Archive TDM Plans page: Security Admin
    - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
 
 ### Issue label
