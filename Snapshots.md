@@ -1,14 +1,14 @@
 # Snapshots
-Users convert projects to snapshots in order to share them with other calculator users and to submit them to LADOT for review.
+Users convert TDM Plan drafts to snapshots in order to share them with other TDM calculator users and to submit them to LADOT for review.
 
 When Snapshots are submitted to LADOT there will be a fee for the review.
 
 ### Areas where snapshots are managed by general users
-- My Projects page
+- My TDM Plan
 - Submissions
 
 ### Areas where snapshots are managed by Admins
-- My Projects page
+- My TDM Plans
 - Manage Submissions
 
 ### User Access
@@ -19,7 +19,7 @@ Users will be able to make the following changes to a snapshot
 * share and unshare
 * add or change DRO (before submission)
 * hide
-* rename it
+* rename
 * delete (before submission)
 
 ### Constraints/Features for Admin users
