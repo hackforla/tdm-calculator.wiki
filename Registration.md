@@ -1,6 +1,6 @@
 ## Create a New Account
 - This functionality helps new user to register for an account to allow you to sign in to the TDM calculator.
-- Once the user is logged in, it will allow the user to work on projects and save projects.
+- Once the user is logged in, it will allow the user to work on and save TDM Plans.
 - Has links to [Login](https://github.com/hackforla/tdm-calculator/wiki/Login)
 
 
