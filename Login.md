@@ -75,7 +75,7 @@ loginId refers to the unique identifier of the user who created a specific TDM P
 loginId refers to the unique identifier of the user who created the specific TDM Plan, used to determine if the currently logged-in user (account?.id) is the owner of that TDM Plan and therefore has permission to perform certain actions (like renaming or deleting the snapshot).
 
 - [SubmitSnapshotPage.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/SubmitSnapshot/SubmitSnapshotPage.jsx#L67)
-"Login" here is used to retrieve the logged-in user's email for error handling and to filter the displayed projects to only those associated with that user's loginId.
+"Login" here is used to retrieve the logged-in user's email for error handling and to filter the displayed TDM Plan to only those associated with that user's loginId.
 
 #### ProjectWizard(mainly uses loginId)
 - [TdmCalculationContainer.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/TdmCalculationContainer.jsx#L87)
