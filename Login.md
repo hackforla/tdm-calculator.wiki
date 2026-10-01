@@ -80,21 +80,21 @@ loginId refers to the unique identifier of the user who created the specific TDM
 #### ProjectWizard(mainly uses loginId)
 - [TdmCalculationContainer.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/TdmCalculationContainer.jsx#L87)
 when User's session has expired, to let React know they are logged out and redirect to the login page
-This code redirects the user to the login page if it tries to fetch a project and gets a "not found" error, suggesting they might not be logged in or authorized.
+This code redirects the user to the login page if it tries to fetch a TDM Plan and gets a "not found" error, suggesting they might not be logged in or authorized.
 
 - [TdmCalculationWizard.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/TdmCalculationWizard.jsx)
 If a user tries to access a specific TDM Plan without being logged in, this code sends them to the login page first.
 
 - [WizardFooter.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/ProjectWizard/WizardFooter.jsx#L150)
-"Login" here provides the ID of the currently logged-in user to determine how to display the project's snapshot status.
+"Login" here provides the ID of the currently logged-in user to determine how to display the TDM Plan's snapshot status.
 
 - ProjectSummary.jsx but it does not exist in this path on github.
-On my local machine code ”Login" refers to loginId, which is the identification number of the user who created this project, used as a property passed to this summary component.
+On my local machine code ”Login" refers to loginId, which is the identification number of the user who created this TDM Plan, used as a property passed to this summary component.
 
 #### Hooks
 
 - [useCheckedProjectsStatusData.js](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/hooks/useCheckedProjectsStatusData.js)
-“login" refers to retrieving and checking if the loginId (the ID of the user who created the project) is the same across all the currently selected projects.
+“login" refers to retrieving and checking if the loginId (the ID of the user who created the TDM Plan) is the same across all the currently selected TDM Plans.
 
 - [useErrorHandler.js](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/hooks/useErrorHandler.js#L15)
 If your session has expired, log in again.
@@ -105,7 +105,7 @@ If your session has expired, log in again.
 "login" refers to the function that makes an HTTP POST request to the /api/accounts/login endpoint on the server, sending the user's email and password to authenticate them and receive a response containing their login status and user information.
 
 - [project.service.js](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/services/project.service.js#L71)
-"login" refers to loginId, which is sent as part of the request body when updating a project's DRO ID.
+"login" refers to loginId, which is sent as part of the request body when updating a TDM Plan's DRO ID.
 
 #### Documentation
 
@@ -114,10 +114,10 @@ To connect with Azure Data Studio mentions Authentication Type: SQL Login
 
 #### Reports
 - [report.html](https://github.com/hackforla/tdm-calculator/blob/develop/server/report.html)
-"logins" is part of the description "sample project and logins", indicating that the associated SQL script manages data related to both a sample project and user logins.
+"logins" is part of the description "sample TDM Plan and logins", indicating that the associated SQL script manages data related to both a sample TDM Plan and user logins.
 
 - [report.json](https://github.com/hackforla/tdm-calculator/blob/develop/server/report.json)
-"logins" is part of the string value "sample project and logins" assigned to the "description" key, indicating that the described database migration (version 0002) pertains to both a sample project and user logins.
+"logins" is part of the string value "sample TDM Plan and logins" assigned to the "description" key, indicating that the described database migration (version 0002) pertains to both a sample TDM Plan and user logins.
 
 #### Tests
 
@@ -140,7 +140,7 @@ the `.post("/api/accounts/login").send({...})` calls simulate the process of a u
 The login function handles user authentication by receiving credentials, verifying them with the accountService, and then either passing the authenticated user to the next stage or returning an error. This process is a crucial entry point, securing the application by ensuring only verified users can proceed to access protected resources and functionality.
 
 - [project.controller.js](https://github.com/hackforla/tdm-calculator/blob/develop/server/app/controllers/project.controller.js)
-(LoginId)The login process authenticates users externally and makes their data available; this code uses that data from req.user to authorize project access. It ensures that users can only view or modify projects they are permitted to, maintaining data security and access control.
+(LoginId)The login process authenticates users externally and makes their data available; this code uses that data from req.user to authorize TDM Plan access. It ensures that users can only view or modify TDM Plans they are permitted to, maintaining data security and access control.
 
 - [account.routes.js](https://github.com/hackforla/tdm-calculator/blob/develop/server/app/routes/account.routes.js)
 Essentially, accountController.login checks who the user is, and jwtSession.login establishes how the user will be authenticated for future requests.
@@ -157,10 +157,10 @@ This code manages the storage of user data necessary for login, specifically ret
 (LoginId)loginId is used to link the submitted feedback to the user who provided it, although the database insert doesn't directly use it.
 
 - [project.service.js](https://github.com/hackforla/tdm-calculator/blob/develop/server/app/services/project.service.js)
-(LoginId)loginId is primarily used to control data access and enforce user permissions when querying or modifying project data, ensuring that users only interact with projects related to them.
+(LoginId)loginId is primarily used to control data access and enforce user permissions when querying or modifying TDM Plan data, ensuring that users only interact with TDM Plans related to them.
 
 - [sendgrid-service.js](https://github.com/hackforla/tdm-calculator/blob/develop/server/app/services/sendgrid-service.js#L81)
-(LoginId)The loginId is used to figure out which projects the person sending feedback was working on, so that information can be included in the email that gets sent.
+(LoginId)The loginId is used to figure out which TDM Plan the person sending feedback was working on, so that information can be included in the email that gets sent.
 
 #### JWT
 - [jwt-session.js](https://github.com/hackforla/tdm-calculator/blob/develop/server/middleware/jwt-session.js)
