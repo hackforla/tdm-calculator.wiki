@@ -63,7 +63,7 @@ imports NavBarLogin, It refers to the functionality and display elements handled
 - [ProjectsDropdown.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Dropdown/ProjectsDropdown.jsx#L44) loginId refers to the unique identifier of the user who created or is associated with a specific TDM Plan.
 
 - [ProjectList.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Feedback/ProjectList.jsx#L135)
-loginId represents the unique identifier of the user associated with each listed project
+loginId represents the unique identifier of the user associated with each listed TDM Plan
 
 - [PdfFooter.jsx](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/PdfPrint/PdfFooter.jsx#L54)
 refers to the unique identifier of the user who is associated with the specific TDM Plan being displayed in the PDF footer.
