@@ -1,3 +1,5 @@
+### Disclaimer
+
 ### Intro
 The purpose of this study is to understand user behaviors and expectations related to the My Projects page of the TDM Calculator. The My Projects page provides the user the ability to view project details, search for projects, select projects, filter by project details, and delete projects.
 
