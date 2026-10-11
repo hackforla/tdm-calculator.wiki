@@ -28,7 +28,7 @@
 
 ### Functions
 * [Snapshots](https://github.com/hackforla/tdm-calculator/wiki/Snapshots)
-* [Search] - This page should show all the search box that appear on pages with project tables (My TDM Plans, Managing Submissions, Submissions, Feedback, Security) - this will be added via https://github.com/hackforla/tdm-calculator/issues/2888
+* [Search] - This page should show all the search box that appear on pages with TDM Plans tables (My TDM Plans, Managing Submissions, Submissions, Feedback, Security) - this will be added via https://github.com/hackforla/tdm-calculator/issues/2888
 
 #### Page Access by Role
 * Spreadsheet [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview) defines View, Use, and Edit permissions by role: All Users, Visitors, Logged-In, Admin, Security.
