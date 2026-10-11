@@ -22,8 +22,8 @@ _The navigation items listed below link to their corresponding pages. You can cl
 
 | Navigation Item       | Visitor | User | Admin | Security | Admin + Security |
 |----------------------|--------|------|-------|----------|------------------|
-| [[Create Project]]       | ✅     | ✅   | ✅    | ✅       | ✅               |
-| [[My Projects]]          | ❌     | ✅   | ✅    | ✅       | ✅               |
+| [[Create TDM Plan]]       | ✅     | ✅   | ✅    | ✅       | ✅               |
+| [[My TDM Plans]]          | ❌     | ✅   | ✅    | ✅       | ✅               |
 | [[Submissions]]          | ❌     | ✅   | ❌    | ✅       | ❌               |
 | [[Manage Submissions]]   | ❌     | ❌   | ✅    | ❌       | ✅               |
 | [[Security]]             | ❌     | ❌   | ❌    | ✅       | ✅               |
@@ -74,13 +74,13 @@ _The navigation items listed below link to their corresponding pages. You can cl
 Navigation visibility:
 
 **Will see:**
-- Create Project  
+- Create TDM Plan
 - About  
 - FAQ  
 - Login  
 
 **Will NOT see:**
-- My Projects  
+- My TDM Plans  
 - Submissions  
 - Manage Submissions  
 - Security  
@@ -102,8 +102,8 @@ Navigation visibility:
 Navigation visibility:
 
 **Will see:**
-- My Projects  
-- Create Project  
+- My TDM Plans  
+- Create TDM Plan
 - Submissions  
 - About  
 - FAQ  
@@ -131,8 +131,8 @@ Navigation visibility:
 Navigation visibility:
 
 **Will see:**
-- My Projects  
-- Create Project  
+- My TDM Plans 
+- Create TDM Plan  
 - Manage Submissions  
 - About  
 - FAQ  
@@ -158,8 +158,8 @@ Navigation visibility:
 Navigation visibility:
 
 **Will see:**
-- My Projects  
-- Create Project  
+- My TDM Plans  
+- Create TDM Plan
 - Security  
 - Submissions  
 - About  
@@ -185,8 +185,8 @@ Navigation visibility:
 Navigation visibility:
 
 **Will see:**
-- My Projects  
-- Create Project  
+- My TDM Plans 
+- Create TDM Plan
 - Security  
 - Manage Submissions  
 - About  
