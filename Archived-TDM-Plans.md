@@ -25,9 +25,7 @@ Archiving a TDM Plan removes it from active workflows while preserving its data.
 
 ### Who Can Archive TDM Plans?
 Archiving permissions are limited to authorized roles such as:
-- Admins
-- Project Managers
-Users without permissions will not have access to archive actions.
+- Security Admins
 
 ### How to Archive a TDM Plan
 (Note: Archive action is not shown on this page and likely occurs elsewhere in the application.)
