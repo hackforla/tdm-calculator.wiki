@@ -1,15 +1,15 @@
 ### Manage Submissions
 - This is an admin-only page, where admins can find all the snapshots submitted by users to LADOT.
 - Admins can view or update workflow details, and view the change log/history of each of the submitted snapshots.
-- Projects are created from the [[Create Project]] pages. Submissions are made from [[My Projects]] and Page 5 of the [[Create Project]] wizard.
+- TDM Plans are created from the [[Create TDM Plans]] pages. Submissions are made from [[My TDM Plans]] and Page 5 of the [[Create TDM Plans]] wizard.
 
 
 ### Available Information
 Submissions are visualized in a table with the following columns:
 - **ID** — unique submission identifier  
-- **Project Name** — clickable link to the related project  
+- **TDM Plans Name** — clickable link to the related TDM Plan
 - **Created By** — username of the user who submitted the snapshot
-- **Level** — project level  
+- **Level** — Development project level  
 - **DRO** — district (e.g., Central, Valley, West LA) 
 - **Submitted** — submission date
 - **Assignee** — assigned LADOT staff   
@@ -37,12 +37,12 @@ The following fields are available for the admin to edit:
 ### Features
 
 #### Search and Filtering
-- Users can search submissions by Project Name, Created By, Assignee.
+- Users can search submissions by TDM Plan Name, Development Project Name, Created By, Assignee.
 - Users can filter and sort submissions using table column filters.
 - Filters and sorting can be cleared using **Reset Filters/Sort** button.
 
 #### Navigation
-- Clicking the Project Name opens the related project to calculator, page 5 (project summary).
+- Clicking the TDM Plan Name opens the related TDM Plan to calculator, page 5 (TDM Plan summary).
 - Pagination and items-per-page controls are available at the bottom of the table.
 - Clicking the pencil icon at the leftmost position in a row opens up the "Edit Submission Status" modal, which contains editable fields for the process details and admin notes. _Note: Admin notes can also be accessed from the "Admin Notes" column._
 - Clicking the bulleted list icon next to the pencil icon opens up the "Submission Log" modal, containing the change log for the respective line item.
@@ -52,15 +52,15 @@ The following fields are available for the admin to edit:
 - View and Edit all their submitted snapshots by users
 - View change log for each submission
 - Search, filter, and sort submissions
-- View project details (as appears in summary page 5)
+- View TDM Plan details (as appears in summary page 5)
 - Add admin notes to any submission and edit process details by clicking the pencil icon
 
 ### What Users (Admins) Cannot Do
 
 - Delete a submission
-- Create a submission. To submit a new snapshot, users must navigate to [[My Projects]] and submit from the project workflow. 
+- Create a submission. To submit a new snapshot, users must navigate to [[My TDM Plans]] and submit from the three dot action menu Submit Snapshot workflow. 
 
-Note: While Admins CAN create snapshots, they will not create projects for any purpose other than testing. 
+Note: While Admins CAN create snapshots, they will not create TDM Plans for any purpose other than testing. 
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/managesubmissions
