@@ -17,7 +17,7 @@ This page describes how Security Admins manage archived user accounts.
 
 
 ### Access and Data Implications
-- Archived users cannot log in or access account, project, or submission data. 
+- Archived users cannot log in or access account, TDM Plans, or submission data. 
 - Only a LADOT/LACP Security Admin can restore access by unarchiving the account.
 - All account data is retained while archived.
 - Archived accounts do not appear in the [[Security]] Roles page until restored.
@@ -47,12 +47,12 @@ This page describes how Security Admins manage archived user accounts.
 
 ###  Navigation Between Related Pages
 - Return to Active Accounts → [[Security]] Roles page
-- See All Archived Projects → [[Archived Projects]] page
+- See All Archived TDM Plans → [[Archived TDM Plans]] page
 
 
-### Relationship Between Accounts and Projects
+### Relationship Between Accounts and TDM Plans
 - Only user accounts can be archived.
-- Associated projects are archived automatically.
+- Associated TDM Plans are archived automatically.
 - Access is restored when the account is restored.
 
 ### URLS
