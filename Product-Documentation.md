@@ -11,7 +11,7 @@
   * [[Update Account]]
   * [[Forgot Password]]
 * [My TDM Plans](https://github.com/hackforla/tdm-calculator/wiki/TDM-Plans)
-* [[Create Project]]
+* [[Create TDM Plan]]
 * [[About]]
 * [[Security]]
    * [[Archived TDM Plans]]
