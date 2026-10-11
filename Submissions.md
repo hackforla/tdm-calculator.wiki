@@ -1,18 +1,18 @@
 ### Submissions
 - Users will find all the snapshots they submitted under the Submissions tab.
 - This page provides a read-only view of snapshots that have already been submitted to LADOT.
-- Submissions are created from the [[My Projects]] or [[Create Projects]] pages, not from this page.
+- Submissions are created from the [[My TDM Plans]] or [[Create TDM Plans]] pages, not from this page.
 - Users can track the status and review progress of each submitted snapshot.
 
 
 ### Available Information
 Submissions are visualized in a table with the following columns:
 - **ID** — unique submission identifier  
-- **Project Name** — clickable link to the related project  
-- **Address** — project address  
+- **TDM Plans Name** — clickable link to the related TDM Plans 
+- **Address** — Development Project address  
 - **Date Submitted** — submission date  
 - **Status Updated** — last update to the submission status  
-- **Level** — project level  
+- **Level** — TDM Plans level  
 -  **DRO** — district (e.g., Central, Valley, West LA)    
 - **Staff Assigned** — assigned LADOT staff (when applicable)  
 - **Assigned Date** — date staff was assigned (when applicable) 
@@ -30,7 +30,7 @@ Submissions are visualized in a table with the following columns:
 - Filters and sorting can be cleared using **Reset Filters/Sort**.
 
 #### Navigation
-- Clicking the Project Name opens the related project to calculator, page 5 (project summary).
+- Clicking the TDM Plans Name opens the related TDM Plans to calculator, page 5 (TDM Plans summary).
 - Pagination and items-per-page controls are available at the bottom of the table.
 
 ### What Users Can Do
@@ -38,14 +38,14 @@ Submissions are visualized in a table with the following columns:
 - View all their submitted snapshots
 - Track submission and review status
 - Search, filter, and sort submissions
-- Open related projects for more details
+- Open related TDM Plans for more details
 
 ### What Users Cannot Do
 
 - Create a new submission
 - Edit or delete a submission
 
-To submit a new snapshot, users must navigate to [[My Projects]] and submit from the project workflow. 
+To submit a new snapshot, users must navigate to [[My TDM Plans]] and submit from the three dot action menu from the end of that TDM Plan's row.
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/submissions
