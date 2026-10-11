@@ -1,6 +1,6 @@
 ### Feedback Form
 - Feedback page will allow a user without admin rights to log any issues/concerns or questions they have and our team will get back to you as soon as possible.
-- To access feedback page, you need to be a registered non admin user.  The user should also be able to select one or more of their  projects that they have concerns with.
+- To access feedback page, you need to be a registered non admin user.  The user should also be able to select one or more of their TDM Plans that they have concerns with.
 
 ### URLS
 - Dev URL: https://tdm-dev.azurewebsites.net/feedback
@@ -29,7 +29,7 @@
 The main React component is [here.](https://github.com/hackforla/tdm-calculator/blob/develop/client/src/components/Feedback/FeedbackPage.jsx)
 
 The Feedback main menu item will only show if the user is not logged in as an admin user.
-If the user is logged in as a non-admin user, the page will execute the Web API GET request to /projects to get all the projects belonging to the user and display their projects in the grid on the page.  The user may select one or more of these projects to tie their feedback to specific project(s), if appropriate.
+If the user is logged in as a non-admin user, the page will execute the Web API GET request to /projects to get all the TDM Plans belonging to the user and display their TDM Plans in the grid on the page.  The user may select one or more of these TDM Plans to tie their feedback to specific TDM Plan(s), if appropriate.
 
 If the user fills out the form and presses the Submit button, a POST request will be sent to the Web API server url /api/feedbacks. This will
 * Insert a record in the Feedback table, 
