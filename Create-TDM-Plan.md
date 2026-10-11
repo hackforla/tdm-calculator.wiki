@@ -34,14 +34,14 @@
 
 ### Issue label
 - Issue Label on Issue tab: 
-   - [p-feature: TDM Plan Page p1](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Page%20p1)
-   - [p-feature: TDM Plan Specifications Page p2](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Project%20Specifications%20Page%20p2)
-   - [p-feature: Target Points Page p3](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Target%20Points%20Page%20p3)
-   - [p-feature: Strategies Page p4](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Strategies%20Page%20p4)
-   - [p-feature: Final Summary Page pg 5](https://github.com/hackforla/tdm-calculator/labels/p-feature%3A%20Final%20Summary%20Page%20pg%205)
+   - [p-feature: TDM Plan Page p1](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+TDM+Plan+Page+p1%22)
+   - [p-feature: TDM Plan Specifications Page p2](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20TDM%20Plan%20Specifications%20Page%20p2%22)
+   - [p-feature: Target Points Page p3](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Target%20Points%20Page%20p3%22)
+   - [p-feature: Strategies Page p4](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Strategies%20Page%20p4%22)
+   - [p-feature: Final Summary Page pg 5](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20Final%20Summary%20Page%20pg%205%22)
 - Issue label on Project Board: 
    - [p-feature: TDM Plan Page p1](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Project+Page+p1%22)
-   - [p-feature: TDM Plan Specifications Page p2](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Project+Specifications+Page+p2%22)
+   - [p-feature: TDM Plan Specifications Page p2](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+TDM+Plan+Specifications+Page+p2%22)
    - [p-feature: Target Points Page p3](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Target+Points+Page+p3%22)
    - [p-feature: Strategies Page p4](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Strategies+Page+p4%22)
    - [p-feature: Final Summary Page pg 5](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=label%3A%22p-feature%3A+Final+Summary+Page+pg+5%22)
