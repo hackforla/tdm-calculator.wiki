@@ -1,7 +1,7 @@
 ### Archived TDM Plans (formerly called Archived Projects)
 
 - The Archived TDM Plans page allows users to view TDM Plans that have been archived and are no longer active. It provides a centralized location to access historical TDM Plan data without cluttering active pTDM Plan workflows.
-- This page is for project managers, admins, and contributors who need to view archived (inactive) TDM Plans, reference past TDM Plan data, and navigate between active and archived TDM Plan views.
+- This page is for city staff who need to view archived (inactive) TDM Plans, reference past TDM Plan data, and navigate between active and archived TDM Plan views.
 
 ### Features & Functionality
 **Table Display**: Archived TDM Plans are shown in a table with the following fields:
