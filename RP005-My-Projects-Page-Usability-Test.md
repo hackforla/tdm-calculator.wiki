@@ -27,7 +27,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ## 1 - Prerequisites
 ### i - Test Plan
-   - Created test plan for the My Projects page.
+   - Created test plan for the My TDM Plans (formerly My Projects) page.
       - [RP005: My Projects Page Research Plan](https://docs.google.com/document/d/1kgn9mjatonuqM0Fy4ej5yfI6iE7jQI-Thk6MA9UAi7A/edit?tab=t.0)
          - Referenced prior usability testing [RP004: Reset Button Usability Test](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test) to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM.
@@ -44,7 +44,7 @@ The purpose of this study is to understand user behaviors and expectations relat
 
 ### ii - Target Users
    - Utilized HfLA community to represent users for usability testing.
-      - [DR Determining who to recruit for the My Projects page usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Research:-Determining-who-to-recruit-for-usability-testing)
+      - [DR Determining who to recruit for the My TDM Plans (formerly My Projects) page usability testing](https://github.com/hackforla/tdm-calculator/wiki/DR-Research:-Determining-who-to-recruit-for-usability-testing)
       
 
 ### iii - Sample Project Landing Pages
