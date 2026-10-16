@@ -1,5 +1,4 @@
 This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
-Issue
 
 Issue [#3261](https://github.com/hackforla/tdm-calculator/issues/3261)
 
