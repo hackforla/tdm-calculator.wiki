@@ -28,6 +28,8 @@ It is important for our team to keep track of Decisions we have made and the det
     - ✅ [DR: Determining who to recruit for the FAQ Supporting My TDM Plans (formerly My Projects) ‐ General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/DR:-Determining-who-to-recruit-for-the-FAQ-Supporting-My-Projects-%E2%80%90-General-Comprehension-Usability-Testing)
 * ✅ [DR: Snapshot Submission Email Format & Details](https://github.com/hackforla/tdm-calculator/wiki/DR%3A-Snapshot-Submission-Email-Format-%26-Details)
 * ✅ [DR: Use of `dangerouslySetInnerHTML](https://github.com/hackforla/tdm-calculator/wiki/DR:-Use-of-%60dangerouslySetInnerHTML%60)
+* ✅ [DR: Clarifying input restrictions for optional TDM Plan fields](https://github.com/hackforla/tdm-calculator/wiki/DR:-Clarifying-input-restrictions-for-optional-TDM-Plan-fields)
+
 
 
 
