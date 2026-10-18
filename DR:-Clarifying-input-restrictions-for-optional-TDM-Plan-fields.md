@@ -6,7 +6,8 @@ Issue [#3261](https://github.com/hackforla/tdm-calculator/issues/3261)
 
 Determine whether the optional fields on the Create TDM Plan page should have a restriction: numeric only, alphanumeric, a specific mask (such as with or AIN/APN), etc. 
 
-<img width="500"  alt="image" src="https://github.com/user-attachments/assets/90086b9d-34d1-4542-b326-da1962bde2bc" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/233d37a0-c2f5-4593-b0f9-d1be175ec2ee" />
+
 
 #### Potential Solution
 
