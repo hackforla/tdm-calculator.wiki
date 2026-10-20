@@ -1,6 +1,5 @@
 * [[User Roles]]
 
-* [[Calculation Engine]]
 
 - [TDM_Calculator_System_Design_Full-draft](https://docs.google.com/document/d/1arL-qzN_6eZFJiYUWz1qSfHqTfDm5GjYw6MvmbVLbhg/)
    - This document establishes the system design baseline for the TDM Calculator, serving as a source of truth for system behavior, FAQs, and onboarding content for end users, LADOT stakeholders, and current and future contributors. It covers the application's core concepts, collaboration model, submission workflow, program guidelines versioning, and key design constraints and tradeoffs.
@@ -16,6 +15,7 @@
 * [[Security]]
    * [[Archived TDM Plans]]
    * [[Archived Accounts]]
+* [[Calculation Engine]]
 * [[Submissions]]
 * [Manage Submissions](https://github.com/hackforla/tdm-calculator/wiki/Manage-Submissions)
 * [[FAQ]]
