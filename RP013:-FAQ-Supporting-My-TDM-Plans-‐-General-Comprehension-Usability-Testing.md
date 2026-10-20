@@ -1,5 +1,5 @@
 ### Intro
-The purpose of this study is to determine if the FAQ content related to the My Projects page provides the appropriate level of support novice users might need to use the My Projects page, and if the content is comprehendable to a variety of audiences. 
+The purpose of this study is to determine if the FAQ content related to the My TDM Plans page provides the appropriate level of support novice users might need to use the My TDM Plans page, and if the content is comprehendable to a variety of audiences. 
 
 # Contents
 1. [Prerequisites](#1---Prerequisites)
@@ -69,7 +69,7 @@ The purpose of this study is to determine if the FAQ content related to the My P
 
 
 ### iii - UXRs Training 
-   - UXR leads reviewed [RP002: TDM UXR Team Lead Responsibilities for Usability Testing ](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing procedures and the My Projects page testing.
+   - UXR leads reviewed [RP002: TDM UXR Team Lead Responsibilities for Usability Testing ](https://docs.google.com/document/d/1t1Ok_9YqswkwyXpvr6WkS2IkBHZlektKnTEIzBjqoDs/edit#heading=h.bdzd77cny9cz)to ensure consistency between previous testing procedures and the My TDM Plans page testing.
    - Created [RP012: Researcher Instructions] to ensure all interview procedures follow the same format and to address any issues with the process before conducting live interviews.
    - Created [RP013: Interview Process Guide] to provide researchers instructions for accessing the tools and materials needed to conduct interviews. 
    - Created [RP013: Documenting Observations and Starting the Affinity Diagram] to ensure all researchers followed the same process for analyzing transcripts and contributing to the affinity diagram. 
@@ -78,7 +78,7 @@ The purpose of this study is to determine if the FAQ content related to the My P
 ### i - Interview Records
 - Saved [interview records] in the PII drive. Contact research lead for access if needed. 
 ### ii - Data Analysis
-- Conducted the initial organization of the quantitative data in the [RP009: My Projects Page Analysis]
+- Conducted the initial organization of the quantitative data in the [RP009: My TDM Plans Page Analysis]
 - Utilized FigJam to analyze data:
    - Created a [sticky note grid] and organized participant responses to the questions. 
    - Created [affinity diagram] to further code interview responses based on trends and themes in the responses.
@@ -90,7 +90,7 @@ The purpose of this study is to determine if the FAQ content related to the My P
 ## 6 - Additional Resources
 
 ### ii - Referenced Resources
-- [GitHub Issue #2444 - EPIC: RP013: FAQ Supporting My Projects ‐ General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/issues/2444)
+- [GitHub Issue #2444 - EPIC: RP013: FAQ Supporting My TDM Plans ‐ General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/issues/2444)
 - [GitHub Wiki page for all prior TDM Calculator usability testing](https://github.com/hackforla/tdm-calculator/wiki/Usability-Testing-Overview)
 - [TDM Calculator Research Plan Template](https://docs.google.com/document/d/1nft7A7frGtNbqCZ3oEUpr9LwTkH6ibAEEh5ZqhNSjP8/edit)
 - [TDM Calculator Participant Tracker Template](https://docs.google.com/spreadsheets/d/1oA0i5ZisjiDFe4X4OriuYKdGrnHoAnP8VQ5GsNKgN6o/edit#gid=2116877320)
