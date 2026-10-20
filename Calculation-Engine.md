@@ -1,3 +1,40 @@
+### What its about
+
+The Calculation Engine page allows Admin users to view the calculation rules used by the TDM Calculator and the function bodies associated with those rules.
+
+### URLS
+- Dev URL: https://tdm-dev.azurewebsites.net/admin
+- Prod URL: https://tdm.ladot.lacity.org/admin
+- GitHub location:
+- Figma Design:
+  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma)
+  - Figma [TDM Calculator Figma Pages and Structure, Admin-Facing Screens]
+  - Figma [TDM Calculator Handoff, Admin-Facing Screens]
+
+### User Access
+- Requires sign in: TRUE
+- Can access page directly from URL: TRUE
+- User Profile Required for Calculation Engine page: Admin
+  - to see all pages that user types can access [TDM: Page Access by Role](https://docs.google.com/spreadsheets/d/1kzIV46hBB7IULKxaB0aY15sCRHa3j_Ksa9fj96BKaWI/preview)
+
+### Issue label
+- Issue Label on Issue tab: [p-feature: Calculation Engine Page](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aissue+label%3A%22p-feature%3A+Calculation+Engine+Page%22)
+- Issue label on Project Board: [p-feature: Calculation Engine Page](https://github.com/orgs/hackforla/projects/68/views/1?filterQuery=p-feature%3A+Calculation+Engine+Page)
+
+### Screen shots of page
+
+<details>
+<summary>Calculation Engine screenshot</summary>
+
+<img width="2048" height="572" alt="Image" src="https://github.com/user-attachments/assets/9bafe6f4-4843-4314-b856-f94fff3eff50" />
+
+</details>
+
+### Technical Details
+
+<details>
+<summary>Technical Details</summary>
+
 ## Conceptual Overview 
 
 The application is built around a _calculation engine_ - an algorithm that applies a hierarchical set of formulas to a set of input values to calculate a result. Each component of the calculation is stored in the database as a rule. Each calculation rule's _value_ is calculated by a javascript function that depends on the _value_ of its dependent (child) rules, so the entire graph is essentially a directed graph (tree) of calculation rules. When we get to the leaf nodes of this tree, they are simply values that have no children, and represent values that the user provides as input to the calculation. Somewhat arbitrarily, these leaf nodes are categorized as either _input_ rules or _measure (aka strategy)_ rules. This is specific to TDM and distinguish between project specification inputs (like Project Name, Number of square feet of retail space, etc.) and TDM Strategies that earn TDM points.
@@ -183,9 +220,4 @@ The Project table also contains some other meta-data about the project, that are
 * adminNotes contains any admin notes that an admin can editfrom the My Projects Page 
 * dateModifiedAdmin is the date on which the adminNotes were last modified
 These operations are mostly performed from the My Projects Page, though many will probably be added to the Project Summary Page of the Wizard at some point.
-
-
-
-
-
-
+</details>
