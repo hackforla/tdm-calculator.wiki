@@ -6,7 +6,7 @@ Issue [#2456](https://github.com/hackforla/tdm-calculator/issues/2456#issuecomme
 
 **Problem Statement**
 
-Determining the best Research Method for the FAQ Supporting My Projects ‐ General Comprehension Usability Testing
+Determining the best Research Method for the FAQ Supporting My TDM Plans ‐ General Comprehension Usability Testing
 
 **Potential Solution**
 
