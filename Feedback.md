@@ -7,9 +7,9 @@
 - Prod URL: https://tdm.ladot.lacity.org/feedback
 - GitHub location: 
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
-  - Figma [TDM Calculator Handoff, User-Facing Screens]
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma: [Feedback page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=35205-207825&t=jLUITJLJNQZ4Ro9p-1)
+  - Handoff Figma: [Feedback page mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=116-1486&t=CeL5eSd6VZOw5dYZ-1)
 
 ### User Access
 - Requires sign in: TRUE
