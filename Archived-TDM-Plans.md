@@ -41,7 +41,7 @@ After confirmation, the TDM Plan will appear on the Archived TDM Plans page.
 - GitHub location: [repo:hackforla/tdm-calculator "Archived"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+%22Archived%22&type=code)
 - Figma Design: 
   - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Design Figma: [Archived TDM Plans ](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=37365-11679&t=jLUITJLJNQZ4Ro9p-1)
+  - Design Figma: [Archived TDM Plans page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=37365-11679&t=jLUITJLJNQZ4Ro9p-1)
   - Handoff Figma: (Note: This does not have the Archived TDM Plan frame yet)
 
 ### User Access
