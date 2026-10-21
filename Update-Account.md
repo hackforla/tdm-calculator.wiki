@@ -9,9 +9,9 @@ If a user want to edit account details, the Update Account feature will allow th
 - Prod URL: https://tdm.ladot.lacity.org/updateaccount
 - GitHub location: 
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Update Account]
-  - Figma [TDM Calculator Handoff, User-Facing Screens, Update Account]
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma: [TDM Calculator Figma Pages and Structure, User-Facing Screens, Update Account]
+  - Handoff Figma: [TDM Calculator Handoff, User-Facing Screens, Update Account]
 
 ### User Access
 - Requires sign in: TRUE
