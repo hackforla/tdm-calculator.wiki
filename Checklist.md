@@ -8,9 +8,9 @@
 - Prod URL: https://tdm.ladot.lacity.org/
 - GitHub location: [Code Search Results for repo:hackforla/tdm-calculator checklist ](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+checklist&type=code) - see Technical Details below for more information
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Checklist]
-  - Figma [TDM Calculator Handoff, User-Facing Screens, Checklist]
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma: 
+  - Handoff Figma: 
   
 ### User Access
 - Requires sign in: FALSE
