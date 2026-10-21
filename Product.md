@@ -64,17 +64,14 @@ What is the MoSCoW method?
 - [ ] review issues with [epic label](https://github.com/hackforla/tdm-calculator/issues?q=is%3Aopen+is%3Aissue+label%3Aepic) and define how to break down further
 
 ### Recurring items: 
-- [ ] Review assignments for each PM
-   - [ ] [Bonnie](https://github.com/hackforla/tdm-calculator/issues/assigned/ExperimentsInHonesty)
-   - [ ] [Parisa](https://github.com/hackforla/tdm-calculator/issues/assigned/parisajf)
-   - [ ] [Angela](https://github.com/hackforla/tdm-calculator/issues/assigned/angelaliao1231)
-   - [ ] [Sena](https://github.com/hackforla/tdm-calculator/issues/assigned/senakim18)
-   - [ ] [Vihar](https://github.com/hackforla/tdm-calculator/issues/assigned/Vihardesai20)
-   - [ ] [Jasika](https://github.com/hackforla/tdm-calculator/issues/assigned/JasikaKalra)
-   - [ ] [Natallya](https://github.com/hackforla/tdm-calculator/issues/assigned/ngorokh)
+- [ ] Review assignments for each PM see Agenda
+
 
 #### All Completed Issues Should have Assignees
 - Product: Make sure that all issues get properly attributed weekly [#2525](https://github.com/hackforla/tdm-calculator/issues/2525)
+
+### How To Documents
+- [How to edit Tooltips](https://docs.google.com/document/d/1ttMO6Lbgn67nBuL79gOFazPcmVVh-wP8e_Jzkvl03LA/)
 
 
 
