@@ -10,9 +10,9 @@
   - Allows anyone to create a new account with name, email, and password. Successful registration logs the user in.
 - GitHub location: 
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Registration]
-  - Figma [TDM Calculator Handoff, User-Facing Screens, Registration]
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma: [Registration page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=31377-4055&t=jLUITJLJNQZ4Ro9p-1)
+  - Handoff Figma: [Registration page mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=129-1052&t=CeL5eSd6VZOw5dYZ-1)
 
 ### User Access
 - Requires sign in: FALSE
