@@ -8,9 +8,9 @@
 - Prod URL: [https://tdm.ladot.lacity.org/termsandconditions](https://tdm.ladot.lacity.org/termsandconditions)
 - GitHub location: 
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Terms & Conditions]
-  - Figma [TDM Calculator Handoff, User-Facing Screens, Terms & Conditions]
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma:
+  - Handoff Figma:
 
 ### User Access
 - Requires sign in: FALSE
