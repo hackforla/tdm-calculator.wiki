@@ -23,8 +23,18 @@
 - GitHub location: 
 - Figma Design: 
   - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
-  - Figma [TDM Calculator Handoff, User-Facing Screens]
+  - Design Figma:
+    - [Create TDM Plan page 1 mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-1920&t=jLUITJLJNQZ4Ro9p-1)
+    - [Create TDM Plan page 2 mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-2009&t=jLUITJLJNQZ4Ro9p-1)
+    - [Create TDM Plan page 3 mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-2292&t=jLUITJLJNQZ4Ro9p-1)
+    - [Create TDM Plan page 4 mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-2372&t=jLUITJLJNQZ4Ro9p-1)
+    - [Create TDM Plan page 5 mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-991&t=jLUITJLJNQZ4Ro9p-1)
+  - Handoff Figma:
+    - [Create TDM Plan page 1 mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=158-1966&t=CeL5eSd6VZOw5dYZ-1)
+    - [Create TDM Plan page 2 mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=158-2055&t=CeL5eSd6VZOw5dYZ-1)
+    - [Create TDM Plan page 3 mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=158-2273&t=CeL5eSd6VZOw5dYZ-1)
+    - [Create TDM Plan page 4 mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=158-2348&t=CeL5eSd6VZOw5dYZ-1)
+    - [Create TDM Plan page 5 mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=115-3551&t=CeL5eSd6VZOw5dYZ-1)
 
 ### User Access
 - Requires sign in: FALSE
