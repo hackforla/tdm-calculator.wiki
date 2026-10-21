@@ -72,7 +72,7 @@ What is the MoSCoW method?
 
 ### How To Documents
 - [How to edit Tooltips](https://docs.google.com/document/d/1ttMO6Lbgn67nBuL79gOFazPcmVVh-wP8e_Jzkvl03LA/)
-- [Update FAQ Items in TDM Calculator](https://docs.google.com/document/d/1P4VUFZ-t6phbZ1CFUuHD8FLwQSP3dGmGOBofmhEm244)
+- [How to edit Update FAQ Items in TDM Calculator](https://docs.google.com/document/d/1P4VUFZ-t6phbZ1CFUuHD8FLwQSP3dGmGOBofmhEm244)
 
 
 
