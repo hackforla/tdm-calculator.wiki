@@ -8,9 +8,9 @@
 - Prod URL: https://tdm.ladot.lacity.org/forgotpassword
 - GitHub location: 
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Forgot Password]
-  - Figma [TDM Calculator Handoff, User-Facing Screens, Forgot Password]
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma: [TDM Calculator Figma Pages and Structure, User-Facing Screens, Forgot Password]
+  - Handoff Figma: [TDM Calculator Handoff, User-Facing Screens, Forgot Password]
 
 ### User Access
 - Requires sign in: FALSE
