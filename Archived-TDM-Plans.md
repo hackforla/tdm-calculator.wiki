@@ -40,9 +40,9 @@ After confirmation, the TDM Plan will appear on the Archived TDM Plans page.
 - Prod URL: https://tdm.ladot.lacity.org/archivedprojects
 - GitHub location: [repo:hackforla/tdm-calculator "Archived"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+%22Archived%22&type=code)
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, Security-Facing User-Facing Screens](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=27790-2774&t=L1Wvo5Texj9BT6xx-0)
-  - Figma [TDM Calculator Handoff, Security-Facing User-Facing Screens](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=184-1468&t=a2DHWA3Tvnyzyc9C-0) (Note: This does not have the Archived TDM Plan frame yet)
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma: [Archived TDM Plans ](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=37365-11679&t=jLUITJLJNQZ4Ro9p-1)
+  - Handoff Figma: (Note: This does not have the Archived TDM Plan frame yet)
 
 ### User Access
 - Requires sign in: TRUE
