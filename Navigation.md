@@ -213,12 +213,14 @@ Navigation visibility:
 - Prod URL: https://tdm.ladot.lacity.org/
 - GitHub location: Code Search Results for [repo:hackforla/tdm-calculator "header"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+header&type=code) and [repo:hackforla/tdm-calculator "footer"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+footer&type=code) - both of these will show things with similar names (e.g., columnheader and PDFfooter)
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, Full Design System, Navigation] 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Navigation] 
-  - Figma [TDM Calculator Figma Pages and Structure, Admin-Facing Screens, Navigation]
-  - Figma [TDM Calculator Figma Pages and Structure, Security-Facing Screens, Navigation]
-  - Figma [TDM Calculator Handoff, Admin-Facing Screens
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma:
+    - Navigation page mockup (Full Design System):
+    - Navigation page mockup (User-Facing Screens):
+    - Navigation page mockup (Admin-Facing Screens):
+    - Navigation page mockup (Security-Facing Screens):
+  - Handoff Figma:
+    - Navigation page mockup (Admin-Facing Screens):
 
 ### Issue label
 - [label:"p-feature: navigation" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20navigation%22)
