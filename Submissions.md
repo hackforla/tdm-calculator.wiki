@@ -52,9 +52,9 @@ To submit a new snapshot, users must navigate to [[My TDM Plans]] and submit fro
 - Prod URL: https://tdm.ladot.lacity.org/submissions
 - GitHub location: [Code Search Results for repo:hackforla/tdm-calculator submission](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+submission&type=code)
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, Submissions](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-3101&t=bkFVWLosYmjvwBdS-0)
-  - Figma [TDM Calculator Handoff, User-Facing Screens](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=184-1464&t=BP3opYtKElgmHxR7-0)
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma: [Submissions page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=26665-15077&t=jLUITJLJNQZ4Ro9p-1)
+  - Handoff Figma:
 
 ### User Access
 - Requires sign in: TRUE
