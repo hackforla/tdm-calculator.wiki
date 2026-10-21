@@ -60,9 +60,9 @@ This page describes how Security Admins manage archived user accounts.
 - Prod URL: https://tdm.ladot.lacity.org/archivedaccounts
 - GitHub location: [repo:hackforla/tdm-calculator "Archived Accounts"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+%22Archived+Accounts%22&type=code)
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens]
-  - Figma [TDM Calculator Handoff, User-Facing Screens]
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma: [Archived Accounts page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=27790-2337&t=jLUITJLJNQZ4Ro9p-1)
+  - Handoff Figma:
 
 ### User Access
 - Requires sign in: TRUE
