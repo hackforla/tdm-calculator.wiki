@@ -7,9 +7,9 @@ The Calculation Engine page allows Admin users to view the calculation rules use
 - Prod URL: https://tdm.ladot.lacity.org/admin
 - GitHub location:
 - Figma Design:
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma)
-  - Figma [TDM Calculator Figma Pages and Structure, Admin-Facing Screens]
-  - Figma [TDM Calculator Handoff, Admin-Facing Screens]
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma)
+  - Design Figma: 
+  - Handoff Figma: 
 
 ### User Access
 - Requires sign in: TRUE
