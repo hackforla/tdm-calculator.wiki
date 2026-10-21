@@ -10,9 +10,9 @@
 - Prod URL: https://tdm.ladot.lacity.org/faqs
 - GitHub location: 
 - Figma Design: 
-  - WIKI [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Figma [TDM Calculator Figma Pages and Structure, User-Facing Screens, FAQ]
-  - Figma [TDM Calculator Handoff, User-Facing Screens, FAQ]
+  - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
+  - Design Figma: [FAQ page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-1322&t=jLUITJLJNQZ4Ro9p-1)
+  - Handoff Figma: [FAQ page mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=116-1175&t=CeL5eSd6VZOw5dYZ-1)
 
 ### User Access
 - Requires sign in: FALSE
