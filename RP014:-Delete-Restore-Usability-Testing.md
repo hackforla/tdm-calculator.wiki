@@ -2,7 +2,7 @@
 The My Projects page has been renamed to My TDM Plans page.
 
 ### Intro
-The purpose of this study is to understand user behaviors and expectations related to the delete/restore projects feature on the My TDM Plans Page. As a result of the UXR team findings in [Research Plan 5: My Projects Page User Testing](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test) the design team made updates to the My TDM Plans page delete and restore projects functionality. For RP014, we are testing these new designs with users. 
+The purpose of this study is to understand user behaviors and expectations related to the delete/restore projects feature on the My TDM Plans Page. As a result of the UXR team findings in [Research Plan 5: My TDM Plans (formerly My Projects) Page User Testing](https://github.com/hackforla/tdm-calculator/wiki/RP005-My-Projects-Page-Usability-Test) the design team made updates to the My TDM Plans page delete and restore projects functionality. For RP014, we are testing these new designs with users. 
 
 # Contents
 1. [Prerequisites](#1---Prerequisites)
