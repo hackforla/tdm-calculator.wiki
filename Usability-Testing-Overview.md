@@ -33,15 +33,15 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP004 Reset Button Usability Test](RP004-Reset-Button-Usability-Test)
 
-### RP005: My Projects Page Usability Test
+### RP005: My TDM Plans (formerly My Projects) Page Usability Test
 - Date: December 8th - December 24th 2024
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
-- Details: [RP005 My Projects Page Usability Test](RP005-My-Projects-Page-Usability-Test)
+- Details: [RP005 My TDM Plans (formerly My Projects) Page Usability Test](RP005-My-Projects-Page-Usability-Test)
 
-### RP006: My Projects Page Icon Size Preference Testing 
+### RP006: My TDM Plans (formerly My Projects) Page Icon Size Preference Testing 
 - Date: February 13th - 18th, 2025
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
-- Details: [RP006 My Projects Page Icon Size Preference Testing ](RP006-My-Project-Page-Icon-Size-Preference-Testing)
+- Details: [RP006 My TDM Plans (formerly My Projects) Page Icon Size Preference Testing ](RP006-My-Project-Page-Icon-Size-Preference-Testing)
 
 ### RP007: Download Project to CSV File Usability Testing
 - Date: TBD
@@ -73,7 +73,7 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP012 Test the Functionality of the Sidebar](RP012-Test-the-Functionality-of-the-Sidebar)
 
-### RP013: FAQ Supporting My Projects - General Comprehension Usability Testing 
+### RP013: FAQ Supporting My TDM Plans - General Comprehension Usability Testing 
 - Date: TBD
 - UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
 - Details: [RP013 FAQ Supporting My Projects - General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-TDM-Plans-%E2%80%90-General-Comprehension-Usability-Testing)
