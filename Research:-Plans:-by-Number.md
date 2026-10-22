@@ -11,7 +11,7 @@
 - [Research Plan 10: Helpfile Guidelines Instructions Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP010-Helpfile-Guidelines-and-Instructions-Usability-Testing)
 - [Research Plan 11: Printing/Downloading PDFs Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP011-Printing-and-Downloading-PDFs-Usability-Testing)
 - [Research Plan 12: Sidebar Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP012-Test-the-Functionality-of-the-Sidebar)
-- [Research Plan 13: FAQ Supporting My Projects](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-TDM-Plans-%E2%80%90-General-Comprehension-Usability-Testing)
+- [RRP013: FAQ Supporting My TDM Plans ‐ General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-TDM-Plans-%E2%80%90-General-Comprehension-Usability-Testing)
 - [Research Plan 14: Delete/Restore Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP014:-Delete-Restore-Usability-Testing)
 
 ## Research Plan by Number Google Drive
