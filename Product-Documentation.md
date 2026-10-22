@@ -15,7 +15,6 @@
 * [[Security]]
    * [[Archived TDM Plans]]
    * [[Archived Accounts]]
-* [[Calculation Engine]]
 * [[Submissions]]
 * [Manage Submissions](https://github.com/hackforla/tdm-calculator/wiki/Manage-Submissions)
 * [[FAQ]]
@@ -24,6 +23,7 @@
 * [[Privacy Policy]]
 * [[Checklist]]
 * [[Navigation]] 
+* [Calculation Engine Admin](https://github.com/hackforla/tdm-calculator/wiki/Calculation-Engine)
 * [Credits] - this will be added via https://github.com/hackforla/tdm-calculator/issues/2681
 
 ### Functions
