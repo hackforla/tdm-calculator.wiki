@@ -1,5 +1,5 @@
 ### Disclaimer: 
-The My Projects page has been renamed to My TDM Plans
+The My Projects page has been renamed to My TDM Plans page.
 
 ### Intro
 The purpose of this study is to understand user behaviors and expectations related to the My TDM Plans (formerly My Projects) page of the TDM Calculator. The My TDM Plans (formerly My Projects) page provides the user the ability to view project details, search for projects, select projects, filter by project details, and delete projects.
