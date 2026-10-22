@@ -1,5 +1,8 @@
 This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
 
+### Disclaimer
+My Projects page has been renamed to My TDM Plans.
+
 #### Issue 
 - [#1663: Research EPIC: Usability Testing - My Projects page](https://github.com/hackforla/tdm-calculator/issues/1663)
 - [#2058: Design: Make "Restore from Trash" more discoverable](https://github.com/hackforla/tdm-calculator/issues/2058)
