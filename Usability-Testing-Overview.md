@@ -50,35 +50,35 @@ We have performed Usability Testing on the TDM Calculator Application, and we wi
 
 ### RP008:FAQ Page Usability Testing (users: dogfooding) 
 - Date: TBD
-- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- UX lead: 
 - Details: [RP008 FAQ Page Usability Testing](RP008-FAQ-Page-Usability-Testing)
 
 ### RP009:FAQ Instructions and Features Usability Testing Stage 1 (users: dogfooding) 
 - Date: TBD
-- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- UX lead: 
 - Details: [RP009 FAQ Instructions and Features Usability Testing Stage 1](RP009-FAQ-Instructions-and-Features-Usability-Testing-Stage-1)
 
 ### RP010: Helpfile Guidelines/Instructions Usability Testing (for the FAQ and About Pages) 
 - Date: TBD
-- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- UX lead:
 - Details: [RP010 Helpfile Guidelines and Instructions Usability Testing](RP010-Helpfile-Guidelines-and-Instructions-Usability-Testing)
 
 ### RP011: Printing/Downloading PDFs Usability Testing 
 - Date: TBD
-- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- UX lead:
 - Details: [RP011 Printing and Downloading PDFs Usability Testing](RP011-Printing-and-Downloading-PDFs-Usability-Testing)
 
 ### RP012: Test the Functionality of the Sidebar 
 - Date: TBD
-- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- UX lead: 
 - Details: [RP012 Test the Functionality of the Sidebar](RP012-Test-the-Functionality-of-the-Sidebar)
 
 ### RP013: FAQ Supporting My TDM Plans - General Comprehension Usability Testing 
 - Date: TBD
-- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- UX lead: 
 - Details: [RP013 FAQ Supporting My TDM Plans - General Comprehension Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP013:-FAQ-Supporting-My-TDM-Plans-%E2%80%90-General-Comprehension-Usability-Testing)
 
 ### RP014: Delete/Restore Projects Usability Testing 
 - Date: TBD
-- UX lead: [Melissa Perry](https://www.linkedin.com/in/melissakayeperry/) and [Abby Rivard](https://www.linkedin.com/in/abbyrivard/)
+- UX lead: 
 - Details: [RP014 Delete/Restore Projects Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP014:-Delete-Restore-Projects-Usability-Testing)
