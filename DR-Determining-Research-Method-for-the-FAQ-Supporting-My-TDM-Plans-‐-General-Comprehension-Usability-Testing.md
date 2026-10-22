@@ -1,5 +1,8 @@
 This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records-on-Solutions-Adopted).
 
+**Disclaimer** 
+The My Projects page has been renamed to My TDM Plans page.
+
 **Issue**
 
 Issue [#2456](https://github.com/hackforla/tdm-calculator/issues/2456#issuecomment-2918424478)
