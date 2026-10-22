@@ -1,6 +1,6 @@
 --- 
 ### Disclaimer: 
-The My Projects page has been renamed My TDM Plans.
+The My Projects page has been renamed to My TDM Plans page.
 
 
 This page is part of the [Decision Record](https://github.com/hackforla/tdm-calculator/wiki/Decision-Records) section of the wiki
