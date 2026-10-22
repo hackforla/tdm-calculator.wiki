@@ -1,4 +1,5 @@
-### Disclaimer: My Projects page has been renamed to My TDM Plans
+### Disclaimer: 
+My Projects page has been renamed to My TDM Plans
 
 ### Intro
 The purpose of this testing is to gather user feedback on different potential icon sizes for the My Projects page menu of the TDM Calculator.  The icons allow the user the ability to delete projects, download projects to a CSV file, print, and hide projects.
