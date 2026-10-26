@@ -25,9 +25,7 @@ The Calculation Engine page allows Admin users to view the calculation rules use
 
 <details>
 <summary>Calculation Engine screenshot</summary>
-
-<img width="900" alt="Image" src="https://github.com/user-attachments/assets/9bafe6f4-4843-4314-b856-f94fff3eff50" />
-
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/76574beb-e4f3-4e1b-822b-093115e744c1" />
 </details>
 
 ### Technical Details
