@@ -32,14 +32,13 @@ The Calculation Engine page allows Admin users to view the calculation rules use
 
 ### Technical Details
 
-<details>
-<summary>Technical Details</summary>
+At the time the database architecture for the Application was created, we were referring to the artifact that would be created as a project. Since then the name of the artifact has been changed to TDM Plan in the Application, in order to differentiate between a user's real estate development project ("Development Project") and a TDM Plan. The database still refers to project when it means TDM Plan or project (e.g. Project Name or Name means TDM Plan name, Project Specifications means Development Project Specifications).
 
 ## Conceptual Overview 
 
-The application is built around a _calculation engine_ - an algorithm that applies a hierarchical set of formulas to a set of input values to calculate a result. Each component of the calculation is stored in the database as a rule. Each calculation rule's _value_ is calculated by a javascript function that depends on the _value_ of its dependent (child) rules, so the entire graph is essentially a directed graph (tree) of calculation rules. When we get to the leaf nodes of this tree, they are simply values that have no children, and represent values that the user provides as input to the calculation. Somewhat arbitrarily, these leaf nodes are categorized as either _input_ rules or _measure (aka strategy)_ rules. This is specific to TDM and distinguish between project specification inputs (like Project Name, Number of square feet of retail space, etc.) and TDM Strategies that earn TDM points.
+The application is built around a _calculation engine_ - an algorithm that applies a hierarchical set of formulas to a set of input values to calculate a result. Each component of the calculation is stored in the database as a rule. Each calculation rule's _value_ is calculated by a javascript function that depends on the _value_ of its dependent (child) rules, so the entire graph is essentially a directed graph (tree) of calculation rules. When we get to the leaf nodes of this tree, they are simply values that have no children, and represent values that the user provides as input to the calculation. Somewhat arbitrarily, these leaf nodes are categorized as either _input_ rules or _measure (aka strategy)_ rules. This is specific to TDM and distinguish between development project specification inputs (like Development Project Name, Number of square feet of retail space, etc.) and TDM Strategies that earn TDM points.
 
-There is currently only one set of rules that comprise the official TDM calculation, though we expect in the future to need to keep different versions of the overall calculation as the rules change over time once the application is in production. This will require keeping multiple sets of rules and keeping track of which rules were in effect for which projects.
+There is currently only one set of rules that comprise the official TDM calculation, though we expect in the future to need to keep different versions of the overall calculation as the rules change over time once the application is in production. This will require keeping multiple sets of rules and keeping track of which rules were in effect for which TDM Plans.
 
 ## Calculation Implementation
 Calculations and their rules are stored in the database. The database design allows for potentially keeping multiple different calculations, each with its own set of rules. The different calculations could be different versions for the same application, or potentially for entirely different purposes (such as calculating carbon credits or anything else that could use this type of engine). However, at this time there is only a single Calculation, represented by a single record in the Calculation database table (with calculationId = 1). 
@@ -187,37 +186,36 @@ be unchecked.
 
 
 
-## Performing Calculations and Saving as Projects
-When the user opens a new project, the rules from the database are used to create an array of rules for the calculation engine to operate on.
-The "empty" rules structure is used to construct the Wizard UI as described in the previous section. Initially there are no values in any of the input or measure fields, but then any time the user modifies any of the inputs, the entire calculation is run, and the resulting modified rules array will contain values for the rules used in the calculation. When a project is saved, selected elements of the calculated rules array are saved in the Project table in the database, including a formInputs field that contains a JSON representation of all the input and measure rule values entered by the user.  
+## Performing Calculations and Saving as TDM Plans
+When the user opens a new TDM Plan, the rules from the database are used to create an array of rules for the calculation engine to operate on.
+The "empty" rules structure is used to construct the Wizard UI as described in the previous section. Initially there are no values in any of the input or measure fields, but then any time the user modifies any of the inputs, the entire calculation is run, and the resulting modified rules array will contain values for the rules used in the calculation. When a TDM Plan is saved, selected elements of the calculated rules array are saved in the Project table in the database, including a formInputs field that contains a JSON representation of all the input and measure rule values entered by the user.  
 
-When a user later re-opens a project, the empty rules array is again fetched from the database, and the formInputs field  from the project table is used to populate the resulting javascript rules array values for those rules, the calculation is run and the resulting rules array is again displayed in the Calculation Wizard.  The Projects table contains one record for each saved project, and is used to populate the My Projects Page. This table also contains meta-data about a project, such as its visiblity, status, dateCreated, dateLastModified, dateSnapshotted, dateSubmitted, author, etc.
+When a user later re-opens a TDM Plan, the empty rules array is again fetched from the database, and the formInputs field  from the project table is used to populate the resulting javascript rules array values for those rules, the calculation is run and the resulting rules array is again displayed in the Calculation Wizard.  The Projects table contains one record for each saved TDM Plan (referred to as project in the database/table), and is used to populate the My TDM Plans Page. This table also contains metadata about a TDM Plan, such as its visibility, status, dateCreated, dateLastModified, dateSnapshotted, dateSubmitted, author, etc.
 
 ## The Calculation Wizard
-The user interface for working with Projects is the **Calculation Wizard**. Though people commonly refer to this as the **Create Project Wizard**, because that is the label on the main menu item to create a new project, it is also used to view or edit existing projects and perform many other operations that depend upon the Calculation Engine.
+The user interface for working with TDM Plans is the **Calculation Wizard**. Though people commonly refer to this as the **Create TDM Plan Wizard**, because that is the label on the main menu item to create a new TDM Plan, it is also used to view or edit existing TDM Plans and perform many other operations that depend upon the Calculation Engine.
 
 The Wizard currently consists of as many as five steps (or pages):
-* Step 1: Project Information
-* Step 2: Project Specifications
-* Step 3: Target Points
-* Step 4: Strategies
-* Step 5: Project Summary
+* Step 1: TDM Plan Information (Title: Welcome to Los Angeles’ Transportation Demand Management (TDM) Calculator)
+* Step 2: Development Project Specifications (Title: Determine Project Level)
+* Step 3: Target Points (Title: Calculate TDM Plan Target Points)
+* Step 4: Strategies (Title: Select TDM Strategies)
+* Step 5: TDM Plan Summary (Title: TDM Calculation Summary)
 
 When the Wizard is opened, it first gets the calculation rules from the database as described above, which populates the Rules array at the client.
-If the wizard is being opened for an existing project, the project information is also loaded from the database, and the project's previously entered input values are used to populate the corresponding rule values in the Rules array, and the calculation engine is run to re-create the entire calculation in the in-memory Rules array. Each page displays appropriate UI elements for viewing or editing specific rules.
+If the wizard is being opened for an existing TDM Plan, the TDM Plan's saved information is also loaded from the database. Its previously entered input values are used to populate the corresponding rule values in the Rules array, and the calculation engine runs to recreate the calculation in memory. Each page displays appropriate UI elements for viewing or editing specific rules.
 
-When you save an existing project, the project record in the database is updated with the modified values. If you save a new project, a new record is created in the project table. The CRUD operations on the Project table also set the dateCreated and loginId fields when the record is first created and update the dateModified when any changes are made to the calculation.  The formInputs field is updated with any modified user inputs to the calculation, and some of these rule values (i.e., name, address, description, targetPoints, earnedPoints and projectLevel) are redundantly stored as separate columns in the Project table to make them easier to query.
+When you save an existing TDM Plan, the project record in the database is updated with the modified values. If you save a new TDM Plan, a new record is created in the project table. The CRUD operations on the Project table also set the dateCreated and loginId fields when the record is first created and update the dateModified when any changes are made to the calculation.  The formInputs field is updated with any modified user inputs to the calculation, and some of these rule values (i.e., name, address, description, targetPoints, earnedPoints and projectLevel) are redundantly stored as separate columns in the Project table to make them easier to query.
 
-The Wiki pages describing each step briefly describe which rules are associated with each page.
+The [Product Documentation](https://github.com/hackforla/tdm-calculator/wiki/Product-Documentation) section of this Wiki has pages for each step in the Create TDM Plan workflow. These Wiki pages briefly describe which rules are associated with each page.
 
-The Project table also contains some other meta-data about the project, that are driven by executing various operations on the project:
-* dateHidden is filled in with the date on which a user hides a project and re-set to null if the project is unhidden
-* dateTrashed is filled in with the date on which a user "deletes" a project and re-set to null if the project is removed from the trash before it is permanantly deleted, 
-* dateSnapshotted is filled in with the date on which a user hides a project and re-set to null if the project is unhidden
-* dateSubmitted is filled in with the date on which a user submits a project
-* archivedAt is filled in with the date on which a security admin archives a project, and re-set to null if the project is un-archived
-* droId contains the DRO id that an admin can set from the My Projects Page
-* adminNotes contains any admin notes that an admin can editfrom the My Projects Page 
+The Project table also contains some other metadata about the TDM Plan, that are driven by executing various operations on the TDM Plan:
+* dateHidden is filled in with the date on which a user hides a TDM Plan and resets to null if the TDM Plan is unhidden
+* dateTrashed is filled in with the date on which a user "deletes" a TDM Plan and resets to null if the TDM Plan is removed from the trash before it is permanently deleted, 
+* dateSnapshotted is filled in with the date on which a user hides a TDM Plan and resets to null if the TDM Plan is unhidden
+* dateSubmitted is filled in with the date on which a user submits a TDM Plan
+* archivedAt is filled in with the date on which a security admin archives a TDM Plan, and resets to null if the TDM Plan is un-archived
+* droId contains the DRO id that an admin can set from the My TDM Plans Page
+* adminNotes contains any admin notes that an admin can editfrom the My TDM Plans Page 
 * dateModifiedAdmin is the date on which the adminNotes were last modified
-These operations are mostly performed from the My Projects Page, though many will probably be added to the Project Summary Page of the Wizard at some point.
-</details>
+These operations are mostly performed from the My TDM Plans Page, though many will probably be added to the TDM Calculation Summary Page of the Wizard at some point.
