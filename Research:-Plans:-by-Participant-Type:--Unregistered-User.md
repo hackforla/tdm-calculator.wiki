@@ -8,7 +8,7 @@
 - [Research Plan 13:FAQ Supporting My Projects]
 
 ## Google Drive: 
-- [Unregistered Users]((https://drive.google.com/drive/folders/1CPY3Dtcqcy4OvWzREmIcQ0eblGueD5Yi))
+- [Unregistered Users](https://drive.google.com/drive/folders/1CPY3Dtcqcy4OvWzREmIcQ0eblGueD5Yi?usp=share_link)
 
 ## Related Wiki Pages
 - [Research Home page](https://github.com/hackforla/tdm-calculator/wiki/Research-Home-Page)
