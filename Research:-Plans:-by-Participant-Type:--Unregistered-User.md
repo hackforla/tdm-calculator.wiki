@@ -1,4 +1,5 @@
 # Research Plan by Participant: Unregistered User
+- [Research Plan 2: Calculator Usability Testing 2](https://github.com/hackforla/tdm-calculator/wiki/RP002-Usability-Testing-Round-2)
 - [Research Plan 3: Tooltip Discoverability User Testing](https://github.com/hackforla/tdm-calculator/wiki/RP003-Tooltip-Usability-Test)
 - [Research Plan 4: Reset Button User Testing](https://github.com/hackforla/tdm-calculator/wiki/RP004-Reset-Button-Usability-Test)
 - [Research Plan 8: FAQ Page Usability Testing](https://github.com/hackforla/tdm-calculator/wiki/RP008:-FAQ-Page-Usability-Testing) 
