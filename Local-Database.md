@@ -84,7 +84,7 @@ There are several ways to create a new database on a SQL Server, but the followi
 You can run a single-line command to create the database in a **Git Bash** shell:
 
 ```bash
-docker exec -it tdm_sql_server /opt/mssql-tools/bin/sqlcmd -U sa -P Dogfood1! -Q "CREATE DATABASE tdmdev"
+docker exec -it tdm_sql_server /opt/mssql-tools18/bin/sqlcmd -U sa -P Dogfood1! -Q "CREATE DATABASE tdmdev" -C
 ```
 
 > See `Option 2 > NOTE` under the [Creating the Database (Windows)](#creating-the-database-windows) Docker section if you are trying to run in a **Windows Bash** shell.
@@ -92,7 +92,7 @@ docker exec -it tdm_sql_server /opt/mssql-tools/bin/sqlcmd -U sa -P Dogfood1! -Q
 _If_ you want use the command line (CLI) to write other SQL scripts, you can use the `sqlcmd` utility:
 
 ```bash
-docker exec -it tdm_sql_server /opt/mssql-tools/bin/sqlcmd -U sa -P Dogfood1!
+docker exec -it tdm_sql_server /opt/mssql-tools18/bin/sqlcmd -U sa -P Dogfood1! -C
 ```
 
 - If successful, you should get to a `sqlcmd` command prompt: `1>`.
