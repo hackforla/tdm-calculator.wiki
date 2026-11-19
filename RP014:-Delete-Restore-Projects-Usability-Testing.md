@@ -26,7 +26,7 @@ The purpose of this study is to determine if the updated folder design of the de
 ## 1 - Prerequisites
 ### i - Test Plan
    - Created test plan for Testing the Functionality of the Sidebar.
-      - [RP014: Research Plan]
+      - [RP014: Research Plan](https://docs.google.com/document/d/1GQ-Qi5bdUSGdi1kWkJHYASdneSZHyJXXyo4ABF96Zwk/edit?usp=sharing)
          - Referenced prior usability testing [RP005: My Projects Page Usability Test] to reuse and update relevant testing materials and tools.
          - Discussed recruitment with PM.
          - Created [RP014: Participant Tracker - De-Identified] from the templates used in previous rounds of testing. 
