@@ -11,7 +11,9 @@
 - Figma Design: 
   - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
   - Design Figma: [Login page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-1781&t=PLKm6nfllWJ0Gn8o-1)
-  - Handoff Figma: [Login page mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=114-2002&t=dl9mbIZeiartKbnd-1)
+  - Handoff Figma: 
+    - [TDM Calculator Handoff, All Pages Overview, Login/Continue](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=114-2002&t=dl9mbIZeiartKbnd-1)
+    - [TDM Calculator Handoff, User Facing Screens, Login/Continue](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=184-1441&t=gWE1FMDOXoJsIBQT-0)
 
 ### User Access
 - Requires sign in: FALSE
