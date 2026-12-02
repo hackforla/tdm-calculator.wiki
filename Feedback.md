@@ -8,8 +8,8 @@
 - GitHub location: 
 - Figma Design: 
   - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Design Figma: [Feedback page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-1551&t=us56L27sVS6jUSJw-0)
-  - Handoff Figma: [Feedback page mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=116-1486&t=CeL5eSd6VZOw5dYZ-1)
+  - Design Figma: [TDM Calculator Figma Pages, User Facing Screens, Feedback page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-1551&t=us56L27sVS6jUSJw-0)
+  - Handoff Figma: [TDM Calculator Handoff, User Facing Screens, Feedback page mockup](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=116-1486&t=CeL5eSd6VZOw5dYZ-1)
 
 ### User Access
 - Requires sign in: TRUE
