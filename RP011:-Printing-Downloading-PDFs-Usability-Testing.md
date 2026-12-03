@@ -37,7 +37,7 @@
 ## Assets
 ### Google Drive folders
 - Type folder: [Regular Users](https://drive.google.com/drive/folders/1c8OF3k80fjLLm_O0J3Hlj1GlRjk8964r)
-- RP Folder: [RP011](https://drive.google.com/drive/folders/1lqMFROYjk3Ae1LPP52RdUTbjoS5yOZO-)
+- RP Folder: [RP011](https://drive.google.com/drive/folders/1Ah_APfkTt86VS-oZqeWhNIWeHra2gDho?usp=share_link)
 
 ### Research Plan (including Audience Identification documentation)
 
