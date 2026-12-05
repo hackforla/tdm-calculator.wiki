@@ -68,7 +68,7 @@ Note: While Admins CAN create snapshots, they will not create TDM Plans for any 
 - GitHub location: Code Search Results for [repo:hackforla/tdm-calculator "manageSubmission"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+manageSubmissions&type=code) and [repo:hackforla/tdm-calculator "manage submissions"](https://github.com/search?q=repo%3Ahackforla%2Ftdm-calculator+%22manage+submissions%22&type=code)
 - Figma Design: 
   - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Design Figma: [Manage Submissions page mockup](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=34019-24780&t=jLUITJLJNQZ4Ro9p-1)
+  - Design Figma: [TDM Calculator Figma Pages, Admin Facing Screens, Manage Submissions](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=31408-10445&t=c7JS1ZlWpdr3wlYp-0)
   - Handoff Figma:
 
 ### User Access
