@@ -51,7 +51,9 @@
 - GitHub location: 
 - Figma Design: 
   - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
-  - Design Figma: [TDM Calculator Figma Pages, User Facing Screens, My TDM Plans](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-576&t=v63uE3uoAER1DsZA-0)
+  - Design Figma: 
+    - [TDM Calculator Figma Pages, Admin Facing Screens, My TDM Plans](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=19038-7187&t=Kmd5zsMHFbJmG5tb-0)
+    - [TDM Calculator Figma Pages, User Facing Screens, My TDM Plans](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=18598-576&t=v63uE3uoAER1DsZA-0)
   - Handoff Figma: 
     - [TDM Calculator Handoff, Admin Facing Screens, My TDM Plans](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=184-1467&t=G1tv4A7Wbk9j9dbd-0)
     - [TDM Calculator Handoff, User Facing Screens, My TDM Plans](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=104-1251&t=CeL5eSd6VZOw5dYZ-1)
