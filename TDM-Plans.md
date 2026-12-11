@@ -232,11 +232,3 @@ The function also handles fields used by other grids (`onHold`, `projectLevel`, 
 
   The toolbar uses this to decide whether Hide means hide or unhide, whether Delete means delete or restore, and which actions to enable.
 
-## Known issues
-
-- **Race condition in `getProjects()`** (`useProject.js`). It uses `result.data.forEach(async project => …)` and returns `fetchedProjects` before the async callbacks finish.
-  - Every active plan is added to the array only after `updateCalculationId` resolves. Plans that need a guidelines update wait for a `PUT` request first.
-  - So the array passed to `setProjects` is still being filled after it is set. Some plans may not appear until something else causes a re-render, such as the DRO list arriving.
-  - The `try/catch` around `projectService.del()` also can't catch a failed delete, because the call isn't awaited.
-- **Admins see every plan.** `Project_SelectAll` returns all plans for admins, so for them "My TDM Plans" lists every plan in the system.
-- **Hard-coded guidelines version.** `populateTargetPoints` → `getProjectResult` always uses `getByCalculationId(1)`, not the plan's own `calculationId`.
