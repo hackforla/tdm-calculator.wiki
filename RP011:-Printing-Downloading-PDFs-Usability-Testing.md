@@ -1,7 +1,7 @@
 # Printing/Downloading PDFs Usability Testing
 
 ## Disclaimer:
-This RP011 wiki page is now deprecated, and the updated wiki page for RP011 can be found [here](https://github.com/hackforla/tdm-calculator/wiki/RP011-Printing-and-Downloading-PDFs-Usability-Testing).
+**This RP011 wiki page is now deprecated, and the updated wiki page for RP011 can be found [here](https://github.com/hackforla/tdm-calculator/wiki/RP011-Printing-and-Downloading-PDFs-Usability-Testing).**
 
 ## Proposed Research Agenda:
 - Research Year/Date: 2025
