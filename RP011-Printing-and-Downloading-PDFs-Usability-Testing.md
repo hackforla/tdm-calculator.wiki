@@ -1,3 +1,6 @@
+### Disclaimer: 
+The My Projects page has been renamed to My TDM Plans page.
+
 ### Intro
 The purpose of this study is to understand user behaviors and expectations related to the Printing and Downloading PDFs on page 5 of the "create project" form and the "my projects" page of the TDM Calculator. 
 
