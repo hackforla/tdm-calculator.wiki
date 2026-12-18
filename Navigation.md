@@ -215,12 +215,9 @@ Navigation visibility:
 - Figma Design: 
   - Wiki: [TDM Calculator Figma Pages and Structure](https://github.com/hackforla/tdm-calculator/wiki/Figma) 
   - Design Figma:
-    - Navigation page mockup (Full Design System)
-    - Navigation page mockup (User-Facing Screens)
-    - Navigation page mockup (Admin-Facing Screens)
-    - Navigation page mockup (Security-Facing Screens)
+    - [TDM Calculator Figma pages, Full Design System, Headers & Footers](https://www.figma.com/design/nD9QK56Mzq7xNSaSUoeGx0/TDM-Calculator?node-id=24025-15814&t=NPYzZLEGol5rjDbN-0)
   - Handoff Figma:
-    - Navigation page mockup (Admin-Facing Screens)
+    - [TDM Calculator Handoff, Design System, Headers](https://www.figma.com/design/cndwYJou6x5Sz0dGVVPgwT/TDM-Calculator-Handoff?node-id=101-10663&t=jftBjEqGHzwkOezA-0)
 
 ### Issue label
 - [label:"p-feature: navigation" on Issue tab](https://github.com/hackforla/tdm-calculator/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20navigation%22)
